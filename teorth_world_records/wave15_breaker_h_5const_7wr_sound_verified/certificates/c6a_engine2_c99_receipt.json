@@ -1,0 +1,30 @@
+{
+  "constant": "C_6a",
+  "engine": "Engine 2: Standalone C99 + libmpfr.so.6 (448-bit point + 160-bit AD Hessian & (t,xi) Centered Form)",
+  "status": "CERTIFIED_OK",
+  "c_lb_decimal": "0.38288525996679779655820455520290980187032023097207",
+  "sota_lb_decimal": "0.3828852549667978",
+  "strict_beat_verified": true,
+  "positive_check": {
+    "ok": true,
+    "F0_tc_tc_lower": "1.298925328228983279e-50",
+    "B_global_lb_lower": "1.298925328228983279e-50",
+    "B_cells": 939,
+    "B_min_lmin": "6.0150047292e-05",
+    "prop_A4_cells": 1,
+    "prop_A4_min": "1.6854330268e-01",
+    "prop_A5_W_cells": 233,
+    "prop_A5_G16_cells": 243,
+    "complement_cells": 2343,
+    "complement_pruned": 154,
+    "complement_min": "8.3447787202e-08"
+  },
+  "negative_controls": {
+    "NC1_supercritical_c_above_C_star": {"rejected": true, "F0_tc_tc_lower": "-3.407047578812212972e-50"},
+    "NC2_old_CS2026_ell0_off_peak": {"rejected": true, "F0_tc_tc_lower": "-1.071281519129324022e-10"},
+    "NC3_invalid_tau_ge_1": {"rejected": true, "reason": "Parameter domain check failed"},
+    "NC4_corrupted_alpha_perturbation": {"rejected": true, "F0_tc_tc_lower": "-2.149515191924578806e-13"}
+  },
+  "negative_controls_rejected": "4/4",
+  "elapsed_seconds": 2.398
+}

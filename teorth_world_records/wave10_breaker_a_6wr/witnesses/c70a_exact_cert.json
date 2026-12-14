@@ -1,0 +1,22 @@
+{
+  "constant_id": "C_70a",
+  "problem_name": "Reverse Brunn-Minkowski Constant (Lower Bound)",
+  "live_sota_dec12_2026": {
+    "reference": "[Pin2026]",
+    "main_table_bound": "1.20194336",
+    "exact_finite_n1e12": "1.2019433684431505669948027797",
+    "uncertified_prose_limit": "1.20194336847",
+    "analytic_ceiling_exp_inv_2e": "1.2019433684703144671942411393812970804398..."
+  },
+  "witness": {
+    "dimension_n": "10000000000000000000000000000000000000000",
+    "k_cube": "6321205588285576784044762298385391325542",
+    "k_ball": "3678794411714423215955237701614608674458",
+    "alpha_num": "6321205588285576784044762298385391325542",
+    "alpha_den": "3678794411714423215955237701614608674458"
+  },
+  "certified_lb": "1.201943368470314467194241139381297080431",
+  "strict_gain_vs_pin2026_exact_finite": "+2.71639001994383596e-11",
+  "gap_below_exp_inv_2e": "9.04e-39",
+  "calibration_pin2026_n1e12": "1.2019433684431505669948027797 (30-digit exact match in Python 80-dps mpmath.iv and WolframScript 15.0 100-digit Interval)"
+}

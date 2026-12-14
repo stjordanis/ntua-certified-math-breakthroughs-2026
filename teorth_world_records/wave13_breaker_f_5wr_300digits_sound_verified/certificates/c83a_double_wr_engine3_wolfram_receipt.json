@@ -1,0 +1,36 @@
+{
+	"engine":"Engine 3: WolframScript 15.0 (Exact Symbolic Proofs of Babenko-Mayer-Roepstorff + Laguerre-Bessel + Parseval + Weber HS Trace Identities + 820-Digit Monotone-Split Exact Interval[] Verification)",
+	"status":"PASS",
+	"symbolic_proofs":{
+		"laplace_bessel_equivalence":true,
+		"laguerre_bessel_parseval_kernel":true,
+		"weight_domination_inequality":true,
+		"weber_hs_trace_and_lam1_eigenfunction":true
+	},
+	"main":{
+		"label":"MAIN",
+		"passed":true,
+		"reason":"PASS",
+		"hs_norm2_ub":1.104347514,
+		"spectral_gap_lb":0.1934981496,
+		"eps_ub":"6.750872034e-158",
+		"temple_rad_ub":"2.355282121e-314",
+		"margin_C83_minus_Clb":"1.004065779e-301",
+		"margin_Cub_minus_C83":"8.995934221e-301",
+		"wall_time_s":6.69
+	},
+	"negative_controls":[
+		{
+			"name":"NC1_Clb_too_high",
+			"rejected":true,
+			"reason":"C_cert_lo <= C_lb"
+		},
+		{
+			"name":"NC2_corrupt_eigenvector",
+			"rejected":true,
+			"reason":"C_cert_lo <= C_lb"
+		}
+	],
+	"negative_controls_passed":"2\/2",
+	"total_wall_time_s":7.391e1
+}

@@ -1,0 +1,26 @@
+{
+	"engine":"Engine 2B: Standalone WolframScript 15.0 Symbolic CountRoots + Exact Rational Parseval M_4 + Pure-Integer Deg-640 + Interval[Pi]",
+	"status":"PASS",
+	"bck_sha256":"ae71adf610b66f2742021b8abcb7fb0156d79936db44b727eee18fe4891213a8",
+	"cand_sha256":"9f8be6ccc36188bf05825196eddca89497bd4acddac481025b3d39f3c8d0a7ae",
+	"K":210,
+	"T0":1680,
+	"dyadic_shift":60,
+	"t1_num":"476687",
+	"t1_den":"250000",
+	"U_bound_num":"9483386544705789",
+	"U_bound_den":"31250000000000000",
+	"U_bound_decimal":"0.303468369430585248",
+	"margin_vs_Du2026_93a":"               -5\n-1.1539074 × 10",
+	"origin_PD0":"                   -7\n-3.99963639477 × 10",
+	"symbolic_CountRoots_tail":0,
+	"parseval_M4_upper":"                10\n1.626505169 × 10",
+	"prefix_deg640_leaves":20,
+	"negative_controls_rejected":{
+		"NC1":true,
+		"NC2":true,
+		"NC3":true,
+		"NC4":true
+	},
+	"elapsed_sec":4.136e1
+}

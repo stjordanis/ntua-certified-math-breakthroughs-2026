@@ -1,0 +1,307 @@
+{
+  "campaign": "Wave-12 GPU & Combinatorial World-Record Breaker E",
+  "date_utc": "2026-12-13",
+  "repository": "ntua-certified-math-breakthroughs-2026",
+  "sota_baseline_date": "2026-12-12",
+  "epistemic_standard": "MATH-INV-01 (4-Tier Classification) + Dual/Triple Zero-Float Independent Verification",
+  "gpu_fleet_cleanup": {
+    "active_sessions_remaining": 0,
+    "verified_clean_across_all_authorized_accounts": true,
+    "unauthorized_accounts_touched": false
+  },
+  "summary_counts": {
+    "world_records_broken_constants": 3,
+    "world_records_broken_regimes": 4,
+    "honest_obstruction_audits": 3,
+    "hpc_deferred_targets": 3
+  },
+  "certified_world_records": [
+    {
+      "constant_id": "89b",
+      "name": "Ramsey multiplicity constant of K_5 (upper bound)",
+      "direction": "upper_bound_minimize",
+      "math_inv_tier": "Tier 2 (Certified Finite Weighted-Graphon Instance)",
+      "sota_reference": "[Nutz2026] R512(q=141/457)",
+      "sota_exact_fraction": "62996970773869175491/38208246329257435856896",
+      "sota_decimal_20": "0.00164877943444449888",
+      "new_record_primary": {
+        "parameters": {
+          "construction": "512-vertex weighted graphon R512(q)",
+          "q_same": "3339/10823",
+          "q_diff": "1",
+          "p_mean": "7081/10823",
+          "a_amp": "3742/10823"
+        },
+        "exact_fraction": "11114973126536130661058214451/6741334162328407996261105401856",
+        "decimal_25": "0.0016487794342918463846305",
+        "margin_vs_sota": "-1.5265249689942984e-13",
+        "distance_to_continuous_min_on_R512": "< 2.0e-21"
+      },
+      "new_record_compact_2digit": {
+        "parameters": {
+          "q_same": "29/94",
+          "q_diff": "1",
+          "p_mean": "123/188",
+          "a_amp": "65/188",
+          "denominator_reduction_vs_sota": "4.86x smaller (94 vs 457)"
+        },
+        "exact_fraction": "38166257399267207/23148188657298440192",
+        "decimal_25": "0.0016487794342920947686773",
+        "margin_vs_sota": "-1.5240411285267915e-13"
+      },
+      "exact_degree6_polynomial_512_pow_5": [
+        58866532352,
+        -5505024000,
+        8745123840,
+        314572800,
+        175636480,
+        -31457280,
+        5242880
+      ],
+      "witness_file": "outputs/wave12_20261213/teorth_gpu_breaker_e/witnesses/c89b_r512_world_record.json",
+      "witness_sha256": "225db219d196510ce89a42cce8dba0d46c8347b66fa2df4cb67396bf8db3e932",
+      "independent_verifiers": [
+        {
+          "name": "C99 6-prime exact CRT + 512x512 8-generator automorphism proof + 6-root orbit spot-check",
+          "script": "outputs/wave12_20261213/teorth_gpu_breaker_e/scripts/c89b_exact_crt.c",
+          "sha256": "3bd210b59bfd7c7930cf42cef0b75ce25e0371e045c7bef2bf191b5e00712e34",
+          "status": "PASS (calibrated [Nutz2026] 141/457 bit-for-bit; verified 29/94 and 3339/10823 mod 6 primes whose product 9.8e55 exceeds 512^5 * 10823^10)"
+        },
+        {
+          "name": "WolframScript 15.0 pure exact integer/rational verifier + 512x512 8-generator automorphism proof + q=7 polynomial cross-check",
+          "script": "outputs/wave12_20261213/teorth_gpu_breaker_e/scripts/verify_c89b_wolfram.wl",
+          "sha256": "ec23a17d026036e34934522f1483783848ca787c2259856eee9375f3e0a927cc",
+          "status": "PASS (WOLFRAM_C89B_ZERO_FLOAT_VERIFIED_OK: exact d2 < d1 < nutzRef)"
+        }
+      ],
+      "local_optimality_audit": "GPU scans (c89b_gpu_attack.py, c89b_gpu_v2.py, c89b_gpu_nonbilinear.py, c89b_gpu_klift.py, c89b_gpu_symbreak.py) confirmed all 368 non-interior parameters blocked, C4 floor -229065.59 unmatched by 2048-edge SA or k=2..8 lifts, and strictly positive curvature (+1.87e-5 to +3.54e-5) across all 16-orbit weight/edge symmetry-breaking directions."
+    },
+    {
+      "constant_id": "50a (d=1)",
+      "name": "Quantum Max Cut approximation ratio lower bound under [APS25]+[BBKL26] (d=1 matching bound)",
+      "direction": "lower_bound_maximize",
+      "math_inv_tier": "Tier 2 (Certified Exact SDP + Zero-Float Rational Interval Proof)",
+      "sota_reference": "[Eri50a2026] (c=999/1049, mu=9/10)",
+      "sota_certified_bound": "0.61480",
+      "sota_exact_min_reported": "0.614809095743",
+      "new_record": {
+        "parameters": {
+          "pythagorean_generators": "m=743, n=116",
+          "c": "538593/565505",
+          "s_c": "172376/565505",
+          "q_crit": "627/859",
+          "t_crit": "48377/737881",
+          "mu": "899779/1000000",
+          "n_contiguous_segments": 338
+        },
+        "certified_exact_fraction": "6148091/10000000",
+        "certified_decimal": "0.61480910",
+        "certified_lower_enclosure_c99_python": "0.614809100025",
+        "certified_lower_enclosure_wolfram": "0.614809100025625",
+        "unrounded_minimum_estimate": "0.614809108851",
+        "margin_vs_sota_certified": "+9.10e-6",
+        "margin_vs_sota_exact_min": "+4.2826e-9 (certified) / +1.3108e-8 (exact min)"
+      },
+      "witness_file": "outputs/wave12_20261213/teorth_gpu_breaker_e/witnesses/c50a_cert_d1.json",
+      "witness_sha256": "25f3f813f0e3f65fadd18f1c76652a2755f8344ab4a35e3e06aae513e7e7ea3b",
+      "independent_verifiers": [
+        {
+          "name": "JordanSolver Wave-11 CleanRoomSDPExact (exact Rational{BigInt} Bell-basis 4x4 LDL^T primal/dual SDP, gap = 0//1)",
+          "script": "outputs/wave12_20261213/teorth_gpu_breaker_e/scripts/c50a_jordansolver_sdp.jl",
+          "sha256": "059012dd73f82c10084c9c7e311a5eac0061a90788c39d8c1d3e1e27b4fa4313",
+          "status": "PASS (JORDANSOLVER_C50A_EXACT_SDP_CERTIFIED_OK)"
+        },
+        {
+          "name": "100% Zero-Float C99 __int128 + AST-audited pure int/Fraction Python adaptive outward-interval certifier",
+          "script": "outputs/wave12_20261213/teorth_gpu_breaker_e/scripts/certify_c50a_zero_float.py",
+          "sha256": "2897580919a5c56019dd4d53c749413809751a8a0a68417ae30cc3a0568cfebe",
+          "companion_c99": "outputs/wave12_20261213/teorth_gpu_breaker_e/scripts/cert_c50a_zf.c",
+          "companion_c99_sha256": "02c780b503386199524729ea5c92a77a03ea1a56f765fe66fbfbe3376ca47dfd",
+          "status": "PASS (C50A_ZERO_FLOAT_CERTIFIED_OK: 0 float literals, 0 float/double, 0 <math.h>)"
+        },
+        {
+          "name": "WolframScript 15.0 independent 60-digit Interval + 30-digit NIntegrate soundness audit over all 338 segments",
+          "script": "outputs/wave12_20261213/teorth_gpu_breaker_e/scripts/verify_c50a_wolfram.wl",
+          "sha256": "27a694ed643b5e2dd8131f53c1ad7aa35ba0a9a4f51449aa8448847239a125e0",
+          "status": "PASS (WOLFRAM_C50A_DUAL_VERIFIED_OK: global min >= 0.614809100025625)"
+        }
+      ]
+    },
+    {
+      "constant_id": "50a (d=14/15)",
+      "name": "Quantum Max Cut approximation ratio lower bound under [GSS25] (d=14/15 matching bound)",
+      "direction": "lower_bound_maximize",
+      "math_inv_tier": "Tier 2 (Certified Exact SDP + Zero-Float Rational Interval Proof)",
+      "sota_reference": "[Eri50a2026] (c=999/1049, mu=879/1000)",
+      "sota_certified_bound": "0.61184",
+      "sota_exact_min_reported": "0.611850719234",
+      "new_record": {
+        "parameters": {
+          "pythagorean_generators": "m=165, n=26",
+          "c": "26549/27901",
+          "s_c": "8580/27901",
+          "q_crit": "139/191",
+          "t_crit": "2161/36481",
+          "mu": "880487/1000000",
+          "n_contiguous_segments": 394
+        },
+        "certified_exact_fraction": "12237027/20000000",
+        "certified_decimal": "0.61185135",
+        "certified_lower_enclosure_c99_python": "0.611851350000",
+        "certified_lower_enclosure_wolfram": "0.611851350000274",
+        "unrounded_minimum_estimate": "0.611851360037",
+        "margin_vs_sota_certified": "+1.135e-5",
+        "margin_vs_sota_exact_min": "+6.3077e-7 (certified) / +6.4080e-7 (exact min)"
+      },
+      "witness_file": "outputs/wave12_20261213/teorth_gpu_breaker_e/witnesses/c50a_cert_d14_15.json",
+      "witness_sha256": "be29b5286926200d8965def4556a2c2224db7f66f3367062184ba0e8a8a92142",
+      "independent_verifiers": [
+        {
+          "name": "JordanSolver Wave-11 CleanRoomSDPExact (exact Rational{BigInt} Bell-basis 4x4 LDL^T primal/dual SDP, gap = 0//1)",
+          "script": "outputs/wave12_20261213/teorth_gpu_breaker_e/scripts/c50a_jordansolver_sdp.jl",
+          "sha256": "059012dd73f82c10084c9c7e311a5eac0061a90788c39d8c1d3e1e27b4fa4313",
+          "status": "PASS (JORDANSOLVER_C50A_EXACT_SDP_CERTIFIED_OK)"
+        },
+        {
+          "name": "100% Zero-Float C99 __int128 + AST-audited pure int/Fraction Python adaptive outward-interval certifier",
+          "script": "outputs/wave12_20261213/teorth_gpu_breaker_e/scripts/certify_c50a_zero_float.py",
+          "sha256": "2897580919a5c56019dd4d53c749413809751a8a0a68417ae30cc3a0568cfebe",
+          "companion_c99": "outputs/wave12_20261213/teorth_gpu_breaker_e/scripts/cert_c50a_zf.c",
+          "companion_c99_sha256": "02c780b503386199524729ea5c92a77a03ea1a56f765fe66fbfbe3376ca47dfd",
+          "status": "PASS (C50A_ZERO_FLOAT_CERTIFIED_OK)"
+        },
+        {
+          "name": "WolframScript 15.0 independent 60-digit Interval + 30-digit NIntegrate soundness audit over all 394 segments",
+          "script": "outputs/wave12_20261213/teorth_gpu_breaker_e/scripts/verify_c50a_wolfram.wl",
+          "sha256": "27a694ed643b5e2dd8131f53c1ad7aa35ba0a9a4f51449aa8448847239a125e0",
+          "status": "PASS (WOLFRAM_C50A_DUAL_VERIFIED_OK: global min >= 0.611851350000274)"
+        }
+      ]
+    },
+    {
+      "constant_id": "3e",
+      "name": "Unnormalized single-set sum-difference exponent (lower bound)",
+      "direction": "lower_bound_maximize",
+      "math_inv_tier": "Tier 2 (Certified Explicit Finite Carry-Free Simplex Projection)",
+      "sota_reference": "[O2026b] (B=13104, N=10^24)",
+      "sota_lean4_certified": "1.2725583638973",
+      "sota_70digit_stdlib_replay": "1.27255836389733107323031910434",
+      "new_record": {
+        "parameters": {
+          "construction": "M = {71s + 72t <= 18000 : s, t in <4, 5>}, w(m) = min{2215s + 2216t}",
+          "B": 18000,
+          "Q_carry_free_base": 36001,
+          "M_size": 14658,
+          "sumset_size": 32658,
+          "diffset_active_labels": 36001,
+          "N": "1000000000000000000000000000000000000",
+          "n_0": "36775415628595935737868190300091104",
+          "L_a_equals_L_b": "16933370782363233829102004301900459353482",
+          "rational_tilt_y": "9999274000775912059/10000000000000000000"
+        },
+        "certified_60digit_lower_bound": "1.272558363897331399551101155013720292996322627769614576275470",
+        "certified_enclosure_width": "1.2935e-61",
+        "margin_vs_sota_lean4": "+3.139955110e-14",
+        "margin_vs_sota_70digit_replay": "+3.263207821e-16"
+      },
+      "witness_file": "outputs/wave12_20261213/teorth_gpu_breaker_e/witnesses/c3e_cert_B18000_N1e36.json",
+      "witness_sha256": "7f7ee933b909211f5979795534d22a1863698467b2729c8dc0cb8116e0d33981",
+      "independent_verifiers": [
+        {
+          "name": "100-dps mpmath.iv outward-interval certifier + exhaustive M+M/M-M verification + exact Robbins factorial bounds",
+          "script": "outputs/wave12_20261213/teorth_gpu_breaker_e/scripts/certify_c3e_world_record.py",
+          "sha256": "56436b5a00dbcd76a396b0322a3e668c1406ac773fc2dcc9da445ca229a58f67",
+          "status": "PASS (C3E_MPMATH_IV_CERTIFIED_OK)"
+        },
+        {
+          "name": "WolframScript 15.0 independent 120-digit Interval + exhaustive w(m)==minCostUV(m) over all 14,658 elements + Robbins bounds",
+          "script": "outputs/wave12_20261213/teorth_gpu_breaker_e/scripts/verify_c3e_wolfram.wl",
+          "sha256": "47e42a38c4d2dcb82102f16555e2dc24b65c9597f48d2f1e763f4f9a36e79e8f",
+          "status": "PASS (WOLFRAM_C3E_120DIGIT_CERTIFIED_OK)"
+        },
+        {
+          "name": "Unmodified [O2026b] 70-digit stdlib decimal replay verifier",
+          "status": "PASS (valid: true, La_equals_Lb: true, certified_lower_bound_floor: 1.27255836389733139955110115501)"
+        }
+      ]
+    }
+  ],
+  "honest_obstruction_audits": [
+    {
+      "constant_id": "89d",
+      "name": "Ramsey multiplicity constant of K_7 (upper bound)",
+      "live_sota": "0.661372438711 * 2^-20 ([Pinho2026], p=17163/957296 on 256 n1-odd Q'=1 offsets)",
+      "math_inv_tier": "Tier 2 (Exact Structural Obstruction & Local-Optimality Certificate — No New WR)",
+      "key_findings": [
+        "Exhaustive exact R_5(z)/B_5(z) classification across all 528 Q'=1 offsets yields exactly two edge classes: 480 good offsets (R5=523960320, B5=755220480, slope -4.416928e-3) and 48 bad offsets (R5=558366720, B5=748339200, slope -3.628358e-3).",
+        "Exhaustive classification of all 1023 hyperplanes H_a={a.z=1} yields 4 types: 15 of (256,0,256) ALL isomorphic to [Pinho2026] a=255 (identical S0..S3 and V0 spectrum [-17,-1,15,239]); 480 of (248,24,272) (e.g. a=515, steeper slope -1.18248 but +2.01e-4 to +5.83e-4 worse at finite p even with 2-weight (p_good,p_bad)); 48 of (240,32,272) (e.g. a=256,3, +3.49e-4 to +8.15e-4 worse); 480 of (232,24,256).",
+        "Exact diagonal derivative at [Pinho2026] (c89d_grad_q0.c): Blue K_6 = 0.870442*2^-15 > Red K_6 = 0.623292*2^-15 => d(K_7*2^20)/dq(0)|_{q0=1} <= -0.162 < 0 (pure red blocks strictly optimal).",
+        "Combined (O, G, W) activations strictly worsen density (+1.26e-3 to +1.01e-2 * 2^-20).",
+        "2048-vertex symmetric bilinear 2-lift R2048(p,a) obstruction (c89d_r2048_2lift.c, c89d_r2048_red_check.c): non-self blue+red improves by -2.866e-8 to -5.36e-8 * 2^-20, but exact red self-loop degenerate C_4 adds +1.0239e-7 * 2^-20 (net +7.42e-8).",
+        "Continuous minimum of [Pinho2026] degree-12 polynomial at p*=0.017928623956827548... differs from 17163/957296 by only -1.343e-23 (strictly inside [Pinho2026]'s published 12-digit upper bound; not claimed as a WR)."
+      ],
+      "scripts": [
+        { "file": "outputs/wave12_20261213/teorth_gpu_breaker_e/scripts/c89d_all1023_hyperplanes_probe.c", "sha256": "00fcba7e147c66adfdcaa8b071e74e2c8c825929cdf2c9fce3e5f9864e2bf6d4" },
+        { "file": "outputs/wave12_20261213/teorth_gpu_breaker_e/scripts/c89d_gpu_hyperplanes.py", "sha256": "31aa0a5942dfded74dbf255cffdaff786743389a6e5182f1e878748760f06802" },
+        { "file": "outputs/wave12_20261213/teorth_gpu_breaker_e/scripts/c89d_grad_q0.c", "sha256": "2009534a377aeb21c8d5c36f42800974c0913cd6b2e7498522e3102a2aebd568" },
+        { "file": "outputs/wave12_20261213/teorth_gpu_breaker_e/scripts/c89d_r2048_2lift.c", "sha256": "06aa6ff3c03e7e49ca6f7baef70f10a4ed4e8fc4b7208a9e08497494c3a71a83" },
+        { "file": "outputs/wave12_20261213/teorth_gpu_breaker_e/scripts/c89d_r2048_red_check.c", "sha256": "c34d3dd360db48bb0c18b98f853b77b8865068cdfef03fd33345d1481c2643e3" }
+      ]
+    },
+    {
+      "constant_id": "1c",
+      "name": "Barnard-Steinerberger autocorrelation constant (lower bound)",
+      "live_sota": "0.41037819572251545662... ([Sag2026] degree-20 continuous 1-spike; superseded [Pat2026e] step-function 0.4103608339*)",
+      "math_inv_tier": "Tier 2/3 (KKT Dual Adjoint Local-Optimality Obstruction — No New WR)",
+      "key_findings": [
+        "Auditing live 1c.md revealed [Sag2026] (0.41037819572251545662...) already exceeds the step-function ceiling 0.4103782 - 0.205/K for all K < 10^8.",
+        "GPU multi-resolution projected gradient hunt (c1c_gpu_hunt.py) + exact KKT dual adjoint analysis proved psi(x)/psi(0) <= 0.99999625 < 1 everywhere outside {0} U [t_1, 1], establishing that the 1-spike continuous profile is a strict KKT local maximum in L^1_+(R)."
+      ],
+      "scripts": [
+        { "file": "outputs/wave12_20261213/teorth_gpu_breaker_e/scripts/c1c_gpu_hunt.py", "sha256": "66f56db1e3e18f145d4dd929963caec0274d04f55036f55b442df4cd47231abf" }
+      ]
+    },
+    {
+      "constant_id": "71a",
+      "name": "Fourier Entropy-Influence constant (lower bound)",
+      "live_sota": "> 6.521851167347822397 ([Vat2026], coupled 4-step spine Q_20 on AG(2,3))",
+      "math_inv_tier": "Tier 2/3 (Exact Algebraic & Perturbation Obstruction — No New WR)",
+      "key_findings": [
+        "Unconstrained optimal coupling parameter mu_opt = 0.0027133769 vs fixed-point mu_* = ((57+mu_*)/256)^4 = 0.0024581845 has a +4.5665e-8 ceiling gap.",
+        "Mixing k edges at 1/256 with (9-k) edges at mu_* strictly loses (-8.04e-8 to -3.59e-7).",
+        "Replacing 1..6 isolated min-+1/max--1 A/B-line points strictly loses (-0.0507 to -0.2961).",
+        "Shared-Variable Pair-Tying Theorem yields +0.1119 for strictly odd zero-overlap children (|supp(A) & supp(B)| == 0), but fails on AG(2,3) children because |supp(A) & supp(B)| = 1234 (actual delta -0.0396)."
+      ]
+    }
+  ],
+  "hpc_deferred_targets_daidalos_certcomb_v21": [
+    {
+      "constant_id": "49a",
+      "name": "Erdos-Szemeredi 3-sunflower-free capacity (lower bound)",
+      "live_sota": "> 1.5678684781350837082* ([SparksC492026], 458 disjoint products on 54 pts, 30,326,721,422 sets, 16,116,562 product-label triples)",
+      "bottleneck": "Exhaustive 3-sunflower-free search over 54-point (or 80-point 3-block) pendant-product extensions requires verifying O(10^7-10^8) product-label triples per candidate swap.",
+      "daidalos_certcomb_v21_budget": "2,500-6,000 CPU core-hours (SIMD bitset conflict-graph MaxIS + exact product-triple verifier; 4-8 nodes x 64 cores x 12h)"
+    },
+    {
+      "constant_id": "98a",
+      "name": "No-three-in-line asymptotic lower density (lower bound)",
+      "live_sota": "1.55163* ([FYS2026], 83 edited late cells, 35,372,347 4-level boxes across 59,179 root boxes of side 1/512)",
+      "bottleneck": "Full 4-level rigorous outward-interval re-cover of 35M-80M boxes for global density/schedule re-optimization (beyond local 83-cell patches) plus exact int128 replay.",
+      "daidalos_certcomb_v21_budget": "4,000-10,000 CPU core-hours (or 150-300 H100/A100 GPU-hours for surrogate density optimization + 3,000 CPU core-hours exact int128 box-tree certification)"
+    },
+    {
+      "constant_id": "9a",
+      "name": "Shannon capacity of C_7 (lower bound)",
+      "live_sota": "> 3.258840746644975107662540776574* ([SparksC7X0022026], 360-digit M in C_7^{box 700}, 88 physical factors, 22,001 outer rectangles, 111.3M side + 242.0M terminal pairs, 4,409 Lean jobs)",
+      "bottleneck": "Jointly searching higher-width conditional physical factorizations (>88 5D factors or dimension 700+ outer rectangle re-layouts) + verifying 353M+ rectangle pairs and 4,400+ kernel-only Lean 4 build jobs.",
+      "daidalos_certcomb_v21_budget": "8,000-20,000 CPU core-hours (parallel branch-and-bound factor search + C/Rust 353M-pair exact verifier + distributed Lean 4 kernel build farm)"
+    },
+    {
+      "constant_id": "89d (beyond-Q'-basin extension)",
+      "name": "Ramsey multiplicity constant of K_7 (escape beyond 1024-vertex Q' Cayley basin)",
+      "live_sota": "0.661372438711 * 2^-20 ([Pinho2026])",
+      "bottleneck": "Non-Cayley / non-bilinear >=2048-vertex graphon or 12-bit/13-bit bent-function switching search requires evaluating O(10^5) full K_7 densities at N >= 2048 (~20-60 GPU-s/eval).",
+      "daidalos_certcomb_v21_budget": "400-1,200 A100/H100 GPU-hours (batched tensor-core K_7 evaluation + multi-start evolutionary switching search) + 500 CPU core-hours exact multi-prime CRT certification"
+    }
+  ]
+}

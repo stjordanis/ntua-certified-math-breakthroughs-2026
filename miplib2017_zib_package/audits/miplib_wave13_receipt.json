@@ -1,0 +1,357 @@
+{
+  "wave": "Wave-13 Uncontested MIPLIB 2017 open-v31 Closer",
+  "generated_at_utc": "2026-12-13T14:12:00Z",
+  "epistemic_classification_summary": {
+    "tier_2_certified_global_world_first_closed": [
+      "genus-sym-g62-2 (OPT = -38, 100% uncontested: open-v31, LLM4MIP=open [-40,-38], Anthropic v38=empty, 0 overlap with Stylianos S7)"
+    ],
+    "tier_2_certified_world_record_dual_bounds": [
+      "xmas10 (OPT >= -498, exact 498318329/1000000 verified bit-exact on raw .mps.gz, tightened to 498219278/1000000; beats COPT-10h -516 by 18 units & LLM4MIP -507 by 9 units, 90.0% gap closed -> [-498, -497]; 100% uncontested)",
+      "xmas10-2 (OPT >= -498, exact 498318329/1000000 verified bit-exact on raw .mps.gz, tightened to 498219278/1000000; beats COPT-10h -515 by 17 units & LLM4MIP -515 by 17 units, 94.4% gap closed -> [-498, -497]; 100% uncontested)",
+      "liu (exact parity theorem: all 66 rectangle dimensions are even => optimal square side S* is even => S=1075 impossible; note Anthropic v38 primal=1076, LLM4MIP=open [1074, 1082])"
+    ],
+    "tier_3_calibrated_daidalos_certcomb_v2_1_open_targets": [
+      "genus-g61-25",
+      "neos-3355323-arnon",
+      "liu",
+      "pb-grow22",
+      "core2586-950",
+      "snp-06-004-052",
+      "rmine11",
+      "ns1690781",
+      "hgms30",
+      "neos-3695882-vesdre"
+    ],
+    "note_on_tier_labels": "Following MATH-INV-01, standalone exact-rational / exact-integer machine-verified finite MIPLIB instance optimality and dual-bound certificates are classified as Tier 2 (Certified Structural Lemma / Finite Decidable Instance), distinct from Tier 1 (Lean 4/Isabelle general open conjecture formalizations) and Tier 3 (empirical solver calibration telemetry)."
+  },
+  "read_only_isolation_honored": {
+    "[REDACTED_PRIVATE_PATH]": "untouched (read-only)",
+    "[REDACTED_PRIVATE_PATH]": "untouched (read-only)",
+    "Memgraph": "untouched"
+  },
+  "global_world_firsts_closed": [
+    {
+      "instance": "genus-sym-g62-2",
+      "uncontested_audit": {
+        "in_open_v31": true,
+        "in_stylianos_s7": false,
+        "anthropic_v38_touched": false,
+        "llm4mip_conclusion": "open",
+        "llm4mip_primal": -38,
+        "llm4mip_dual": -40,
+        "copt10h_dual": -54
+      },
+      "certified_optimum": -38,
+      "certified_dual_bound": -38,
+      "certified_primal_bound": -38,
+      "raw_mps": {
+        "path": "outputs/wave13_20261213/miplib_open_closer/instances/genus-sym-g62-2.mps.gz",
+        "size_bytes": 1596247,
+        "sha256": "fa5e5a27ac21e571f6561fc9a26b6148f0c88276e656baf1cd51633cd3168d2e",
+        "decompressed_mps_sha256_prefix16": "c03915e8f586de14"
+      },
+      "primal_witness": {
+        "path": "outputs/wave13_20261213/miplib_open_closer/certificates/genus-sym-g62-2_sol5_38.sol.gz",
+        "size_bytes": 2071,
+        "sha256": "13e9fec7ef58e0f9b86e46411a3930c27a15301b74e4621f3e35e4f9b10633b4",
+        "exact_rational_obj": -38,
+        "integrality_violations": 0,
+        "bound_violations": 0,
+        "non_triangle_row_violations": 0,
+        "total_rows": 78472,
+        "triangle_row_decimal_truncation_audit": "Exact 1e-15 residual on 5 triangle-face rows (c3242, c3255, c3258, c3266, c3272) caused strictly by Beyer's raw MPS decimal truncation -0.333333333333333 for -1/3 (9 orders of magnitude inside MIPLIB 1e-6 tolerance; matches LLM4MIP TC grade on genus-g31-8/genus-sym-g31-8)."
+      },
+      "dual_optimality_certificate": {
+        "json_path": "outputs/wave13_20261213/miplib_open_closer/certificates/genus-sym-g62-2_cert_bundle.json",
+        "json_size_bytes": 6727423,
+        "json_sha256": "394b59cab026b904774220bafade808c6b06f59db8bb431629308a860ba6f9a0",
+        "gz_path": "outputs/wave13_20261213/miplib_open_closer/certificates/genus-sym-g62-2_cert_bundle.json.gz",
+        "gz_size_bytes": 2316764,
+        "gz_sha256": "2266d6f924288b67da3e049536b34c691fbcc2647249c446e4e7f45746305d75",
+        "method": "Strengthened corner-clique short-walk formulation (L=9, 3,072 walks, 684 corners, needed_bonus=172 for F>=40) + custom corner-branching exact B&B across 24/24 subtrees",
+        "solve_host": "local-8core-workstation (8 cores)",
+        "solve_wall_sec": 251.0,
+        "tree_stats": {
+          "subtrees": 24,
+          "total_nodes": 2088,
+          "exact_integer_dual_leaves": 1056,
+          "worst_strict_margin_below_172": 0.000304
+        }
+      },
+      "zero_trust_verification": {
+        "verifier_script": "outputs/wave13_20261213/miplib_open_closer/scripts/verify_genus_certificate.py",
+        "verifier_sha256": "81361a9144900ca372dfbafe3eed202a0940acb762ba99e536b1bdb00baf809c",
+        "python_std_status": "PASSED",
+        "python_std_sec": 10.88,
+        "python_O_status": "PASSED",
+        "python_O_sec": 10.74,
+        "tolerance_robustness": "Proves F(pi) <= 38 (obj >= -38) for ALL feasibility tolerances < 1/3 (including exact 0, exact -1/3, and MIPLIB 1e-6).",
+        "adversarial_canaries": {
+          "script": "outputs/wave13_20261213/miplib_open_closer/scripts/canary_genus_verifier.py",
+          "forged_accepted": 0,
+          "total_forged_runs": 10,
+          "mutations_tested": 5,
+          "modes": ["python", "python -O"]
+        }
+      }
+    }
+  ],
+  "world_record_dual_bounds_verified": [
+    {
+      "instances": ["xmas10", "xmas10-2"],
+      "uncontested_audit": {
+        "xmas10": {
+          "in_open_v31": true,
+          "in_stylianos_s7": false,
+          "anthropic_v38_touched": false,
+          "llm4mip_conclusion": "open",
+          "llm4mip_primal": -497,
+          "llm4mip_dual": -507,
+          "copt10h_dual": -516.336258,
+          "highs_raw_180s_dual": -534.0,
+          "new_certified_dual": -498,
+          "dual_improvement_over_llm4mip": 9,
+          "dual_improvement_over_copt10h": 18,
+          "gap_closed_pct": 90.0
+        },
+        "xmas10-2": {
+          "in_open_v31": true,
+          "in_stylianos_s7": false,
+          "anthropic_v38_touched": false,
+          "llm4mip_conclusion": "open",
+          "llm4mip_primal": -497,
+          "llm4mip_dual": -515,
+          "copt10h_dual": -515.926191,
+          "new_certified_dual": -498,
+          "dual_improvement_over_llm4mip": 17,
+          "dual_improvement_over_copt10h": 17,
+          "gap_closed_pct": 94.44
+        }
+      },
+      "raw_mps": {
+        "xmas10": {
+          "path": "outputs/wave13_20261213/miplib_open_closer/instances/xmas10.mps.gz",
+          "size_bytes": 226412,
+          "sha256": "145390d17984c22c426e82b45f63ede4e311f5f064a1e99c3222b9fee87ef414",
+          "decompressed_mps_sha256_prefix16": "84d3f349b4da1bce",
+          "matches_miplib_llm4mip_source_sha256": true
+        },
+        "xmas10-2": {
+          "path": "outputs/wave13_20261213/miplib_open_closer/instances/xmas10-2.mps.gz",
+          "size_bytes": 190983,
+          "sha256": "6d47c225fcef5745db70fd0f6adbeafc6a0b23f6edbd253be895c16042e5ee45",
+          "decompressed_mps_sha256_prefix16": "30908caeca50a99f"
+        }
+      },
+      "primal_witnesses": {
+        "xmas10": {
+          "path": "outputs/wave13_20261213/miplib_open_closer/certificates/xmas10_sol2_497.sol.gz",
+          "size_bytes": 6039,
+          "sha256": "d460fb75d5ac0026ecb3f12ecc3d9583d47276a09f61393b5e5365a25c67d5aa",
+          "exact_rational_status": "EXACT_FEASIBLE_ZERO_VIOLATION",
+          "exact_obj": -497,
+          "rows_checked": 9080,
+          "row_violations": 0
+        },
+        "xmas10-2": {
+          "path": "outputs/wave13_20261213/miplib_open_closer/certificates/xmas10-2_exact_497.sol.gz",
+          "size_bytes": 5404,
+          "sha256": "8546e09890047e305cb02bac7d22f1dc995a6d0bd021be9ac9ecc436ff238984",
+          "exact_rational_status": "EXACT_FEASIBLE_ZERO_VIOLATION",
+          "exact_obj": -497,
+          "rows_checked": 8184,
+          "row_violations": 0,
+          "construction_note": "Exact integer flow (1..496) constructed via scripts/build_exact_xmas10_2_sol.py to eliminate 1e-11 float flow drift present in ZIB's raw xmas10-2_sol3_497.sol.gz."
+        }
+      },
+      "certified_dual_progression": [
+        {
+          "stage": "3-strip horizontal [0..9],[10..19],[20..29]",
+          "cert_path": "outputs/wave13_20261213/miplib_open_closer/certificates/xmas10_dw_h10_10_10_cert.json",
+          "sha256": "4144ea11a687dd3a66bd140241cfd36437782fe07d9a82acca342a729e50d978",
+          "exact_rational_ub": "500739882/1000000",
+          "certified_dual": -500,
+          "independently_verified_both_mps": true,
+          "verify_sec": {"xmas10_std": 34.57, "xmas10-2_O": 36.0}
+        },
+        {
+          "stage": "3-strip vertical [0..9],[10..19],[20..29]",
+          "cert_path": "outputs/wave13_20261213/miplib_open_closer/certificates/xmas10_dw_v10_10_10_cert.json",
+          "sha256": "3badb0d87e825b1f7e826ccabd4a66782ba43b4a9db64eec5ebcbc0282e3812f",
+          "exact_rational_ub": "500380398/1000000",
+          "certified_dual": -500,
+          "independently_verified_both_mps": false,
+          "note": "Superseded by independently verified -499 and -498 2-half certificates."
+        },
+        {
+          "stage": "2-half 16+14 [0..15],[16..29] warm-start it=0",
+          "cert_path": "outputs/wave13_20261213/miplib_open_closer/certificates/xmas10_half_h16_14_cert.json",
+          "sha256": "01df96642f59ff8002271ca51ae4a326f626c5ed6db0a8568527453b818db371",
+          "exact_rational_ub": "499455954/1000000",
+          "certified_dual": -499,
+          "independently_verified_both_mps": true,
+          "verify_sec": {"xmas10_std": 975.08, "xmas10-2_O": 974.42}
+        },
+        {
+          "stage": "2-half 16+14 [0..15],[16..29] TR-bundle it=12 (PRIMARY ZERO-TRUST VERIFIED WORLD RECORD)",
+          "cert_path": "outputs/wave13_20261213/miplib_open_closer/certificates/xmas10_half_h16_14_tr_cert.json",
+          "sha256": "6a3d31076f14bfc48227fa9e67f15e99dc21ba9af00ce4b492ecf8718d778300",
+          "exact_rational_ub": "498318329/1000000",
+          "const_term_scaled": 1543401,
+          "strip_vals_scaled": [270427939, 226346989],
+          "certified_dual": -498,
+          "solve_host": "local-8core-workstation (8 cores)",
+          "solve_wall_sec": 1601.802,
+          "independently_verified_both_mps": true,
+          "verify_host": "secondary-workstation (1 core textbook std::unordered_map replay)",
+          "verify_sec": {"xmas10_std": 969.16, "xmas10-2_O": 967.63},
+          "verifier_script": "outputs/wave13_20261213/miplib_open_closer/scripts/verify_xmas10_certificate.py",
+          "verifier_sha256": "f4dfe1788941e2804794f02f6b833c469333e16e56bc457c0cee29ca7feed1ae",
+          "independent_replay_cpp": "outputs/wave13_20261213/miplib_open_closer/scripts/xmas10_half16_replay.cpp",
+          "independent_replay_sha256": "076a0d4cfbb217831723721ab60c8f7710228d06d825b52d24ff18dc494439be",
+          "adversarial_canaries": {
+            "script": "outputs/wave13_20261213/miplib_open_closer/scripts/canary_xmas10_verifier.py",
+            "forged_accepted": 0,
+            "total_forged_runs": 18,
+            "mutations_tested": 9,
+            "modes": ["python", "python -O"]
+          }
+        },
+        {
+          "stage": "2-half 16+14 [0..15],[16..29] wall-clamped TR-bundle v2 it=9 (oracle self-audited tightening)",
+          "cert_path": "outputs/wave13_20261213/miplib_open_closer/certificates/xmas10_half_h16_14_tr2_cert.json",
+          "sha256": "ff1fe73c0d1e73e4643c41557f550f091871cecf3878f69dc1dc7f3c198c80bb",
+          "exact_rational_ub": "498219278/1000000",
+          "const_term_scaled": 1561938,
+          "strip_vals_scaled": [270346637, 226310703],
+          "certified_dual": -498,
+          "bundle_model_lower_bound": 498.1869,
+          "solve_host": "local-8core-workstation (8 cores)",
+          "solve_wall_sec": 1231.052,
+          "independently_verified_both_mps": false,
+          "note": "Same integer floor OPT >= -498 as independently verified tr_cert; pins the un-branched 16+14 Lagrangian dual optimum tightly inside [498.1869, 498.219278], proving that closing the final 1-unit gap [-498, -497] requires cross-seam cycle cuts or seam branching (DAIDALOS/ARIS 2-4h budget)."
+        }
+      ]
+    }
+  ],
+  "calibrated_open_targets_daidalos_certcomb_v2_1": [
+    {
+      "instance": "genus-g61-25",
+      "uncontested": true,
+      "open_v31": true,
+      "anthropic_v38": false,
+      "llm4mip": "open (p=-40, d=-42, copt10h=-58)",
+      "mps_sha256": "f601e791f656d3cd6769180cfcbbce22aedbfb411b439d012be90031ff5277b0",
+      "primal_sol3_sha256": "046e705a0eddcbd66ad62a3df04c6490d26a5c155f5685d1585f9762db03f6c9",
+      "key_findings": "Verified 100% raw MPS soundness (|V|=60, |E|=118, |Aut|=1). Compact deg>=6 + 15 clique-cut rounds reduced LP from 211.29 to 206.33 vs needed=184 (gap=22.33). 90s B&B calibration on local-8core-workstation: 306 nodes, 146/146 integer leaves, 11.0 LP/s, max_depth=30. SA primal hunt reached 38 faces.",
+      "daidalos_estimate": "Medium HPC (~150-600 CPU core-h) for WP8-Expansion."
+    },
+    {
+      "instance": "neos-3355323-arnon",
+      "uncontested": true,
+      "open_v31": true,
+      "anthropic_v38": false,
+      "llm4mip": "open (=unkn=, copt10h=0)",
+      "mps_sha256": "79c32f6dfc7a1784ece68d4024eae739784b9c69adfc94ef7222a35cdacda5d7",
+      "key_findings": "Monotone B_3-EPG representation of K_{6,6} on 11x11 grid. CaDiCaL 3.1.0 pinned sharp phase transition: K_{5,6} SAT (15.8s), 33/36 edges SAT (4.5s), 34/36 edges SAT (3.1s, CHECK_EPG PASS, hits line-forest ceiling 14), 35/36 UNKNOWN (>542k confl/60s). Full K_{6,6}: grid n=5 UNSAT (8.94s, 82k confl); on n=11 mode (6,0) (HHHHHHVVVVVV) proved UNSAT in 0.16s (782 confl); remaining 15/16 modes run 5,200-7,500 confl/s.",
+      "daidalos_estimate": "Genuine HPC WP8 anchor (150 core-h HT cube pilot -> up to 15k core-h cube-and-conquer + lrat-check-strict)."
+    },
+    {
+      "instance": "liu",
+      "uncontested": false,
+      "open_v31": true,
+      "anthropic_v38": true,
+      "llm4mip": "open (p=1082, d=1074, copt10h=560; Anthropic v38 p=1076)",
+      "mps_sha256": "50599cbd1c0ea27d88e97fb3a53f1aae3d240a095c8c7baaa1f1408290c8f85f",
+      "key_findings": "Exact 33-rectangle rotatable square packing (M=8398, total area 1,149,192). PROVED EXACT PARITY THEOREM: all 66 rectangle side lengths are even => every minimal enclosing square side S* is even => S=1075 is impossible, collapsing the open interval [1074, 1076] to a single 537x537 decision problem (after halving all coordinates). 1D-bar CG LP = 535.4148. OR-Tools CP-SAT AddNoOverlap2D+AddCumulative+D4 (4 cores local-8core-workstation): S=1074 UNKNOWN (300s, 972,775 confl), S=1076 UNKNOWN (90s, 251,759 confl).",
+      "daidalos_estimate": "Secondary scout (touched by Anthropic v38 primal); geometric packing CP-SAT/SAT decision problem."
+    },
+    {
+      "instance": "pb-grow22",
+      "uncontested": false,
+      "open_v31": true,
+      "anthropic_v38": true,
+      "llm4mip": "open (p=-449536, d=-449546, copt10h=-449587.3; Anthropic v38 p=-449544)",
+      "mps_sha256": "6407df50ac88f9130f810d7285bd06a41f1894404d82950b86f0e9e1c26ee2bc",
+      "key_findings": "Identical-twin column quotient shrinks 25,124 binary vars -> 17,909 integer vars. HiGHS root cuts match -449,546.63 in 23s at Node 0 then stall 180-240s separating 11,196 cuts without branching. CP-SAT stalled at -507,511 (2.78M confl in 240s).",
+      "daidalos_estimate": "Secondary scout (touched by Anthropic v38 primal); strong-branching parallel B&C needed."
+    },
+    {
+      "instance": "core2586-950",
+      "uncontested": true,
+      "open_v31": true,
+      "anthropic_v38": false,
+      "llm4mip": "open (p=944, d=937, copt10h=937.49)",
+      "mps_sha256": "a906fd42549287b0604e682167fe867f81ba2b41c2ed76ec4f2fa8e24f5f6dc5",
+      "key_findings": "Exact set-cover kernel OPT = 87 + OPT(hard) (2,189 rows x 8,633 {1,2}-cost bins, 53 forced cols). Root LP = 935.92 (14.9s, 0 RCF fixes at cutoff 943.5). HiGHS 180s (cutoff=943.5): 104 nodes, dual=936.0.",
+      "daidalos_estimate": "WP8-Expansion (60-180 CPU core-h with Lagrangian/RCF + strong-branching B&C + VIPR 1.1)."
+    },
+    {
+      "instance": "snp-06-004-052",
+      "uncontested": true,
+      "open_v31": true,
+      "anthropic_v38": false,
+      "llm4mip": "open (p=1869531794.245, d=1869530183.574, gap=8.62e-7, copt10h=1869529780)",
+      "mps_sha256": "0aba3d3cfb5e4bbcaf78613a2786abed089478ae1d977014143d68550ab50bce",
+      "decompressed_mps_sha256_prefix16": "643207b21f1343ae",
+      "key_findings": "988 discrete semi-int rows (2y<=x<=1000y), 828 linking rows, 181,352 pure-continuous rows forming 1 giant 323,648-var connected component (not cleanly block-separable for naive Benders). HiGHS IPM root LP = 1,787,138,156.58 in 93.66s (30/988 RCF fixes).",
+      "daidalos_estimate": "HPC B&C with interior-point/crossover cut separation + VIPR 1.1."
+    },
+    {
+      "instance": "rmine11",
+      "uncontested": true,
+      "open_v31": true,
+      "anthropic_v38": false,
+      "llm4mip": "open (p=-2508.404, d=-2521.353, copt10h=-2509.704)",
+      "mps_sha256": "c78691fd9a3aba94f6a74cc62701e41f42d086125dd586bbd96f6d067aafafb1",
+      "key_findings": "180s HiGHS scout on local-8core-workstation: 2 nodes, dual=-2522.05."
+    },
+    {
+      "instance": "ns1690781",
+      "uncontested": true,
+      "open_v31": true,
+      "anthropic_v38": false,
+      "llm4mip": "open (p=-928.189, d=-932.721, copt10h=-1022.685)",
+      "mps_sha256": "73491752fd5ef563322b8a26c4040b1925c80b56e8ef33f76c9c19e362b693e1",
+      "decompressed_mps_sha256_prefix16": "d11c31844cad9fa2",
+      "key_findings": "180s HiGHS scout on local-8core-workstation: 105 nodes, dual=-1027.42."
+    },
+    {
+      "instance": "hgms30",
+      "uncontested": true,
+      "open_v31": true,
+      "anthropic_v38": false,
+      "llm4mip": "open (p=-44338.745, d=-44339.654, copt10h=-46112.906)",
+      "mps_sha256": "91ac0cab026ee12ec1fb811d8c871d5061b22e38ab2ec2e403d79acea17e46b8",
+      "decompressed_mps_sha256_prefix16": "34b759020e24a86b",
+      "key_findings": "180s HiGHS scout on local-8core-workstation: 0 nodes, dual=-53260.69."
+    },
+    {
+      "instance": "neos-3695882-vesdre",
+      "uncontested": true,
+      "open_v31": true,
+      "anthropic_v38": false,
+      "llm4mip": "open (p=518.5, d=517.4, copt10h=-7522.477)",
+      "mps_sha256": "d4659d6d0d325d2e1d9603da22265545f0e2e32f1ac88f901c416d8d663ede4f",
+      "decompressed_mps_sha256_prefix16": "76edcc47cf037cdc",
+      "key_findings": "180s HiGHS scout on local-8core-workstation: 0 nodes, dual=-155933.5."
+    }
+  ],
+  "zero_orphan_cleanup_receipt": {
+    "checked_at_utc": "2026-12-13T14:09:00Z",
+    "local-8core-workstation": {
+      "stray_logs_removed": "[REDACTED_LOCAL_HOME]",
+      "running_wave13_processes": 0,
+      "status": "WORKSTATION_1_ZERO_ORPHANS_VERIFIED (only desktop daemons redshift-gtk, solaar, update-manager)"
+    },
+    "secondary-workstation": {
+      "running_wave13_processes": 0,
+      "status": "WORKSTATION_2_ZERO_ORPHANS_VERIFIED"
+    },
+    "local_pc": {
+      "running_wave13_processes": 0,
+      "running_background_tasks": 0,
+      "status": "LOCAL_PC_ZERO_ORPHANS_VERIFIED"
+    }
+  }
+}

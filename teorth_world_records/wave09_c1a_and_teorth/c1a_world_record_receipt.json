@@ -1,0 +1,184 @@
+{
+  "problem_id": "LEAN-CONJ-OPTIMIZATI-1A",
+  "constant": "C_1a (First Autocorrelation Constant)",
+  "date_utc": "2026-12-12",
+  "epistemic_tier": "Tier 2 (Certified Finite-Partition Exact-Rational Dual Farkas Proof & Certified Exact-Integer Step-Function Primal Witnesses; zero floats in all certification paths; not yet formalized in Lean 4)",
+  "live_dec12_2026_sota_reference": {
+    "source": "corpora/open_problems_and_ai_2026/teorth_optimizationproblems/constants/1a.md (commit b722cb9a)",
+    "lower_bounds": {
+      "teorth_PR_463": 1.3113,
+      "wave7_ours": "132724561/100000000 = 1.327245610",
+      "Asm2026": 1.36028952297,
+      "Akh2026c": 1.38,
+      "Akh2026d_live_SOTA": "140/100 = 1.40* (Lean 4 axiom-free)"
+    },
+    "upper_bound": {
+      "Du2026_1a_live_SOTA": {
+        "N": 8388608,
+        "exact_fraction": "2985913856604513029170466330242143223808/1987079372275053254412196206690446139353",
+        "decimal_30dp": "1.502664613334429117601844420771",
+        "source_raw_heights_sha256": "e49b06c92d66e8a4ee4345e004a09d910f6f7ee7f6f87cd09346c6dbd600e006"
+      }
+    }
+  },
+  "new_world_record_lower_bound": {
+    "certified_theorem": "C_1a >= 701/500 = 1.402",
+    "exact_fraction": "701/500",
+    "decimal": 1.402,
+    "strictly_beats_Akh2026d_1_40": true,
+    "delta_vs_Akh2026d": 0.002,
+    "delta_vs_wave7_1_327245610": 0.07475439,
+    "delta_vs_PR463_1_3113": 0.0907,
+    "method": "14D Unified Exact-Rational SuperMuzwSDP Branch-and-Bound (Fourier Fejer-Riesz + M_uzw + Combined Weighted Parseval Schur + Per-Frequency Cubic M_6 + 2-Pass Certified OBBT Slabs + Adaptive 8D b_1..b_8 Branching; 100% pure Q, zero sqrt(2), zero quadrature, zero Taylor remainders)",
+    "root_domain": "H_0 = [-1, 1]^6 (a_1..a_6) x [0, 1] x [-1, 1]^7 (b_1..b_8)",
+    "dim_cover": 14,
+    "exact_14d_volume": "8192",
+    "expected_14d_volume": "8192",
+    "pairwise_overlaps": 0,
+    "complete_cover": true,
+    "n_total_leaves": 113,
+    "n_obbt_slabs": 50,
+    "n_bnb_leaves": 63,
+    "n_splits": 62,
+    "mosek_solve_elapsed_sec": 937.1,
+    "cert_archive": "c1a_1402_super_certs.json.gz",
+    "cert_archive_sha256": "78fab6b40e8f7de8fdba7c940574c6b3851cdc066cc24c6afba0f11af6cab26d",
+    "canonical_bundle": "c1a_1402_super_canonical_bundle.json.gz",
+    "canonical_bundle_sha256": "33ccc06d1d10ebead8acf13f440f0ae056b52cd669673dba71dae4ff62edb924",
+    "triple_independent_zero_float_certification": {
+      "verifier_1_pure_python_fraction": {
+        "script": "verify_c1a_1402_super_py.py + exact_fraction_sdp.py (100% pure Fraction, zero float/numpy/sqrt(2)/limit_denominator)",
+        "receipt": "c1a_1402_super_exact_py_verified.json",
+        "leaves_certified": "113/113",
+        "exact_14d_volume": "8192",
+        "pairwise_overlaps": 0,
+        "all_leaves_exact_farkas_negative": true,
+        "worst_exact_farkas_fraction": "-5852521721812875573/10240000000000000000000000",
+        "worst_exact_farkas_float": -5.715353243957886e-07,
+        "worst_leaf_idx": 104,
+        "ae1319_positive_soundness_control_pass": true,
+        "ae1319_min_block_eig": -7.944720929589757e-15,
+        "ae1319_worst_block": "T_f",
+        "elapsed_sec": 190.41
+      },
+      "verifier_2_jordansolver_v62_cleanroomsdp_exact": {
+        "scripts": [
+          "verify_c1a_1402_jordansolver.jl",
+          "verify_c1a_1402_jordansolver_all113.jl"
+        ],
+        "receipts": [
+          "c1a_1402_super_jordansolver_verified.json",
+          "c1a_1402_super_jordansolver_all113_verified.json"
+        ],
+        "julia_version": "1.12.7",
+        "exact_14d_volume": "8192//1",
+        "pairwise_overlaps": 0,
+        "all_113_leaves_cleanroomsdp_exact_ldlt_certified": true,
+        "all_113_sweep_blocks_certified": 226,
+        "all_113_sweep_exact_ldlt_recon_passed": true,
+        "all_113_sweep_total_active_sos_blocks": 31058,
+        "all_113_sweep_min_pivot_float": 1.001e-09,
+        "all_113_sweep_elapsed_sec": 5.154,
+        "detailed_leaves_bit_for_bit_exact_bigint_farkas_match": "20/20",
+        "detailed_worst_farkas_float": -5.715353243957886e-07,
+        "detailed_cleanroomsdp_exact_blocks_certified": 15,
+        "detailed_cleanroomsdp_exact_min_pivot_float": 1.0112873e-09,
+        "detailed_elapsed_sec": 170.845
+      },
+      "verifier_3_wolframscript_15_0": {
+        "scripts": [
+          "verify_c1a_1402_wolfram15.wl",
+          "verify_c1a_1402_wolfram15_all113.wl"
+        ],
+        "receipts": [
+          "c1a_1402_super_wolfram15_verified.json",
+          "c1a_1402_super_wolfram15_all113_verified.json"
+        ],
+        "exact_symbolic_identities_passed": true,
+        "exact_14d_volume": "8192",
+        "pairwise_overlaps": 0,
+        "all_113_leaves_60dps_cholesky_passed": true,
+        "all_113_sweep_blocks_passed": 226,
+        "all_113_sweep_elapsed_sec": 5.65,
+        "detailed_leaves_bit_for_bit_exact_rational_farkas_match": "20/20",
+        "detailed_worst_farkas_float": -5.715353243957886e-07,
+        "detailed_cholesky_60dps_blocks_checked": 15,
+        "detailed_elapsed_sec": 68.82
+      }
+    }
+  },
+  "new_world_record_upper_bounds": {
+    "dual_zero_float_receipt": "c1a_wave9_ub_dual_exact_verified.json",
+    "verification_engines": [
+      "Standalone C99 4-prime 53..56-bit NTT (2^50 | p-1) + 256-bit Garner CRT + direct O(N) peak check + exact sum(c_k) == S^2 (verify_ub_exact_ntt.c)",
+      "Standalone libgmp.so.10 __gmpn_sqr 192-bit carry-free Kronecker squaring + direct O(N) peak check + exact sum(c_k) == S^2 (verify_ub_exact_gmp.py)"
+    ],
+    "positive_control_Du2026_1a_exact_reproduced": true,
+    "negative_controls_3_of_3_passed": {
+      "negative_weight_rejected_ntt": true,
+      "uniform_N64_gives_exact_2": true,
+      "delta_N64_gives_exact_128": true
+    },
+    "same_resolution_world_record_N8388608": {
+      "file": "c1a_wave9_v2_N8M.i64le.gz",
+      "sha256_gz": "8d1ac31590f1c3b026a1461570b6e8de9aa84c5dd08f65446b35251a54296fc6",
+      "N": 8388608,
+      "zeros": 1450965,
+      "S": "367588625116058184255",
+      "peak_lag": 3605983,
+      "peak_M": "12102254763193225709512324912036600",
+      "exact_fraction": "8121685689964863898609661188456761524224/5404855892588558470162148035302701196201",
+      "decimal_30dp": "1.502664613334422999009861015375",
+      "strictly_beats_Du2026_1a": true,
+      "exact_delta_vs_Du2026_1a": -6.118591983405396e-15,
+      "bit_for_bit_dual_match": true,
+      "gmp_kronecker_sec": 31.866,
+      "c99_4prime_ntt_sec": 179.137
+    },
+    "overall_all_time_world_record_N16777216": {
+      "file": "c1a_wave9_v2_N16M.i64le.gz",
+      "sha256_gz": "d4ae846529c58568f0ed09d89787aae92492b5619e28eb96ff350f86194d84ce",
+      "N": 16777216,
+      "zeros": 3120114,
+      "S": "735177206008297855886",
+      "peak_lag": 11521663,
+      "peak_M": "24204506614392522489369752131595258",
+      "exact_fraction": "203042117821546029294507017689117034020864/135121381058541806253047280861076206211249",
+      "decimal_30dp": "1.502664613334416176795687266498",
+      "strictly_beats_Du2026_1a": true,
+      "exact_delta_vs_Du2026_1a": -1.2940806157154272e-14,
+      "bit_for_bit_dual_match": true,
+      "gmp_kronecker_sec": 58.687,
+      "c99_4prime_ntt_sec": 365.861
+    }
+  },
+  "secondary_milestone_laplace_rkhs_3d_and_native_cleanroomsdp": {
+    "note": "Earlier Wave-9 3D Odd-Chebyshev (mu, t3, t5) Laplace-RKHS cert (beats PR #463 1.3113 and Wave-7 1.327245610, NOT Dec 12 SOTA 1.40*). Includes native zero-MOSEK JordanSolver v62 CleanRoomSDP direct solve on binding cell idx=38.",
+    "certs_file": "c1a_wave9_certs.json",
+    "certs_sha256": "f30faba9f3fccb055531c554782fe364656ddf5880a7f1ff5279fb4f38553875",
+    "n_cells": 320,
+    "jordansolver_v62_cleanroomsdp_exact_320_of_320_pass": true,
+    "jordansolver_v62_min_pivot_float": 4.24551295707e-06,
+    "wolfram15_60dps_cholesky_320_of_320_pass": true,
+    "wolfram15_45dps_tightest10_min_idx38": 1.352900465585229,
+    "mpmath60_outward_rigorous_floor_idx267": "1327452153/1000000000 = 1.327452153",
+    "mpmath60_taylor_caveat": "Outward 60-dps floor degrades from ~1.3529 to 1.327452153 on idx=267 due to coarse 2nd-order Taylor overestimate on high-degree Legendre R_max; superseded cleanly by the pure-rational 14D SuperMuzwSDP proof C_1a >= 701/500 = 1.402.",
+    "native_zero_mosek_cleanroomsdp_binding_cell_idx38": {
+      "receipt": "c1a_wave9_jordansolver_native_binding.json",
+      "mpmath_receipt": "c1a_wave9_jordansolver_native_mpmath.json",
+      "cleanroomsdp_exact_pd_and_recon": true,
+      "min_pivot_float": 0.000687710443078429,
+      "certified_60dps_continuous_lb": 1.3411041525190786
+    }
+  },
+  "integrity_and_cleanup": {
+    "proprietary-solver-engine_untouched_sha256": {
+      "outputs/proprietary-solver-engine/src/sdp.jl": "9a55d3c1b71f4e306045d9bb87187221d8f6727816f3c2fec0ecea8dab389088",
+      "outputs/proprietary-solver-engine/src/sdp_exact_certificate.jl": "61294bc4ff2424405d626d3656b8139ed78ee68e6d541a921e05007a5e2c68b0"
+    },
+    "colab_sessions_verified_empty": {
+      "colab-gpu-worker": "No active sessions found on server.",
+      "colab-gpu-worker": "No active sessions found on server."
+    }
+  }
+}

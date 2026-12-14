@@ -1,0 +1,30 @@
+{
+	"engine":"Engine 3: WolframScript 15.0 (95-digit Interval[] + CenteredInterval[] Poisson-Summation Trapezoidal, a=1\/2, h=1\/50, L=19)",
+	"status":"PASS",
+	"strip_bounds_M":{
+		"mI2":129,
+		"mE2":65,
+		"mQ":49,
+		"mE1":46
+	},
+	"main_lb":{
+		"pass":true,
+		"ok_lo":true,
+		"ok_hi":true,
+		"ok_F":true,
+		"F_lo":"4.800195190443566e-51",
+		"F_hi":"4.979746543573518e-51"
+	},
+	"main_ub":{
+		"pass":true,
+		"ok_lo":true,
+		"ok_hi":true,
+		"ok_F":true,
+		"F_lo":"-6.067585008039535e-51",
+		"F_hi":"-5.888033654909584e-51"
+	},
+	"nc1_rejected":true,
+	"nc2_rejected":true,
+	"negative_controls_passed":"2\/2",
+	"wall_time_s":18.913
+}

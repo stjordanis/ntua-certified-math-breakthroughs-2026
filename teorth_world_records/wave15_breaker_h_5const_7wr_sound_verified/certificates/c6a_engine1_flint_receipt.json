@@ -1,0 +1,127 @@
+{
+  "constant": "C_6a",
+  "engine": "Engine 1: FLINT Arb 0.9.0 (120-dps point + 40-dps Prop A.4/A.5/A.6 + (t,xi) Centered Form)",
+  "status": "CERTIFIED_OK",
+  "c_lb_decimal": "0.38288525996679779655820455520290980187032023097207",
+  "sota_lb_decimal": "0.3828852549667978",
+  "strict_beat_verified": true,
+  "positive_check": {
+    "ok": true,
+    "checks": {
+      "tau0_in_0_1": true,
+      "alpha0_in_0_1": true,
+      "beta0_in_0_1": true,
+      "alpha_plus_beta_eq_1": true,
+      "alpha0_ge_half_over_m0": true,
+      "g_45_64_gt_half": true,
+      "prop_A5_case1_margin_gt_0": true,
+      "prop_A5_case2_margin_gt_0": true,
+      "prop_A5_case3_margin_gt_0": true,
+      "F0_tc_tc_gt_0": true,
+      "prop_A4_certified": true,
+      "prop_A5_1d_and_tails": true,
+      "prop_A6_B_strictly_convex": true,
+      "prop_A6_B_global_lb_gt_0": true,
+      "compact_complement_certified": true
+    },
+    "F0_tc_tc": "[1.2989253282289832794e-50 +/- 1.60e-70]",
+    "Ft_tc_tc": "[2.41573092339030e-59 +/- 2.29e-74]",
+    "B_global_lb": "[1.2989253282289832794e-50 +/- 1.60e-70]",
+    "B_cells": 1922,
+    "B_min_ftt": "[0.2239446588 +/- 2.63e-11]",
+    "B_min_det": "[0.0001812919069 +/- 1.10e-14]",
+    "B_min_lmin": "[8.319597691e-5 +/- 2.98e-15]",
+    "prop_A4_cells": 4,
+    "prop_A4_min": "[0.1176347953 +/- 4.94e-11]",
+    "prop_A5_W_cells": 233,
+    "prop_A5_G16_cells": 243,
+    "prop_A5_case1_margin": "[2.86156469184e-6 +/- 1.91e-18]",
+    "prop_A5_case2_margin": "[0.405493662491 +/- 3.65e-13]",
+    "prop_A5_case3_margin": "[0.242130037017 +/- 3.65e-13]",
+    "complement_cells": 2915,
+    "complement_pruned": 176,
+    "complement_min": "[3.87967990470e-6 +/- 1.31e-18]"
+  },
+  "negative_controls": {
+    "NC1_supercritical_c_above_C_star": {
+      "rejected": true,
+      "detail": {
+        "ok": false,
+        "checks": {
+          "tau0_in_0_1": true,
+          "alpha0_in_0_1": true,
+          "beta0_in_0_1": true,
+          "alpha_plus_beta_eq_1": true,
+          "alpha0_ge_half_over_m0": true,
+          "g_45_64_gt_half": true,
+          "prop_A5_case1_margin_gt_0": true,
+          "prop_A5_case2_margin_gt_0": true,
+          "prop_A5_case3_margin_gt_0": true,
+          "F0_tc_tc_gt_0": false
+        },
+        "F0_tc_tc": "[-3.40704757881221297e-50 +/- 1.53e-68]",
+        "Ft_tc_tc": "[-9.41194581166666e-50 +/- 1.58e-65]",
+        "reason": "Point or scalar check failed"
+      }
+    },
+    "NC2_old_CS2026_ell0_off_peak": {
+      "rejected": true,
+      "detail": {
+        "ok": false,
+        "checks": {
+          "tau0_in_0_1": true,
+          "alpha0_in_0_1": true,
+          "beta0_in_0_1": true,
+          "alpha_plus_beta_eq_1": true,
+          "alpha0_ge_half_over_m0": true,
+          "g_45_64_gt_half": true,
+          "prop_A5_case1_margin_gt_0": true,
+          "prop_A5_case2_margin_gt_0": true,
+          "prop_A5_case3_margin_gt_0": true,
+          "F0_tc_tc_gt_0": false
+        },
+        "F0_tc_tc": "[-1.07128151912932402e-10 +/- 1.86e-28]",
+        "Ft_tc_tc": "[-1.65905791043306e-5 +/- 3.89e-20]",
+        "reason": "Point or scalar check failed"
+      }
+    },
+    "NC3_invalid_tau_ge_1": {
+      "rejected": true,
+      "detail": {
+        "ok": false,
+        "checks": {
+          "tau0_in_0_1": false,
+          "alpha0_in_0_1": true,
+          "beta0_in_0_1": true,
+          "alpha_plus_beta_eq_1": true,
+          "alpha0_ge_half_over_m0": true
+        },
+        "reason": "Basic parameter domain failed"
+      }
+    },
+    "NC4_corrupted_alpha_perturbation": {
+      "rejected": true,
+      "detail": {
+        "ok": false,
+        "checks": {
+          "tau0_in_0_1": true,
+          "alpha0_in_0_1": true,
+          "beta0_in_0_1": true,
+          "alpha_plus_beta_eq_1": true,
+          "alpha0_ge_half_over_m0": true,
+          "g_45_64_gt_half": true,
+          "prop_A5_case1_margin_gt_0": true,
+          "prop_A5_case2_margin_gt_0": true,
+          "prop_A5_case3_margin_gt_0": true,
+          "F0_tc_tc_gt_0": false
+        },
+        "F0_tc_tc": "[-2.14951519192457881e-13 +/- 4.16e-31]",
+        "Ft_tc_tc": "[-1.85595044383771e-11 +/- 4.40e-26]",
+        "reason": "Point or scalar check failed"
+      }
+    }
+  },
+  "negative_controls_rejected": "4/4",
+  "elapsed_seconds": 1.175,
+  "cert_sha256": "cc1757d9f333b376811d0e7a5f88c4679888a0ead229c10ff5560ab8e0b6c123"
+}

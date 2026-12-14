@@ -1,0 +1,286 @@
+{
+  "schema_version": "wave10_independent_peer_review_v2",
+  "paper_id": "paper4_blackhole_math_graph_universe_audit",
+  "review_date": "2026-12-12",
+  "reviewer_role": "Independent Adversarial Scientific Peer Reviewer (JAR / CICM / Nature Scientific Data Standard)",
+  "round_1_verdict": "MINOR_REVISION",
+  "verdict": "ACCEPT",
+  "final_verdict": "ACCEPT",
+  "round_1_audited_artifacts": {
+    "tex_path": "papers/paper4_blackhole_math_graph_universe_audit/blackhole_math_graph_universe_audit.tex",
+    "tex_bytes": 170333,
+    "tex_lines": 1343,
+    "tex_sha256": "73aff1de0bf32e9517b61e61a8496058a5214729ee4db9931aa877472ea4ac75",
+    "pdf_path": "papers/paper4_blackhole_math_graph_universe_audit/blackhole_math_graph_universe_audit.pdf",
+    "pdf_pages": 28,
+    "pdf_bytes": 1023853,
+    "pdf_sha256": "ad6e8af071aa1e35ccc81b9150e0b3719acbb8d4120acda54a9b36768e58dfd1",
+    "log_sha256": "59567f7e581146a2afaa6e1a863aa41fef396f4647d44b2ad2f0c14830b1fa28",
+    "readme_sha256": "fddf0f01027546dbfc0a0ecb66bbf332f4a62204c219f650eb13e90af44a0207"
+  },
+  "audited_artifacts": {
+    "tex_path": "papers/paper4_blackhole_math_graph_universe_audit/blackhole_math_graph_universe_audit.tex",
+    "tex_bytes": 177121,
+    "tex_lines": 1348,
+    "tex_sha256": "629142248041b11e8f327f25822a3111e2125648ab1492de18ddcb194d5b02b4",
+    "pdf_path": "papers/paper4_blackhole_math_graph_universe_audit/blackhole_math_graph_universe_audit.pdf",
+    "pdf_pages": 29,
+    "pdf_bytes": 1037905,
+    "pdf_sha256": "c4562e9e45e9f2a4a6e65ebda29bca4e21c8e855a157f09cfa4eef221c6056fe",
+    "log_path": "papers/paper4_blackhole_math_graph_universe_audit/blackhole_math_graph_universe_audit.log",
+    "readme_path": "papers/paper4_blackhole_math_graph_universe_audit/README.md",
+    "papers_dir_untouched_by_referee": true
+  },
+  "checklist_results": {
+    "1_authorship_affiliation_branding": {
+      "status": "PASS",
+      "author_exact": "Stylianos Iordanis",
+      "affiliation_exact": "National Technical University of Athens (NTUA)",
+      "orcid_exact": "0000-0002-1217-5591",
+      "jordansolver_branding_consistent": true
+    },
+    "2_numerical_graph_counts_and_sha256": {
+      "status": "PASS",
+      "repro_manifest_15_sha256_verified": "15/15",
+      "lean_bridges_8_sha256_verified": "8/8",
+      "readme_tex_pdf_sha256_match": true,
+      "rh_5_modules_thm_lem_exact": 102,
+      "rh_12corpora_column_sums_exact_5_of_5": true,
+      "teorth_expdb_imports_exact": 176,
+      "teorth_expdb_ref_edges_exact": 2024,
+      "distinct_proof_assistants": 11,
+      "formal_prover_ecosystems": 14,
+      "non_lean4_ecosystems": 12,
+      "carleson_lean_files_exact": 129,
+      "cloned_lean_files_subtotal_exact": 23710,
+      "top25_verbatim_memgraph_ids_exact": "25/25",
+      "erh_cone_namespace_exact": "LiteratureERH.*",
+      "receipted_lean_modules_post_sync": 49,
+      "synced_lean_modules_2044utc": 39,
+      "miner_c_compiled_pending_receipt": 10,
+      "live_verify_project_invariants": {
+        "python_files": 308,
+        "lean_files": 70,
+        "violations": 0,
+        "tracked_axiom_warnings": 1
+      }
+    },
+    "3_mathematical_and_epistemic_rigor": {
+      "status": "PASS",
+      "false_rh_implication_claims": 0,
+      "all_25_invisible_bridges_tier3": true,
+      "retracted_erdos36_sha_582ce592_cited": false,
+      "repaired_erdos36_sha_7ca0895d_cited": true,
+      "erdos36_post_repair_precision_dps": 80,
+      "erdos36_defect_e36_defect_01_documented": true,
+      "paper1_double_world_record_ub_verified": "0.380854896843755013",
+      "paper6_srg85_claims_independently_verified": {
+        "z10_id_4": "98/98",
+        "d5_z10_closed_ratio": "8/15",
+        "oracle_arm_a5_proofs": "156/156",
+        "oracle_arm_a5_gb": 1.634,
+        "q46_lrat_ratio": "7.84x"
+      },
+      "prime_gap_pn_gt_3_qualified": true,
+      "pair_correlation_bandwidth_one_scoped": true
+    },
+    "4_latex_tikz_pdf_readability": {
+      "status": "PASS",
+      "latex_errors": 0,
+      "latex_warnings": 0,
+      "undefined_refs_or_cites": 0,
+      "overfull_hbox": 0,
+      "underfull_hbox": 0,
+      "overfull_or_underfull_vbox": 0,
+      "pdf_pages": 29,
+      "pdf_question_mark_glitches": 0,
+      "pdf_raw_latex_command_leaks": 0,
+      "bibitems_cited": "27/27",
+      "uncited_bibitems": [],
+      "labels_referenced": "35/36"
+    },
+    "5_privacy_and_secret_hygiene": {
+      "status": "PASS",
+      "email_leaks": 0,
+      "local_username_leaks": 0,
+      "windows_user_path_leaks": 0,
+      "api_token_leaks": 0,
+      "private_ip_leaks": 0
+    }
+  },
+  "finding_counts_round_1": {
+    "CRITICAL": 0,
+    "MAJOR": 5,
+    "MINOR": 8,
+    "NIT": 4,
+    "TOTAL": 17
+  },
+  "finding_counts_round_2_open": {
+    "CRITICAL": 0,
+    "MAJOR": 0,
+    "MINOR": 0,
+    "NIT": 0,
+    "TOTAL": 0
+  },
+  "round_2_resolution_summary": {
+    "total_round_1_findings": 17,
+    "resolved_and_verified": 17,
+    "unresolved": 0,
+    "new_regressions": 0
+  },
+  "findings": [
+    {
+      "id": "MAJ-01",
+      "severity": "MAJOR",
+      "category": "Arithmetic Mismatch",
+      "round_1_lines": [93, 132, 493, 566],
+      "round_2_verified_lines": [93, 132, 494, 567],
+      "resolved_in_round_2": true,
+      "verification_note": "All occurrences updated 105 -> 102 (68 theorems, 34 lemmas), Fig 2 updated to '102 thm/lem', README L15 updated; 0 residual non-LMI '105' occurrences."
+    },
+    {
+      "id": "MAJ-02",
+      "severity": "MAJOR",
+      "category": "Table Column-Sum Contradiction",
+      "round_1_lines": [953, 959],
+      "round_2_verified_lines": [956, 962],
+      "resolved_in_round_2": true,
+      "verification_note": "L956 teorth_expdb updated to Imports=176 and Ref.Edges=2,024; all 5 numeric columns + sorry + axioms sum exactly to L962 TOTAL (18,566 / 276,572 / 217,511 / 39,761 / 1,205,965); caption notes 984 = 473 + 511 vs STAGE::EXPDB = 888."
+    },
+    {
+      "id": "MAJ-03",
+      "severity": "MAJOR",
+      "category": "Prover Count & Taxonomy Error",
+      "round_1_lines": [91, 131, 300, 365, 367, 651, 743, 746, 752],
+      "round_2_verified_lines": [91, 131, 300, 367, 652, 749, 753],
+      "resolved_in_round_2": true,
+      "verification_note": "0 residual '14 proof assistants' or '13 non-Lean-4'; updated consistently to 11 distinct proof assistants (14 formal prover/library ecosystems) and 12 non-Lean-4 ecosystems."
+    },
+    {
+      "id": "MAJ-04",
+      "severity": "MAJOR",
+      "category": "Wave-10A Post-Sync & Cross-Paper Staleness",
+      "round_1_lines": [95, 315, 387, 423, 435, 642, 644],
+      "round_2_verified_lines": [95, 315, 388, 415, 424, 436, 645],
+      "resolved_in_round_2": true,
+      "verification_note": "Updated to 80-dps mpmath.iv + Wolfram 15.0 + SHA 7ca0895d42656826 after E36-DEFECT-01 remediation + Breaker C UB 0.380854896843755013 (Paper 1 Double WR); 49 receipted Lean modules (39 synced + 10 Miner D; +10 Miner C compiled); six-paper programme including dedicated Paper 6 (z10:id:4 98/98, 8/15, Oracle ARM A5 156/156 / 1.634 GB, 7.84x on Q#46 — all independently verified on disk)."
+    },
+    {
+      "id": "MAJ-05",
+      "severity": "MAJOR",
+      "category": "Non-Existent Canonical IDs & Namespace Mismatch",
+      "round_1_lines": [400, 402, 404, 406, 1042, 1045, 1050, 1146, 1193, 1205],
+      "round_2_verified_lines": [395, 407, 1045, 1053, 1149, 1196, 1208],
+      "resolved_in_round_2": true,
+      "verification_note": "25/25 exact verbatim Memgraph IDs verified in Table tab:top25-compact; LiteratureERH.* namespace and full *poleRemovedZeta names verified in Table tab:erh-cone; verbatim LEAN-CONJ-OPENQUANTU-23/13 and LEAN-CONJ-2107.12475-COLLATZLIKE verified in Appendix C."
+    },
+    {
+      "id": "MIN-01",
+      "severity": "MINOR",
+      "category": "Internal Count Mismatch",
+      "round_1_lines": [134, 1291, 1316],
+      "round_2_verified_lines": [134, 1296],
+      "resolved_in_round_2": true,
+      "verification_note": "Aligned to 15-artifact system manifest + 8 Lean 4.33.1 receipts = 23 total cryptographic artifacts."
+    },
+    {
+      "id": "MIN-02",
+      "severity": "MINOR",
+      "category": "Corpus File Count Off-by-One",
+      "round_1_lines": [834, 845, 869],
+      "round_2_verified_lines": [814, 835, 846, 870],
+      "resolved_in_round_2": true,
+      "verification_note": "CORPUS-CARLESON-LEAN updated 128 -> 129; Subtotal updated 23,709 -> 23,710 (verified exact sum); caption clarifies plby/lean-proofs 668/43,587 and non-Lean exclusion."
+    },
+    {
+      "id": "MIN-03",
+      "severity": "MINOR",
+      "category": "Undefined Table Notation",
+      "round_1_lines": [271, 422, 423, 1102, 1109],
+      "round_2_verified_lines": [254, 415, 1089],
+      "resolved_in_round_2": true,
+      "verification_note": "YES* defined in Table tab:layer-a-full caption L1089; ^* defined in Table 2 L254 and Table 4 L415."
+    },
+    {
+      "id": "MIN-04",
+      "severity": "MINOR",
+      "category": "Uncited Bibitem & Unreferenced Labels",
+      "round_1_lines": [171, 734, 899, 1243],
+      "round_2_verified_lines": [134, 378, 897, 1221, 1296],
+      "resolved_in_round_2": true,
+      "verification_note": "27/27 bibitems cited (WorkspaceReceipts2026 cited 3 times); prop:mkg-sec, tab:open-3451, tab:top-labels-rels all referenced via \\ref."
+    },
+    {
+      "id": "MIN-05",
+      "severity": "MINOR",
+      "category": "Mathematical Precision",
+      "round_1_lines": [557, 559],
+      "round_2_verified_lines": [558, 560],
+      "resolved_in_round_2": true,
+      "verification_note": "L558 adds 'for all p_n > 3' and CMS 22/25; L560 scopes 0.6818287 barrier strictly to bandwidth-one Weil-form / pair-correlation certificates."
+    },
+    {
+      "id": "MIN-06",
+      "severity": "MINOR",
+      "category": "Cross-Document Count Reconciliation",
+      "round_1_lines": [268, 898],
+      "round_2_verified_lines": [268, 897, 901],
+      "resolved_in_round_2": true,
+      "verification_note": "L268 reconciles 767 preprint dirs / 794 PDFs / 743 Memgraph nodes / 717 catalogued / 719 Oct 7 headline; L897 & L901 reconcile 19 collections / 20 raw JSONL source strings."
+    },
+    {
+      "id": "MIN-07",
+      "severity": "MINOR",
+      "category": "Pre-Wave-9 Corpus Footnotes",
+      "round_1_lines": [796, 799],
+      "round_2_verified_lines": [797, 800],
+      "resolved_in_round_2": true,
+      "verification_note": "L797 clarifies 19 legacy catalog + Black-Hole Corpus vertices -> 12 physical corpora; L800 clarifies sparse local FLT checkout (64 files, 1.05M upstream nanoda-attested)."
+    },
+    {
+      "id": "MIN-08",
+      "severity": "MINOR",
+      "category": "Unexplained ProofModule Delta",
+      "round_1_lines": [93, 347, 451, 1255],
+      "round_2_verified_lines": [93, 347, 452, 1247],
+      "resolved_in_round_2": true,
+      "verification_note": "Explicitly reconciles 18,566 + 23 = 18,589 :ProofModule and 18,524 + 3 = 18,527 BELONGS_TO_PROOF_STAGE."
+    },
+    {
+      "id": "NIT-01",
+      "severity": "NIT",
+      "category": "LaTeX Log Hygiene",
+      "round_1_lines": [372, 453],
+      "round_2_verified_lines": [],
+      "resolved_in_round_2": true,
+      "verification_note": "Recompiled .log shows 0 errors, 0 warnings, 0 overfull hbox, 0 underfull hbox, 0 vbox warnings; README L8 exact match."
+    },
+    {
+      "id": "NIT-02",
+      "severity": "NIT",
+      "category": "Typography Clarity",
+      "round_1_lines": [271],
+      "round_2_verified_lines": [271],
+      "resolved_in_round_2": true,
+      "verification_note": "L271 clarifies 'flagged by the literal \\ai macro in 21tkt.tex'."
+    },
+    {
+      "id": "NIT-03",
+      "severity": "NIT",
+      "category": "Timing Accounting",
+      "round_1_lines": [1220, 1228],
+      "round_2_verified_lines": [1225],
+      "resolved_in_round_2": true,
+      "verification_note": "Table tab:w10-stages caption explains 344.04 s = ~330.33 s Stage 0-6 bodies + ~13.7 s polling/guards/serialization."
+    },
+    {
+      "id": "NIT-04",
+      "severity": "NIT",
+      "category": "Bibliography Width & External Stats Provenance",
+      "round_1_lines": [377, 655],
+      "round_2_verified_lines": [378, 656],
+      "resolved_in_round_2": true,
+      "verification_note": "L656 updated to \\begin{thebibliography}{27}; L378 cites docs/proprietary-solver-workspace_AND_RESEARCH_UNIVERSE.md and installed_math_tools_inventory.json."
+    }
+  ]
+}

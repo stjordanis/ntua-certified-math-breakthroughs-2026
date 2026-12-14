@@ -1,0 +1,77 @@
+{
+  "repository": "ntua-certified-math-breakthroughs-2026",
+  "author": "Stylianos Iordanis",
+  "affiliation": "National Technical University of Athens (NTUA)",
+  "orcid": "0000-0002-1217-5591",
+  "zenodo_v1_1_doi": "10.5281/zenodo.25199634",
+  "zenodo_v1_1_url": "https://doi.org/10.5281/zenodo.25199634",
+  "zenodo_concept_doi": "10.5281/zenodo.25161966",
+  "zenodo_concept_url": "https://doi.org/10.5281/zenodo.25161966",
+  "generated_utc": "2026-12-14T19:44:38.775940+00:00",
+  "source_archives_verified": {
+    "giga_dump": {
+      "file": "iordanis_ntua_2026_12_14_math_breakthroughs_giga_dump_v1_1.zip",
+      "bytes": 83008115,
+      "md5": "14f48eca23bf251e56e503b27fe26be3",
+      "sha256": "cba9f465b523aeb4bdffe0803f74eafa6a5210cf4634b2211d2cf62783fea47f"
+    },
+    "zib_package": {
+      "file": "zib_miplib2017_submission_v1_1_2026_12_14.zip",
+      "bytes": 2444677,
+      "md5": "fafaa4a837c8266cf11fd69accd680fb",
+      "sha256": "e8ac1d721c0a750fa7ede28962ac0c545774950b319854cf19fb9c8b73b2c235"
+    },
+    "miplib_cross_archive_parity": "BIT_EXACT_MATCH_26_FILES"
+  },
+  "zenodo_v1_1_original_audit_status": "CLEAN_ZERO_LEAK",
+  "extraction_summary": {
+    "directory_file_counts": {
+      "papers": 22,
+      "miplib2017_zib_package": 27,
+      "teorth_world_records": 341,
+      "lean4_modules": 118,
+      "srg85_receipts": 6
+    },
+    "byte_identical_from_zenodo_v1_1": 481,
+    "metadata_reports_scrubbed_for_github_count": 32,
+    "metadata_reports_scrubbed_for_github": [
+      "lean4_modules/01_discoveries2026_and_srg85/Girth5N34N35Witnesses.lean",
+      "miplib2017_zib_package/MIPLIB_WAVE15_CLOSURES_REPORT.md",
+      "miplib2017_zib_package/ZIB_REVIEWER_INSTRUCTIONS_v1_1.md",
+      "miplib2017_zib_package/audits/miplib_wave13_receipt.json",
+      "miplib2017_zib_package/audits/referee6_xmas10_cleanroom_audit.json",
+      "miplib2017_zib_package/audits/referee8_receipt.json",
+      "miplib2017_zib_package/audits/wave15_closer_receipt.json",
+      "miplib2017_zib_package/genus-sym-g62-2/referee6_genus_cleanroom_audit.json",
+      "papers/independent_peer_review_verdicts/paper10_referee_receipt.json",
+      "papers/independent_peer_review_verdicts/paper2_referee_receipt.json",
+      "papers/independent_peer_review_verdicts/paper4_referee_receipt.json",
+      "papers/independent_peer_review_verdicts/wave16_peer_review_receipt.json",
+      "srg85_receipts/srg85_140_10_closure_REPORT.md",
+      "srg85_receipts/srg85_compact_tail_REPORT.md",
+      "srg85_receipts/srg85_compact_tail_closure_receipt.json",
+      "srg85_receipts/srg85_d5_refl0_closure_REPORT.md",
+      "srg85_receipts/srg85_id048_tail_REPORT.md",
+      "srg85_receipts/srg85_id048_tail_closure_receipt.json",
+      "teorth_world_records/00_independent_soundness_referee_audits_suites1_to_8/Referee5_Wave12_BreakerE_REFEREE_AUDIT.md",
+      "teorth_world_records/00_independent_soundness_referee_audits_suites1_to_8/Referee8_referee8_receipt.json",
+      "teorth_world_records/wave09_erdos36_and_alphaevolve/REPORT.md",
+      "teorth_world_records/wave09_erdos36_and_alphaevolve/alphaevolve_records_receipt.json",
+      "teorth_world_records/wave10_breaker_a_6wr/REPORT.md",
+      "teorth_world_records/wave10_breaker_a_6wr/world_records_receipt.json",
+      "teorth_world_records/wave10_breaker_c_c1b_ub/REPORT.md",
+      "teorth_world_records/wave10_breaker_c_c1b_ub/breaker_c_receipt.json",
+      "teorth_world_records/wave12_breaker_e_3wr/world_records_receipt.json",
+      "teorth_world_records/wave13_breaker_f_5wr_300digits_sound_verified/certificates/c16a_engine1_flint_receipt.json",
+      "teorth_world_records/wave13_breaker_f_5wr_300digits_sound_verified/certificates/c16a_engine2_mpmath_receipt.json",
+      "teorth_world_records/wave13_breaker_g_3wr_sound_verified/REPORT.md",
+      "teorth_world_records/wave15_c1a_1403_wr_sound_verified/REPORT.md",
+      "teorth_world_records/wave15_c1a_1403_wr_sound_verified/wave15_closer_receipt.json"
+    ],
+    "immutable_math_certificates_pdfs_verifiers_altered": 0
+  },
+  "miplib2017_zib_package_sha256sums": {
+    "entries": 26,
+    "sha256": "a42feddca2912213fe9de916a876eb5d0243d32cd45616f89f8a6997d91f7032"
+  }
+}

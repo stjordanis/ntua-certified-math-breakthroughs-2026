@@ -1,0 +1,183 @@
+{
+  "schema_version": "paper_referee_receipt/1.0",
+  "manuscript_id": "Paper 10",
+  "manuscript_title": "The Black-Hole Mathematical Knowledge Graph Universe: Cross-Prover Ingestion, Personalized PageRank Invisible-Bridge Mining, and Empirical Acceleration of Certified Mathematical Discovery",
+  "manuscript_dir": "papers/paper10_blackhole_math_graph_universe_discovery_engine",
+  "round1_verdict": "MINOR_REVISION",
+  "round2_verdict": "ACCEPT",
+  "verdict": "ACCEPT",
+  "final_signoff_round": 2,
+  "review_date_utc": "2026-12-14",
+  "reviewer_role": "Independent Hostile Adversarial Scientific Peer Reviewer (Zero-Trust Referee)",
+  "read_only_compliance": {
+    "papers_dir_modified": false,
+    "canonical_external_repos_modified": false,
+    "memgraph_mutated": false,
+    "memgraph_live_vertices_verified": 1156791,
+    "memgraph_live_edges_verified": 2828626
+  },
+  "audited_artifacts_round1": {
+    "tex": {
+      "bytes": 142085,
+      "lines": 1342,
+      "sha256": "cd8b6d997aa42197fe35cd05789e80ce82d67704270891cc2d795f4f6d4bfe99"
+    },
+    "pdf": {
+      "pages": 25,
+      "bytes": 983760,
+      "sha256": "08a1db981efc351264c02f7e649bc0d4fb619bc744a5b89b4b47222c17f23f72"
+    },
+    "readme": {
+      "bytes": 8588,
+      "lines": 46,
+      "sha256": "2ad82cd1fab58509598f7eb258cea253543c6d274001b03ebad59ca87194b9de"
+    }
+  },
+  "cryptographic_and_build_audit": {
+    "tex": {
+      "path": "papers/paper10_blackhole_math_graph_universe_discovery_engine/blackhole_math_graph_universe_discovery_engine.tex",
+      "bytes": 148065,
+      "lines": 1367,
+      "sha256": "d3198e957d231196e844b55f614bb24d3f2b56dfc971f3f871355be0efda56b9",
+      "matches_readme": true
+    },
+    "pdf": {
+      "path": "papers/paper10_blackhole_math_graph_universe_discovery_engine/blackhole_math_graph_universe_discovery_engine.pdf",
+      "pages": 24,
+      "bytes": 1039378,
+      "sha256": "1c2bcc7c0ddd86819dce16e20bc2a77753495cd3b123e585ca99ed847f3ab080",
+      "matches_readme": true
+    },
+    "readme": {
+      "path": "papers/paper10_blackhole_math_graph_universe_discovery_engine/README.md",
+      "bytes": 10280,
+      "lines": 46,
+      "sha256": "784858ae0fdff27bd3dae56073c53016a48332c5cda6a13a99f0336216d27603"
+    },
+    "log": {
+      "path": "papers/paper10_blackhole_math_graph_universe_discovery_engine/blackhole_math_graph_universe_discovery_engine.log",
+      "bytes": 42268,
+      "lines": 1076,
+      "sha256": "f36d888e8c39f5a680da0e1f4a39a2dee944a96236aace713388db6e2662051f",
+      "fatal_errors": 0,
+      "latex_hyperref_font_warnings": 0,
+      "overfull_hbox": 0,
+      "underfull_hbox": 0,
+      "overfull_vbox": 0,
+      "underfull_vbox": 0,
+      "missing_characters": 0
+    },
+    "pdftotext_audit": {
+      "extracted_chars": 102552,
+      "pages_extracted": 24,
+      "double_question_marks": 0,
+      "double_asterisks": 0,
+      "escaped_braces": 0,
+      "replacement_glyphs_ufffd": 0,
+      "raw_latex_commands": 0,
+      "bibitems_total": 28,
+      "bibitems_cited": 28,
+      "bibitems_uncited": 0,
+      "undefined_citations": 0,
+      "undefined_refs": 0,
+      "unreferenced_non_intro_labels": [],
+      "unreferenced_labels": [
+        "sec:intro"
+      ],
+      "references_unbroken_pp_23_24": true
+    },
+    "visual_inspection_pdftoppm": {
+      "pages_rendered": 24,
+      "pages_visually_inspected": 24,
+      "dpi": 150,
+      "sparse_orphan_pages": 0,
+      "tikz_figure_overlaps": 0,
+      "clipped_table_margins": 0,
+      "table9_sublabel_alignment_clean": true,
+      "table11_single_bottomrule_and_verbatim_ids": true,
+      "visual_regressions": 0
+    }
+  },
+  "ground_truth_verification": {
+    "memgraph_live_all_core_counts_exact": true,
+    "memgraph_prover_census_16_rows_sum_1065183_exact": true,
+    "memgraph_bad_mkg_edges_verified_12": true,
+    "prolog_export_12549_nodes_20990_edges_0_dangling_33563_lines_exact": true,
+    "ppr_json_11_ecosystems_15_bridges_live_verified_exact": true,
+    "lean_flagship_12_modules_and_ieantn_0_sorry_0_native_decide_exact": true,
+    "bucket_a_21_vs_bucket_b_6_chronological_partition_preserved": true,
+    "wave15_soundness_verdict_verified": {
+      "path": "outputs/wave15_20261214/soundness_referee_wave13_complete/wave13_complete_soundness_verdict.json",
+      "bytes": 24784,
+      "sha256": "8949c10e16aab16c91bf6fdf075603e64a7f175436eb8a670ff67bc527690db8",
+      "wave13_claims_sound_verified": "11/11"
+    },
+    "wave15_xmas10_4bit_hardened_replay_verified": {
+      "path": "outputs/wave15_20261214/soundness_referee_wave13_complete/xmas10_half16_replay_hardened_v1_1.cpp",
+      "bytes": 8157,
+      "sha256": "bc1bfd5e2648310e4154eec4a41f64b3848bc35b23dadf476ecc46fa2fc78356"
+    },
+    "zenodo_v1_vs_v1_1_boundary_accurately_scoped": true,
+    "paper4_non_redundancy_verified": true,
+    "manifest_16_artifacts_bytes_and_sha256_exact": true
+  },
+  "privacy_and_branding_audit": {
+    "author_verified": "Stylianos Iordanis",
+    "affiliation_verified": "National Technical University of Athens (NTUA)",
+    "orcid_verified": "0000-0002-1217-5591",
+    "primary_solver_branding": "JordanSolver",
+    "primary_db_branding": "JordanK",
+    "cleanroomsolver_misuse_hits": 0,
+    "internal_cleanroom_submodules_footnoted": true,
+    "pii_email_leaks": 0,
+    "username_leaks_personal": 0,
+    "lan_hostname_or_ip_leaks": 0,
+    "colab_handle_leaks": 0,
+    "raw_local_os_path_leaks": 0,
+    "pdf_metadata_clean": true
+  },
+  "findings_counts_round1": {
+    "CRITICAL": 0,
+    "MAJOR": 3,
+    "MINOR": 7,
+    "NIT": 3,
+    "total": 13,
+    "actionable": 10
+  },
+  "findings_counts_open": {
+    "CRITICAL": 0,
+    "MAJOR": 0,
+    "MINOR": 0,
+    "NIT": 1,
+    "total": 1,
+    "actionable": 0
+  },
+  "round1_findings_closure": {
+    "MAJ-01": "CLOSED",
+    "MAJ-02": "CLOSED",
+    "MAJ-03": "CLOSED",
+    "MIN-01": "CLOSED",
+    "MIN-02": "CLOSED",
+    "MIN-03": "CLOSED",
+    "MIN-04": "CLOSED",
+    "MIN-05": "CLOSED",
+    "MIN-06": "CLOSED",
+    "MIN-07": "CLOSED",
+    "NIT-01": "CLOSED",
+    "NIT-02": "CLOSED",
+    "NIT-03": "CLOSED"
+  },
+  "open_non_blocking_camera_ready_nits": [
+    {
+      "id": "NIT-R2-01",
+      "severity": "NIT",
+      "blocking": false,
+      "category": "APPENDIX_TABLE_FILENAME_TYPO",
+      "lines": [
+        1212
+      ],
+      "description": "Table 12 Row 12 (L1212) prints Ppr30_DeLaValleePoussinTrigPolySoundness.lean instead of the exact on-disk filename Ppr30_DeLaValleePoussinTrigPositivitySchinzel.lean (its reported size 26,635 B and SHA-256 d466b0e72ceaecf8 match the on-disk file verbatim).",
+      "optional_polish": "Replace Ppr30_DeLaValleePoussinTrigPolySoundness.lean with Ppr30_DeLaValleePoussinTrigPositivitySchinzel.lean in Table 12 L1212 prior to Zenodo v1.1 packaging."
+    }
+  ]
+}

@@ -1,0 +1,301 @@
+{
+  "mission": "Wave-9B Subagent 11: teorth/optimizationproblems 137-Constant Live Dec 12, 2026 World-Record Hunter",
+  "generated_utc": "2026-12-12T22:47:17Z",
+  "source_repo_snapshot": {
+    "repo": "teorth/optimizationproblems",
+    "local_readonly_path": "corpora/open_problems_and_ai_2026/teorth_optimizationproblems",
+    "commit": "b722cb9a",
+    "audit_date": "2026-12-12",
+    "total_constant_files_audited": 139,
+    "solved_in_table": 27,
+    "skipped_assigned_to_sibling_subagents": [
+      "1a",
+      "1b",
+      "1c"
+    ],
+    "audit_json_sha256": "977988b2ed2a1e249d93d229d70d2d09145c522cd4c354cd95e3d5df6633898c"
+  },
+  "summary": {
+    "total_certified_world_records": 4,
+    "all_beat_both_non_star_and_live_star_sota": true,
+    "proof_classification_tier": "Tier 2: Certified Structural Lemma / Finite Decidable Witness (MATH-INV-01)",
+    "jordansolver_v62_certified_records": [
+      "59a"
+    ],
+    "world_record_ids": [
+      "3b_LB",
+      "3c_LB",
+      "59a_LB",
+      "82a_LB"
+    ]
+  },
+  "world_records": [
+    {
+      "record_index": 1,
+      "constant_id": "3b",
+      "constant_name": "Kakeya-type sum-difference constant C_{3b} = SD({0,1,infty}; -1)",
+      "direction": "lower_bound",
+      "tier": "Tier 2 (Certified Finite Exact-Rational Entropy Law Witness)",
+      "sota_dec12_2026_non_star": "1.77898884 ([MI2026], 13-point support)",
+      "sota_dec12_2026_star_or_replay": "1.77898884142069354980... ([T2026] replay); exact 13-pt chain sup 1.7789888414206935498051938874772894751100085774683103512618163097636751235...",
+      "new_certified_bound_decimal": "1.7789888414206935498051938874772894751100085774683103512618163097637413010956251806586439824934702447768752707713334117817725712753076366265098152",
+      "new_certified_bound_short": "1.778988841420693549805193887477289475110008577468310351261816309763741301...",
+      "margins": {
+        "over_MI2026_published": "+1.42069355e-9",
+        "over_T2026_20dig_replay": "+5.19388748e-21",
+        "over_exact_13pt_supremum": "+6.61775912e-68",
+        "over_exact_15pt_supremum": "+1.91574240e-137"
+      },
+      "method": "17-point swap-symmetric exact rational probability law (D = 10^160) on diagonal chain {(k, -k)} union {(k, -k-1)} with injective difference map x-y; strictly extends the 13-pt [MI2026] and 15-pt chain suprema via 260-dps Newton-KKT solve.",
+      "certificate_file": "certificates/c3b_lb_cert.json",
+      "certificate_sha256": "be3d333d5b5b43b01dfa2db4a331ad1dbb79ce96483badb06b98fdac2aeead95",
+      "independent_verifiers": [
+        {
+          "engine": "Engine 1: Python fractions.Fraction + 260-dps outward mpmath.iv",
+          "script": "certify_3b_lb.py",
+          "status": "CERTIFIED_PASS",
+          "benchmark": "Ruzsa 3-pt exact match log(27)/log(27/4)",
+          "negative_controls": "4/4 rejected"
+        },
+        {
+          "engine": "Engine 2: Standalone WolframScript 15.0 (260-digit Interval[...])",
+          "script": "verify_3b_wolfram.wl",
+          "status": "CERTIFIED_PASS",
+          "benchmark": "Ruzsa 3-pt exact match inside Interval"
+        }
+      ]
+    },
+    {
+      "record_index": 2,
+      "constant_id": "3c",
+      "constant_name": "4-slope Kakeya-type sum-difference constant C_{3c} = SD({0,1,2,infty}; -1)",
+      "direction": "lower_bound",
+      "tier": "Tier 2 (Certified Finite Exact-Rational Two-Law Base-91 Entropy Witness)",
+      "sota_dec12_2026_non_star": "1.674894211307116 ([J2026]; [T2026b] replay 1.6748942113071162287643...)",
+      "sota_dec12_2026_star": "1.6748942113071162302168908054267773235* ([Pin2026c], 71+71 pts base-71; full 56-digit enclosure 1.67489421130711623021689080542677732350599601649868588113)",
+      "new_certified_bound_decimal": "1.6748942113071162302168908054267773235060034167319031603696848749638563",
+      "new_certified_bound_short": "1.6748942113071162302168908054267773235060034167319031603696848749638563",
+      "margins": {
+        "over_J2026_T2026b_replay": "+1.45254707e-18",
+        "over_Pin2026c_published": "+6.00341673e-39",
+        "over_Pin2026c_56dig_enclosure": "+7.40023322e-42"
+      },
+      "method": "91+91 carry-free centrally symmetric exact rational two-law construction in base 91 (|x|,|y|,|x+y|,|x+2y|,|x-y| <= 45, weight denom 10^120, digit counts N_A + N_B = 10^100, marginal spread 3.10e-102), solved to 240-dps KKT optimality.",
+      "certificate_file": "certificates/c3c_lb_cert.json",
+      "certificate_sha256": "a905b0cdd738a5f2ed4b5f8da698036b41f4f017370fe4281130aaee647121f3",
+      "independent_verifiers": [
+        {
+          "engine": "Engine 1: Python fractions.Fraction + 240-dps outward mpmath.iv",
+          "script": "certify_3c_lb.py",
+          "status": "CERTIFIED_PASS",
+          "negative_controls": "6/6 rejected"
+        },
+        {
+          "engine": "Engine 2: Standalone WolframScript 15.0 (240-digit Interval[...])",
+          "script": "verify_3c_wolfram.wl",
+          "status": "CERTIFIED_PASS"
+        }
+      ]
+    },
+    {
+      "record_index": 3,
+      "constant_id": "59a",
+      "constant_name": "Bohr radius for the bidisc K_2",
+      "direction": "lower_bound",
+      "tier": "Tier 2 (Certified Exact-Rational Dual SDP + Elementary Cauchy-Schwarz Tail)",
+      "sota_dec12_2026_non_star": "0.3024 ([AF2026])",
+      "sota_dec12_2026_star": "4192/13843 = 0.302824532254569...* ([Kir2026] Newman tail) and 0.3028243* ([Kir2026] elementary Cauchy-Schwarz tail); Live UB 0.30282527949098759482...* ([Feng2026g])",
+      "new_certified_bound_rational": "757063/2500000",
+      "new_certified_bound_decimal": "0.3028252",
+      "margins": {
+        "over_AF2026_non_star": "+4.2520e-4",
+        "over_Kir2026_CS_tail": "+9.0000e-7",
+        "over_Kir2026_Newman_tail": "+6.67745e-7",
+        "fraction_of_remaining_gap_to_Feng2026g_closed": "89.36%",
+        "remaining_gap_to_Feng2026g_UB": "7.9491e-8",
+        "internal_certificate_slack": "2.2924e-8"
+      },
+      "method": "Degree N=13 symmetry-halved sparse dual SDP (deg(b) <= 2 sparsity, 2,524 nonzero F triples, 102 cube blocks, 105x105 main LMI) with exact analytical diagonal shift Y_0 + delta*diag(N+1-deg) and elementary Cauchy-Schwarz tail ONLY (no Newman assumption required). Exact dyadic denominator D = 2^40.",
+      "certificate_file": "certificates/c59a_lb_cert.json",
+      "certificate_sha256": "34755ceef4fc86f31fd19506adf2ad3b88275577981032df1bd372b373df8357",
+      "jordansolver_v62_receipt_file": "certificates/c59a_jordansolver_cs_receipt.json",
+      "jordansolver_v62_receipt_sha256": "bcb3eb5d67583bbb54fdc095f6837e808f89174b3970b31874da391ff422d338",
+      "jordansolver_v62_receipt": {
+        "engine": "JordanSolver v62 (proprietary_sdp_exact_verify, exact Rational{BigInt})",
+        "module_source": "outputs/proprietary-solver-engine/src/sdp_exact_certificate.jl",
+        "cert_path": "outputs/wave9_20261212/teorth_opt_world_records/certificates/c59a_lb_cert.json",
+        "status": "CERTIFIED_PASS",
+        "N": 13,
+        "r_exact": "757063/2500000",
+        "r_float": 0.3028252,
+        "tail_type": "cauchy_schwarz",
+        "num_cube_blocks_certified_pd": 102,
+        "main_lmi_dim": 105,
+        "main_lmi_exact_ldlt_reconstructed": true,
+        "min_pivot_S_main": 4.4319074007955484e-07,
+        "min_pivot_Z_blocks": 3.809298389223947e-10,
+        "B_float": 0.999999362626113,
+        "tail_ub_float": 6.144497407080046e-07,
+        "slack_float": 2.29241462944635e-08,
+        "total_exact_rational_ops": 411506,
+        "elapsed_seconds": 21.381916046142578
+      },
+      "independent_verifiers": [
+        {
+          "engine": "Engine 1: Python fractions.Fraction + exact Bareiss Sylvester + 80-dps outward mpmath.iv",
+          "script": "build_and_certify_59a_py.py",
+          "status": "CERTIFIED_PASS",
+          "negative_controls": "5/5 rejected (check_59a_negative_ctrl.py)"
+        },
+        {
+          "engine": "Engine 2: JordanSolver v62 (proprietary_sdp_exact_verify in exact Rational{BigInt}, zero external packages)",
+          "script": "verify_59a_jordansolver.jl",
+          "module_source": "outputs/proprietary-solver-engine/src/sdp_exact_certificate.jl",
+          "status": "CERTIFIED_PASS",
+          "min_pivot_S_main": 4.4319074007955484e-07,
+          "min_pivot_Z_blocks": 3.809298389223947e-10,
+          "total_exact_rational_ops": 411506,
+          "elapsed_seconds": 21.381916046142578
+        },
+        {
+          "engine": "Engine 3: Standalone WolframScript 15.0 (exact rational PositiveDefiniteMatrixQ + 60-digit Interval[...])",
+          "script": "verify_59a_wolfram.wl",
+          "status": "CERTIFIED_PASS",
+          "elapsed_seconds": 9.21
+        }
+      ]
+    },
+    {
+      "record_index": 4,
+      "constant_id": "82a",
+      "constant_name": "Essential minimum of the Zhang-Zagier height C_{82a}",
+      "direction": "lower_bound",
+      "tier": "Tier 2 (Certified Exact-Rational Infinite-Degree Poisson-Kernel Smyth Measure Witness)",
+      "sota_dec12_2026_non_star": "0.24874 ([F18])",
+      "sota_dec12_2026_star": "249832329/1000000000 = 0.249832329* (certified outward floor 0.249832329891682, [LaV2026a], K=2000 cosines, 5 polynomials)",
+      "new_certified_bound_rational": "24983253/100000000",
+      "new_certified_bound_decimal": "0.24983253",
+      "certified_outward_floors": {
+        "engine1_julia_mpfr_96bit": "0.249832530474340530",
+        "engine2_c99_80bit_iv": "0.2498325304743396",
+        "engine3_wolfram_512pt_32dig_min_G": "0.2498325395417842"
+      },
+      "margins": {
+        "over_F18_non_star": "+1.09253e-3",
+        "over_LaV2026a_table_bound": "+2.010e-7 (2.54x LaV2026a's gain over Son2026a)",
+        "over_LaV2026a_certified_floor": "+2.001e-7 (+2.095e-7 at float preview 0.2498325394)"
+      },
+      "method": "NEW ANALYTIC BREAKTHROUGH: Orthogonalized Infinite-Degree Poisson-Kernel Signed Reference Measure on T union (1-T). Combines ONLY K=1200 cosine modes (40% fewer than [LaV2026a]'s K=2000!) + 9 exact rational Gaussian Poisson poles inside the open unit disk (targeting the off-circle root of Q_4 at 1-|p|=6.468e-4 and equilibrium singularities) + ONLY 4 primitive integer polynomials Q_1..Q_4 in w=z(1-z) (independently rediscovered via equilibrium-weighted QR-LLL). Exact rational budget B = 510207477373/1000000000000 = 0.510207477373 < 1. Self-contained potential-theoretic proof via C^infty density, global Lipschitz continuity of U_sigma, superharmonic minimum principle on C \\ (T union (1-T)), and Northcott's theorem.",
+      "certificate_file": "certificates/c82a_lb_cert.json",
+      "certificate_sha256": "d738babe12b14f74f7ed7ad914a0f5f1edf2dfc101869bd361845c4b3c47ab5f",
+      "independent_verifiers": [
+        {
+          "engine": "Julia + native C GMP Rational{BigInt} + native C 96-bit MPFR (MPFRRoundDown/MPFRRoundUp, Taylor-3 + CJet3)",
+          "script": "verify_82a_julia_mpfr.jl",
+          "receipt_file": "certificates/c82a_julia_mpfr_receipt.json",
+          "receipt_sha256": "cb0f91e4cc1abd297e90593843d6fb8e665e3046193bd7587faa603a02bece8b",
+          "status": "CERTIFIED_PASS",
+          "benchmark": "Zagier 2-poly baseline certified >= 0.238498650121652649 (I01 matched exact Gieseking constant t^2 Cl_2(pi/3)/(4 pi) to 23 digits)",
+          "I00_interval": [
+            "-1.360237815415594001e-03",
+            "-1.360237815415594001e-03"
+          ],
+          "I01_interval": [
+            "1.360237815073350671e-03",
+            "1.360237815073435790e-03"
+          ],
+          "energy_term_interval": [
+            "-1.9731622290302645e-12",
+            "-1.9726714891121622e-12"
+          ],
+          "I01_cc_panels": 95,
+          "I01_analytic_err_bound": 4.255921309274449e-17,
+          "G_certified_panels": 16840,
+          "certified_total_lb": "0.249832530474340530",
+          "negative_controls": "4/4 rejected",
+          "elapsed_seconds": 1589.342
+        },
+        {
+          "engine": "Standalone ISO C99 exact __int128 + x86-64 80-bit long double outward interval arithmetic (4-ULP op / 16-ULP libm, Taylor-3 + CJet3)",
+          "script": "verify_82a_c99_iv.c",
+          "receipt_file": "certificates/c82a_c99_iv_receipt.json",
+          "receipt_sha256": "39de22a4f6089e1fbcdf48a2ba7175054765c76a0148646295f0f98d4b55cd91",
+          "status": "CERTIFIED_PASS",
+          "benchmark": "Zagier 2-poly baseline certified >= 0.2384986501216526",
+          "I00_interval": [
+            "-1.3602378154155948e-03",
+            "-1.3602378154155932e-03"
+          ],
+          "I01_interval": [
+            "1.3602378150732119e-03",
+            "1.3602378150735746e-03"
+          ],
+          "energy_term_interval": [
+            "-1.973967230687943e-12",
+            "-1.971866428629465e-12"
+          ],
+          "I01_cc_panels": 95,
+          "I01_analytic_err_bound": 4.255921e-17,
+          "G_certified_panels": 16840,
+          "certified_total_lb": "0.2498325304743396",
+          "negative_controls": "4/4 rejected",
+          "elapsed_seconds": 91.8494
+        },
+        {
+          "engine": "WolframScript 15.0 exact Rational + 32-digit Interval cross-checker (plus task-1442 full 95-panel Bernstein-CC I01)",
+          "script": "verify_82a_wolfram_fast.wl",
+          "receipt_file": "certificates/c82a_wolfram_receipt.json",
+          "receipt_sha256": "b67cdae012d119a1d8e0bc401580acf25a35e5552336d175a3bde390d8886be5",
+          "status": "CERTIFIED_PASS",
+          "I00_interval": [
+            "-0.00136023781541559400",
+            "-0.00136023781541559400"
+          ],
+          "I01_interval_task1442_95panels_9807pts": [
+            "0.00136023781507335070",
+            "0.00136023781507343576"
+          ],
+          "I01_analytic_err_bound_task1442": 4.251752319300001e-17,
+          "energy_term_interval_task1442": [
+            "-1.9731620521928598e-12",
+            "-1.9726716659495670e-12"
+          ],
+          "dense_512pt_32dig_min_G": "0.2498325395417842",
+          "negative_controls": "NC2 (pole outside D) & NC3 (B >= 1) rejected",
+          "elapsed_seconds": 15.01
+        }
+      ]
+    }
+  ],
+  "non_record_investigations_and_reproductions": [
+    {
+      "constant_id": "97a",
+      "direction": "lower_bound",
+      "live_sota_dec12_2026": "0.851051117980* (1/1.175017550339, [Du2026-97a]); [Abd2026b] 1/1.17501755236",
+      "outcome": "Non-record (Tier 3 diagnostic): fixed small-x O(1/w^2) cancellation with exact midpoint (sinc0, psi1) basis (8.88e-14 accuracy), beat [Abd2026b] (1.1750175519 at T=16, M=12), and observed coarse-grid B_lp = 1.175017550029 < [Du2026-97a], but dense LP grids stalled at MOSEK IPM ~2e-9 degeneracy plateau."
+    },
+    {
+      "constant_id": "42a",
+      "direction": "upper_bound",
+      "live_sota_dec12_2026": "0.6863607438* ([C42rev26]); [Vat26] 0.686360751",
+      "outcome": "Reproduction (Tier 3 diagnostic): implemented O(N log^2 N) CDQ-FFT Volterra solver and polynomial collocation reproducing [Vat26] (0.6863607494) and [C42rev26] (0.68636074286); unoptimized 195-knot cubic spline landed +3.9e-10 above [C42rev26]."
+    },
+    {
+      "constant_id": "93a",
+      "direction": "upper_bound",
+      "live_sota_dec12_2026": "0.303479908505028455* ([Du2026-93a], deg 16,384)",
+      "outcome": "Non-record (Tier 3 diagnostic): exact scaled-Hermite triple-product SOS-SDP gives 0.3515 (deg 10) and 0.3441 (deg 20), confirming high-degree scaling needed to approach 0.30348."
+    },
+    {
+      "constant_id": "10c",
+      "direction": "lower_bound",
+      "live_sota_dec12_2026": "1.767766 (5/sqrt(8), [H2026])",
+      "outcome": "Reproduction / Non-record (Tier 3 diagnostic): reproduced [H2026] 5/sqrt(8) on RTX 2080 GPU; continuous smooth-minimax (n=13..16, best disc=5.96 at n=16) and C simulated-annealing covering-code search (n=15, M=15, R=4: 329 uncovered; n=14, 1-zero, R=3: 756 uncovered) did not find a zero-uncovered witness."
+    },
+    {
+      "constant_id": "3e, 3a, 3c_UB, 89d, 89c, 51a",
+      "direction": "various",
+      "outcome": "Non-record / stationarity diagnostics: verified KKT/LP stationarity of existing live Dec 12, 2026 SOTA constructions on C_{3e} LB, C_{3a} LB, C_{3c} UB (Q7 projection), C_{89d}/C_{89c} Ramsey multiplicity, and C_{51a} Erd\u0151s maximum term."
+    }
+  ]
+}

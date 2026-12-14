@@ -1,0 +1,66 @@
+{
+  "constant": "C_10c",
+  "description": "Spencer discrepancy constant all-n and asymptotic upper bounds via ODE-fitted rational-Gaussian potential and degree-12 Bernstein-certified concave barriers",
+  "sota_all_n": "2899/1000",
+  "sota_asym": "28297/10000",
+  "target_all_n": "1157/400",
+  "target_asym_coeff": "14121/5000",
+  "target_asym_add": "13/10",
+  "phi_plus": {
+    "c": "451/400",
+    "exps": [
+      1,
+      2,
+      4,
+      6,
+      8,
+      12,
+      16
+    ],
+    "d_coeffs": [
+      "49/100",
+      "657/4000",
+      "529/2000",
+      "341/4000",
+      "2109/4000",
+      "43/2000",
+      "8341/500"
+    ],
+    "x0": "13867/10000",
+    "x_tail": "5/1",
+    "g3_gluing": "280/1"
+  },
+  "barriers": {
+    "rho_all": {
+      "rho0": "9/20",
+      "a_coeffs": [
+        "25309/50000",
+        "-1937/25000",
+        "403/12500",
+        "-1607/100000",
+        "643/100000",
+        "-13/10000"
+      ],
+      "gamma": "27837/100000",
+      "delta": "31/125",
+      "bern_deg_npp": 5,
+      "bern_deg_budget": 20,
+      "n_split": 300
+    },
+    "rho_asym": {
+      "rho0": "33/100",
+      "a_coeffs": [
+        "17779/50000",
+        "-393/12500",
+        "773/100000",
+        "-249/100000",
+        "37/50000",
+        "-3/25000"
+      ],
+      "gamma": "23821/100000",
+      "delta": "6/25",
+      "bern_deg_npp": 5,
+      "bern_deg_budget": 11
+    }
+  }
+}

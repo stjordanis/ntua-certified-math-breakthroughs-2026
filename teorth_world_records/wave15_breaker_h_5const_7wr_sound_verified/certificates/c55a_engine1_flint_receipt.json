@@ -1,0 +1,120 @@
+{
+  "constant": "C_55a",
+  "engine": "Engine 1: FLINT Arb 0.9.0 (140 dps) + C-level fmpz_poly Polya Recurrence",
+  "status": "CERTIFIED_OK",
+  "c_ub_decimal": "3.04776608383357397648344044522139372203335744311010",
+  "sota_ub": "3.047766084",
+  "strict_beat_verified": true,
+  "N": 350,
+  "J": 350,
+  "t_ni_sha256": "13fcdadaf08e6d5e900d557ad413af52ef9379597914c6ca2fa1913071d1184c",
+  "positive_check": {
+    "ok": true,
+    "checks": {
+      "gamma_gt_0": true,
+      "y0_gt_0": true,
+      "A_gt_1": true,
+      "z0_gt_0": true,
+      "z0_gt_q": true,
+      "A_gt_a": true,
+      "r_lt_1": true,
+      "margin_gt_0": true
+    },
+    "dz": "[1.29865214637675e-54 +/- 2.53e-69]",
+    "dA": "[1.52764834330726e-54 +/- 4.07e-69]",
+    "r": "[0.68638813846339563810 +/- 4.19e-21]",
+    "X2": "[0.40132026102175978133 +/- 1.61e-21]",
+    "margin": "[5.6702216586466658334e-51 +/- 3.09e-71]",
+    "margin_lower": "5.67022165864667e-51",
+    "margin_upper": "5.67022165864667e-51"
+  },
+  "negative_controls": {
+    "NC1_supercritical_gamma_below_threshold": {
+      "rejected": true,
+      "detail": {
+        "ok": false,
+        "checks": {
+          "gamma_gt_0": true,
+          "y0_gt_0": true,
+          "A_gt_1": true,
+          "z0_gt_0": true,
+          "z0_gt_q": true,
+          "A_gt_a": true,
+          "r_lt_1": true,
+          "margin_gt_0": false
+        },
+        "dz": "[1.85217455241766e-54 +/- 2.88e-69]",
+        "dA": "[1.36486135819281e-54 +/- 4.63e-69]",
+        "r": "[0.68638813846339563810 +/- 4.19e-21]",
+        "X2": "[0.40132026102175978133 +/- 1.61e-21]",
+        "margin": "[-4.3970939716498587297e-49 +/- 1.24e-69]",
+        "margin_lower": "-4.39709397164986e-49",
+        "margin_upper": "-4.39709397164986e-49"
+      }
+    },
+    "NC2_z0_below_q": {
+      "rejected": true,
+      "detail": {
+        "ok": false,
+        "checks": {
+          "gamma_gt_0": true,
+          "y0_gt_0": true,
+          "A_gt_1": true,
+          "z0_gt_0": true,
+          "z0_gt_q": false,
+          "A_gt_a": true,
+          "r_lt_1": true
+        },
+        "dz": "[-9.99999998701348e-46 +/- 1.47e-61]",
+        "dA": "[1.52764834330726e-54 +/- 4.07e-69]",
+        "r": "[0.686388138463396 +/- 3.62e-16]",
+        "reason": "Parameter domain hypothesis failed"
+      }
+    },
+    "NC3_A_below_a": {
+      "rejected": true,
+      "detail": {
+        "ok": false,
+        "checks": {
+          "gamma_gt_0": true,
+          "y0_gt_0": true,
+          "A_gt_1": true,
+          "z0_gt_0": true,
+          "z0_gt_q": true,
+          "A_gt_a": false,
+          "r_lt_1": true
+        },
+        "dz": "[1.29865214637675e-54 +/- 2.53e-69]",
+        "dA": "[-9.99999998472352e-46 +/- 3.44e-61]",
+        "r": "[0.686388138463396 +/- 3.62e-16]",
+        "reason": "Parameter domain hypothesis failed"
+      }
+    },
+    "NC4_corrupted_y0": {
+      "rejected": true,
+      "detail": {
+        "ok": false,
+        "checks": {
+          "gamma_gt_0": true,
+          "y0_gt_0": true,
+          "A_gt_1": true,
+          "z0_gt_0": true,
+          "z0_gt_q": true,
+          "A_gt_a": true,
+          "r_lt_1": true,
+          "margin_gt_0": false
+        },
+        "dz": "[1.29865214637675e-54 +/- 2.53e-69]",
+        "dA": "[1.52764834330726e-54 +/- 4.07e-69]",
+        "r": "[0.68638813846339563810 +/- 4.19e-21]",
+        "X2": "[0.40132026102175978133 +/- 1.61e-21]",
+        "margin": "[-7.7408719514910584007e-41 +/- 2.20e-61]",
+        "margin_lower": "-7.74087195149106e-41",
+        "margin_upper": "-7.74087195149106e-41"
+      }
+    }
+  },
+  "negative_controls_rejected": "4/4",
+  "elapsed_seconds": 37.631,
+  "cert_sha256": "be15f77e690424ee53caa1819740974ee1f8753dc3c59ee4a0e53fd1611c74ea"
+}

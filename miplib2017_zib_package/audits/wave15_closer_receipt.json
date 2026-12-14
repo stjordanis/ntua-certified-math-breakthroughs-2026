@@ -1,0 +1,265 @@
+{
+  "wave": "Wave-15",
+  "date": "2026-12-14",
+  "role": "MIPLIB xmas10/xmas10-2 Closure & C_1a >= 1.403 World-Record Pusher",
+  "author": "Stylianos Iordanis (National Technical University of Athens, NTUA)",
+  "workspace_output_dir": "outputs/wave15_20261214/xmas10_and_c1a_closer",
+  "invariants_audit": {
+    "memgraph_mutations": 0,
+    "canonical_external_repo_edits": 0,
+    "git_status_canonical_dirs_clean": true,
+    "py_files_ast_audited": 14,
+    "security_violations_sec_inv_01_03_plan_inv_02": 0,
+    "verifier_assert_counts": {
+      "verify_xmas10_bb_w15.py": 0,
+      "verify_c1a_w15_zero_float.py": 0,
+      "verify_c1a_w15_mpmath_iv.py": 0
+    },
+    "legacy_3bit_dp_code_present": false,
+    "cleanup": {
+      "local_background_tasks_running": 0,
+      "wsl_wave15_orphan_processes": 0,
+      "workstation2_wave15_orphan_processes": 0,
+      "workstation2_temp_dirs_removed": [
+        "[REDACTED_LOCAL_HOME]",
+        "[REDACTED_LOCAL_HOME]"
+      ],
+      "workstation1_used": false
+    }
+  },
+  "attack_1_miplib_xmas10_and_xmas10_2": {
+    "status": "CLOSED_TO_GLOBAL_OPTIMALITY",
+    "epistemic_tier": "Tier 2 (Certified Finite Instance Global Optimality — exact primal + exact rational 4-bit broken-profile DP B&B dual verified directly from raw MPS)",
+    "instances": [
+      {
+        "name": "xmas10",
+        "miplib_status_before": "MIPLIB 2017 open-v31 (COPT 10h gap=8.45%, UB=-497, LB=-539; Wave-13 4-bit root UB=498.318329)",
+        "certified_global_opt": -497,
+        "mps_path": "outputs/wave13_20261213/miplib_open_closer/instances/xmas10.mps.gz",
+        "mps_sha256": "145390d17984c22c426e82b45f63ede4e311f5f064a1e99c3222b9fee87ef414",
+        "primal_witness_path": "outputs/wave13_20261213/miplib_open_closer/certificates/xmas10_sol2_497.sol.gz",
+        "primal_witness_sha256": "d460fb75d5ac0026ecb3f12ecc3d9583d47276a09f61393b5e5365a25c67d5aa",
+        "primal_exact_fraction_verified": {
+          "status": "EXACT_FEASIBLE_ZERO_VIOLATION",
+          "int_viols": 0,
+          "bnd_viols": 0,
+          "row_viols": 0,
+          "exact_obj": -497
+        },
+        "dual_bb_zero_trust_verified": {
+          "host": "local_wsl",
+          "python_mode": "python3 (std)",
+          "verifier": "scripts/verify_xmas10_bb_w15.py",
+          "replay_source": "scripts/xmas10_half16_replay_hardened_v1_1.cpp",
+          "replay_source_sha256": "bc1bfd5e2648310e4154eec4a41f64b3848bc35b23dadf476ecc46fa2fc78356",
+          "replay_bin_sha256": "fb5eb7bac80332afdc92b29df0e52ab19736a8c06c8af2b40f472df705db37ef",
+          "dp_component_packing_bits": 4,
+          "pruned_leaves_verified": 10,
+          "open_leaves": 0,
+          "worst_leaf_exact_rational": "497963355/1000000",
+          "ub_floor_max_cells": 497,
+          "certified_dual_bound": -497,
+          "mps_soundness_sec": 0.41,
+          "total_sec": 3326.89,
+          "log_path": "outputs/wave15_20261214/xmas10_and_c1a_closer/logs/xmas10_wsl_std_4bit_verified.log"
+        }
+      },
+      {
+        "name": "xmas10-2",
+        "miplib_status_before": "MIPLIB 2017 open-v31 (UB=-497; Wave-13 4-bit root UB=498.219278)",
+        "certified_global_opt": -497,
+        "mps_path": "outputs/wave13_20261213/miplib_open_closer/instances/xmas10-2.mps.gz",
+        "mps_sha256": "6d47c225fcef5745db70fd0f6adbeafc6a0b23f6edbd253be895c16042e5ee45",
+        "primal_witness_path": "outputs/wave13_20261213/miplib_open_closer/certificates/xmas10-2_exact_497.sol.gz",
+        "primal_witness_sha256": "8546e09890047e305cb02bac7d22f1dc995a6d0bd021be9ac9ecc436ff238984",
+        "primal_exact_fraction_verified": {
+          "status": "EXACT_FEASIBLE_ZERO_VIOLATION",
+          "python_mode": "python3 -O",
+          "int_viols": 0,
+          "bnd_viols": 0,
+          "row_viols": 0,
+          "exact_obj": -497
+        },
+        "dual_bb_zero_trust_verified": {
+          "host": "secondary-workstation ([REDACTED_LAN_IP])",
+          "python_mode": "python3 -O",
+          "verifier": "scripts/verify_xmas10_bb_w15.py",
+          "replay_source": "scripts/xmas10_half16_replay_hardened_v1_1.cpp",
+          "replay_source_sha256": "bc1bfd5e2648310e4154eec4a41f64b3848bc35b23dadf476ecc46fa2fc78356",
+          "replay_bin_sha256": "1bfda27a03ce7447ceb35a9bbc5b0f69926c553549ffd90fce9ca91d7c4ab66e",
+          "dp_component_packing_bits": 4,
+          "pruned_leaves_verified": 10,
+          "open_leaves": 0,
+          "worst_leaf_exact_rational": "497963355/1000000",
+          "ub_floor_max_cells": 497,
+          "certified_dual_bound": -497,
+          "mps_soundness_sec": 0.48,
+          "total_sec": 3122.75,
+          "log_path": "outputs/wave15_20261214/xmas10_and_c1a_closer/logs/xmas10_2_workstation2_opt_4bit_verified.log"
+        }
+      }
+    ],
+    "dual_certificate": {
+      "path": "outputs/wave15_20261214/xmas10_and_c1a_closer/certificates/xmas10_and_xmas10_2_opt497_bb_cert.json",
+      "bytes": 74729,
+      "sha256": "85bc6c23c363682c0be30e804eaf77fab3b8673fa111d0cb545b15e30367c7fd",
+      "dp_component_packing_bits": 4,
+      "strips": [[0, 15], [16, 29]],
+      "root_split": "raw MPS equality R3742: x(10,14) + x(14,9) + x(16,12) == 2",
+      "scale": 1000000,
+      "n_pruned_leaves": 10,
+      "n_open_leaves": 0,
+      "worst_leaf_name": "R3742_011_r16c8=1_r15c5=1_r15c7=0",
+      "worst_leaf_scaled": 497963355,
+      "worst_leaf_exact_rational": "497963355/1000000",
+      "leaves": [
+        {"name": "R3742_011_r16c8=0_r15c5=0", "depth": 3, "strip_vals": [287358579, 207224742], "total_scaled": 497891515},
+        {"name": "R3742_011_r16c8=0_r15c5=1_r16c20=0", "depth": 4, "strip_vals": [268353708, 206473252], "total_scaled": 497776073},
+        {"name": "R3742_011_r16c8=0_r15c5=1_r16c20=1", "depth": 4, "strip_vals": [268364857, 187163435], "total_scaled": 497830652},
+        {"name": "R3742_011_r16c8=1_r15c5=0_r16c17=0", "depth": 4, "strip_vals": [288548464, 187650033], "total_scaled": 497819780},
+        {"name": "R3742_011_r16c8=1_r15c5=0_r16c17=1_r15c6=0", "depth": 5, "strip_vals": [287081881, 167531566], "total_scaled": 497508667},
+        {"name": "R3742_011_r16c8=1_r15c5=0_r16c17=1_r15c6=1", "depth": 5, "strip_vals": [267939701, 167496973], "total_scaled": 497945373},
+        {"name": "R3742_011_r16c8=1_r15c5=1_r15c7=0", "depth": 4, "strip_vals": [267501924, 187567392], "total_scaled": 497963355},
+        {"name": "R3742_011_r16c8=1_r15c5=1_r15c7=1", "depth": 4, "strip_vals": [247422698, 187092622], "total_scaled": 497730839},
+        {"name": "R3742_101", "depth": 1, "strip_vals": [286432388, 207513762], "total_scaled": 496889028},
+        {"name": "R3742_110", "depth": 1, "strip_vals": [268926558, 226103536], "total_scaled": 497952660}
+      ]
+    },
+    "adversarial_forgery_canaries": {
+      "script": "scripts/canary_xmas10_bb_w15.py",
+      "target_mps": "xmas10.mps.gz",
+      "mutations": 10,
+      "python_modes": ["std", "-O"],
+      "total_forged_runs": 20,
+      "forged_accepted": 0,
+      "includes_4bit_dp_replay_forgery_in_std_and_opt": true,
+      "log_path": "outputs/wave15_20261214/xmas10_and_c1a_closer/logs/xmas10_bb_canary_20runs.log"
+    }
+  },
+  "attack_2_c1a_autoconvolution_world_records": {
+    "status": "NEW_ALL_TIME_WORLD_RECORD_CERTIFIED",
+    "epistemic_tier": "Tier 2 (Certified Computational Theorem — unconditional exact rational 14D B&B + SOS/Farkas certificate across all f >= 0, int f = 1)",
+    "milestones": [
+      {
+        "target_omega_rational": "561/400",
+        "target_omega_float": 1.4025,
+        "cert_path": "outputs/wave15_20261214/xmas10_and_c1a_closer/certificates/c1a_14025_super_certs.json.gz",
+        "cert_bytes": 22109283,
+        "cert_sha256": "0e9e99a6a43e0325f026fb152f8bfb3df585ffbca04950eba25ef841cc286753",
+        "n_leaves": 113,
+        "n_splits": 0,
+        "composition": {
+          "wave9_reused": 82,
+          "super56": 27,
+          "super60_a6": 4,
+          "super60_fullu_a6": 0
+        },
+        "solve_elapsed_sec": 261.52,
+        "exact_14d_volume": "8192",
+        "pairwise_overlaps": 0,
+        "worst_exact_farkas_str": "-212117273695953108789/204800000000000000000000000",
+        "worst_exact_farkas_float": -1.035728875468521e-06,
+        "worst_exact_farkas_leaf_idx": 107,
+        "verifiers": {
+          "python_fraction_opt_workstation2": {
+            "passed": true,
+            "leaves_passed": 113,
+            "elapsed_sec": 117.87,
+            "log_path": "outputs/wave15_20261214/xmas10_and_c1a_closer/logs/c1a_14025_workstation2_opt_verified.json"
+          },
+          "julia_cleanroomsdp_exact_rational_bigint": {
+            "passed": true,
+            "julia_version": "1.12.7",
+            "leaves_passed": 113,
+            "sdp_blocks_certified": 226,
+            "active_integer_sos_blocks": 31306,
+            "global_min_pivot_float": 1.001e-09,
+            "elapsed_sec": 17.573,
+            "log_path": "outputs/wave15_20261214/xmas10_and_c1a_closer/logs/c1a_14025_jordansolver_verified.json"
+          },
+          "wolfram15_60dps_cholesky": {
+            "passed": true,
+            "leaves_passed": 113,
+            "blocks_passed": 226,
+            "elapsed_sec": 12.0,
+            "log_path": "outputs/wave15_20261214/xmas10_and_c1a_closer/logs/c1a_14025_wolfram15_verified.json"
+          }
+        },
+        "adversarial_forgery_canaries": {
+          "script": "scripts/canary_c1a_w15.py",
+          "host": "secondary-workstation",
+          "clean_runs_passed": "2/2 (std, -O)",
+          "forged_runs_accepted": 0,
+          "total_forged_runs": 12
+        }
+      },
+      {
+        "target_omega_rational": "1403/1000",
+        "target_omega_float": 1.403,
+        "cert_path": "outputs/wave15_20261214/xmas10_and_c1a_closer/certificates/c1a_1403_super_certs.json.gz",
+        "cert_bytes": 22672273,
+        "cert_sha256": "d6596417fab1ef41bfa248bb35dda54b3b66dde22f9d71585ce17a9ed22ffd32",
+        "n_leaves": 113,
+        "n_splits": 0,
+        "compatible_with_unmodified_wave9_exact_fraction_sdp": true,
+        "composition": {
+          "wave9_reused": 77,
+          "super56": 28,
+          "super60_a6": 8,
+          "super60_fullu_a6": 0
+        },
+        "solve_elapsed_sec": 571.23,
+        "exact_14d_volume": "8192",
+        "pairwise_overlaps": 0,
+        "worst_exact_farkas_str": "-55727574047481958161/64000000000000000000000000",
+        "worst_exact_farkas_float": -8.707433444919056e-07,
+        "worst_exact_farkas_leaf_idx": 82,
+        "ae1319_positive_soundness_controls_all_passed": true,
+        "verifiers": {
+          "python_fraction_std_and_opt": {
+            "passed": true,
+            "leaves_passed": 113,
+            "elapsed_sec": 234.33,
+            "log_path": "outputs/wave15_20261214/xmas10_and_c1a_closer/logs/c1a_1403_py_std_verified.json"
+          },
+          "mpmath_iv_80dps_outward_rounded": {
+            "passed": true,
+            "dps": 80,
+            "tightest_leaves_checked": 10,
+            "worst_iv_sup": -8.707433444919056e-07,
+            "elapsed_sec": 166.13,
+            "log_path": "outputs/wave15_20261214/xmas10_and_c1a_closer/logs/c1a_1403_mpmath_iv80_verified.json"
+          },
+          "julia_cleanroomsdp_exact_rational_bigint": {
+            "passed": true,
+            "julia_version": "1.12.7",
+            "leaves_passed": 113,
+            "sdp_blocks_certified": 226,
+            "active_integer_sos_blocks": 31554,
+            "global_min_pivot_float": 1.001e-09,
+            "elapsed_sec": 10.919,
+            "log_path": "outputs/wave15_20261214/xmas10_and_c1a_closer/logs/c1a_1403_jordansolver_verified.json"
+          },
+          "wolfram15_60dps_cholesky": {
+            "passed": true,
+            "leaves_passed": 113,
+            "blocks_passed": 226,
+            "elapsed_sec": 12.39,
+            "log_path": "outputs/wave15_20261214/xmas10_and_c1a_closer/logs/c1a_1403_wolfram15_verified.json"
+          }
+        },
+        "adversarial_forgery_canaries": {
+          "script": "scripts/canary_c1a_1403_w15.py",
+          "host": "local_wsl",
+          "clean_runs_passed": "2/2 full 113-leaf (std, -O)",
+          "forged_runs_accepted": 0,
+          "total_forged_runs": 14
+        }
+      }
+    ]
+  },
+  "total_adversarial_forgery_canaries": {
+    "total_forged_runs": 46,
+    "forged_runs_accepted": 0
+  }
+}

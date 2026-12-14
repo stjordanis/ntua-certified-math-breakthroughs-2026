@@ -1,0 +1,286 @@
+{
+  "schema_version": "wave16_independent_peer_review_receipt/2.0",
+  "review_round": 2,
+  "audit_date_utc": "2026-12-14T14:06:00Z",
+  "reviewer_role": "Independent Hostile Scientific & VC/M&A Adversarial Peer Reviewer",
+  "isolation_compliance": {
+    "papers_mutated": false,
+    "proposals_mutated": false,
+    "docs_mutated": false,
+    "memgraph_mutated": false,
+    "proprietary-solver-engine_mutated": false,
+    "thelema_gemini_mutated": false,
+    "zenodo_releases_mutated": false,
+    "writes_strictly_confined_to": "outputs/wave16_20261214/peer_reviews_v16/"
+  },
+  "verdicts": {
+    "paper9_v1_2": {
+      "verdict": "ACCEPT",
+      "round1_verdict": "ACCEPT",
+      "blockers": 0,
+      "major": 0,
+      "minor": 0,
+      "open_nits": 0,
+      "closed_round1_findings": ["P9-NIT-01", "P9-NIT-02", "P9-NIT-03", "P9-NIT-04"],
+      "open_finding_ids": []
+    },
+    "paper10_v1_1": {
+      "verdict": "ACCEPT",
+      "round1_verdict": "MINOR_REVISION",
+      "blockers": 0,
+      "major": 0,
+      "minor": 0,
+      "open_nits": 2,
+      "closed_round1_findings": ["P10-MIN-01", "P10-MIN-02", "P10-NIT-01", "P10-NIT-02", "P10-NIT-03"],
+      "open_finding_ids": ["P10-R2-NIT-01", "P10-R2-NIT-02"]
+    },
+    "proposals_suite_v2_2": {
+      "verdict": "ACCEPT",
+      "round1_verdict": "MINOR_REVISION",
+      "blockers": 0,
+      "major": 0,
+      "minor": 0,
+      "open_nits": 0,
+      "closed_round1_findings": ["PROP-BLK-01", "PROP-MIN-01", "PROP-MIN-02", "PROP-NIT-01", "PROP-NIT-02"],
+      "documented_benign_notes": ["PROP-NIT-03"],
+      "open_finding_ids": []
+    }
+  },
+  "overall_portfolio_verdict": "3/3 UNCONDITIONAL ACCEPT (0 Blockers, 0 Major, 0 Minor, 0 PII/IP Leaks)",
+  "cryptographic_verification": {
+    "paper9_v1_2": {
+      "tex": {
+        "relative_path": "papers/paper9_ai_math_discovery_methodologies_and_sovereign_workflow/ai_math_discovery_methodologies_and_sovereign_workflow.tex",
+        "bytes": 225347,
+        "lines": 1498,
+        "sha256": "81ce9a973eeaadf2b6095d6428cb53c2a9bac4143ee3262a30a61f745bf6fc7b",
+        "matches_readme": true
+      },
+      "pdf": {
+        "relative_path": "papers/paper9_ai_math_discovery_methodologies_and_sovereign_workflow/ai_math_discovery_methodologies_and_sovereign_workflow.pdf",
+        "pages": 36,
+        "page_size_pts": "595.276 x 841.89 (A4)",
+        "bytes": 1304788,
+        "sha256": "e85fdf309daad761c476e3f4b965987b1151bef1a1a4cbe6e95b52e57281f98c",
+        "pdftotext_chars": 160684,
+        "matches_readme_portfolio_and_master_ledger": true
+      },
+      "readme": {
+        "relative_path": "papers/paper9_ai_math_discovery_methodologies_and_sovereign_workflow/README.md",
+        "bytes": 12669,
+        "lines": 60,
+        "sha256": "f1c1e423875a7a809871297fe6944f21ec1cc9d996e7bc81db4fc115d87b8cd2"
+      },
+      "latex_log": {
+        "fatal_errors": 0,
+        "warnings": 0,
+        "undefined_refs_or_cites": 0,
+        "missing_chars": 0,
+        "overfull_hbox": 0,
+        "overfull_hbox_gt_15pt": 0,
+        "underfull_hbox": 0,
+        "overfull_vbox": 0,
+        "underfull_vbox": 0,
+        "bibitems_defined": 42,
+        "bibitems_cited": 42,
+        "bibitems_uncited": 0,
+        "sparse_orphan_pages": 0,
+        "min_page_chars": 2576
+      }
+    },
+    "paper10_v1_1": {
+      "tex": {
+        "relative_path": "papers/paper10_blackhole_math_graph_universe_discovery_engine/blackhole_math_graph_universe_discovery_engine.tex",
+        "bytes": 156222,
+        "lines": 1393,
+        "sha256": "46c0ff6711f6173a1f6660005e9684b0e903c50615e4aa684217eb09f23f72c0",
+        "matches_readme": true
+      },
+      "pdf": {
+        "relative_path": "papers/paper10_blackhole_math_graph_universe_discovery_engine/blackhole_math_graph_universe_discovery_engine.pdf",
+        "pages": 25,
+        "page_size_pts": "595.276 x 841.89 (A4)",
+        "bytes": 1067618,
+        "sha256": "d8fe47a7eb49432cc00e4de8a4d117e12ca11b77f5557bcf1c30f20f8bd5e671",
+        "pdftotext_chars": 108646,
+        "matches_readme_portfolio_and_master_ledger": true
+      },
+      "readme": {
+        "relative_path": "papers/paper10_blackhole_math_graph_universe_discovery_engine/README.md",
+        "bytes": 12317,
+        "lines": 50,
+        "sha256": "9d22590260f33e30412ebfe5703d0fc02f966dece8ca87da89a9ae0059b034ab"
+      },
+      "latex_log": {
+        "fatal_errors": 0,
+        "warnings": 0,
+        "undefined_refs_or_cites": 0,
+        "missing_chars": 0,
+        "overfull_hbox": 0,
+        "overfull_hbox_gt_15pt": 0,
+        "underfull_hbox": 0,
+        "overfull_vbox": 0,
+        "underfull_vbox": 0,
+        "bibitems_defined": 28,
+        "bibitems_cited": 28,
+        "bibitems_uncited": 0,
+        "sparse_orphan_pages": 0,
+        "toc_contained_on_pages_1_to_2": true,
+        "page3_starts_section_1": true,
+        "page1_chars": 4264,
+        "page2_chars": 6781,
+        "page3_chars": 5111,
+        "final_references_tail_page25_chars": 1210
+      },
+      "nit_r2_01_verification": {
+        "resolved": true,
+        "ppr30_verbatim_in_tex_and_pdf_text": true,
+        "old_trigpolysoundness_in_tex_or_pdf": false,
+        "disk_file_verified": "outputs/wave14_20261213/lean4_milestone_100/verified_lean/Ppr30_DeLaValleePoussinTrigPositivitySchinzel.lean",
+        "disk_bytes": 26635,
+        "disk_lines": 534,
+        "disk_sha256": "d466b0e72ceaecf8557bf7d5d320da420573a7a01bb953fce0f5f5d1c39b98ac"
+      },
+      "table12_manifest_disk_verified": "23/23",
+      "table12_row23_referee8_verified": {
+        "relative_path": "outputs/wave16_20261214/soundness_referee_wave15_closures/referee8_receipt.json",
+        "bytes": 34339,
+        "sha256_prefix16": "d3c2b957ba839994"
+      }
+    },
+    "proposals_suite_v2_2": {
+      "receipt_relative_path": "proposals/jordansolver_jordank_v2_20261213/proposal_suite_receipt.json",
+      "receipt_bytes": 17951,
+      "receipt_sha256": "70d0c8fa1c50b4457d5a3193aed31c066267f252072929fc076f27872e003d61",
+      "total_suite_files_on_disk": 28,
+      "receipt_deliverables_verified": "27/27",
+      "sha256_mismatches": 0,
+      "byte_mismatches": 0,
+      "line_word_mismatches": 0,
+      "unlisted_extra_files": 0,
+      "totals_verified": {
+        "text_bytes_excl_pdf_and_receipt": 327150,
+        "total_bytes_incl_pdf_excl_receipt": 1223836,
+        "lines_excl_pdf_and_receipt": 3511,
+        "words_excl_pdf_and_receipt": 37058
+      },
+      "deck_pdf": {
+        "relative_path": "proposals/jordansolver_jordank_v2_20261213/deck_bundle2/JordanSolver_JordanK_Executive_Deck_v2.2.pdf",
+        "pages": 18,
+        "page_size_pts": "1440 x 810 (16:9)",
+        "bytes": 896686,
+        "sha256": "0443439a40323d8a79166ae3118052f2e3ecdaeda7f372346bb2da4d1323220f",
+        "pdftotext_chars": 25812,
+        "intact_footers": "18/18",
+        "slides_synced_into_index_html": "18/18",
+        "media_print_after_screen_rules": true
+      }
+    },
+    "portfolio_papers_readme_verified": {
+      "pdfs_verified": "12/12",
+      "mismatches": 0,
+      "total_pages": 333,
+      "total_bytes": 12605701
+    }
+  },
+  "zero_leak_privacy_ip_audit": {
+    "paper9_v1_2": {
+      "personal_emails": 0,
+      "usernames_personal": 0,
+      "lan_hosts_ips": 0,
+      "colab_handles": 0,
+      "raw_os_paths": 0,
+      "proprietary_or_legacy_identifiers": 0,
+      "unrendered_latex_md_garbage": 0,
+      "status": "PASS"
+    },
+    "paper10_v1_1": {
+      "personal_emails": 0,
+      "usernames_personal": 0,
+      "lan_hosts_ips": 0,
+      "colab_handles": 0,
+      "raw_os_paths": 0,
+      "proprietary_or_legacy_identifiers": 0,
+      "unrendered_latex_md_garbage": 0,
+      "status": "PASS"
+    },
+    "proposals_suite_v2_2": {
+      "personal_emails": 0,
+      "usernames_personal": 0,
+      "lan_hosts_ips": 0,
+      "colab_handles": 0,
+      "raw_os_paths": 0,
+      "proprietary-db-engine_hits_all_28_files_and_deck_pdf": 0,
+      "licence_trademark_memo_hits_all_28_files_and_deck_pdf": 0,
+      "crs_lu_engine_hits_all_28_files_and_deck_pdf": 0,
+      "module_CleanRoomSolver_or_proprietary-solver-engine": 0,
+      "stale_seven_verticals_in_outward_dossiers_slides_and_deck_pdf": 0,
+      "unrendered_latex_md_garbage": 0,
+      "status": "PASS"
+    }
+  },
+  "wave16_primary_receipts_independently_verified": {
+    "hostile_referee_suite_8": {
+      "relative_path": "outputs/wave16_20261214/soundness_referee_wave15_closures/referee8_receipt.json",
+      "bytes": 34339,
+      "sha256_prefix16": "d3c2b957ba839994",
+      "overall_verdict": "SOUND_VERIFIED",
+      "xmas10_cleanroom_cpp20_4bit_sha256_prefix16": "2b3807b7bc57100e",
+      "xmas10_ncs_rejected_under_O": "13/13",
+      "c1a_1403_cleanroom_fraction_leaves": "113/113",
+      "c1a_1403_mpmath_iv100_tightest": "20/20",
+      "c1a_1403_wolfram15_exact_rational_tightest": "5/5",
+      "c1a_1403_ncs_rejected_under_O": "11/11",
+      "breaker_fh_verifiers_hardened_zero_asserts": "10/10"
+    },
+    "cleanroom_llm4mip": {
+      "relative_path": "outputs/wave16_20261214/llm4mip_jordansolver/llm4mip_receipt.json",
+      "bytes": 3197,
+      "sha256_prefix16": "50b237706971330b",
+      "tests_passed": "352/352",
+      "core_box": 0,
+      "hot_alloc_bytes": 0,
+      "max_bb_node_reduction": "3039.0x"
+    },
+    "thelema_ai_vertical8_pilots": {
+      "relative_path": "outputs/wave16_20261214/thelema_jordansolver_pilot/pilot_receipt.json",
+      "bytes": 6749,
+      "sha256_prefix16": "b98aa98f85271f92",
+      "live_pilots_executed": 4,
+      "tests_passed": "11/11",
+      "misdp_max_gain_vs_greedy": "+15.43%",
+      "pbpk_5651x6677_solve_sec": 1.076,
+      "unmeasured_bio_endpoints_null_checked": 2128,
+      "null_endpoint_violations": 0,
+      "thelema_gemini_mutated": false
+    }
+  },
+  "epistemic_and_harmony_checks": {
+    "author_ntua_orcid_verified": true,
+    "jordansolver_jordank_rd_scoping_verified": true,
+    "eight_of_eight_hostile_referee_suites_sound_verified": true,
+    "lean4_115_86368_1264_2642_harmony": true,
+    "memgraph_1156809_2828626_57_harmony": true,
+    "memgraph_live_sublabels_360_12_59_reconciled_with_wave14_base": true,
+    "miplib_3_of_3_weekend_closures_sound_verified_harmony": true,
+    "teorth_34_of_34_plus_c1a_1403_sound_verified_harmony": true,
+    "portfolio_12_of_12_accept_333_pages_and_zenodo_25161967_harmony": true,
+    "thelema_ai_vertical_8_zero_ungrounded_bio_claims_null_enforced": true
+  },
+  "round2_non_blocking_cosmetic_nits": [
+    {
+      "id": "P10-R2-NIT-01",
+      "deliverable": "paper10_v1_1",
+      "severity": "COSMETIC_NIT",
+      "non_blocking": true,
+      "summary": "4 over-conservative pre-Suite-#8 phrases remain in Paper 10 v1.1 .tex (Table 1 L277-278 '7 Referee Suites'/'Suite #8 pending', Figure 1 L429 '7 Referee Suites', Section 3.3 L511 'undergoing final Hostile Referee Suite #8 sign-off'), whereas Abstract (L196), Epistemic Box (L210), Fig. 3 (L786/L793), Sec 5.2-5.3 (L883-953), Sec 6.2/7 (L1011/L1030), Table 12 (L1225/1232/1233), Bib (L1264), and README.md accurately state 8/8 Hostile Referee Suites 100% SOUND_VERIFIED (d3c2b957). Optional 2-minute polish before Zenodo v1.1 deposit."
+    },
+    {
+      "id": "P10-R2-NIT-02",
+      "deliverable": "paper10_v1_1",
+      "severity": "COSMETIC_NIT",
+      "non_blocking": true,
+      "summary": "Wave-14 base macro \\MetricResearchPapers{123} (L48) is cited at Table 1 L273, Sec 2.3 L351, and Table 9 row L1055, while Table 9 caption L1045 and README.md L32 report 120 live post-Wave-15 indexed :ResearchPaper nodes. Optional parenthetical note at L273/L351 on next revision."
+    }
+  ]
+}

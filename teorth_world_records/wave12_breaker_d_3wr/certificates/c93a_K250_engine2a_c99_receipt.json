@@ -1,0 +1,12 @@
+{
+  "engine": "Engine 2A: Standalone C99 (gcc -O3) + System libmpfr.so.6 Block-32 Binary-Tree Outward-Interval 3rd-Order Taylor-Model",
+  "mpfr_version": "4.2.1",
+  "status": "PASS",
+  "prec_bits": 192, "block_size": 32, "T0": 2000,
+  "x_lo": "56/100", "x_hi": "1787/100",
+  "taylor_model_cells": 17511, "max_depth": 3,
+  "taylor_model_min_lb": "1.181005e-08",
+  "nc_bck_P_t1_negative_rejected": true,
+  "nc_PD_left_of_t1_negative_rejected": true,
+  "elapsed_sec": 642.72
+}

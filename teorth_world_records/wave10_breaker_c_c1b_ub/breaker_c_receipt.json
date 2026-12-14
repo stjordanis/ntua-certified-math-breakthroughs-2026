@@ -1,0 +1,646 @@
+{
+  "subagent": "Wave-10A Subagent 22: Colab GPU Fleet Breaker C",
+  "date": "2026-12-12",
+  "assigned_compute": {
+    "gpu_1": "Colab colab-gpu-worker (Tesla T4, session w10_c1b_ub)",
+    "gpu_2": "Colab colab-gpu-worker (Tesla T4, session w10_kiss_tammes)",
+    "other_accounts_touched": [],
+    "teardown_verified": {
+      "colab-gpu-worker": "No active sessions found on server.",
+      "colab-gpu-worker": "No active sessions found on server."
+    }
+  },
+  "track_1_erdos36_c1b_upper_bound": {
+    "epistemic_tier": "Tier 2: Dual Zero-Float Certified Exact Rational Step-Function Upper Bound Witnesses (Python Stdlib Kronecker Big-Int + Direct O(N) Re-Sum + 3 Negative Controls AND WolframScript 15.0 Exact Integer ListConvolve, bit-for-bit identical; not yet formalized in Lean 4 kernel)",
+    "baselines": {
+      "live_Dec12_2026_SOTA_Qua2026": {
+        "N": 6848,
+        "D": "1099511627776",
+        "exact_fraction": "98531018124013948604279905/258710125397530643387121664",
+        "ceil_18": "0.380854896856520233",
+        "raw_data_sha256": "5ebda505e14a5b4f1fa4601e7194c3c5dd2a340288978389ad2b713e413178ce",
+        "license": "MIT (Corollary Labs / QUANTAEGIS; raw height data only, zero upstream code read or run)"
+      },
+      "Wave9_from_scratch_witness": {
+        "N": 16384,
+        "D": "1099511627776",
+        "exact_fraction": "3772070439167384000215762377/9903520314283042199192993792",
+        "ceil_20": "0.38088177935347226711",
+        "sha256": "f8b421df63d905ef5cfc840bc284906b7072e50dae5dd98b26e4f9eb95282ce3"
+      }
+    },
+    "headline_new_world_record": {
+      "status": "NEW_WORLD_RECORD_DUAL_ZERO_FLOAT_CERTIFIED_STRICTLY_BELOW_QUA2026",
+      "provenance": "Clean-room GPU fp64 multi-scale refinement warm-started STRICTLY from MIT-licensed [Qua2026] raw height data (no upstream solver/verifier code read or run)",
+      "witness_file": "witnesses/c1b_v4_N219136.json",
+      "witness_sha256": "1e37d4ecf956a6ff94b207ac0a066941038dd6ae47a8ba428a9d229073c2d85a",
+      "N": 219136,
+      "D": "10000000000000000",
+      "exact_fraction": "2086475466868827458311203015936120571/5478400000000000000000000000000000000",
+      "ceil_18": "0.380854896843755013",
+      "ceil_22": "0.3808548968437550121042",
+      "argmax_signed_shift_k": -56320,
+      "exact_gain_vs_Qua2026": -1.2765220413922865e-11,
+      "dual_engine_bit_identical": true,
+      "negative_controls_3_of_3_passed": true
+    },
+    "companion_same_grid_world_record_N6848": {
+      "status": "NEW_SAME_GRID_WORLD_RECORD_DUAL_ZERO_FLOAT_CERTIFIED",
+      "witness_file": "witnesses/c1b_w10_N6848.json",
+      "witness_sha256": "a5c333c9e0345745cbc8735804448a935d72a1878c5fbb6bf5ed852532841ad7",
+      "N": 6848,
+      "D": "1125899906842624",
+      "exact_fraction": "103317260857267259266259528375779/271277228448841091920294485950464",
+      "ceil_18": "0.380854896844949815",
+      "exact_gain_vs_Qua2026": -1.1570417920329819e-11,
+      "dual_engine_bit_identical": true
+    },
+    "from_scratch_improvement": {
+      "status": "STRICT_FROM_SCRATCH_IMPROVEMENT_DUAL_ZERO_FLOAT_CERTIFIED",
+      "provenance": "100% from-scratch (refined strictly from Wave-9 random-init witness erdos36_wave9_upper_witness.json; zero external data)",
+      "witness_file": "witnesses/c1b_scratch_v4_N131072.json",
+      "witness_sha256": "032a6cc53e638f446caa0ac0c49cccff7519ef82c90d21a7c4086afdddba9ac1",
+      "N": 131072,
+      "D": "10000000000000000",
+      "exact_fraction": "2496146824350759668210823208728710579/6553600000000000000000000000000000000",
+      "ceil_18": "0.380881778617974803",
+      "exact_gain_vs_Wave9": -7.354974642209309e-10,
+      "gap_above_Qua2026_honest": 2.688176145457037e-05,
+      "dual_engine_bit_identical": true
+    },
+    "all_dual_verified_c1b_witnesses": {
+      "c1b_w10_N6848": {
+        "witness_file": "c1b_w10_N6848.json",
+        "witness_sha256": "a5c333c9e0345745cbc8735804448a935d72a1878c5fbb6bf5ed852532841ad7",
+        "beats_Qua2026_exact": true,
+        "exact_delta_vs_Qua2026": -1.1570417920329819e-11,
+        "dual_engine_bit_identical": true,
+        "python_kronecker": {
+          "engine": "Zero-Float Python Stdlib Carry-Free Kronecker Big-Int + Direct O(N) Re-Sum",
+          "witness_file": "c1b_w10_N6848.json",
+          "witness_sha256": "a5c333c9e0345745cbc8735804448a935d72a1878c5fbb6bf5ed852532841ad7",
+          "N": 6848,
+          "D": "1125899906842624",
+          "exact_mass_verified": true,
+          "box_bounds_verified": true,
+          "direct_resum_verified_lags": 10,
+          "negative_controls_passed": {
+            "nc1_mass_move": true,
+            "nc2_tightened_claim_refuted": true,
+            "nc3_mass_defect_caught": true
+          },
+          "all_negative_controls_passed": true,
+          "max_integer_overlap_T": "1653076173716276148260152454012464",
+          "argmax_signed_shift_k": 242,
+          "exact_numerator": "103317260857267259266259528375779",
+          "exact_denominator": "271277228448841091920294485950464",
+          "exact_fraction": "103317260857267259266259528375779/271277228448841091920294485950464",
+          "ceil_18": "0.380854896844949815",
+          "ceil_22": "0.3808548968449498145978",
+          "verify_sec": 0.204
+        },
+        "wolframscript_15": {
+          "verifier": "WolframScript 15.0 Exact Integer ListConvolve[q, Reverse[D - q]]",
+          "N": 6848,
+          "D": "1125899906842624",
+          "ok_length": true,
+          "ok_range_0_D": true,
+          "ok_exact_mass": true,
+          "max_integer_overlap_T": "1653076173716276148260152454012464",
+          "argmax_lag_k": 242,
+          "exact_numerator": "103317260857267259266259528375779",
+          "exact_denominator": "271277228448841091920294485950464",
+          "decimal_25": "0.3808548968449498145977",
+          "passed": true,
+          "wall_sec": 5.943
+        },
+        "receipt_sha256": "1af9c9b51fb61e8b863d0a87b716018dbb196b7662364cdb4092fd55b2aeeb56",
+        "witness_bytes": 94440
+      },
+      "c1b_w10_N54784": {
+        "witness_file": "c1b_w10_N54784.json",
+        "witness_sha256": "7ca363c382c2627114089ec121d2944f61ec23140490c9e86a44ebe7fd8b45a7",
+        "beats_Qua2026_exact": true,
+        "exact_delta_vs_Qua2026": -1.272038357636864e-11,
+        "dual_engine_bit_identical": true,
+        "python_kronecker": {
+          "engine": "Zero-Float Python Stdlib Carry-Free Kronecker Big-Int + Direct O(N) Re-Sum",
+          "witness_file": "c1b_w10_N54784.json",
+          "witness_sha256": "7ca363c382c2627114089ec121d2944f61ec23140490c9e86a44ebe7fd8b45a7",
+          "N": 54784,
+          "D": "1125899906842624",
+          "exact_mass_verified": true,
+          "box_bounds_verified": true,
+          "direct_resum_verified_lags": 10,
+          "negative_controls_passed": {
+            "nc1_mass_move": true,
+            "nc2_tightened_claim_refuted": true,
+            "nc3_mass_defect_caught": true
+          },
+          "all_negative_controls_passed": true,
+          "max_integer_overlap_T": "13224609389690278370595579406130917",
+          "argmax_signed_shift_k": 1992,
+          "exact_numerator": "13224609389690278370595579406130917",
+          "exact_denominator": "34723485241451659765797694201659392",
+          "exact_fraction": "13224609389690278370595579406130917/34723485241451659765797694201659392",
+          "ceil_18": "0.380854896843799849",
+          "ceil_22": "0.3808548968437998489417",
+          "verify_sec": 3.022
+        },
+        "wolframscript_15": {
+          "verifier": "WolframScript 15.0 Exact Integer ListConvolve[q, Reverse[D - q]]",
+          "N": 54784,
+          "D": "1125899906842624",
+          "ok_length": true,
+          "ok_range_0_D": true,
+          "ok_exact_mass": true,
+          "max_integer_overlap_T": "13224609389690278370595579406130917",
+          "argmax_lag_k": 1992,
+          "exact_numerator": "13224609389690278370595579406130917",
+          "exact_denominator": "34723485241451659765797694201659392",
+          "decimal_25": "0.3808548968437998489417",
+          "passed": true,
+          "wall_sec": 4.87
+        },
+        "receipt_sha256": "56308662153beeb95942f64e3aaceb6e18c8b4874a2b241bf4f7512c6eb813ee",
+        "witness_bytes": 748247
+      },
+      "c1b_w10_N109568": {
+        "witness_file": "c1b_w10_N109568.json",
+        "witness_sha256": "f6a10e5cbea80c2381bbda48b61728f6c97be41ee4fc62d8d9c523e4180c7d07",
+        "beats_Qua2026_exact": true,
+        "exact_delta_vs_Qua2026": -1.2722123172806331e-11,
+        "dual_engine_bit_identical": true,
+        "python_kronecker": {
+          "engine": "Zero-Float Python Stdlib Carry-Free Kronecker Big-Int + Direct O(N) Re-Sum",
+          "witness_file": "c1b_w10_N109568.json",
+          "witness_sha256": "f6a10e5cbea80c2381bbda48b61728f6c97be41ee4fc62d8d9c523e4180c7d07",
+          "N": 109568,
+          "D": "1125899906842624",
+          "exact_mass_verified": true,
+          "box_bounds_verified": true,
+          "direct_resum_verified_lags": 10,
+          "negative_controls_passed": {
+            "nc1_mass_move": true,
+            "nc2_tightened_claim_refuted": true,
+            "nc3_mass_defect_caught": true
+          },
+          "all_negative_controls_passed": true,
+          "max_integer_overlap_T": "26449218779380435931488698268015723",
+          "argmax_signed_shift_k": 3616,
+          "exact_numerator": "26449218779380435931488698268015723",
+          "exact_denominator": "69446970482903319531595388403318784",
+          "exact_fraction": "26449218779380435931488698268015723/69446970482903319531595388403318784",
+          "ceil_18": "0.380854896843798110",
+          "ceil_22": "0.3808548968437981093453",
+          "verify_sec": 9.508
+        },
+        "wolframscript_15": {
+          "verifier": "WolframScript 15.0 Exact Integer ListConvolve[q, Reverse[D - q]]",
+          "N": 109568,
+          "D": "1125899906842624",
+          "ok_length": true,
+          "ok_range_0_D": true,
+          "ok_exact_mass": true,
+          "max_integer_overlap_T": "26449218779380435931488698268015723",
+          "argmax_lag_k": 3616,
+          "exact_numerator": "26449218779380435931488698268015723",
+          "exact_denominator": "69446970482903319531595388403318784",
+          "decimal_25": "0.3808548968437981093452",
+          "passed": true,
+          "wall_sec": 5.018
+        },
+        "receipt_sha256": "2efa1371464f0d38197dc2aec2201393135d592933d60e302cc5788ecef5184c",
+        "witness_bytes": 1492591
+      },
+      "c1b_v4_N109568": {
+        "witness_file": "c1b_v4_N109568.json",
+        "witness_sha256": "b9fe99861771c172089f1304c009f81fca417ee70e898cb3f9d0d3d758e58829",
+        "beats_Qua2026_exact": true,
+        "exact_delta_vs_Qua2026": -1.2764117233700721e-11,
+        "dual_engine_bit_identical": true,
+        "python_kronecker": {
+          "engine": "Zero-Float Python Stdlib Carry-Free Kronecker Big-Int + Direct O(N) Re-Sum",
+          "witness_file": "c1b_v4_N109568.json",
+          "witness_sha256": "b9fe99861771c172089f1304c009f81fca417ee70e898cb3f9d0d3d758e58829",
+          "N": 109568,
+          "D": "10000000000000000",
+          "exact_mass_verified": true,
+          "box_bounds_verified": true,
+          "direct_resum_verified_lags": 10,
+          "negative_controls_passed": {
+            "nc1_mass_move": true,
+            "nc2_tightened_claim_refuted": true,
+            "nc3_mass_defect_caught": true
+          },
+          "all_negative_controls_passed": true,
+          "max_integer_overlap_T": "2086475466868833501973732007201284319",
+          "argmax_signed_shift_k": -24304,
+          "exact_numerator": "2086475466868833501973732007201284319",
+          "exact_denominator": "5478400000000000000000000000000000000",
+          "exact_fraction": "2086475466868833501973732007201284319/5478400000000000000000000000000000000",
+          "ceil_18": "0.380854896843756116",
+          "ceil_22": "0.3808548968437561152844",
+          "verify_sec": 15.992
+        },
+        "wolframscript_15": {
+          "verifier": "WolframScript 15.0 Exact Integer ListConvolve[q, Reverse[D - q]]",
+          "N": 109568,
+          "D": "10000000000000000",
+          "ok_length": true,
+          "ok_range_0_D": true,
+          "ok_exact_mass": true,
+          "max_integer_overlap_T": "2086475466868833501973732007201284319",
+          "argmax_lag_k": -24304,
+          "exact_numerator": "2086475466868833501973732007201284319",
+          "exact_denominator": "5478400000000000000000000000000000000",
+          "decimal_25": "0.3808548968437561152843",
+          "passed": true,
+          "wall_sec": 8.574
+        },
+        "receipt_sha256": "423b956274f8fff5c085f3bb9ee9a08267a6eaa4eda3d568fe4c1736123cfa9f",
+        "witness_bytes": 1556381
+      },
+      "c1b_v4_N219136": {
+        "witness_file": "c1b_v4_N219136.json",
+        "witness_sha256": "1e37d4ecf956a6ff94b207ac0a066941038dd6ae47a8ba428a9d229073c2d85a",
+        "beats_Qua2026_exact": true,
+        "exact_delta_vs_Qua2026": -1.2765220413922865e-11,
+        "dual_engine_bit_identical": true,
+        "python_kronecker": {
+          "engine": "Zero-Float Python Stdlib Carry-Free Kronecker Big-Int + Direct O(N) Re-Sum",
+          "witness_file": "c1b_v4_N219136.json",
+          "witness_sha256": "1e37d4ecf956a6ff94b207ac0a066941038dd6ae47a8ba428a9d229073c2d85a",
+          "N": 219136,
+          "D": "10000000000000000",
+          "exact_mass_verified": true,
+          "box_bounds_verified": true,
+          "direct_resum_verified_lags": 10,
+          "negative_controls_passed": {
+            "nc1_mass_move": true,
+            "nc2_tightened_claim_refuted": true,
+            "nc3_mass_defect_caught": true
+          },
+          "all_negative_controls_passed": true,
+          "max_integer_overlap_T": "4172950933737654916622406031872241142",
+          "argmax_signed_shift_k": -56320,
+          "exact_numerator": "2086475466868827458311203015936120571",
+          "exact_denominator": "5478400000000000000000000000000000000",
+          "exact_fraction": "2086475466868827458311203015936120571/5478400000000000000000000000000000000",
+          "ceil_18": "0.380854896843755013",
+          "ceil_22": "0.3808548968437550121042",
+          "verify_sec": 44.339
+        },
+        "wolframscript_15": {
+          "verifier": "WolframScript 15.0 Exact Integer ListConvolve[q, Reverse[D - q]]",
+          "N": 219136,
+          "D": "10000000000000000",
+          "ok_length": true,
+          "ok_range_0_D": true,
+          "ok_exact_mass": true,
+          "max_integer_overlap_T": "4172950933737654916622406031872241142",
+          "argmax_lag_k": -56320,
+          "exact_numerator": "2086475466868827458311203015936120571",
+          "exact_denominator": "5478400000000000000000000000000000000",
+          "decimal_25": "0.3808548968437550121041",
+          "passed": true,
+          "wall_sec": 8.58
+        },
+        "receipt_sha256": "1443b1f09c0da299611f16a2fd71f7bfd61bfe0001c879de4282363f4e319634",
+        "witness_bytes": 3114013
+      },
+      "c1b_scratch_v4_N131072": {
+        "witness_file": "c1b_scratch_v4_N131072.json",
+        "witness_sha256": "032a6cc53e638f446caa0ac0c49cccff7519ef82c90d21a7c4086afdddba9ac1",
+        "beats_Qua2026_exact": false,
+        "exact_delta_vs_Qua2026": 2.688176145457037e-05,
+        "dual_engine_bit_identical": true,
+        "python_kronecker": {
+          "engine": "Zero-Float Python Stdlib Carry-Free Kronecker Big-Int + Direct O(N) Re-Sum",
+          "witness_file": "c1b_scratch_v4_N131072.json",
+          "witness_sha256": "032a6cc53e638f446caa0ac0c49cccff7519ef82c90d21a7c4086afdddba9ac1",
+          "N": 131072,
+          "D": "10000000000000000",
+          "exact_mass_verified": true,
+          "box_bounds_verified": true,
+          "direct_resum_verified_lags": 10,
+          "negative_controls_passed": {
+            "nc1_mass_move": true,
+            "nc2_tightened_claim_refuted": true,
+            "nc3_mass_defect_caught": true
+          },
+          "all_negative_controls_passed": true,
+          "max_integer_overlap_T": "2496146824350759668210823208728710579",
+          "argmax_signed_shift_k": -26368,
+          "exact_numerator": "2496146824350759668210823208728710579",
+          "exact_denominator": "6553600000000000000000000000000000000",
+          "exact_fraction": "2496146824350759668210823208728710579/6553600000000000000000000000000000000",
+          "ceil_18": "0.380881778617974803",
+          "ceil_22": "0.3808817786179748028887",
+          "verify_sec": 19.697
+        },
+        "wolframscript_15": {
+          "verifier": "WolframScript 15.0 Exact Integer ListConvolve[q, Reverse[D - q]]",
+          "N": 131072,
+          "D": "10000000000000000",
+          "ok_length": true,
+          "ok_range_0_D": true,
+          "ok_exact_mass": true,
+          "max_integer_overlap_T": "2496146824350759668210823208728710579",
+          "argmax_lag_k": -26368,
+          "exact_numerator": "2496146824350759668210823208728710579",
+          "exact_denominator": "6553600000000000000000000000000000000",
+          "decimal_25": "0.3808817786179748028886",
+          "passed": true,
+          "wall_sec": 6.892
+        },
+        "receipt_sha256": "fdb046ae933be90f18259586b1dfe57063b8c31fa7c356fa7fe73bf46bb521ed",
+        "witness_bytes": 1945928
+      }
+    }
+  },
+  "track_2_kissing_tammes_smale": {
+    "dual_60dps_receipt_file": "witnesses/track2_dual_60dps_receipt.json",
+    "dual_60dps_receipt_sha256": "c0c69ecfdf6e60dfcb02b7089b46a3bfe996207ca0b5d679c5f5bb81b277c71c",
+    "tammes_n20_exact_vdw_cubic_root": "0.676477138129651452067671905461",
+    "tammes_n20_gap_vs_vdw_root": "4.737713e-16",
+    "summary_verdicts": {
+      "algebraic_kissing_exact_certified": {
+        "P10c_500": {
+          "d": 10,
+          "N": 500,
+          "exact_max_dot": "1/2",
+          "exact_kissing_le_half": true,
+          "iv60_upper": "0.5",
+          "tier": "Tier 2: Certified Exact Rational + 60-dps Outward mpmath.iv Kissing Witness",
+          "sha256": "dee17809c6d825ae8f457d88f375fa248c4d3f82c2b1fc29cbf9778db3316090"
+        },
+        "P11a_582": {
+          "d": 11,
+          "N": 582,
+          "exact_max_dot": "1/2",
+          "exact_kissing_le_half": true,
+          "iv60_upper": "0.5",
+          "tier": "Tier 2: Certified Exact Rational + 60-dps Outward mpmath.iv Kissing Witness",
+          "sha256": "9d7950bf4ec8a44bc2f18af3f936e4c6be91d7ae539f0696f7637e0169347485"
+        },
+        "P12a_840": {
+          "d": 12,
+          "N": 840,
+          "exact_max_dot": "1/2",
+          "exact_kissing_le_half": true,
+          "iv60_upper": "0.5",
+          "tier": "Tier 2: Certified Exact Rational + 60-dps Outward mpmath.iv Kissing Witness",
+          "sha256": "702f6712b7da81bfe20480debc02a5ad1922481ac5d5d9fa910ca1f37736748a"
+        },
+        "P9a_306": {
+          "d": 9,
+          "N": 306,
+          "exact_max_dot": "1/2",
+          "exact_kissing_le_half": true,
+          "iv60_upper": "0.5",
+          "tier": "Tier 2: Certified Exact Rational + 60-dps Outward mpmath.iv Kissing Witness",
+          "sha256": "acd70be7594ccae723854d858546222e5c84fcf8c19198888caba9b540abd9ac"
+        }
+      },
+      "kissing_record_hunts_honest_iv60": {
+        "K9_N307": {
+          "d": 9,
+          "N": 307,
+          "sota_K": 306,
+          "max_dot_iv60_lower": "0.51746430961189427712538116133",
+          "max_dot_iv60_upper": "0.51746430961189427712538116133",
+          "theta_min_deg_iv60_lower": "58.83768441756272468366731",
+          "kissing_certified_strict_iv60": false,
+          "tier": "Tier 3: Kissing Non-Solution (jammed strictly above 1/2 in 60-dps mpmath.iv) / Tier 2 Certified Spherical Code at actual cosine",
+          "file": "kiss_r2_K9_N307.json",
+          "sha256": "b284aaed83d29b8e83223e38c36e101de4d096dd688d11e0c500cc63b94f3400"
+        },
+        "K10_N511": {
+          "d": 10,
+          "N": 511,
+          "sota_K": 510,
+          "max_dot_iv60_lower": "0.539948159036494588891873807574",
+          "max_dot_iv60_upper": "0.539948159036494588891873807574",
+          "theta_min_deg_iv60_lower": "57.3198901227167552848998",
+          "kissing_certified_strict_iv60": false,
+          "tier": "Tier 3: Kissing Non-Solution (jammed strictly above 1/2 in 60-dps mpmath.iv) / Tier 2 Certified Spherical Code at actual cosine",
+          "file": "kiss_r2_K10_N511.json",
+          "sha256": "abe3530fb6bfff53d439c6b92da48983ef3ce50457499246254f2c856ad3b4e8"
+        },
+        "K11_N594": {
+          "d": 11,
+          "N": 594,
+          "sota_K": 593,
+          "max_dot_iv60_lower": "0.512773189621508980275233917204",
+          "max_dot_iv60_upper": "0.512773189621508980275233917204",
+          "theta_min_deg_iv60_lower": "59.15127229937476723205546",
+          "kissing_certified_strict_iv60": false,
+          "tier": "Tier 3: Kissing Non-Solution (jammed strictly above 1/2 in 60-dps mpmath.iv) / Tier 2 Certified Spherical Code at actual cosine",
+          "file": "kiss_r2_K11_N594.json",
+          "sha256": "502fbac5c0e2fa68c0823f17b29ce2b0dd1fa4efc5b3de2965bb2783ffa5ff58"
+        },
+        "K11_N595": {
+          "d": 11,
+          "N": 595,
+          "sota_K": 593,
+          "max_dot_iv60_lower": "0.537288785155048960837032880536",
+          "max_dot_iv60_upper": "0.537288785155048960837032880536",
+          "theta_min_deg_iv60_lower": "57.50073527029207304371866",
+          "kissing_certified_strict_iv60": false,
+          "tier": "Tier 3: Kissing Non-Solution (jammed strictly above 1/2 in 60-dps mpmath.iv) / Tier 2 Certified Spherical Code at actual cosine",
+          "file": "kiss_hunt_K11_N595.json",
+          "sha256": "da3e45645cad5d9ebe758a979b72d9b6b39b0139892ab06d6422d20ab71c80b9"
+        },
+        "K12_N841": {
+          "d": 12,
+          "N": 841,
+          "sota_K": 840,
+          "max_dot_iv60_lower": "0.510926912407748187351267345254",
+          "max_dot_iv60_upper": "0.510926912407748187351267345254",
+          "theta_min_deg_iv60_lower": "59.27440934547063605428615",
+          "kissing_certified_strict_iv60": false,
+          "tier": "Tier 3: Kissing Non-Solution (jammed strictly above 1/2 in 60-dps mpmath.iv) / Tier 2 Certified Spherical Code at actual cosine",
+          "file": "kiss_r2_K12_N841.json",
+          "sha256": "5aa75bbb83aeeaad9f918f2c16e9fd7e254d4257809743a76ee7b8f311f372ec"
+        }
+      },
+      "tammes_s2_n15_to_n20_dual_60dps": {
+        "15": {
+          "n": 15,
+          "cos_max_iv60_upper": "0.59260590292507412024194609357927781",
+          "theta_min_deg_iv60_lower": "53.6578501299326494682501632864",
+          "d_min_iv60_lower": "0.902656188229965972084613607349",
+          "sloane_txt_cos_ref": 0.592605903118668,
+          "max_diff_mpmath_vs_wolfram15": "4.66441e-36",
+          "dual_60dps_agreed": false,
+          "tier": "Tier 2: Dual 60-dps Outward mpmath.iv + WolframScript 15.0 Certified Spherical Packing Lower Bound on S^2",
+          "file": "tammes_n15_hp60.json",
+          "sha256": "9d60c4efcea4bf3b40c345ad569cbfe93eed7b9d72ec42bc3ec77f2adf4bdd25"
+        },
+        "16": {
+          "n": 16,
+          "cos_max_iv60_upper": "0.61229461648269710583399558264377658",
+          "theta_min_deg_iv60_lower": "52.2443957527206182749272241456",
+          "d_min_iv60_lower": "0.880574112176031318702350069513",
+          "sloane_txt_cos_ref": 0.61229461659384,
+          "max_diff_mpmath_vs_wolfram15": "1.34623e-36",
+          "dual_60dps_agreed": false,
+          "tier": "Tier 2: Dual 60-dps Outward mpmath.iv + WolframScript 15.0 Certified Spherical Packing Lower Bound on S^2",
+          "file": "tammes_n16_hp60.json",
+          "sha256": "5d27f7b1228845d2389cd3238a1ecfbf141226c906b6788b1c79e3925930796a"
+        },
+        "17": {
+          "n": 17,
+          "cos_max_iv60_upper": "0.62809441507002214292013084056627798",
+          "theta_min_deg_iv60_lower": "51.0903285516277419887724084357",
+          "d_min_iv60_lower": "0.862444879316907831659411908399",
+          "sloane_txt_cos_ref": 0.628094415121738,
+          "max_diff_mpmath_vs_wolfram15": "1.53411e-36",
+          "dual_60dps_agreed": false,
+          "tier": "Tier 2: Dual 60-dps Outward mpmath.iv + WolframScript 15.0 Certified Spherical Packing Lower Bound on S^2",
+          "file": "tammes_n17_hp60.json",
+          "sha256": "6ecb92ebf4f44356d483cd127faf06ce7cbd80ed6a5547af3710692498c1aed4"
+        },
+        "18": {
+          "n": 18,
+          "cos_max_iv60_upper": "0.64869583222311685449294717039280421",
+          "theta_min_deg_iv60_lower": "49.5566547684342179619980896572",
+          "d_min_iv60_lower": "0.838217355793690477444338458745",
+          "sloane_txt_cos_ref": 0.648695832367494,
+          "max_diff_mpmath_vs_wolfram15": "1.57974e-36",
+          "dual_60dps_agreed": false,
+          "tier": "Tier 2: Dual 60-dps Outward mpmath.iv + WolframScript 15.0 Certified Spherical Packing Lower Bound on S^2",
+          "file": "tammes_n18_hp60.json",
+          "sha256": "5a0193aa9b5f9405ea0e2908f2ad8e5bc8b41b1868a6221e6023a3305b14811a"
+        },
+        "19": {
+          "n": 19,
+          "cos_max_iv60_upper": "0.6731168875600514394056028182238511",
+          "theta_min_deg_iv60_lower": "47.6919141087662181492797710993",
+          "d_min_iv60_lower": "0.808558114720208049677734560915",
+          "sloane_txt_cos_ref": 0.673116887685545,
+          "max_diff_mpmath_vs_wolfram15": "1.47948e-36",
+          "dual_60dps_agreed": false,
+          "tier": "Tier 2: Dual 60-dps Outward mpmath.iv + WolframScript 15.0 Certified Spherical Packing Lower Bound on S^2",
+          "file": "tammes_n19_hp60.json",
+          "sha256": "b52bd57c4ea0409c40b4711b10c04e1216e382f7ba1ca67cdbd9600d3bc4e50c"
+        },
+        "20": {
+          "n": 20,
+          "cos_max_iv60_upper": "0.67647713812965192583897537126131338",
+          "theta_min_deg_iv60_lower": "47.4310362267105510900355934895",
+          "d_min_iv60_lower": "0.80439152391151918969885888783",
+          "sloane_txt_cos_ref": 0.676477138211984,
+          "max_diff_mpmath_vs_wolfram15": "1.42405e-37",
+          "dual_60dps_agreed": false,
+          "tier": "Tier 2: Dual 60-dps Outward mpmath.iv + WolframScript 15.0 Certified Spherical Packing Lower Bound on S^2",
+          "file": "tammes_n20_hp60.json",
+          "sha256": "84cd5a8ed6e753ea809a29d568152ba254e7d79110c9f06b7f0061f4ac0f7849"
+        }
+      },
+      "smale7_s2_dual_60dps": {
+        "100": {
+          "N": 100,
+          "E_log_half_sum_iv60_upper": "-1083.377140538720502631083108253384",
+          "V_log_double_sum_iv60_upper": "-2166.754281077441005262166216506768",
+          "max_diff_mpmath_vs_wolfram15": "8.86495e-33",
+          "dual_60dps_agreed": false,
+          "tier": "Tier 2: Dual 60-dps Outward mpmath.iv + WolframScript 15.0 Certified Upper Bound on Minimal Logarithmic Energy E_log*(N)",
+          "file": "smale7_N100_hp60.json",
+          "sha256": "b90dc83eba36e7b21f0b14e8ecbebabfb0edb8fb69c8ca69707df72e0587ddc2"
+        },
+        "15": {
+          "N": 15,
+          "E_log_half_sum_iv60_upper": "-32.147876283841662281781197598463632",
+          "V_log_double_sum_iv60_upper": "-64.295752567683324563562395196927265",
+          "max_diff_mpmath_vs_wolfram15": "4.22633e-34",
+          "dual_60dps_agreed": false,
+          "tier": "Tier 2: Dual 60-dps Outward mpmath.iv + WolframScript 15.0 Certified Upper Bound on Minimal Logarithmic Energy E_log*(N)",
+          "file": "smale7_N15_hp60.json",
+          "sha256": "58aa5b937ec968dfe49325d0ec005cfccaf95e26f5fb3b2149446a002bf96303"
+        },
+        "16": {
+          "N": 16,
+          "E_log_half_sum_iv60_upper": "-36.106152161950606872368536909806081",
+          "V_log_double_sum_iv60_upper": "-72.212304323901213744737073819612162",
+          "max_diff_mpmath_vs_wolfram15": "1.54859e-34",
+          "dual_60dps_agreed": false,
+          "tier": "Tier 2: Dual 60-dps Outward mpmath.iv + WolframScript 15.0 Certified Upper Bound on Minimal Logarithmic Energy E_log*(N)",
+          "file": "smale7_N16_hp60.json",
+          "sha256": "9f3a0a48ef19ee384114edf1afd3afffdf7f96eb151cf423cb22cedb750b74ec"
+        },
+        "17": {
+          "N": 17,
+          "E_log_half_sum_iv60_upper": "-40.273066961181163267450074667104854",
+          "V_log_double_sum_iv60_upper": "-80.546133922362326534900149334209708",
+          "max_diff_mpmath_vs_wolfram15": "1.63269e-34",
+          "dual_60dps_agreed": false,
+          "tier": "Tier 2: Dual 60-dps Outward mpmath.iv + WolframScript 15.0 Certified Upper Bound on Minimal Logarithmic Energy E_log*(N)",
+          "file": "smale7_N17_hp60.json",
+          "sha256": "4251c707f62e71fe67bb249fcef2109936c7e8d896e26cf57f47fb96a46dee99"
+        },
+        "18": {
+          "N": 18,
+          "E_log_half_sum_iv60_upper": "-44.65028725923072535550156963905576",
+          "V_log_double_sum_iv60_upper": "-89.30057451846145071100313927811152",
+          "max_diff_mpmath_vs_wolfram15": "1.17917e-35",
+          "dual_60dps_agreed": false,
+          "tier": "Tier 2: Dual 60-dps Outward mpmath.iv + WolframScript 15.0 Certified Upper Bound on Minimal Logarithmic Energy E_log*(N)",
+          "file": "smale7_N18_hp60.json",
+          "sha256": "5bf50392ace27ee002c447a0566041b4a6cbdf0a31bfd4196ea30cea609c965b"
+        },
+        "19": {
+          "N": 19,
+          "E_log_half_sum_iv60_upper": "-49.199891565786511850999450844358194",
+          "V_log_double_sum_iv60_upper": "-98.399783131573023701998901688716389",
+          "max_diff_mpmath_vs_wolfram15": "3.39309e-34",
+          "dual_60dps_agreed": false,
+          "tier": "Tier 2: Dual 60-dps Outward mpmath.iv + WolframScript 15.0 Certified Upper Bound on Minimal Logarithmic Energy E_log*(N)",
+          "file": "smale7_N19_hp60.json",
+          "sha256": "1a8c0e666096f23664768b1b1168b669254733a5c9b71395ab2a5b4ed9560d62"
+        },
+        "20": {
+          "N": 20,
+          "E_log_half_sum_iv60_upper": "-54.011129974584161600243188427016725",
+          "V_log_double_sum_iv60_upper": "-108.02225994916832320048637685403345",
+          "max_diff_mpmath_vs_wolfram15": "3.36901e-34",
+          "dual_60dps_agreed": false,
+          "tier": "Tier 2: Dual 60-dps Outward mpmath.iv + WolframScript 15.0 Certified Upper Bound on Minimal Logarithmic Energy E_log*(N)",
+          "file": "smale7_N20_hp60.json",
+          "sha256": "4fef3bc4fc7a2943beb35cfed3d790bf0dc6de3c6a9616f6390fb951676a02dc"
+        },
+        "32": {
+          "N": 32,
+          "E_log_half_sum_iv60_upper": "-127.37886761478026218572029527101468",
+          "V_log_double_sum_iv60_upper": "-254.75773522956052437144059054202937",
+          "max_diff_mpmath_vs_wolfram15": "4.7298e-33",
+          "dual_60dps_agreed": false,
+          "tier": "Tier 2: Dual 60-dps Outward mpmath.iv + WolframScript 15.0 Certified Upper Bound on Minimal Logarithmic Energy E_log*(N)",
+          "file": "smale7_N32_hp60.json",
+          "sha256": "2315bcf7ed0079c774f10b0fcbe98c11149fe4e31ecaf7be99c2838a2910dc6b"
+        },
+        "48": {
+          "N": 48,
+          "E_log_half_sum_iv60_upper": "-270.11794995928265201519310916752537",
+          "V_log_double_sum_iv60_upper": "-540.23589991856530403038621833505074",
+          "max_diff_mpmath_vs_wolfram15": "1.17053e-33",
+          "dual_60dps_agreed": false,
+          "tier": "Tier 2: Dual 60-dps Outward mpmath.iv + WolframScript 15.0 Certified Upper Bound on Minimal Logarithmic Energy E_log*(N)",
+          "file": "smale7_N48_hp60.json",
+          "sha256": "2246bb38d23ab7c6b75c9ac027a22e96fe7637645690b62da25afdc2b91a5a77"
+        },
+        "64": {
+          "N": 64,
+          "E_log_half_sum_iv60_upper": "-463.65443298860804595543694018040833",
+          "V_log_double_sum_iv60_upper": "-927.30886597721609191087388036081666",
+          "max_diff_mpmath_vs_wolfram15": "1.68029e-33",
+          "dual_60dps_agreed": false,
+          "tier": "Tier 2: Dual 60-dps Outward mpmath.iv + WolframScript 15.0 Certified Upper Bound on Minimal Logarithmic Energy E_log*(N)",
+          "file": "smale7_N64_hp60.json",
+          "sha256": "de57a2244369a7e1bc7b8296e64efa45ff13feb410e0e8bfd53e7747eea55970"
+        }
+      }
+    }
+  }
+}

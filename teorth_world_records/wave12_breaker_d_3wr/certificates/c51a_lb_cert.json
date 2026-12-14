@@ -1,0 +1,32 @@
+{
+  "constant": "C_51a",
+  "name": "Erdos maximum-term constant (Erdos Problem #513)",
+  "direction": "lower_bound",
+  "theorem": "[HT2026] Theorem 2.8 (two-parameter He-Tang scaling-identity family)",
+  "K_exact_num": "17840927211168413477696287",
+  "K_exact_den": "5000000000000000000000000",
+  "alpha_exact_num": "39615431118102280804564879",
+  "alpha_exact_den": "10000000000000000000000000",
+  "N_trunc": 16,
+  "certified_lower_bound_num": "2925394098372567965912019",
+  "certified_lower_bound_den": "5000000000000000000000000",
+  "certified_lower_bound_decimal": "0.5850788196745135931824038",
+  "engine1_mpmath_iv": {
+    "dps": 110,
+    "accepted_cells": 247,
+    "tail_upper_bound": "5.9782654107805856912e-85",
+    "max_abs_P_upper": "1.70917142506767219121106953872445473615374857",
+    "beta_lower_enclosure": "0.585078819674513593182403831554764059812033113",
+    "calibration_R2026b_upper_bound": "0.585078819674513477028434145441180119540018132",
+    "margin_over_R2026b_actual_function": "1.1615396968611358394e-16",
+    "margin_over_R2026b_table": "1.1359318240383155476e-13",
+    "negative_controls_rejected": {
+      "NC1_impossible_target_beta_plus_1e-18": true,
+      "NC2_old_R2026b_params_at_new_target": true,
+      "NC3_perturbed_K_plus_1e-7": true,
+      "NC4_perturbed_alpha_plus_1e-7": true
+    },
+    "all_4_nc_rejected": true,
+    "elapsed_sec": 25.779
+  }
+}

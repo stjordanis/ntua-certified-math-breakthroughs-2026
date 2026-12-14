@@ -1,0 +1,28 @@
+{
+	"engine":"Engine 2B: Standalone WolframScript 15.0 Exact Rationals + 45-digit Interval[SinIntegral] Order-12 Taylor-Model",
+	"status":"PASS",
+	"cert_sha256":"9463ba274cc98de3d9e303e4848fab4d4d9f9ce566793f81685df9ff394137ef",
+	"B_bound_num":"11750175499",
+	"B_bound_den":"10000000000",
+	"C97a_lb_num":"10000000000",
+	"C97a_lb_den":"11750175499",
+	"C97a_lb_decimal":"0.8510511184152995",
+	"margin_C4_vs_Du2026_97a":"             -10\n-6.00000 × 10",
+	"margin_C97a_vs_Du2026_97a":"            -10\n4.34573 × 10",
+	"sum_abs_a_exact":"33.58530379",
+	"tail_x_max":"72",
+	"tail_upper_bound":"0.69332002",
+	"taylor_order":12,
+	"global_M12_upper":"              25\n4.0762498 × 10",
+	"taylor_model_cells":2308,
+	"max_depth":6,
+	"worst_enclosure_ub":"1.1750175498362",
+	"worst_enclosure_x":"1.969492378",
+	"negative_controls_rejected":{
+		"NC1":true,
+		"NC2":true,
+		"NC3":true,
+		"NC4":true
+	},
+	"elapsed_sec":6.7386e2
+}

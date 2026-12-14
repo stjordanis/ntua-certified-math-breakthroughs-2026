@@ -1,0 +1,89 @@
+{
+  "schema_version": "paper_delta_peer_review_receipt/1.1",
+  "manuscript_id": "paper9_v1.1",
+  "supersedes_receipt": "outputs/wave13_20261213/peer_reviews/paper9_referee_receipt.json",
+  "manuscript_title": "Frontier AI-Lab Mathematical Discovery Methodologies (2024-2026) vs. a Sovereign Closed-Loop Certification Architecture: A Living Scientific Survey, Forensic Audit, and Methodological Synthesis",
+  "living_version": "v1.1",
+  "wave_span": "Waves 1-14",
+  "audit_date_utc": "2026-12-13T18:22:00Z",
+  "reviewer_role": "Independent Adversarial Delta Referee (Hostile Survey, Provenance & Epistemic Governance Verifier)",
+  "verdict": "ACCEPT",
+  "read_only_discipline_honored": true,
+  "memgraph_mutated": false,
+  "audited_artifacts": {
+    "tex_path": "papers/paper9_ai_math_discovery_methodologies_and_sovereign_workflow/ai_math_discovery_methodologies_and_sovereign_workflow.tex",
+    "tex_bytes": 202603,
+    "tex_sha256": "a0138cb0f357f38b3d48d7f96cad92553558bac0be527b0dc0dc09c50ec764a9",
+    "tex_sha256_matches_readme_and_delta_receipt": true,
+    "pdf_path": "papers/paper9_ai_math_discovery_methodologies_and_sovereign_workflow/ai_math_discovery_methodologies_and_sovereign_workflow.pdf",
+    "pdf_pages": 32,
+    "pdf_bytes": 1251725,
+    "pdf_sha256": "58dba6ef572de23e75044a315df04041f599b66b0017c3856a4eccf9ce894183",
+    "pdf_sha256_matches_readme_and_delta_receipt": true,
+    "readme_path": "papers/paper9_ai_math_discovery_methodologies_and_sovereign_workflow/README.md",
+    "readme_bytes": 10034,
+    "readme_sha256": "fde6c7e54d1cb05745d8befa838735bce93e36fbc2bfcda27ab5a5d916ab751c",
+    "log_path": "papers/paper9_ai_math_discovery_methodologies_and_sovereign_workflow/ai_math_discovery_methodologies_and_sovereign_workflow.log",
+    "log_bytes": 41876,
+    "log_sha256": "9cd068d14b5f6b33565e58407a6655fd40710129b8245e9b74c1b31fb44f4b7a"
+  },
+  "automated_qa_checks": {
+    "latex_fatal_errors": 0,
+    "latex_warnings": 0,
+    "overfull_underfull_boxes": 0,
+    "undefined_or_multiply_defined_log_lines": 0,
+    "bibitems_total": 39,
+    "bibitems_cited": 39,
+    "bibitems_uncited": 0,
+    "undefined_citations": 0,
+    "labels_total": 59,
+    "undefined_refs": 0,
+    "tables_total": 19,
+    "unreferenced_tables": [],
+    "figures_total": 3,
+    "unreferenced_figures": [],
+    "pdftotext_chars": 143123,
+    "double_qmark_count": 0,
+    "literal_markdown_bold_count": 0,
+    "literal_escaped_brace_count": 0,
+    "replacement_glyph_count": 0,
+    "pii_email_path_host_ip_token_leaks": 0,
+    "zenodo_doi_10_5281_zenodo_25161967_exact": true,
+    "zenodo_zip_sha256_full_64hex_exact": true,
+    "zib_zip_sha256_full_64hex_exact": true,
+    "wave13_bucket_b_epistemic_separation_verified": true,
+    "wave13_referee_signoff_caveat_occurrences": 8,
+    "lean4_cohort_sum_95_72956_914_2119_exact": true,
+    "portfolio_11_papers_304_pages_exact": true,
+    "memgraph_delta_1156751_2828595_exact_match": true,
+    "references_unbroken_pp31_32_visual_pass": true,
+    "visual_pdftoppm_pages_audited": [1, 12, 28, 29, 30, 31, 32],
+    "appendix_page_map": {
+      "appendix_a": "pp. 24-25 (Tables 12-13)",
+      "appendix_b": "pp. 26-27 (Tables 14-15)",
+      "appendix_c": "pp. 28-30 (Tables 16-19)",
+      "references": "pp. 31-32 ([1]-[39] unbroken)"
+    }
+  },
+  "findings_summary": {
+    "critical_count": 0,
+    "major_count": 0,
+    "minor_count": 0,
+    "non_blocking_v1_2_nits_count": 1,
+    "live_wave14_advisories_count": 1
+  },
+  "non_blocking_notes_for_v1_2": [
+    {
+      "id": "V1.1-NIT-01",
+      "severity": "COSMETIC_NON_BLOCKING",
+      "location": "ai_math_discovery_methodologies_and_sovereign_workflow.tex:L411",
+      "description": "Lead-in prose states 'four high-impact empirical facts' ahead of the 5-item enumerate list (after Item 5 was appended for Wave-13 MIPLIB/Zenodo/ZIB in v1.1). Fix 'four' -> 'five' in v1.2."
+    },
+    {
+      "id": "V1.1-NOTE-02",
+      "severity": "GOVERNANCE_VALIDATION_NOTE",
+      "location": "Section 3.4 Pillar 4 Tier A & Table 16/17",
+      "description": "Paper 9 v1.1 correctly kept Wave-13 C_91a separated from the 21/21 SOUND_VERIFIED records as completing final external cross-session referee sign-off; Wave-14 clean-room audit (audit_91a_cleanroom.jl) subsequently verified 0/1,674,936 true violations on C_91a while catching a signed __int128 overflow bug in Engine 1's C99 checker for Zenodo v1.1 patch—validating v1.1's epistemic discipline and providing a candidate Case Study 9 for v1.2."
+    }
+  ]
+}

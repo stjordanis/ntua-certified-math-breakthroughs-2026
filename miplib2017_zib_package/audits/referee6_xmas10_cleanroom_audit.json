@@ -1,0 +1,165 @@
+{
+  "xmas10": {
+    "mps_meta": {
+      "gz_sha256": "145390d17984c22c426e82b45f63ede4e311f5f064a1e99c3222b9fee87ef414",
+      "gz_bytes": 226412,
+      "decomp_sha256": "84d3f349b4da1bce21265ebc5cc702d9d8f9e0fceae5ae6343ba3823ab171f00",
+      "decomp_bytes": 1677997,
+      "sections_seen": [
+        "NAME",
+        "ROWS",
+        "COLUMNS",
+        "RHS",
+        "BOUNDS",
+        "ENDATA"
+      ],
+      "n_rows": [
+        "OBJ"
+      ],
+      "rhs_names": [
+        "RHS1"
+      ],
+      "bnd_names": [
+        "BND1"
+      ],
+      "bound_types": {
+        "FX": 1884,
+        "BV": 708,
+        "UP": 5508
+      },
+      "n_cols": 8100,
+      "n_ints": 900,
+      "n_rows_total": 9081
+    },
+    "strict_structure_audit": {
+      "fixed0": 143,
+      "fixed1": 49,
+      "free": 708,
+      "flow_zero_when_off_count": 900,
+      "flow_bal_cells_count": 898,
+      "flow_bal_missing_cells": [
+        0,
+        899
+      ],
+      "flow_pairing_exact_bijection": true,
+      "paired_edges_count": 3480,
+      "zero_aux_count": 1920,
+      "seam_15_16_crossable_cols": [
+        0,
+        1,
+        5,
+        6,
+        7,
+        8,
+        12,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "seam_15_16_crossable_count": 15,
+      "grid_sha256": "f2f8d93aaa548316c05ef17e6b8e4529cc3eced3a2a54c420a9dfb36ce49e4a3"
+    },
+    "primal_exact_audit": {
+      "sol_file": "xmas10_sol2_497.sol.gz",
+      "sol_sha256": "d460fb75d5ac0026ecb3f12ecc3d9583d47276a09f61393b5e5365a25c67d5aa",
+      "sol_bytes": 6039,
+      "exact_obj": "-497",
+      "int_violations": 0,
+      "bound_violations": 0,
+      "rows_checked": 9080,
+      "row_violations": 0,
+      "max_violation_exact": "0"
+    }
+  },
+  "xmas10-2": {
+    "mps_meta": {
+      "gz_sha256": "6d47c225fcef5745db70fd0f6adbeafc6a0b23f6edbd253be895c16042e5ee45",
+      "gz_bytes": 190983,
+      "decomp_sha256": "30908caeca50a99f59d0b0216015ace8fed0771d823e8c6dd9347363e6064e12",
+      "decomp_bytes": 1387291,
+      "sections_seen": [
+        "NAME",
+        "ROWS",
+        "COLUMNS",
+        "RHS",
+        "BOUNDS",
+        "ENDATA"
+      ],
+      "n_rows": [
+        "OBJ"
+      ],
+      "rhs_names": [
+        "RHS1"
+      ],
+      "bnd_names": [
+        "BND1"
+      ],
+      "bound_types": {
+        "FX": 1884,
+        "BV": 708,
+        "UP": 5508
+      },
+      "n_cols": 8100,
+      "n_ints": 900,
+      "n_rows_total": 8185
+    },
+    "strict_structure_audit": {
+      "fixed0": 143,
+      "fixed1": 49,
+      "free": 708,
+      "flow_zero_when_off_count": 900,
+      "flow_bal_cells_count": 898,
+      "flow_bal_missing_cells": [
+        0,
+        899
+      ],
+      "flow_pairing_exact_bijection": true,
+      "paired_edges_count": 3480,
+      "zero_aux_count": 1920,
+      "seam_15_16_crossable_cols": [
+        0,
+        1,
+        5,
+        6,
+        7,
+        8,
+        12,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "seam_15_16_crossable_count": 15,
+      "grid_sha256": "f2f8d93aaa548316c05ef17e6b8e4529cc3eced3a2a54c420a9dfb36ce49e4a3"
+    },
+    "primal_exact_audit": {
+      "sol_file": "xmas10-2_exact_497.sol.gz",
+      "sol_sha256": "8546e09890047e305cb02bac7d22f1dc995a6d0bd021be9ac9ecc436ff238984",
+      "sol_bytes": 5404,
+      "exact_obj": "-497",
+      "int_violations": 0,
+      "bound_violations": 0,
+      "rows_checked": 8184,
+      "row_violations": 0,
+      "max_violation_exact": "0"
+    }
+  },
+  "artifact_hashes": {
+    "verify_xmas10_certificate.py": "f4dfe1788941e2804794f02f6b833c469333e16e56bc457c0cee29ca7feed1ae",
+    "xmas10_half16_replay.cpp": "076a0d4cfbb217831723721ab60c8f7710228d06d825b52d24ff18dc494439be",
+    "xmas10_cert_replay_v2.cpp": "d6551200967ba281cce84658f07fa3a401204789c7cb6381b61af58ef6ac217f",
+    "xmas10_dw_h10_10_10_cert.json": "4144ea11a687dd3a66bd140241cfd36437782fe07d9a82acca342a729e50d978",
+    "xmas10_half_h16_14_cert.json": "01df96642f59ff8002271ca51ae4a326f626c5ed6db0a8568527453b818db371",
+    "xmas10_half_h16_14_tr_cert.json": "6a3d31076f14bfc48227fa9e67f15e99dc21ba9af00ce4b492ecf8718d778300",
+    "xmas10_half_h16_14_tr2_cert.json": "ff1fe73c0d1e73e4643c41557f550f091871cecf3878f69dc1dc7f3c198c80bb"
+  }
+}

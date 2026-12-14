@@ -1,0 +1,22 @@
+{
+  "engine": "Engine 2: Standalone C99 + libmpfr.so.6 (2200-bit directed-rounding intervals, zero Python/FLINT/GMP)",
+  "status": "PASS",
+  "main": {
+    "passed": true,
+    "hs_norm2_ub": 1.104348,
+    "spectral_gap_lb": 0.193498,
+    "eps_ub": "6.750872e-158",
+    "temple_rad_ub": "2.355282e-314",
+    "margin_C83_minus_Clb": "1.004066e-301",
+    "margin_Cub_minus_C83": "8.995934e-301",
+    "wall_time_s": 5.29
+  },
+  "negative_controls": [
+    {"name": "NC1_Clb_too_high", "rejected": true, "reason": "C_cert_lo <= C_lb (margin=-8.995934e-301)"},
+    {"name": "NC2_Cub_too_low", "rejected": true, "reason": "C_cert_hi >= C_ub (margin=-1.004066e-301)"},
+    {"name": "NC3_corrupt_eigenvector", "rejected": true, "reason": "C_cert_lo <= C_lb (margin=-7.781376e-70)"},
+    {"name": "NC4_Clb_at_sota", "rejected": true, "reason": "C_lb does not strictly beat [GKW2026] SOTA LB"}
+  ],
+  "negative_controls_passed": "4/4",
+  "total_wall_time_s": 22.72
+}

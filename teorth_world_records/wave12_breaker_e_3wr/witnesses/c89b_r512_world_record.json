@@ -1,0 +1,43 @@
+{
+  "target": "C_89b",
+  "description": "Ramsey multiplicity of K_5 upper bound via exact 512-vertex weighted graphon R512(q)",
+  "sota_reference": "[Nutz2026] q = 141/457 (p = 299/457, a = 158/457)",
+  "sota_exact_fraction": "62996970773869175491/38208246329257435856896",
+  "sota_decimal_20": "0.00164877943444449888",
+  "PIN_H_decimal": "10513395066818275147826100799711769550310436362030798385808594331071048783742",
+  "PIN_F_decimal": "113299068871412234784801180163379913387740185564219921975932157778020270080",
+  "exact_polynomial_512_pow_5": {
+    "degree": 6,
+    "coefficients_c0_to_c6": [
+      58866532352,
+      -5505024000,
+      8745123840,
+      314572800,
+      175636480,
+      -31457280,
+      5242880
+    ]
+  },
+  "world_record_primary": {
+    "q_same": "3339/10823",
+    "q_diff": "1",
+    "p_mean": "7081/10823",
+    "a_amp": "3742/10823",
+    "exact_fraction": "11114973126536130661058214451/6741334162328407996261105401856",
+    "decimal_25": "0.0016487794342918463846305",
+    "margin_vs_sota": "-1.5265249689942984e-13"
+  },
+  "world_record_compact_2digit": {
+    "q_same": "29/94",
+    "q_diff": "1",
+    "p_mean": "123/188",
+    "a_amp": "65/188",
+    "exact_fraction": "38166257399267207/23148188657298440192",
+    "decimal_25": "0.0016487794342920947686773",
+    "margin_vs_sota": "-1.5240411285267915e-13"
+  },
+  "verifiers": [
+    "scripts/c89b_exact_crt.c (C99 6-prime exact CRT + 512x512 8-generator automorphism proof + 6-root spot-check)",
+    "scripts/verify_c89b_wolfram.wl (WolframScript 15.0 exact integer/rational verification + 8-generator automorphism proof + degree-6 q=7 cross-check)"
+  ]
+}

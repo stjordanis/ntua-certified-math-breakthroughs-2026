@@ -1,0 +1,162 @@
+{
+  "audit_date_utc": "2026-12-13",
+  "audit_round": 2,
+  "reviewer_role": "Independent Adversarial Peer Reviewer (Hostile Journal Referee)",
+  "paper_id": "paper8_jordansolver_v64_mosek_parity_and_wave12_frontiers",
+  "round1_verdict": "MINOR_REVISION",
+  "editorial_verdict": "ACCEPT",
+  "paper8_files_modified_by_reviewer": 0,
+  "audited_artifacts_round2": {
+    "tex": {
+      "path": "papers/paper8_jordansolver_v64_mosek_parity_and_wave12_frontiers/jordansolver_v64_mosek_parity_and_wave12_frontiers.tex",
+      "lines": 1217,
+      "bytes": 158709,
+      "sha256": "ba4d0ff4e1fdbca738427d947b2d1734f3ac655e7cb3c1133ae6e7922f8b9846"
+    },
+    "pdf": {
+      "path": "papers/paper8_jordansolver_v64_mosek_parity_and_wave12_frontiers/jordansolver_v64_mosek_parity_and_wave12_frontiers.pdf",
+      "pages": 27,
+      "bytes": 1120038,
+      "sha256": "b816b28ce4a487e7dd006d7bc7bd2ad88ec768c74d755671e979ae8d261c6467"
+    },
+    "readme": {
+      "path": "papers/paper8_jordansolver_v64_mosek_parity_and_wave12_frontiers/README.md",
+      "lines": 51,
+      "bytes": 7138,
+      "sha256": "32380962e113645b5914537a744560f006a1dad241084f86aa0cfb2116afa1de"
+    },
+    "log": {
+      "path": "papers/paper8_jordansolver_v64_mosek_parity_and_wave12_frontiers/jordansolver_v64_mosek_parity_and_wave12_frontiers.log",
+      "bytes": 31054,
+      "sha256": "c18f6edadfaadd5aee5924d44084eaa98435263f76d8e0504782d212656d7797"
+    }
+  },
+  "verification_summary_round2": {
+    "authorship_and_branding": {
+      "status": "PASS",
+      "author": "Stylianos Iordanis",
+      "affiliation": "National Technical University of Athens (NTUA)",
+      "orcid": "0000-0002-1217-5591",
+      "solver_brand": "JordanSolver",
+      "external_solvers_honestly_segregated": true
+    },
+    "privacy_and_boundary_scan": {
+      "status": "PASS",
+      "emails_found": 0,
+      "colab_mentions_found": 0,
+      "os_user_or_wsl_paths_found": 0,
+      "lan_hostnames_or_ips_found": 0,
+      "secret_tokens_found": 0,
+      "internal_grant_names_found": 0
+    },
+    "cryptographic_sha256_registry": {
+      "status": "PASS",
+      "full_64hex_digests_verified": "47/47",
+      "short_hash_prefixes_verified": "47/47 (29 SHA-256 prefixes + 18 git commit SHAs)",
+      "readme_digests_and_byte_sizes_verified": "2/2",
+      "reproducibility_paths_on_disk": "14/14",
+      "project_toml_diff_commits_c17e367_to_36877fc": 0,
+      "julia_source_line_counts_verified": "9/9"
+    },
+    "latex_build_and_bibliography": {
+      "status": "PASS",
+      "latex_errors": 0,
+      "latex_warnings": 0,
+      "overfull_underfull_hboxes_vboxes": 0,
+      "unresolved_question_marks": 0,
+      "literal_brace_or_underscore_leaks": 0,
+      "markdown_bold_leak_in_tex_or_pdf": 0,
+      "nolinkurl_space_stripped_mathlib_occurrences": 0,
+      "id_macros_containing_spaces": 0,
+      "bibitems_cited": "45/45",
+      "uncited_bibitems": 0,
+      "unique_labels": 79,
+      "undefined_references": 0
+    },
+    "part1_jordansolver_v64_and_srg85": {
+      "status": "PASS",
+      "atomic_commits_verified": 8,
+      "core_box_count": 0,
+      "hot_kernel_functions_verified": "10 functions across 9 grouped benchmark-receipt checks",
+      "julia_1_12_7_tests": "127/127",
+      "julia_1_11_9_honest_disclosure": "125/127",
+      "table5_headers_and_c1a_attribution_verified": true,
+      "jit_warmup_w12_pinned_core_sec": 3.716,
+      "lovasz_c7_strong_c7_mosek_ratio_verified": "0.71x",
+      "table7_w12_loaded_bv_k5_d8_disclosed": true,
+      "srg85_z10_refl_4_closed": "18/18",
+      "srg85_z10_refl_4_lrat_bytes": 3245759721,
+      "srg85_global_d5_z10_tally_honest": "8/15",
+      "table8_cadical_verified_exact": {
+        "lrat_bytes": 25621397,
+        "conflicts": 1549,
+        "proof_sha256_prefix": "f175094ee0150b2d",
+        "wave10a_cpu_process_time_s": 10.23,
+        "wave10a_ht_contended_wall_time_s": 12.576,
+        "cleanroom_certsat_elim_lrat_bytes": 7425207,
+        "cleanroom_certsat_elim_conflicts": 493,
+        "cleanroom_certsat_elim_wall_s": 2.646,
+        "ht_provenance_disclosed": true
+      },
+      "miplib_zero_overlap_candidates": 102,
+      "miplib_local_closures_honest": 0
+    },
+    "part2_teorth_world_records": {
+      "status": "PASS",
+      "primary_exact_rational_records_verified": "6/6 constants (7/7 regimes)",
+      "cumulative_sound_verified_records": "21/21 across 17 disjoint constants (22 regimes)",
+      "referee_d_e_nits_addressed": "9/9 (all 8 original + Ref E #5 S[280][280])",
+      "primary_certificate_defects": 0,
+      "inward_rounding_defects_remaining": 0,
+      "bonus_c97a_safety_margin_corrected": ">2.11e-10 (exact 2.113e-10)"
+    },
+    "part3_wave12_lean4_modules": {
+      "status": "PASS",
+      "modules_verified_on_disk": 17,
+      "wave12_total_lines": 17042,
+      "wave12_total_proved_decls": 406,
+      "wave12_total_print_axioms": 203,
+      "cumulative_modules_with_paper3": 76,
+      "cumulative_lines_with_paper3": 60337,
+      "cumulative_proved_decls_with_paper3": 1660,
+      "cumulative_print_axioms_with_paper3": 669,
+      "forbidden_tokens_comment_stripped": {
+        "sorry": 0,
+        "admit": 0,
+        "native_decide": 0,
+        "sorryAx": 0,
+        "unsafe": 0,
+        "implemented_by": 0,
+        "custom_axiom": 0
+      },
+      "epistemic_box_t1_t12_harmonized": true,
+      "table16_unrounded_compile_time_footnote_added": true
+    }
+  },
+  "round1_findings_resolution": {
+    "major_resolved": 3,
+    "major_open": 0,
+    "minor_resolved": 4,
+    "minor_open": 0,
+    "nits_resolved": 5,
+    "nits_open": 0,
+    "regressions_found": 0,
+    "items": [
+      {"id": "MAJ-01", "status": "RESOLVED", "verified_lines": ["tex:310", "pdf:p8"]},
+      {"id": "MAJ-02", "status": "RESOLVED", "verified_lines": ["tex:186", "tex:188", "tex:189", "tex:326", "tex:338", "tex:400", "tex:401", "tex:406", "tex:525", "tex:527", "tex:554", "tex:578", "tex:583", "tex:601", "tex:608-610", "tex:665", "tex:667", "tex:671", "tex:709", "tex:910", "tex:912", "tex:918", "tex:923", "tex:924", "tex:933-935"]},
+      {"id": "MAJ-03", "status": "RESOLVED", "verified_lines": ["tex:112", "tex:165", "tex:422-423", "tex:447", "tex:456", "README.md:27"]},
+      {"id": "MIN-01", "status": "RESOLVED", "verified_lines": ["tex:112", "tex:165", "tex:334", "tex:349-368", "tex:406", "README.md:26"]},
+      {"id": "MIN-02", "status": "RESOLVED", "verified_lines": ["tex:112", "tex:165", "tex:297", "README.md:25"]},
+      {"id": "MIN-03", "status": "RESOLVED", "verified_lines": ["tex:760", "tex:977"]},
+      {"id": "MIN-04", "status": "RESOLVED", "verified_lines": ["tex:586", "tex:641", "tex:671", "tex:927", "tex:938"]},
+      {"id": "NIT-01", "status": "RESOLVED", "verified_lines": ["tex:133"]},
+      {"id": "NIT-02", "status": "RESOLVED", "verified_lines": ["tex:150", "tex:1089"]},
+      {"id": "NIT-03", "status": "RESOLVED", "verified_lines": ["tex:724", "tex:741"]},
+      {"id": "NIT-04", "status": "RESOLVED", "verified_lines": ["tex:537", "tex:916", "tex:967"]},
+      {"id": "NIT-05", "status": "RESOLVED", "verified_lines": ["tex:448", "tex:1012", "tex:1017"]}
+    ]
+  },
+  "open_major_findings": [],
+  "open_minor_findings": [],
+  "open_editorial_nits": []
+}

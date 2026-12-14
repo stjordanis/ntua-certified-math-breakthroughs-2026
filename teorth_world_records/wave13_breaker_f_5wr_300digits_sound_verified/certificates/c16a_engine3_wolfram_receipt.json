@@ -1,0 +1,10 @@
+{
+	"engine":"Engine 3: WolframScript 15.0 (95-digit built-in Interval + Hurwitz Zeta)",
+	"status":"PASS",
+	"wall_seconds":1.3459e1,
+	"L_lb_min":"2.15622552815421295612277864548108101727619762889530564514020",
+	"worst_ub_max":"2.15622552815421295612277864548108101727619762889530576589005",
+	"tail_ub_max":"2.102457433530937334430356",
+	"num_intervals_checked":487,
+	"negative_controls_rejected":"2\/2"
+}

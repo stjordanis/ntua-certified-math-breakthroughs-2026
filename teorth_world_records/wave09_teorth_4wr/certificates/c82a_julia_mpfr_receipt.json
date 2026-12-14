@@ -1,0 +1,39 @@
+{
+  "B_exact": "510207477373/1000000000000",
+  "B_float": 0.510207477373,
+  "G_certified_panels": 16840,
+  "G_max_depth": 23,
+  "I00_interval": ["-1.360237815415594001e-03", "-1.360237815415594001e-03"],
+  "I01_analytic_err_bound": 4.255921309274449e-17,
+  "I01_cc_evals": 9807,
+  "I01_cc_panels": 95,
+  "I01_interval": ["1.360237815073350671e-03", "1.360237815073435790e-03"],
+  "benchmark_2poly_lb": "0.238498650121652649",
+  "certificate_sha256": "d738babe12b14f74f7ed7ad914a0f5f1edf2dfc101869bd361845c4b3c47ab5f",
+  "certified_min_G_lb": "0.249832530476313692",
+  "certified_total_lb": "0.249832530474340530",
+  "elapsed_seconds": 1589.342,
+  "energy_term_interval": ["-1.9731622290302645e-12", "-1.9726714891121622e-12"],
+  "engine": "Julia + native C GMP Rational{BigInt} + native C 96-bit MPFR (MPFRRoundDown/MPFRRoundUp, Taylor-3 + CJet3)",
+  "margin_above_target": 4.743405295899502e-10,
+  "negative_controls": {
+  "NC1_overclaim": {
+  "reason": "Counterexample at th=1.578279028393: G <= 0.249832539579140 < req=0.249832550001973",
+  "rejected": true
+},
+  "NC2_pole_outside_D": {
+  "reason": "Pole not strictly inside unit disk",
+  "rejected": true
+},
+  "NC3_budget_ge_1": {
+  "reason": "Budget B >= 1: 1.186291098698",
+  "rejected": true
+},
+  "NC4_corrupted_a1": {
+  "reason": "Counterexample at th=1.578279028393: G <= 0.252295126420285 < req=0.252654774336492",
+  "rejected": true
+}
+},
+  "passed": true,
+  "target_rational": "24983253/100000000"
+}

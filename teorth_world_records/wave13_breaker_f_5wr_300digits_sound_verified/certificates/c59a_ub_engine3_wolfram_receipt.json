@@ -1,0 +1,11 @@
+{
+	"engine":"Engine 3: WolframScript 15.0 (symbolic unitary-colligation proof + 105-digit built-in Interval[])",
+	"status":"PASS",
+	"symbolic_colligation_proved":true,
+	"excess_lo":"1.11857803400302877e-138",
+	"excess_hi":"1.11857803400302877e-138",
+	"nc1_rejected":true,
+	"nc2_rejected":true,
+	"negative_controls_passed":"2\/2",
+	"wall_time_s":5.6424
+}

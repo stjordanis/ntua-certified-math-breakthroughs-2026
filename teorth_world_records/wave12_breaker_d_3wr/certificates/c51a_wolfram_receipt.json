@@ -1,0 +1,12 @@
+{
+	"engine":"WolframScript 15.0 (100-digit exact Interval[] algebraic Q(x) on [0,1])",
+	"verified":true,
+	"accepted_cells":170,
+	"tail_upper_bound":"5.97826541078059e-85",
+	"max_abs_P_upper":"1.70917142506767219121106943934408149578854199",
+	"beta_lower_enclosure":"0.58507881967451359318240386557437766994672691",
+	"calibration_R2026b_upper_bound":"0.58507881967451347702843414544118011954001813",
+	"margin_over_R2026b_actual":"1.16153969720133e-16",
+	"nc1_impossible_target_rejected":true,
+	"elapsed_sec":3.5026
+}

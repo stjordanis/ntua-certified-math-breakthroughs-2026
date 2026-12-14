@@ -1,0 +1,56 @@
+{
+  "constant": "C_24a",
+  "name": "Komlos discrepancy constant",
+  "sota_reference": "[Eri24a2026] (Lluis Eriksson, 10 Dec 2026, ARR-2026-5Q8FWAWMWD8TN986)",
+  "sota_ub_decimal": "6.83885",
+  "sota_ub_rational": [
+    "683885",
+    "100000"
+  ],
+  "c_ub_decimal": "6.83842",
+  "c_ub_rational": [
+    "341921",
+    "50000"
+  ],
+  "c_ub_unreduced": "683842/100000",
+  "a_decimal": "0.0306",
+  "a_rational": [
+    "153",
+    "5000"
+  ],
+  "strict_improvement_vs_sota_rational": [
+    "-43",
+    "100000"
+  ],
+  "strict_improvement_vs_sota_decimal": "-0.000430",
+  "theorem_lemma": "Sharp 1D Extremal All-Dimension Cosine-Transform Lemma: prod_{j=1}^d A_{delta_j}(xi) <= A_r(xi) <= (1/(1-exp(-pi*b_min)))*(1+br)*exp(-br) for all d>=1, b=2|xi|>=pi/2, r<=pi/2",
+  "monotone_grid_spec": {
+    "M_theta": 512,
+    "u_blocks": [
+      {
+        "u0": "0",
+        "u1": "3/2",
+        "cells": 1
+      },
+      {
+        "u0": "3/2",
+        "u1": "5/2",
+        "cells": 50
+      },
+      {
+        "u0": "5/2",
+        "u1": "6",
+        "cells": 1400
+      }
+    ]
+  },
+  "builder_diagnostics": {
+    "Z_a": "[5.4918759914013913268 +/- 9.14e-21]",
+    "h_gauss": "[2.0000114842269752486 +/- 2.96e-20]",
+    "E_sharp_ub": "[1.1381475398385126351e-5 +/- 1.82e-25]",
+    "margin": "[1.027515768635032e-7 +/- 1.32e-24]",
+    "b_min": "[11.4073807319891 +/- 1.78e-14]",
+    "Lambda_bmin": "[1.0000000000000002729 +/- 2.26e-20]"
+  },
+  "epistemic_note": "Unconditional all-dimension (all d>=1, all n>=1) upper bound inheriting the Lean-4-formalized z-shifted log-concave fiber-weighted Steiner-epigraph lift and Gaussian 1D collapse of [Eri24a2026] & [AS2026], sharpened by our new Sharp 1D Extremal Lemma (prod A_{delta_j} <= A_r) which eliminates 82% of the Fourier-defect gap."
+}

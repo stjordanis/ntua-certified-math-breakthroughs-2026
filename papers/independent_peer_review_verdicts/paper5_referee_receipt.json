@@ -1,0 +1,259 @@
+{
+  "schema_version": "1.1",
+  "review_date": "2026-12-12",
+  "review_rounds_completed": 2,
+  "reviewer_role": "Independent Adversarial Scientific Peer Reviewer (Mathematics of Computation / SIAM J. Optimization standard)",
+  "manuscript": {
+    "paper_id": "paper5_autocorrelation_c1a_world_record_and_jordansolver",
+    "title": "Breaking Both Sides of the First Autocorrelation Constant (1.402 <= C_1a <= 1.5026646133344162): Pure-Rational 14D SuperMuzwSDP Branch-and-Bound, Dual-Certified NTT/GMP Witnesses, JordanSolver v62, and Lean 4.33.1 Verification",
+    "author": "Stylianos Iordanis",
+    "affiliation": "National Technical University of Athens (NTUA)",
+    "orcid": "0000-0002-1217-5591",
+    "tex_path": "papers/paper5_autocorrelation_c1a_world_record_and_jordansolver/autocorrelation_c1a_world_record_and_jordansolver.tex",
+    "tex_lines": 1265,
+    "tex_bytes": 140854,
+    "tex_sha256": "985225b4bae368f9fdc1ee9a73694f6489ef56b3f53c9244c1bdadf6a11176fd",
+    "pdf_path": "papers/paper5_autocorrelation_c1a_world_record_and_jordansolver/autocorrelation_c1a_world_record_and_jordansolver.pdf",
+    "pdf_pages": 26,
+    "pdf_bytes": 1033613,
+    "pdf_sha256": "9134c70981fae86a96230f6c711a37970578c7a9921048830b80ae8deaf248af",
+    "readme_bytes": 6169,
+    "readme_sha256": "101b332566bffe57cbfd316eca9abce5cca56752dcd920d95d23fe066afa57fa",
+    "round_1_tex_sha256": "72c21cbf610e71e5b21f45c5b07032927e7f099ed575ad10b9eb2c31e1cb395f",
+    "round_1_pdf_sha256": "33cbe872f9ed3534bb70cd29c9d9722a7fd3ce8258980bc79d4ce1f52bf8162b",
+    "read_only_preserved": true
+  },
+  "verdict": "ACCEPT",
+  "round_1_verdict": "MINOR_REVISION",
+  "core_mathematics_sound": true,
+  "finding_counts_round_1": {
+    "CRITICAL": 0,
+    "MAJOR": 4,
+    "MINOR": 6,
+    "NIT": 4,
+    "total": 14
+  },
+  "finding_counts_open_round_2": {
+    "CRITICAL": 0,
+    "MAJOR": 0,
+    "MINOR": 0,
+    "NIT": 0,
+    "total": 0
+  },
+  "checklist_audit": {
+    "1_authorship_affiliation_branding": {
+      "status": "PASS",
+      "author_exact": true,
+      "affiliation_exact": true,
+      "orcid_exact": true,
+      "jordansolver_branding_consistent": true,
+      "stale_cleanroomsolver_brand_leaks": 0,
+      "canonical_repo_commit_verified": "f7815697",
+      "engine_cards_verified": 93,
+      "working_engines_verified": 77
+    },
+    "2_numerical_and_sha256_verification": {
+      "status": "PASS",
+      "sha256_ledger_matched": 18,
+      "sha256_ledger_total": 18,
+      "readme_hashes_matched": true,
+      "lb_leaves_verified": 113,
+      "lb_active_sos_blocks_verified": 31058,
+      "lb_total_rank_verified": 574160,
+      "obbt_core_bounds_matched": 14,
+      "obbt_core_bounds_total": 14,
+      "top20_leaves_and_ldlt_matched": 20,
+      "top20_leaves_total": 20,
+      "super56_block_manifest_matched": true,
+      "ub_exact_rationals_matched": true,
+      "ntt_primes_and_crt_verified": true,
+      "stress_test_table_matched": 25,
+      "stress_test_table_total": 25,
+      "lean_declarations_matched": 22,
+      "lean_declarations_total": 22,
+      "lean_print_axioms_matched": 14,
+      "lean_print_axioms_total": 14,
+      "teorth_1a_md_commit_verified": "b722cb9a4c2be0b59fc336291be9da67b2c5f676",
+      "minor_rounding_discrepancies_remaining": 0
+    },
+    "3_mathematical_rigor_and_context": {
+      "status": "PASS",
+      "c1a_definition_and_sidon_bounds_sound": true,
+      "domain_reduction_lemma_a1_sound": true,
+      "hermitian_embedding_lemma_a2_sound": true,
+      "supermuzw_families_1_to_4_sound": true,
+      "farkas_soundness_thm_a7_sound": true,
+      "laplace_rkhs_H_alpha_exact": true,
+      "step_normalization_prop_c1_sound": true,
+      "gebendorfer_rsplit_lemma_c2_sound": true,
+      "live_sota_dec12_2026_accurate": true,
+      "math_inv_01_tier_separation_accurate": true,
+      "bibitems_cited": 27,
+      "bibitems_total": 27,
+      "bibitems_uncited": 0
+    },
+    "4_honest_provenance_math_inv_03": {
+      "status": "PASS",
+      "mosek_11_2_9_properly_attributed_for_1402_lb": true,
+      "colab_t4_gpu_properly_attributed_for_ub": true,
+      "mosek_11_2_9_properly_attributed_in_sec_4_3_items_2_and_3": true,
+      "explicit_solver_provenance_summary_present": true,
+      "verifier_1_to_4_scopes_exact": true,
+      "single_cell_13411_separated_cleanly_in_table1": true
+    },
+    "5_latex_pdf_readability": {
+      "status": "PASS",
+      "pdflatex_errors": 0,
+      "pdflatex_warnings": 0,
+      "undefined_refs_or_cites": 0,
+      "overfull_hboxes": 0,
+      "underfull_hboxes": 6,
+      "worst_underfull_badness": 1924,
+      "margin_overflows": 0,
+      "max_glyph_xmax_pt": 537.74,
+      "text_right_margin_pt": 534.1,
+      "literal_escaped_braces_in_pdf": 0,
+      "clean_rational_bigint_in_pdf": 12,
+      "raw_markdown_leaks_in_pdf": 0
+    },
+    "6_privacy_and_secret_hygiene_sec_inv": {
+      "status": "PASS",
+      "email_leaks": 0,
+      "local_username_leaks": 0,
+      "local_drive_path_leaks": 0,
+      "token_or_credential_leaks": 0
+    }
+  },
+  "findings": [
+    {
+      "id": "MAJOR-1",
+      "severity": "MAJOR",
+      "category": "LaTeX / PDF Rendering",
+      "round_1_tex_lines": [48, 85, 210, 370, 486, 495, 501, 540, 899, 903],
+      "title": "Literal backslashes rendered 10 times in compiled PDF via \\code{Rational\\{BigInt\\}}",
+      "round_2_status": "RESOLVED_VERIFIED",
+      "round_2_verification": "0 \\code{} tokens with backslashes in .tex; 0 literal \\{/\\} in extracted 26-page .pdf; 12 clean Rational{BigInt} renderings confirmed."
+    },
+    {
+      "id": "MAJOR-2",
+      "severity": "MAJOR",
+      "category": "Epistemic Precision / MATH-INV-01 & MATH-INV-03",
+      "round_1_tex_lines": [85, 208, 360, 368, 370, 372, 494],
+      "title": "Overstated all-113-leaf certification scope of Verifiers #2 (JordanSolver) and #3 (WolframScript)",
+      "round_2_status": "RESOLVED_VERIFIED",
+      "round_2_verification": "Abstract (L85), Sec. 1.3 (L210), Remark 1 (L218), Sec. 2.5 (L340, L352), Table 2 (L362-376), Sec. 4.1 (L496-497), and Sec. 5.3 (L583) state exact four-stack scopes: dual from-scratch 113/113 pure-Q Farkas (#1 & #4), quadruple 113/113 cover and 20/20 canonical Farkas (noting pre-exported matrices), plus #2 cataloging 31,058 blocks and running LDL^T on 226 smallest shifted blocks and #3 running 60-dps floating-point Cholesky on the same 226 blocks."
+    },
+    {
+      "id": "MAJOR-3",
+      "severity": "MAJOR",
+      "category": "Honest Solver Provenance / MATH-INV-03",
+      "round_1_tex_lines": [180, 526, 531, 538, 540],
+      "title": "Missing MOSEK 11.2.9 attribution in Section 4.3 (Items 2 and 3)",
+      "round_2_status": "RESOLVED_VERIFIED",
+      "round_2_verification": "MOSEK 11.2.9 explicitly credited in Table 1 row 181, Sec. 4.3 intro (L528), Item 2 (L533, L540), Item 3 (L542), and a new Explicit Solver Provenance Summary paragraph (L549)."
+    },
+    {
+      "id": "MAJOR-4",
+      "severity": "MAJOR",
+      "category": "Rendering Bug & Epistemic Precision",
+      "round_1_tex_lines": [87, 179, 180, 181, 210],
+      "title": "Raw Markdown *(sec.)* leak in Table 1 and single-cell bound 1.3411041525 presented as global C_1a LB",
+      "round_2_status": "RESOLVED_VERIFIED",
+      "round_2_verification": "0 *(sec.)* leaks in .tex/.pdf (replaced by \\emph{(sec.)} at L180-181). Cell idx=38 (1.3411041525) moved to its own \\midrule-separated '1-cell' row (L187) and explicitly qualified as single-cell in caption (L163), Abstract (L87), Sec. 1.3 (L212), and Sec. 4.3 (L542)."
+    },
+    {
+      "id": "MINOR-1",
+      "severity": "MINOR",
+      "category": "Numerical Display Precision",
+      "round_1_tex_lines": [78, 87, 467, 470, 471],
+      "title": "Rounded-up decimals followed by \\ldots and Table 3 header mismatch (30-digit claim vs 20-digit display)",
+      "round_2_status": "RESOLVED_VERIFIED",
+      "round_2_verification": "All four locations cleanly truncated before \\ldots (L78, L87, L472, L473) and Table 3 header updated to 'Exact Decimal (20 d.p., trunc.)' (L469)."
+    },
+    {
+      "id": "MINOR-2",
+      "severity": "MINOR",
+      "category": "Bibliography",
+      "round_1_tex_lines": [1249, 1252, 1255],
+      "title": "Three uncited bibliography entries (Putinar1993, Schmudgen1991, KMS1953)",
+      "round_2_status": "RESOLVED_VERIFIED",
+      "round_2_verification": "27/27 bibitems cited (0 uncited, 0 undefined): Putinar1993 & Schmudgen1991 cited at L259; KMS1953 cited at L213 and L576."
+    },
+    {
+      "id": "MINOR-3",
+      "severity": "MINOR",
+      "category": "Notation Consistency",
+      "round_1_tex_lines": [391, 398, 407, 408, 945, 974, 996, 998, 999, 1000],
+      "title": "Overloaded symbols c_k (unnormalized vs normalized) and w_k (step heights vs softmax weights)",
+      "round_2_status": "RESOLVED_VERIFIED",
+      "round_2_verification": "Normalized autoconvolution consistently denoted \\bar{c}_k (L398-410, L1000-1003) and softmax weights renamed to p_k (L1002-1006)."
+    },
+    {
+      "id": "MINOR-4",
+      "severity": "MINOR",
+      "category": "Mathematical Rigor",
+      "round_1_tex_lines": [697, 740, 745],
+      "title": "Missing index hypothesis L_out + d_wp <= K_g in Appendix A.3 (Proposition A.5)",
+      "round_2_status": "RESOLVED_VERIFIED",
+      "round_2_verification": "L_out + d_wp <= K_g added at L701 and explicitly cited in Prop. A.5 at L749."
+    },
+    {
+      "id": "MINOR-5",
+      "severity": "MINOR",
+      "category": "Receipt Alignment",
+      "round_1_tex_lines": [83, 368, 516, 538, 540, 594],
+      "title": "Minor rounding/wall-time discrepancies against JSON receipts and ADMM status note",
+      "round_2_status": "RESOLVED_VERIFIED",
+      "round_2_verification": "Updated to 13.21 s (L181, L540), 0.278 (L518), -7.94e-15 (L370), width < 0.1006646133344162 (L83, L598), and SDP_ITER_LIMIT at dual residual 1.74e-4 (L542)."
+    },
+    {
+      "id": "MINOR-6",
+      "severity": "MINOR",
+      "category": "Mathematical Regularity & Verification Precision",
+      "round_1_tex_lines": [85, 106, 372, 606, 610],
+      "title": "max vs ess sup regularity for L^1 \\ L^2 in Lemma A.1 and Wolfram symT3 endpoint check",
+      "round_2_status": "RESOLVED_VERIFIED",
+      "round_2_verification": "ess sup vs L^2 continuous max clarified at L113 and L614; Wolfram check phrased as 'exact symbolic algebraic identities True' (L85, L374)."
+    },
+    {
+      "id": "NIT-1",
+      "severity": "NIT",
+      "category": "Notation Polish",
+      "round_1_tex_lines": [743, 745],
+      "title": "Explicitly define \\widehat{wz}(p_1, p_2) := \\widehat{zw}(p_2, p_1) in Proposition A.5",
+      "round_2_status": "RESOLVED_VERIFIED",
+      "round_2_verification": "Added explicitly at L749."
+    },
+    {
+      "id": "NIT-2",
+      "severity": "NIT",
+      "category": "Notation Polish",
+      "round_1_tex_lines": [289, 711, 779],
+      "title": "Harmonize symbolic vs integer W_zw index notation between Sec. 2.3 and Appendix A",
+      "round_2_status": "RESOLVED_VERIFIED",
+      "round_2_verification": "Explicit index mapping added at L291."
+    },
+    {
+      "id": "NIT-3",
+      "severity": "NIT",
+      "category": "Exposition Clarity",
+      "round_1_tex_lines": [996, 1000],
+      "title": "Clarify exact vs clamped shifted-LSE gradient in Appendix C.2",
+      "round_2_status": "RESOLVED_VERIFIED",
+      "round_2_verification": "Unclamped gradient, -700 clamp threshold (<= e^{-700} ~ 10^{-304}), and independence from zero-float soundness clarified at L1000 and L1006."
+    },
+    {
+      "id": "NIT-4",
+      "severity": "NIT",
+      "category": "LaTeX Typography",
+      "round_1_tex_lines": [505, 564, 565, 1229, 1230],
+      "title": "Tighten 8 underfull \\hbox warnings in pdflatex log",
+      "round_2_status": "RESOLVED_VERIFIED",
+      "round_2_verification": "Reduced from 8 (max badness 3815) to 6 mild underfull hboxes (max badness 1924) with \\raggedright bibliography (L1180)."
+    }
+  ],
+  "deliverables": {
+    "referee_report_md": "outputs/wave10_20261212/peer_reviews/paper5_referee_report.md",
+    "referee_receipt_json": "outputs/wave10_20261212/peer_reviews/paper5_referee_receipt.json"
+  }
+}

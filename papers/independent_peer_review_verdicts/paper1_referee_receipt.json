@@ -1,0 +1,275 @@
+{
+  "paper_id": "paper1_erdos_minimum_overlap_certified_bounds",
+  "referee_role": "Independent Adversarial Scientific Peer Reviewer (Mathematics of Computation / Experimental Mathematics standard)",
+  "review_date_utc": "2026-12-12",
+  "read_only_papers_dir_preserved": true,
+  "round1_verdict": "MINOR_REVISION",
+  "verdict": "ACCEPT",
+  "final_signoff_round": 2,
+  "core_results_sound": true,
+  "audited_manuscript_round1": {
+    "tex_lines": 1290,
+    "tex_bytes": 136680,
+    "tex_sha256": "b532800a32c5eeb9fef2d285818cbe7544003ac43874848a10a6cf10cf10eafe",
+    "pdf_pages": 25,
+    "pdf_bytes": 1093660,
+    "pdf_sha256": "cae2a81962d771bdde8110f8689b8400dc3331ac177889a6689ea487c446ad92"
+  },
+  "audited_manuscript": {
+    "title": "Certified Double World-Record Bounds for Erdos's Minimum Overlap Problem via Bessel-Coupled Spin-Block SDP, JordanSolver Exact Rational LDL^T, Multi-Wavelength GPU Optimization, and Lean 4 Variational Duality",
+    "author": "Stylianos Iordanis",
+    "affiliation": "National Technical University of Athens (NTUA)",
+    "orcid": "0000-0002-1217-5591",
+    "tex_path": "papers/paper1_erdos_minimum_overlap_certified_bounds/erdos_minimum_overlap_certified_bounds.tex",
+    "tex_lines": 1323,
+    "tex_bytes": 140286,
+    "tex_sha256": "d23c7fe9b2451ef7cf6d0e2bf5a22938c6130338c9c97f87a5326f03b95899ed",
+    "pdf_path": "papers/paper1_erdos_minimum_overlap_certified_bounds/erdos_minimum_overlap_certified_bounds.pdf",
+    "pdf_pages": 26,
+    "pdf_bytes": 1100459,
+    "pdf_sha256": "02227b9945bd96bc9d54b20fdc97b2355801cfebfb8a00007760d2f567bef094",
+    "log_bytes": 28535,
+    "log_sha256": "66fce2f865adb81e59f53ae6814f1cf9a3b6fd8c5951251dcd937aeea195d811",
+    "readme_bytes": 3615,
+    "readme_sha256": "3cad4d79e2c2445164545eaf803e98fa8a459ba7142c5886333ca4a383ed575c"
+  },
+  "checklist_summary": {
+    "1_authorship_affiliation_branding_and_provenance": {
+      "status": "PASS",
+      "exact_author_verified": true,
+      "exact_affiliation_orcid_verified": true,
+      "stray_CleanRoomSolver_occurrences_tex": 0,
+      "stray_CleanRoomSolver_occurrences_pdf": 0,
+      "stray_CleanRoomSolver_occurrences_readme": 0,
+      "math_inv_03_provenance_clean": true
+    },
+    "2_numerical_and_sha256_cross_verification": {
+      "status": "PASS",
+      "table8_declared_paths_bytes_sha256_verified": "14/14 exact & bit-identical",
+      "table5_all39_cells_verified": "39/39 leaves (468/468 cells, 0 mismatches)",
+      "table6_defect_forensics_verified": "10/10 leaves (0 mismatches after Round 2 fix)",
+      "table3_ub_witnesses_verified": "7/7 bit-identical exact fractions, ceilings, lags, deltas",
+      "table7_primal_check4_verified": "42/42 cells + caption aligned in Round 2",
+      "abstract_cut_counts_verified": "50,196 extended-spin + 2,994 subadditivity = 53,190 total",
+      "lean_module_verified": {
+        "file": "formal_math/FormalMath/Discoveries2026/ErdosOverlapVariational.lean",
+        "lines": 883,
+        "bytes": 49675,
+        "theorems_and_lemmas": 28,
+        "print_axioms_count": 12,
+        "non_comment_sorry_admit_native_decide": 0,
+        "companion_file": "formal_math/FormalMath/Discoveries2026/AutocorrelationC1aFramework.lean",
+        "companion_lines": 791,
+        "companion_bytes": 42938,
+        "companion_print_axioms_count": 14
+      }
+    },
+    "3_mathematical_rigor_and_appendices": {
+      "status": "PASS",
+      "core_proofs_valid": true,
+      "lemma_2_1_proof_added_and_verified": true,
+      "theorem_a2_part2_tightened_unconditional": true,
+      "e36_defect_01_case_study_verified": true,
+      "pre_repair_sha256_prefix": "582ce592",
+      "post_repair_sha256": "7ca0895d42656826cfdccb312bd8c834df15198bd1575383921e022725fce910",
+      "math_inv_01_epistemic_tiering_clean": true
+    },
+    "4_latex_pdf_readability": {
+      "status": "PASS",
+      "latex_errors": 0,
+      "latex_warnings": 0,
+      "undefined_refs_or_citations": 0,
+      "bibitems_cited": "44/44",
+      "labels_total": 69,
+      "refs_missing_label": 0,
+      "pdf_pages_scanned": 26,
+      "pdf_double_qmark_count": 0,
+      "pdf_latex_macro_leak_count": 0,
+      "overfull_hbox_notices": 0,
+      "underfull_hbox_notices": 0,
+      "overfull_vbox_notices": 0,
+      "underfull_vbox_notices": 0
+    },
+    "5_privacy_and_secret_hygiene": {
+      "status": "PASS",
+      "email_matches": 0,
+      "local_username_or_path_leaks": 0,
+      "credentials_or_tokens": 0
+    },
+    "6_reproducibility_and_external_benchmarks": {
+      "status": "PASS",
+      "scripts_exist_on_disk": "7/7",
+      "table8_paths_reproducible": "14/14",
+      "prior_lower_bounds_downward_truncated": true
+    }
+  },
+  "verified_headline_bounds": {
+    "certified_lb_fraction": "19031817/50000000",
+    "certified_lb_decimal": "0.3806363400",
+    "binding_leaf0_margin": "2.34328529874e-8",
+    "overall_ub_N219136_fraction": "2086475466868827458311203015936120571/5478400000000000000000000000000000000",
+    "overall_ub_N219136_ceil18": "0.380854896843755013",
+    "same_grid_ub_N6848_ceil18": "0.380854896844949815",
+    "from_scratch_ub_N131072_ceil18": "0.380881778617974803"
+  },
+  "verified_manifest_sha256": {
+    "outputs/wave9_20261212/erdos36_sota_push/erdos36_wr_certs.json": "7ca0895d42656826cfdccb312bd8c834df15198bd1575383921e022725fce910",
+    "outputs/wave9_20261212/erdos36_sota_push/verify_lb_mpmath50_receipt.json": "be85aa7ebcd62d0cefe324a51f17968a9db4b2e120e06535a0623308b6e50c87",
+    "outputs/wave9_20261212/erdos36_sota_push/verify_lb_wolfram15_receipt.json": "f21cb5fabf78f18abd9d1329d3c6e135cb140df837cc0b5fedc46539dad6300d",
+    "outputs/wave9_20261212/erdos36_sota_push/verify_lb_jordansolver_receipt.json": "080ca044cb0b204e8df6528f30576b5835bd7ad64455a94becafe07ea30dfb7a",
+    "outputs/wave9_20261212/erdos36_sota_push/verify_lb_adversarial_primal_receipt.json": "3c89fd26d3393f7a7faba65b9656013fe7e6101c23a9770f842d5e80e1c014af",
+    "outputs/wave9_20261212/erdos36_sota_push/erdos36_wave9_upper_witness.json": "f8b421df63d905ef5cfc840bc284906b7072e50dae5dd98b26e4f9eb95282ce3",
+    "outputs/wave10_20261212/colab_gpu_breaker_c/witnesses/c1b_v4_N219136.json": "1e37d4ecf956a6ff94b207ac0a066941038dd6ae47a8ba428a9d229073c2d85a",
+    "outputs/wave10_20261212/colab_gpu_breaker_c/witnesses/c1b_w10_N6848.json": "a5c333c9e0345745cbc8735804448a935d72a1878c5fbb6bf5ed852532841ad7",
+    "outputs/wave10_20261212/colab_gpu_breaker_c/witnesses/c1b_w10_N54784.json": "7ca363c382c2627114089ec121d2944f61ec23140490c9e86a44ebe7fd8b45a7",
+    "outputs/wave10_20261212/colab_gpu_breaker_c/witnesses/c1b_w10_N109568.json": "f6a10e5cbea80c2381bbda48b61728f6c97be41ee4fc62d8d9c523e4180c7d07",
+    "outputs/wave10_20261212/colab_gpu_breaker_c/witnesses/c1b_v4_N109568.json": "b9fe99861771c172089f1304c009f81fca417ee70e898cb3f9d0d3d758e58829",
+    "outputs/wave10_20261212/colab_gpu_breaker_c/witnesses/c1b_scratch_v4_N131072.json": "032a6cc53e638f446caa0ac0c49cccff7519ef82c90d21a7c4086afdddba9ac1",
+    "formal_math/FormalMath/Discoveries2026/ErdosOverlapVariational.lean": "b3c315793b49d6b05d85528823b4d5acb4826492019efce19dd36f93888248ff",
+    "formal_math/FormalMath/Discoveries2026/AutocorrelationC1aFramework.lean": "f5ab71d6c9382c3666017f202a2e237bb0784d42d5fd6343172bc142728430f3"
+  },
+  "round1_findings_counts": {
+    "CRITICAL": 0,
+    "MAJOR": 2,
+    "MINOR": 7,
+    "NIT": 4
+  },
+  "round2_open_findings_counts": {
+    "CRITICAL": 0,
+    "MAJOR": 0,
+    "MINOR": 0,
+    "NIT": 0
+  },
+  "findings": [
+    {
+      "id": "MAJOR-1",
+      "severity": "MAJOR",
+      "round1_tex_lines": [1059, 1061, 1064],
+      "round2_tex_lines": [1091, 1093, 1096],
+      "section": "Appendix D, Table 6 (tab:defect-forensics)",
+      "summary": "Three factor-of-2 numerical transcription errors in Post d_{bnd,7} column on Leaves 31, 33, and 36.",
+      "round2_status": "RESOLVED_VERIFIED",
+      "round2_evidence": "Leaf 31 = 8.66e-4, Leaf 33 = 2.33e-3, Leaf 36 = 1.05e-2; 10/10 rows match erdos36_wr_certs.json (0 mismatches)."
+    },
+    {
+      "id": "MAJOR-2",
+      "severity": "MAJOR",
+      "round1_tex_lines": [85],
+      "round2_tex_lines": [85],
+      "section": "Abstract",
+      "summary": "Active-cut total 53,190 misattributed solely to Mechanism (3) extended-spin cut-polytope facets.",
+      "round2_status": "RESOLVED_VERIFIED",
+      "round2_evidence": "L85 now explicitly reports 50,196 active extended-spin multipliers (3,769 RLT + 38,505 Tri + 7,922 Hyp) and 53,190 total including 2,994 continuous subadditivity cuts."
+    },
+    {
+      "id": "MINOR-1",
+      "severity": "MINOR",
+      "round1_tex_lines": [1116, 1123, 1145],
+      "round2_tex_lines": [1141, 1147, 1178],
+      "section": "Appendix D, Table 8 (tab:sha256-manifest)",
+      "summary": "erdos36_wave9_upper_witness.json listed under wrong directory subheader.",
+      "round2_status": "RESOLVED_VERIFIED",
+      "round2_evidence": "Moved under outputs/wave9_20261212/erdos36_sota_push/ subheader; 14/14 files verified at exact declared paths with exact byte sizes and SHA-256 digests."
+    },
+    {
+      "id": "MINOR-2",
+      "severity": "MINOR",
+      "round1_tex_lines": [452],
+      "round2_tex_lines": [452],
+      "section": "Section 2.6",
+      "summary": "Inaccurate D_quant range [2^23, 2^36] and Leaves 0-1 scope.",
+      "round2_status": "RESOLVED_VERIFIED",
+      "round2_evidence": "L452 updated to D in {2^28, 2^30, 2^32, 2^34, 2^36} with D=2^34 on Leaves 0--3."
+    },
+    {
+      "id": "MINOR-3",
+      "severity": "MINOR",
+      "round1_tex_lines": [345, 1025],
+      "round2_tex_lines": [345, 1057],
+      "section": "Section 2.2 & Appendix C (Algorithm C.2)",
+      "summary": "Indexing slips in Qo_simple definition (L345) and strided pair partition set in Alg. C.2 Step 2.",
+      "round2_status": "RESOLVED_VERIFIED",
+      "round2_evidence": "L345 fixed to columns 1+i (0 <= i <= m/2 - 1); L1057 fixed to disjoint blocks b in {o, o+2s, ...} with b+2s <= N pairing (b+r, b+r+s) for 0 <= r < s."
+    },
+    {
+      "id": "MINOR-4",
+      "severity": "MINOR",
+      "round1_tex_lines": [1077],
+      "round2_tex_lines": [1109],
+      "section": "Appendix D, Table 7 (tab:primal-check4)",
+      "summary": "Caption quadrature and hypermetric slack threshold mismatch.",
+      "round2_status": "RESOLVED_VERIFIED",
+      "round2_evidence": "L1109 updated to >= -6e-14 (boundary/RLT/triangle), >= -2e-13 (hypermetric), 40-pt GL in delta and 16-pt composite GL in x."
+    },
+    {
+      "id": "MINOR-5",
+      "severity": "MINOR",
+      "round1_tex_lines": [162, 1231, 1234, 1240],
+      "round2_tex_lines": [162, 1264, 1267, 1273],
+      "section": "Section 1.2 & References",
+      "summary": "Prior certified lower bounds [Sam2026d/e/g] rounded upward in prose and bibliography.",
+      "round2_status": "RESOLVED_VERIFIED",
+      "round2_evidence": "All three entries now downward-truncated to 12 digits matching Table 1 (0.380633115958*, 0.380635025052*, 0.380635941855*)."
+    },
+    {
+      "id": "MINOR-6",
+      "severity": "MINOR",
+      "round1_tex_lines": [263, 273, 291],
+      "round2_tex_lines": [693, 723],
+      "section": "Section 2.1 & Appendix A",
+      "summary": "Missing proof of Lemma 2.1 (lem:basic-moments).",
+      "round2_status": "RESOLVED_VERIFIED",
+      "round2_evidence": "Complete proof of Lemma 2.1 added at L693-723 (reflection symmetry, Tonelli normalization, Fubini moments, strict convexity endpoint maximum at c = c_L)."
+    },
+    {
+      "id": "MINOR-7",
+      "severity": "MINOR",
+      "round1_tex_lines": [474, 477, 496, 497],
+      "round2_tex_lines": [85, 474, 477, 496, 497],
+      "section": "Abstract, Section 3.2 & Table 2",
+      "summary": "Verifier working-precision reporting alignment for Checks 1 & 2.",
+      "round2_status": "RESOLVED_VERIFIED",
+      "round2_evidence": "Check 1 reports >= 50-dps (80-dps effective); Check 2 reports 80-dps Cholesky + 55-dps Interval across Abstract, text, and Table 2 with transparent note on receipt metadata string."
+    },
+    {
+      "id": "NIT-1",
+      "severity": "NIT",
+      "round1_tex_lines": [414, 882],
+      "round2_tex_lines": [414, 914],
+      "section": "Section 2.5 vs Appendix A.5",
+      "summary": "Sign convention mismatch for e_bnd(delta).",
+      "round2_status": "RESOLVED_VERIFIED",
+      "round2_evidence": "L414 harmonized to e_perp(delta) - e_bnd(delta)."
+    },
+    {
+      "id": "NIT-2",
+      "severity": "NIT",
+      "round1_tex_lines": [742],
+      "round2_tex_lines": [774],
+      "section": "Appendix A.1, Theorem A.2(2)",
+      "summary": "Unneeded strict-PD / Slater caveat in Theorem A.2 Part (2).",
+      "round2_status": "RESOLVED_VERIFIED",
+      "round2_evidence": "L774 simplified to unconditional block-diagonal proof for all R^T M R >= 0."
+    },
+    {
+      "id": "NIT-3",
+      "severity": "NIT",
+      "round1_tex_lines": [535, 536, 1023, 1024],
+      "round2_tex_lines": [],
+      "section": "Build log",
+      "summary": "Two minor TeX box warnings (Overfull hbox 1.51pt, Underfull hbox badness 1642).",
+      "round2_status": "RESOLVED_VERIFIED",
+      "round2_evidence": "Revised .log has 0 Overfull hbox, 0 Underfull hbox, 0 errors, 0 warnings."
+    },
+    {
+      "id": "NIT-4",
+      "severity": "NIT",
+      "round1_tex_lines": [664, 676, 1142],
+      "round2_tex_lines": [664, 676, 1175],
+      "section": "Section 6.3, Section 7 & Appendix D",
+      "summary": "Minor rounding & reproduction polish.",
+      "round2_status": "RESOLVED_VERIFIED",
+      "round2_evidence": "L664 updated to 1,407x; L676 updated to outward width 2.18556844e-4; L1175 adds item 6 reaudit_erdos36_stress_and_receipts.py."
+    }
+  ]
+}

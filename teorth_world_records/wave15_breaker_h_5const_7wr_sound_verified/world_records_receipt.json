@@ -1,0 +1,309 @@
+{
+  "mission": "Wave-15 Untouched teorth/optimizationproblems World-Record Breaker H",
+  "generated_utc": "2026-12-14T00:30:22.831301+00:00",
+  "portfolio_before": {
+    "bounds": 27,
+    "constants": 21
+  },
+  "breaker_h_additions": {
+    "bounds": 7,
+    "constants": 5
+  },
+  "portfolio_after": {
+    "bounds": 34,
+    "constants": 26
+  },
+  "zero_overlap_verified": true,
+  "triple_engine_summary": {
+    "total_engine_runs": 15,
+    "total_passed": 15,
+    "total_negative_controls_rejected": "60/60"
+  },
+  "security_hygiene_audit": {
+    "files_scanned": 18,
+    "issues": [],
+    "passed": true
+  },
+  "world_records": [
+    {
+      "id": "21b",
+      "constant": "C_21b",
+      "name": "de Bruijn-Newman constant of principal Epstein zeta function Q_15",
+      "bounds_broken": 2,
+      "sides": [
+        "LB (100% unconditional)",
+        "UB"
+      ],
+      "tier_classification": "Tier 2 (Certified Finite Witness / Exact Interval Enclosure; LB 100% unconditional, UB inherits [Ray2026e] Thm 2.1 global-threshold box)",
+      "certificate_file": "certificates/c21b_double_wr_cert.json",
+      "certificate_sha256": "b8f2e2f7db7bd5be2a4b2e2066342fc1a1d1055933670634e3771afcbc52933c",
+      "engines_verified": 3,
+      "engines": [
+        {
+          "receipt_file": "certificates/c21b_engine1_flint_receipt.json",
+          "receipt_sha256": "5b761f01213cbb0a4b5cd060bc61ed3223c554d24fdc8fea36968926ace6b12d",
+          "engine": "Engine 1: python-flint 0.9.0 Arb + Petras complex-ellipse acb.integral (220 dps)",
+          "status": "PASS",
+          "negative_controls_rejected": "4/4",
+          "elapsed_seconds": 23.783
+        },
+        {
+          "receipt_file": "certificates/c21b_engine2_c99_receipt.json",
+          "receipt_sha256": "3e3e74ea34f3c9788421a7bed37c83719ebd4ad5c74813d5c2bea9262eddf18c",
+          "engine": "Engine 2: Standalone C99 + GNU libmpfr.so.6 1408-bit directed rounding + Analytic-Strip Poisson Summation",
+          "status": "PASS",
+          "negative_controls_rejected": "4/4",
+          "elapsed_seconds": 8.106
+        },
+        {
+          "receipt_file": "certificates/c21b_engine3_wolfram_receipt.json",
+          "receipt_sha256": "513a2fa48507e8ac29068a763bb38c627b0e9c6c7f00cffb915d0aa34c9a369a",
+          "engine": "Engine 3: WolframScript 15.0 symbolic + 280-digit Interval[] (eta=2/5, h=1/180)",
+          "status": "PASS",
+          "negative_controls_rejected": "4/4",
+          "elapsed_seconds": 6.9376
+        }
+      ],
+      "sota_reference": "[Ray2026e] (Dale James Raymond, 2 Dec 2026, Theorem 2.1, eq. (2.4))",
+      "sota_lb": "0.305270713024307340259337414216",
+      "sota_ub": "0.305270713024307340259337414217",
+      "t_lb_decimal": "0.3052707130243073402593374142166894993691966245997154950376738445118955114616104581031679428439791293",
+      "t_ub_decimal": "0.3052707130243073402593374142166894993691966245997154950376738445118955114616104581031679428439791294",
+      "epistemic_note": {
+        "lb": "100% UNCONDITIONAL via certified complex Krawczyk off-axis zero of H_{t_lb}(z) with Im(z) > 0.",
+        "ub": "Certified 100-digit 2D Krawczyk enclosure of the marked nondegenerate collision (t*, z*) inside [Ray2026e] Theorem 2.1 global-threshold box."
+      }
+    },
+    {
+      "id": "21c",
+      "constant": "C_21c",
+      "name": "de Bruijn-Newman constant of Davenport-Heilbronn function D(s)",
+      "bounds_broken": 2,
+      "sides": [
+        "LB (100% unconditional)",
+        "UB"
+      ],
+      "tier_classification": "Tier 2 (Certified Finite Witness / Exact Interval Enclosure; LB 100% unconditional, UB inherits [Ray2026f] Thm 2.2 global-threshold box)",
+      "certificate_file": "certificates/c21c_double_wr_cert.json",
+      "certificate_sha256": "cac5f436d3e0cdc23645c22ecb4af1b2175272e30e410778b32f8791d207363c",
+      "engines_verified": 3,
+      "engines": [
+        {
+          "receipt_file": "certificates/c21c_engine1_flint_receipt.json",
+          "receipt_sha256": "b8d12c1e475095c196cc3a954f31eb9af218e343e7b7ba2d080ac97a6bfd47f9",
+          "engine": "Engine 1: python-flint 0.9.0 Arb + Petras complex-ellipse acb.integral (300 dps)",
+          "status": "PASS",
+          "negative_controls_rejected": "4/4",
+          "elapsed_seconds": 30.453
+        },
+        {
+          "receipt_file": "certificates/c21c_engine2_c99_receipt.json",
+          "receipt_sha256": "07a5d480e8059f0ad018784ed9f0987d6f1aaa152aa58872797810d449d4e76e",
+          "engine": "Engine 2: Standalone C99 + GNU libmpfr.so.6 1408-bit directed rounding + Analytic-Strip Poisson Summation",
+          "status": "PASS",
+          "negative_controls_rejected": "4/4",
+          "elapsed_seconds": 18.319
+        },
+        {
+          "receipt_file": "certificates/c21c_engine3_wolfram_receipt.json",
+          "receipt_sha256": "7776cb606ed3059d8cbba4ffb725b36093d56d777aef60ace43f093743b21ef6",
+          "engine": "Engine 3: WolframScript 15.0 symbolic + 400-digit Interval[] (eta=1/5, h=1/640)",
+          "status": "PASS",
+          "negative_controls_rejected": "4/4",
+          "elapsed_seconds": 11.7313
+        }
+      ],
+      "sota_reference": "[Ray2026f] (Dale James Raymond, 3 Dec 2026, Theorem 2.2, eq. (2.8))",
+      "sota_lb": "0.230607361896454609860659507485",
+      "sota_ub": "0.230607361896454609860659507486",
+      "t_lb_decimal": "0.2306073618964546098606595074855350275979184367701596338458912385850857226046527985310802458543055437",
+      "t_ub_decimal": "0.2306073618964546098606595074855350275979184367701596338458912385850857226046527985310802458543055438",
+      "epistemic_note": {
+        "lb": "100% UNCONDITIONAL via certified complex Krawczyk off-axis zero of H_{t_lb}(z) with Im(z) > 0.",
+        "ub": "Certified 100-digit 2D Krawczyk enclosure of the marked nondegenerate collision (t*, z*) inside [Ray2026f] Theorem 2.2 global-threshold box."
+      }
+    },
+    {
+      "id": "55a",
+      "constant": "C_55a",
+      "name": "Coefficient of the acyclic chromatic index",
+      "bounds_broken": 1,
+      "sides": [
+        "UB"
+      ],
+      "tier_classification": "Tier 2 (Certified Lemma C Rational Supersolution; inherits [Rex2026]/[KLS2026] Lemma 7)",
+      "certificate_file": "certificates/c55a_ub_wr_cert.json",
+      "certificate_sha256": "be15f77e690424ee53caa1819740974ee1f8753dc3c59ee4a0e53fd1611c74ea",
+      "engines_verified": 3,
+      "engines": [
+        {
+          "receipt_file": "certificates/c55a_engine1_flint_receipt.json",
+          "receipt_sha256": "6205878b0fe22a0c1de67fb5597afa46c89c96b35a500d6ff4e7a260cc7dff80",
+          "engine": "Engine 1: FLINT Arb 0.9.0 (140 dps) + C-level fmpz_poly Polya Recurrence",
+          "status": "CERTIFIED_OK",
+          "negative_controls_rejected": "4/4",
+          "elapsed_seconds": 37.631
+        },
+        {
+          "receipt_file": "certificates/c55a_engine2_mpmath_receipt.json",
+          "receipt_sha256": "104aad8fd463f0f0e5004af62934c5d822bc450949af60ad8fa216b488243b76",
+          "engine": "Engine 2: Pure-Python Exact Binomial Euler-Product + mpmath.iv (140 dps, ZERO FLINT)",
+          "status": "CERTIFIED_OK",
+          "negative_controls_rejected": "4/4",
+          "elapsed_seconds": 199.717
+        },
+        {
+          "receipt_file": "certificates/c55a_engine3_wolfram_receipt.json",
+          "receipt_sha256": "8f4380ee40198508a679db4332ac659f7b20a39bd4faf8c165f32f0864e85b5d",
+          "engine": "Engine 3: WolframScript 15.0 Exact Symbolic Z[w] Recurrence + 160-digit Interval[]",
+          "status": "CERTIFIED_OK",
+          "negative_controls_rejected": "4/4",
+          "elapsed_seconds": 161.924
+        }
+      ],
+      "sota_reference": "[Feng2026-55a] (Kairui Feng, 8 Dec 2026) building on [Rex2026] & [KLS2026] Lemma 7",
+      "sota_ub": "3.047766084",
+      "c_ub_decimal": "3.04776608383357397648344044522139372203335744311010",
+      "strict_improvement_vs_sota": "-1.664260235166e-10",
+      "epistemic_note": "Exact Lemma C rational supersolution for the bivariate even-outdegree (>=4) unordered witness-tree generating function of [Rex2026] / [Feng2026-55a] (inheriting [KLS2026] Lemma 7 first equality). Improves [Feng2026-55a] by -1.66426e-10 (+41 new certified digits) to within ~1e-50 of the exact generating-function threshold.",
+      "cross_engine_t_ni_sha256": "13fcdadaf08e6d5e900d557ad413af52ef9379597914c6ca2fa1913071d1184c"
+    },
+    {
+      "id": "24a",
+      "constant": "C_24a",
+      "name": "Komlos discrepancy constant",
+      "bounds_broken": 1,
+      "sides": [
+        "UB (all d>=1, all n>=1)"
+      ],
+      "tier_classification": "Tier 2 (New Sharp 1D Extremal All-Dimension Lemma + Certified 1D Enclosure; inherits Lean-4-verified [Eri24a2026]/[AS2026] epigraph lift)",
+      "certificate_file": "certificates/c24a_ub_wr_cert.json",
+      "certificate_sha256": "90dcfa36ffe7407c94556302b63e9363ca8c274152d7b6c872700e18de078c77",
+      "engines_verified": 3,
+      "engines": [
+        {
+          "receipt_file": "certificates/c24a_engine1_flint_receipt.json",
+          "receipt_sha256": "2e14ae1ed96da1794c436dd162361d43640f4e58458bc20a740be4c93e7c646b",
+          "engine": "Engine 1: FLINT Arb 0.9.0 (100 dps) + Petras acb.integral + Telescoping Monotone Sum",
+          "status": "CERTIFIED_OK",
+          "negative_controls_rejected": "4/4",
+          "elapsed_seconds": 16.435
+        },
+        {
+          "receipt_file": "certificates/c24a_engine2_c99_receipt.json",
+          "receipt_sha256": "1e7299c423e5883ff76151e5df2042a0092256e163120442b2062eb56069d74d",
+          "engine": "Engine 2: Standalone C99 + libmpfr.so.6 (320-bit directed rounding) + Peano Order-2 + M=1024/Nu=2100 Telescoping",
+          "status": "CERTIFIED_OK",
+          "negative_controls_rejected": "4/4",
+          "elapsed_seconds": 74.234
+        },
+        {
+          "receipt_file": "certificates/c24a_engine3_wolfram_receipt.json",
+          "receipt_sha256": "ddebb9d164d374ee26f76bdfe819f603c6cab477d66529326c366b14f0d57b8f",
+          "engine": "Engine 3: WolframScript 15.0 Symbolic Lemma 1 Proofs + 100-digit Interval[] Peano & Telescoping",
+          "status": "CERTIFIED_OK",
+          "negative_controls_rejected": "4/4",
+          "elapsed_seconds": 153.263
+        }
+      ],
+      "sota_reference": "[Eri24a2026] (Lluis Eriksson, 10 Dec 2026, ARR-2026-5Q8FWAWMWD8TN986)",
+      "sota_ub_decimal": "6.83885",
+      "c_ub_decimal": "6.83842",
+      "strict_improvement_vs_sota_decimal": "-0.000430",
+      "epistemic_note": "Unconditional all-dimension (all d>=1, all n>=1) upper bound inheriting the Lean-4-formalized z-shifted log-concave fiber-weighted Steiner-epigraph lift and Gaussian 1D collapse of [Eri24a2026] & [AS2026], sharpened by our new Sharp 1D Extremal Lemma (prod A_{delta_j} <= A_r) which eliminates 82% of the Fourier-defect gap."
+    },
+    {
+      "id": "6a",
+      "constant": "C_6a",
+      "name": "Union-closed sets conjecture constant (c_UC)",
+      "bounds_broken": 1,
+      "sides": [
+        "LB"
+      ],
+      "tier_classification": "Tier 2 (50-Digit Rational Certificate for [CS2026] Lemmas 6.1-6.2 & Props A.4-A.6; inherits [L2023] Prop 3)",
+      "certificate_file": "certificates/c6a_lb_wr_cert.json",
+      "certificate_sha256": "cc1757d9f333b376811d0e7a5f88c4679888a0ead229c10ff5560ab8e0b6c123",
+      "engines_verified": 3,
+      "engines": [
+        {
+          "receipt_file": "certificates/c6a_engine1_flint_receipt.json",
+          "receipt_sha256": "7ace055bf1b9fe5f5db968e245ecd61bb52a9ba7736c70a6a48a29b6f1395a28",
+          "engine": "Engine 1: FLINT Arb 0.9.0 (120-dps point + 40-dps Prop A.4/A.5/A.6 + (t,xi) Centered Form)",
+          "status": "CERTIFIED_OK",
+          "negative_controls_rejected": "4/4",
+          "elapsed_seconds": 1.175
+        },
+        {
+          "receipt_file": "certificates/c6a_engine2_c99_receipt.json",
+          "receipt_sha256": "0205398f4f1eead9794719ee3e487bbf4b9e462c3944e68be267be87499247a7",
+          "engine": "Engine 2: Standalone C99 + libmpfr.so.6 (448-bit point + 160-bit AD Hessian & (t,xi) Centered Form)",
+          "status": "CERTIFIED_OK",
+          "negative_controls_rejected": "4/4",
+          "elapsed_seconds": 2.398
+        },
+        {
+          "receipt_file": "certificates/c6a_engine3_wolfram_receipt.json",
+          "receipt_sha256": "3f88d42b51ccaa0972077a7159ef8127073565ee550487b73afe846492ae5672",
+          "engine": "Engine 3: WolframScript 15.0 Symbolic Boundary Proofs + 140-digit/40-digit Interval[]",
+          "status": "CERTIFIED_OK",
+          "negative_controls_rejected": "4/4",
+          "elapsed_seconds": 16.642
+        }
+      ],
+      "sota_reference": "[CS2026] (Simone Costa & Ankan Sadhu, arXiv:2610.02295, 1 Oct 2026, Thm 1.2) building on [L2023] Prop 3",
+      "sota_lb_decimal": "0.3828852549667978",
+      "c_lb_decimal": "0.38288525996679779655820455520290980187032023097207",
+      "strict_improvement_vs_sota": "+4.999999996558e-09",
+      "gap_to_theoretical_ceiling_C_star": "[5.52032641873266e-51 +/- 2.90e-66]",
+      "epistemic_note": "Exact rational parameter certificate for [CS2026] Lemmas 6.1 & 6.2 + Propositions A.4-A.6 (inheriting [L2023] Proposition 3 and [CS2026] Sections 3-6 reduction). Certifies 50 exact digits of c_UC within 8.08e-51 of the [CS2026]/[Jia2026] coupling ceiling C_*, improving [CS2026] by +5.0e-9 and shrinking the remaining gap to C_* by >6e41x."
+    }
+  ],
+  "bonus_showcase_k5_jordansolver_v65": {
+    "file": "certificates/k5_jordansolver_v65_showcase.json",
+    "sha256": "4cb5a3dadba571d6201154c90add5cc8917d9cbef24d3684b54806ec1743d0d0",
+    "tier_classification": "Tier-3 numerical / DDFloat(106) conic conditioning showcase (NOT claiming improvement over K(5) <= 44)",
+    "total_wall_sec": 575.0,
+    "num_runs": 6
+  },
+  "sha256_manifest": {
+    "certificates/c21b_double_wr_cert.json": "b8f2e2f7db7bd5be2a4b2e2066342fc1a1d1055933670634e3771afcbc52933c",
+    "certificates/c21b_engine1_flint_receipt.json": "5b761f01213cbb0a4b5cd060bc61ed3223c554d24fdc8fea36968926ace6b12d",
+    "certificates/c21b_engine2_c99_receipt.json": "3e3e74ea34f3c9788421a7bed37c83719ebd4ad5c74813d5c2bea9262eddf18c",
+    "certificates/c21b_engine3_wolfram_receipt.json": "513a2fa48507e8ac29068a763bb38c627b0e9c6c7f00cffb915d0aa34c9a369a",
+    "certificates/c21c_double_wr_cert.json": "cac5f436d3e0cdc23645c22ecb4af1b2175272e30e410778b32f8791d207363c",
+    "certificates/c21c_engine1_flint_receipt.json": "b8d12c1e475095c196cc3a954f31eb9af218e343e7b7ba2d080ac97a6bfd47f9",
+    "certificates/c21c_engine2_c99_receipt.json": "07a5d480e8059f0ad018784ed9f0987d6f1aaa152aa58872797810d449d4e76e",
+    "certificates/c21c_engine3_wolfram_receipt.json": "7776cb606ed3059d8cbba4ffb725b36093d56d777aef60ace43f093743b21ef6",
+    "certificates/c24a_engine1_flint_receipt.json": "2e14ae1ed96da1794c436dd162361d43640f4e58458bc20a740be4c93e7c646b",
+    "certificates/c24a_engine2_c99_receipt.json": "1e7299c423e5883ff76151e5df2042a0092256e163120442b2062eb56069d74d",
+    "certificates/c24a_engine3_wolfram_receipt.json": "ddebb9d164d374ee26f76bdfe819f603c6cab477d66529326c366b14f0d57b8f",
+    "certificates/c24a_ub_wr_cert.json": "90dcfa36ffe7407c94556302b63e9363ca8c274152d7b6c872700e18de078c77",
+    "certificates/c55a_engine1_flint_receipt.json": "6205878b0fe22a0c1de67fb5597afa46c89c96b35a500d6ff4e7a260cc7dff80",
+    "certificates/c55a_engine2_mpmath_receipt.json": "104aad8fd463f0f0e5004af62934c5d822bc450949af60ad8fa216b488243b76",
+    "certificates/c55a_engine3_wolfram_receipt.json": "8f4380ee40198508a679db4332ac659f7b20a39bd4faf8c165f32f0864e85b5d",
+    "certificates/c55a_ub_wr_cert.json": "be15f77e690424ee53caa1819740974ee1f8753dc3c59ee4a0e53fd1611c74ea",
+    "certificates/c6a_engine1_flint_receipt.json": "7ace055bf1b9fe5f5db968e245ecd61bb52a9ba7736c70a6a48a29b6f1395a28",
+    "certificates/c6a_engine2_c99_receipt.json": "0205398f4f1eead9794719ee3e487bbf4b9e462c3944e68be267be87499247a7",
+    "certificates/c6a_engine3_wolfram_receipt.json": "3f88d42b51ccaa0972077a7159ef8127073565ee550487b73afe846492ae5672",
+    "certificates/c6a_lb_wr_cert.json": "cc1757d9f333b376811d0e7a5f88c4679888a0ead229c10ff5560ab8e0b6c123",
+    "certificates/k5_jordansolver_v65_showcase.json": "4cb5a3dadba571d6201154c90add5cc8917d9cbef24d3684b54806ec1743d0d0",
+    "scripts/audit_and_build_receipt.py": "5732a2e6b9ed7ae3c7fa40e78302387a3496043d728d797ad398d93ef035b4f3",
+    "scripts/build_21b_21c_certs.py": "3ade83fa6ca6211f9cf31e9ffc97b9b4c5771c483930a9c66ba8a838e709b16c",
+    "scripts/build_24a_cert.py": "d994a000ca439bf1ade258e16d9ee43efc3f30e59a9f32ad9fdd09b7bd5cd2c5",
+    "scripts/build_55a_cert.py": "bf55df6a3b55e12015763723e3f69ce57b8ffb1c3e055c5ca293889d393ddc94",
+    "scripts/build_6a_cert.py": "b2509fd4d87934af05f0390dd34205dc864ac0d3f116bcd1566e4ceac1e18e11",
+    "scripts/k5_jordansolver_v65_showcase.jl": "8710ef38c9dd9f2dc064cb8f4131a6091d4ab32b96f4ac2e58004e0f47a45d9c",
+    "scripts/verify_21bc_engine1_flint.py": "fd57b05b5433856a7ddeccef77643940686b2be9ddb5684f9e1d2f09259feb8a",
+    "scripts/verify_21bc_engine2_c99.c": "be3565c9ced312204f067cc4f5116a095941d7969d073d3b63609335d1653427",
+    "scripts/verify_21bc_engine3_wolfram.wl": "a74b2195a8b7691b0877d102200da79af6eb0430e3503c9a42dd68b477cf920e",
+    "scripts/verify_24a_engine1_flint.py": "5beff314147f043a5d474f465dd264361334b165f459c478a873c1f8875fcae7",
+    "scripts/verify_24a_engine2_c99.c": "8aabc515d6eb74f3fb878dc6d227a7986fd79e39d9cf744861a39d28b121cb0b",
+    "scripts/verify_24a_engine3_wolfram.wl": "e83beb39d4977f68249ead4963c758a4b81eadc439fa5514f714ccce108d9154",
+    "scripts/verify_55a_engine1_flint.py": "c547ee357eaed56d0b2a50c7f932f978b9c6bbeae316f58492a89d95e114eba0",
+    "scripts/verify_55a_engine2_mpmath.py": "a2ca764d0094e461cca4711959cae24f0997a3662bdaa6ba1800991a197afdd0",
+    "scripts/verify_55a_engine3_wolfram.wl": "598f0a07915b3157b26b2b6eb574ece448ad102640536e79d3c45c872adce8ec",
+    "scripts/verify_6a_engine1_flint.py": "e86a7f6e4d0c6d8c1dde34c7f4b951b565daceac3f6d9ea154cc68196a2653a1",
+    "scripts/verify_6a_engine2_c99.c": "620db1b15d899788f1a4344c654c4d950563808a63fa93d93efad2a3a4f0bb85",
+    "scripts/verify_6a_engine3_wolfram.wl": "fed4ded7fd0e6ad91e4f71e9ef34cd2c00a08adb71f36e799a7e77eb465e1023"
+  }
+}

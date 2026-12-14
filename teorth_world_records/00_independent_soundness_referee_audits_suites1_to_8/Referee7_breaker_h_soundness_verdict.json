@@ -1,0 +1,373 @@
+{
+  "schema_version": "wave15_soundness_referee_verdict/1.0",
+  "audit_date_utc": "2026-12-14T00:50:00Z",
+  "role": "Wave-15 Independent Hostile Zero-Trust Soundness Referee H",
+  "target_bundle": "outputs/wave15_20261214/teorth_breaker_h",
+  "invariants_honored": {
+    "memgraph_mutated": false,
+    "breaker_h_mutated": false,
+    "papers_mutated": false,
+    "canonical_external_repos_mutated": false,
+    "writes_confined_to_referee_dir": true,
+    "zero_shared_code_with_breaker_h": true,
+    "zero_pii_local_paths_or_handles": true
+  },
+  "overall_verdict": "SOUND_VERIFIED",
+  "summary": {
+    "constants_audited": 5,
+    "bounds_audited": 7,
+    "constants_sound_verified": 5,
+    "bounds_sound_verified": 7,
+    "constants_needs_repair": 0,
+    "constants_rejected": 0,
+    "breaker_h_manifest_files_verified": 39,
+    "breaker_h_manifest_mismatches": 0,
+    "breaker_h_total_files_unchanged": 41,
+    "breaker_h_engine_receipts_passed": "15/15",
+    "breaker_h_negative_controls_rejected": "60/60",
+    "isolated_engine1_flint_replay_passed": "4/4 scripts (5/5 constants, 20/20 NCs)",
+    "cleanroom_zero_float_zero_assert_recertifications_passed": "5/5 constants (7/7 bounds, python -O safe)",
+    "security_hygiene_eval_exec_pickle_shell_neo4j_issues": 0,
+    "non_blocking_verifier_hardening_findings": [
+      "All 5 Breaker H Python verifier scripts (verify_21bc_engine1_flint.py, verify_55a_engine1_flint.py, verify_55a_engine2_mpmath.py, verify_24a_engine1_flint.py, verify_6a_engine1_flint.py) use Python `assert` statements for top-level pass/NC gates; isolated `python -O` probes confirmed bogus certificates write `status: CERTIFIED_OK` with `positive_check.ok: false` (and exit rc=0 on C_24a). Replace all certification-path `assert` gates with explicit `if not ...: raise RuntimeError(...)`. Note: Breaker H's C99 Engine 2, Wolfram Engine 3, and all 4 clean-room Referee H scripts have 0 assert traps and pass under `python -O`.",
+      "verify_21bc_engine1_flint.py has data-dependent early breaks (`if float(a.real.lower()) > 560.0 / 850.0: break`) inside `flint.acb.integral` callbacks (formally violating holomorphicity across Bernstein ellipses and omitting O(e^{-560}) / O(e^{-850}) dropped terms from `err_series`), `> 400.0` breaks in `global_Mk_ub`, and 84 `float()` casts (including `y_abs_hi` and one-sided `abs(float(v.imag.upper()))`). Mathematical certificates c21b_double_wr_cert.json and c21c_double_wr_cert.json were independently re-certified with ZERO early break, ZERO `float()`, and ZERO `assert` in clean-room `audit_21bc_cleanroom.py` (achieving even tighter contraction for C_21c: q_off <= 4.18e-24, q2d <= 4.73e-36) and in Breaker H's zero-float C99 libmpfr Engine 2.",
+      "verify_6a_engine1_flint.py uses 18 `float()` calls in minimum-tracking (`float(lmin.lower()) < float(min_lmin.lower())`) and split-axis selection; mathematically negligible (<= 1e-16 relative on a 3.5e-114 correction vs 1.30e-50 margin), and independently re-certified with ZERO `float()` in clean-room `audit_6a_cleanroom.py` (both pure `mpmath.iv` and FLINT Arb) and in Breaker H's zero-float C99/Wolfram engines.",
+      "c6a_lb_wr_cert.json (`epistemic_note` text), world_records_receipt.json, and build_6a_cert.py docstring contain a stale text string `8.08e-51` for the gap to C_*; the computed `gap_to_theoretical_ceiling_C_star` field and REPORT.md correctly state `5.52032641873266e-51`, confirmed by clean-room 120-dps `mpmath.iv`.",
+      "teorth_breaker_h/REPORT.md contains 17 local absolute file-URI markdown links (zero PII/usernames/handles); convert to repository-relative links prior to public release."
+    ]
+  },
+  "audited_master_artifacts": {
+    "world_records_receipt.json": {
+      "path": "outputs/wave15_20261214/teorth_breaker_h/world_records_receipt.json",
+      "sha256": "54057adc810f63890b21400028683d66d235ffb8221f7c3b33068e790a0b938e"
+    },
+    "REPORT.md": {
+      "path": "outputs/wave15_20261214/teorth_breaker_h/REPORT.md",
+      "sha256": "cdb6d4157d5b5b2bd49c19c41e4c414a7e7861c5bb8b8eb9e060751b8416aa70"
+    }
+  },
+  "constants": [
+    {
+      "id": "21b",
+      "constant": "C_21b",
+      "name": "de Bruijn-Newman constant of principal Epstein zeta function Q_15",
+      "bounds_claimed": 2,
+      "sides": ["LB (100% unconditional)", "UB"],
+      "epistemic_tier": "Tier 2 (Certified Finite Witness / Exact Interval Enclosure; LB 100% unconditional, UB inherits [Ray2026e] Thm 2.1 global-threshold box)",
+      "verdict": "SOUND_VERIFIED",
+      "bounds_verified": {
+        "t_lb_decimal": "0.3052707130243073402593374142166894993691966245997154950376738445118955114616104581031679428439791293",
+        "t_ub_decimal": "0.3052707130243073402593374142166894993691966245997154950376738445118955114616104581031679428439791294",
+        "sota_lb": "0.305270713024307340259337414216",
+        "sota_ub": "0.305270713024307340259337414217",
+        "strict_improvement_verified": true
+      },
+      "breaker_h_artifacts": {
+        "certificate": {
+          "path": "outputs/wave15_20261214/teorth_breaker_h/certificates/c21b_double_wr_cert.json",
+          "sha256": "b8f2e2f7db7bd5be2a4b2e2066342fc1a1d1055933670634e3771afcbc52933c"
+        },
+        "engine1_script": {
+          "path": "outputs/wave15_20261214/teorth_breaker_h/scripts/verify_21bc_engine1_flint.py",
+          "sha256": "fd57b05b5433856a7ddeccef77643940686b2be9ddb5684f9e1d2f09259feb8a"
+        },
+        "engine2_script": {
+          "path": "outputs/wave15_20261214/teorth_breaker_h/scripts/verify_21bc_engine2_c99.c",
+          "sha256": "be3565c9ced312204f067cc4f5116a095941d7969d073d3b63609335d1653427"
+        },
+        "engine3_script": {
+          "path": "outputs/wave15_20261214/teorth_breaker_h/scripts/verify_21bc_engine3_wolfram.wl",
+          "sha256": "a74b2195a8b7691b0877d102200da79af6eb0430e3503c9a42dd68b477cf920e"
+        },
+        "receipts_sha256": {
+          "engine1": "5b761f01213cbb0a4b5cd060bc61ed3223c554d24fdc8fea36968926ace6b12d",
+          "engine2": "3e3e74ea34f3c9788421a7bed37c83719ebd4ad5c74813d5c2bea9262eddf18c",
+          "engine3": "513a2fa48507e8ac29068a763bb38c627b0e9c6c7f00cffb915d0aa34c9a369a"
+        }
+      },
+      "cleanroom_verification": {
+        "script": "outputs/wave15_20261214/soundness_referee_breaker_h/audit_21bc_cleanroom.py",
+        "script_sha256": "1afdb287a4a2ca8615774c0bcecf70f9e79c6a396ec8de88c21cf317909ad6d5",
+        "receipt": "outputs/wave15_20261214/soundness_referee_breaker_h/audit_21bc_cleanroom_receipt.json",
+        "receipt_sha256": "6190ff2866a7f1a362cbb0bec70f0083d7b508a64aa0daad1af9fb2e0513cb90",
+        "direct_dirichlet_definition_match_s3": "C(3)/H_0(-5i) = [1.00 +/- 4.71e-4]",
+        "lb_unconditional_verified": true,
+        "lb_q_off_ub": "[1.0988804e-26 +/- 3.11e-34]",
+        "lb_k_rad_over_rho_ub": "[1.0988804e-26 +/- 3.11e-34]",
+        "lb_y_off_lb": "[9.10017166792e-51 +/- 3.66e-63]",
+        "ub_2d_krawczyk_verified": true,
+        "ub_q2d_ub": "[8.7787023e-46 +/- 1.48e-54]",
+        "ub_H2_enclosure": "[4.80449023444e-8 +/- 1.53e-20]",
+        "nc1_t_ub_off_axis_rejected": true,
+        "breaker_h_ncs_across_3_engines": "12/12",
+        "isolated_engine1_replay_pass": true,
+        "isolated_engine1_replay_seconds": 8.4,
+        "cleanroom_wall_seconds": 16.269,
+        "zero_float_zero_early_break_python_O_safe": true
+      },
+      "non_blocking_notes": [
+        "verify_21bc_engine1_flint.py has early-break callbacks in acb.integral/global_Mk_ub, float() casts, and python -O asserts; certificate independently verified without any of these by clean-room audit_21bc_cleanroom.py and Breaker H C99 Engine 2."
+      ]
+    },
+    {
+      "id": "21c",
+      "constant": "C_21c",
+      "name": "de Bruijn-Newman constant of Davenport-Heilbronn function D(s)",
+      "bounds_claimed": 2,
+      "sides": ["LB (100% unconditional)", "UB"],
+      "epistemic_tier": "Tier 2 (Certified Finite Witness / Exact Interval Enclosure; LB 100% unconditional, UB inherits [Ray2026f] Thm 2.2 global-threshold box)",
+      "verdict": "SOUND_VERIFIED",
+      "bounds_verified": {
+        "t_lb_decimal": "0.2306073618964546098606595074855350275979184367701596338458912385850857226046527985310802458543055437",
+        "t_ub_decimal": "0.2306073618964546098606595074855350275979184367701596338458912385850857226046527985310802458543055438",
+        "sota_lb": "0.230607361896454609860659507485",
+        "sota_ub": "0.230607361896454609860659507486",
+        "strict_improvement_verified": true
+      },
+      "breaker_h_artifacts": {
+        "certificate": {
+          "path": "outputs/wave15_20261214/teorth_breaker_h/certificates/c21c_double_wr_cert.json",
+          "sha256": "cac5f436d3e0cdc23645c22ecb4af1b2175272e30e410778b32f8791d207363c"
+        },
+        "engine1_script": {
+          "path": "outputs/wave15_20261214/teorth_breaker_h/scripts/verify_21bc_engine1_flint.py",
+          "sha256": "fd57b05b5433856a7ddeccef77643940686b2be9ddb5684f9e1d2f09259feb8a"
+        },
+        "engine2_script": {
+          "path": "outputs/wave15_20261214/teorth_breaker_h/scripts/verify_21bc_engine2_c99.c",
+          "sha256": "be3565c9ced312204f067cc4f5116a095941d7969d073d3b63609335d1653427"
+        },
+        "engine3_script": {
+          "path": "outputs/wave15_20261214/teorth_breaker_h/scripts/verify_21bc_engine3_wolfram.wl",
+          "sha256": "a74b2195a8b7691b0877d102200da79af6eb0430e3503c9a42dd68b477cf920e"
+        },
+        "receipts_sha256": {
+          "engine1": "b8d12c1e475095c196cc3a954f31eb9af218e343e7b7ba2d080ac97a6bfd47f9",
+          "engine2": "07a5d480e8059f0ad018784ed9f0987d6f1aaa152aa58872797810d449d4e76e",
+          "engine3": "7776cb606ed3059d8cbba4ffb725b36093d56d777aef60ace43f093743b21ef6"
+        }
+      },
+      "cleanroom_verification": {
+        "script": "outputs/wave15_20261214/soundness_referee_breaker_h/audit_21bc_cleanroom.py",
+        "script_sha256": "1afdb287a4a2ca8615774c0bcecf70f9e79c6a396ec8de88c21cf317909ad6d5",
+        "receipt": "outputs/wave15_20261214/soundness_referee_breaker_h/audit_21bc_cleanroom_receipt.json",
+        "receipt_sha256": "6190ff2866a7f1a362cbb0bec70f0083d7b508a64aa0daad1af9fb2e0513cb90",
+        "direct_dirichlet_definition_match_s3": "C(3)/H_0(-5i) = [1.0000000 +/- 4.94e-9]",
+        "lb_unconditional_verified": true,
+        "lb_q_off_ub": "[4.1799504e-24 +/- 2.74e-32]",
+        "lb_k_rad_over_rho_ub": "[4.1799504e-24 +/- 2.74e-32]",
+        "lb_y_off_lb": "[9.12822934340e-51 +/- 6.8e-65]",
+        "ub_2d_krawczyk_verified": true,
+        "ub_q2d_ub": "[4.7298777e-36 +/- 3.34e-44]",
+        "ub_H2_enclosure": "[4.54584038139e-81 +/- 4.70e-93]",
+        "nc1_t_ub_off_axis_rejected": true,
+        "breaker_h_ncs_across_3_engines": "12/12",
+        "isolated_engine1_replay_pass": true,
+        "isolated_engine1_replay_seconds": 18.98,
+        "cleanroom_wall_seconds": 30.323,
+        "zero_float_zero_early_break_python_O_safe": true
+      },
+      "non_blocking_notes": [
+        "verify_21bc_engine1_flint.py has early-break callbacks (a > 850 in acb.integral, a_lo > 400 in global_Mk_ub), float() casts, and python -O asserts; certificate independently verified without any of these by clean-room audit_21bc_cleanroom.py and Breaker H C99 Engine 2."
+      ]
+    },
+    {
+      "id": "55a",
+      "constant": "C_55a",
+      "name": "Coefficient of the acyclic chromatic index",
+      "bounds_claimed": 1,
+      "sides": ["UB"],
+      "epistemic_tier": "Tier 2 (Certified Lemma C Rational Supersolution; inherits [Rex2026]/[KLS2026] Lemma 7)",
+      "verdict": "SOUND_VERIFIED",
+      "bounds_verified": {
+        "c_ub_decimal": "3.04776608383357397648344044522139372203335744311010",
+        "sota_ub_decimal": "3.047766084",
+        "strict_improvement_verified": true
+      },
+      "breaker_h_artifacts": {
+        "certificate": {
+          "path": "outputs/wave15_20261214/teorth_breaker_h/certificates/c55a_ub_wr_cert.json",
+          "sha256": "be15f77e690424ee53caa1819740974ee1f8753dc3c59ee4a0e53fd1611c74ea"
+        },
+        "engine1_script": {
+          "path": "outputs/wave15_20261214/teorth_breaker_h/scripts/verify_55a_engine1_flint.py",
+          "sha256": "c547ee357eaed56d0b2a50c7f932f978b9c6bbeae316f58492a89d95e114eba0"
+        },
+        "engine2_script": {
+          "path": "outputs/wave15_20261214/teorth_breaker_h/scripts/verify_55a_engine2_mpmath.py",
+          "sha256": "a2ca764d0094e461cca4711959cae24f0997a3662bdaa6ba1800991a197afdd0"
+        },
+        "engine3_script": {
+          "path": "outputs/wave15_20261214/teorth_breaker_h/scripts/verify_55a_engine3_wolfram.wl",
+          "sha256": "598f0a07915b3157b26b2b6eb574ece448ad102640536e79d3c45c872adce8ec"
+        },
+        "receipts_sha256": {
+          "engine1": "6205878b0fe22a0c1de67fb5597afa46c89c96b35a500d6ff4e7a260cc7dff80",
+          "engine2": "104aad8fd463f0f0e5004af62934c5d822bc450949af60ad8fa216b488243b76",
+          "engine3": "8f4380ee40198508a679db4332ac659f7b20a39bd4faf8c165f32f0864e85b5d"
+        }
+      },
+      "cleanroom_verification": {
+        "script": "outputs/wave15_20261214/soundness_referee_breaker_h/audit_55a_cleanroom.py",
+        "script_sha256": "4fb86bfb9c883f2378dcb28243022002029b5a66d23bf33a3e5031cc742c4d3f",
+        "receipt": "outputs/wave15_20261214/soundness_referee_breaker_h/audit_55a_cleanroom_receipt.json",
+        "receipt_sha256": "2efd5f9d2718ce45f3cf27e5848bd0a08f1bbe3401601976a9dbdff1b650d20a",
+        "brute_force_tree_enum_n_le_21_exact_match": true,
+        "t_ni_sha256_verified": "13fcdadaf08e6d5e900d557ad413af52ef9379597914c6ca2fa1913071d1184c",
+        "t_ni_sha256_bitwise_identical": true,
+        "lemma_c_cleanroom_160dps_ok": true,
+        "lemma_c_margin": "[5.670221658646665833431e-51 +/- 1.60e-73]",
+        "cleanroom_ncs_rejected": "4/4",
+        "breaker_h_ncs_across_3_engines": "12/12",
+        "isolated_engine1_replay_pass": true,
+        "isolated_engine1_replay_seconds": 29.374,
+        "cleanroom_wall_seconds": 19.736,
+        "zero_float_python_O_safe": true
+      },
+      "non_blocking_notes": [
+        "verify_55a_engine1_flint.py (9 asserts) and verify_55a_engine2_mpmath.py (5 asserts) have live python -O assert traps (probe confirmed receipt status=CERTIFIED_OK written despite positive_check.ok=false). Replace with explicit RuntimeError raises. Engine 3 Wolfram and clean-room audit_55a_cleanroom.py are 100% trap-free."
+      ]
+    },
+    {
+      "id": "24a",
+      "constant": "C_24a",
+      "name": "Komlos discrepancy constant",
+      "bounds_claimed": 1,
+      "sides": ["UB (all d>=1, all n>=1)"],
+      "epistemic_tier": "Tier 2 (New Sharp 1D Extremal All-Dimension Lemma + Certified 1D Enclosure; inherits Lean-4-verified [Eri24a2026]/[AS2026] epigraph lift)",
+      "verdict": "SOUND_VERIFIED",
+      "bounds_verified": {
+        "c_ub_rational": "683842/100000",
+        "c_ub_decimal": "6.83842",
+        "sota_ub_decimal": "6.83885",
+        "strict_improvement_verified": true
+      },
+      "breaker_h_artifacts": {
+        "certificate": {
+          "path": "outputs/wave15_20261214/teorth_breaker_h/certificates/c24a_ub_wr_cert.json",
+          "sha256": "90dcfa36ffe7407c94556302b63e9363ca8c274152d7b6c872700e18de078c77"
+        },
+        "engine1_script": {
+          "path": "outputs/wave15_20261214/teorth_breaker_h/scripts/verify_24a_engine1_flint.py",
+          "sha256": "5beff314147f043a5d474f465dd264361334b165f459c478a873c1f8875fcae7"
+        },
+        "engine2_script": {
+          "path": "outputs/wave15_20261214/teorth_breaker_h/scripts/verify_24a_engine2_c99.c",
+          "sha256": "8aabc515d6eb74f3fb878dc6d227a7986fd79e39d9cf744861a39d28b121cb0b"
+        },
+        "engine3_script": {
+          "path": "outputs/wave15_20261214/teorth_breaker_h/scripts/verify_24a_engine3_wolfram.wl",
+          "sha256": "e83beb39d4977f68249ead4963c758a4b81eadc439fa5514f714ccce108d9154"
+        },
+        "receipts_sha256": {
+          "engine1": "2e14ae1ed96da1794c436dd162361d43640f4e58458bc20a740be4c93e7c646b",
+          "engine2": "1e7299c423e5883ff76151e5df2042a0092256e163120442b2062eb56069d74d",
+          "engine3": "ddebb9d164d374ee26f76bdfe819f603c6cab477d66529326c366b14f0d57b8f"
+        }
+      },
+      "cleanroom_verification": {
+        "script": "outputs/wave15_20261214/soundness_referee_breaker_h/audit_24a_cleanroom.py",
+        "script_sha256": "4aff62fa201419852462f493fd5867c5327543c03eeddcd4a816037f6113bd76",
+        "receipt": "outputs/wave15_20261214/soundness_referee_breaker_h/audit_24a_cleanroom_receipt.json",
+        "receipt_sha256": "dd2ae33756356dc435931642420a586922b1f10e98326d0d89e1ffeac705dd25",
+        "Adelta_integral_identity_max_err": 1.9721522630525295e-31,
+        "h0_ge_1_arb_proved_all_b_ge_0": true,
+        "lemma1_counterexample_hunt_tests": 1216,
+        "lemma1_ineq_I_violations": 0,
+        "lemma1_ineq_II_violations": 0,
+        "below_pi_over_2_counterexample_found_at_b": 0.465,
+        "direct_fourier_free_spatial_overlap_d1": "2.16383195059347",
+        "cleanroom_120dps_ok": true,
+        "cleanroom_h_gauss": "[2.0000114842269752486 +/- 2.96e-20]",
+        "cleanroom_E_sharp_ub": "[1.1381475398385126351e-5 +/- 1.82e-25]",
+        "cleanroom_margin": "[1.027515768635032e-7 +/- 1.32e-24]",
+        "cleanroom_ncs_rejected": "4/4",
+        "breaker_h_ncs_across_3_engines": "12/12",
+        "isolated_engine1_replay_pass": true,
+        "isolated_engine1_replay_seconds": 11.882,
+        "cleanroom_wall_seconds": 14.75,
+        "zero_float_python_O_safe": true
+      },
+      "non_blocking_notes": [
+        "verify_24a_engine1_flint.py (0 float calls, 5 asserts) has an exploitable python -O assert trap (probe confirmed bogus C=6.8383 exits rc=0 and prints CERTIFIED_OK under python -O). Replace with explicit RuntimeError raises. Engine 2 C99, Engine 3 Wolfram (7/7 symbolic proofs), and clean-room audit_24a_cleanroom.py are 100% trap-free."
+      ]
+    },
+    {
+      "id": "6a",
+      "constant": "C_6a",
+      "name": "Union-closed sets conjecture constant (c_UC)",
+      "bounds_claimed": 1,
+      "sides": ["LB"],
+      "epistemic_tier": "Tier 2 (50-Digit Rational Certificate for [CS2026] Lemmas 6.1-6.2 & Props A.4-A.6; inherits [L2023] Prop 3)",
+      "verdict": "SOUND_VERIFIED",
+      "bounds_verified": {
+        "c_lb_decimal": "0.38288525996679779655820455520290980187032023097207",
+        "sota_lb_decimal": "0.3828852549667978",
+        "theoretical_ceiling_C_star_65d": "0.38288525996679779655820455520290980187032023097207552032641873266",
+        "exact_gap_to_C_star": "5.52032641873266e-51",
+        "strict_improvement_verified": true
+      },
+      "breaker_h_artifacts": {
+        "certificate": {
+          "path": "outputs/wave15_20261214/teorth_breaker_h/certificates/c6a_lb_wr_cert.json",
+          "sha256": "cc1757d9f333b376811d0e7a5f88c4679888a0ead229c10ff5560ab8e0b6c123"
+        },
+        "engine1_script": {
+          "path": "outputs/wave15_20261214/teorth_breaker_h/scripts/verify_6a_engine1_flint.py",
+          "sha256": "e86a7f6e4d0c6d8c1dde34c7f4b951b565daceac3f6d9ea154cc68196a2653a1"
+        },
+        "engine2_script": {
+          "path": "outputs/wave15_20261214/teorth_breaker_h/scripts/verify_6a_engine2_c99.c",
+          "sha256": "620db1b15d899788f1a4344c654c4d950563808a63fa93d93efad2a3a4f0bb85"
+        },
+        "engine3_script": {
+          "path": "outputs/wave15_20261214/teorth_breaker_h/scripts/verify_6a_engine3_wolfram.wl",
+          "sha256": "fed4ded7fd0e6ad91e4f71e9ef34cd2c00a08adb71f36e799a7e77eb465e1023"
+        },
+        "receipts_sha256": {
+          "engine1": "7ace055bf1b9fe5f5db968e245ecd61bb52a9ba7736c70a6a48a29b6f1395a28",
+          "engine2": "0205398f4f1eead9794719ee3e487bbf4b9e462c3944e68be267be87499247a7",
+          "engine3": "3f88d42b51ccaa0972077a7159ef8127073565ee550487b73afe846492ae5672"
+        }
+      },
+      "cleanroom_verification": {
+        "script": "outputs/wave15_20261214/soundness_referee_breaker_h/audit_6a_cleanroom.py",
+        "script_sha256": "0a9b361232867f6718c7104c5534ed5a46d6cd4631baad27e8d4f0e3bd05798c",
+        "receipt": "outputs/wave15_20261214/soundness_referee_breaker_h/audit_6a_cleanroom_receipt.json",
+        "receipt_sha256": "852d100e8c77097ad6efc3c211a93e9c954a8b5f58bcb8181fec88a1f14daad0",
+        "q_star_root_sign_change_verified": true,
+        "F0_at_ceiling_contains_zero": true,
+        "lemma61_grid_pairs_tested": 3486,
+        "lemma61_grid_violations": 0,
+        "mpmath_iv_140dps_B_global_lb_lo": "1.298925328228983279416e-50",
+        "mpmath_iv_45dps_prop_A4_cells": 1,
+        "mpmath_iv_45dps_prop_A6_B_cells": 939,
+        "mpmath_iv_45dps_prop_A6_min_lmin": "6.01500472917e-5",
+        "flint_zero_float_prop_A5_W_cells": 233,
+        "flint_zero_float_prop_A5_G16_cells": 243,
+        "flint_zero_float_complement_cells": 2894,
+        "flint_zero_float_complement_min": "[3.87968172369e-6 +/- 1.91e-18]",
+        "breaker_h_ncs_across_3_engines": "12/12",
+        "isolated_engine1_replay_pass": true,
+        "isolated_engine1_replay_seconds": 1.488,
+        "cleanroom_wall_seconds": 6.806,
+        "zero_float_python_O_safe": true
+      },
+      "non_blocking_notes": [
+        "verify_6a_engine1_flint.py has 3 top-level asserts (python -O trap confirmed) and 18 float() calls in minimum-tracking/split-axis selection; certificate independently verified with zero float and zero asserts by clean-room audit_6a_cleanroom.py (mpmath.iv + FLINT) and Breaker H C99/Wolfram engines.",
+        "c6a_lb_wr_cert.json epistemic_note text says `8.08e-51` whereas computed gap_to_theoretical_ceiling_C_star is `5.52032641873266e-51` (exact value confirmed in 120-dps mpmath.iv)."
+      ]
+    }
+  ],
+  "referee_artifacts_sha256": {
+    "audit_21bc_cleanroom.py": "1afdb287a4a2ca8615774c0bcecf70f9e79c6a396ec8de88c21cf317909ad6d5",
+    "audit_21bc_cleanroom_receipt.json": "6190ff2866a7f1a362cbb0bec70f0083d7b508a64aa0daad1af9fb2e0513cb90",
+    "audit_55a_cleanroom.py": "4fb86bfb9c883f2378dcb28243022002029b5a66d23bf33a3e5031cc742c4d3f",
+    "audit_55a_cleanroom_receipt.json": "2efd5f9d2718ce45f3cf27e5848bd0a08f1bbe3401601976a9dbdff1b650d20a",
+    "audit_24a_cleanroom.py": "4aff62fa201419852462f493fd5867c5327543c03eeddcd4a816037f6113bd76",
+    "audit_24a_cleanroom_receipt.json": "dd2ae33756356dc435931642420a586922b1f10e98326d0d89e1ffeac705dd25",
+    "audit_6a_cleanroom.py": "0a9b361232867f6718c7104c5534ed5a46d6cd4631baad27e8d4f0e3bd05798c",
+    "audit_6a_cleanroom_receipt.json": "852d100e8c77097ad6efc3c211a93e9c954a8b5f58bcb8181fec88a1f14daad0",
+    "replay_engine1_results.json": "3ee9cb946bbc547a09c1dee3c1c686754bf2fe5d214ba1bce196cfc52fa89bb2"
+  }
+}

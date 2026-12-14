@@ -1,0 +1,35 @@
+{
+  "engine": "Engine 2: Pure Python stdlib int/Fraction/math.isqrt (ZERO floats, ZERO external libs, scale 10^95)",
+  "cert_sha256": "e9e0be6b4340310589bd58100e29a9b5c5ea9703d6a0ac2d2087d307bf191ba5",
+  "status": "PASS",
+  "details": {
+    "scale_B": "10^95",
+    "excess_int_units": "111857803400302877028651608371335",
+    "excess_approx": "g_excess=111857803400302877028651608371335/10^95 (~1.118578e-63); f_excess ~ 1.118578e-138",
+    "N_deg": 148
+  },
+  "negative_controls": [
+    {
+      "name": "NC1_r_below_rho_star",
+      "rejected": true,
+      "reason": "Pure-integer lower bound <= 2 (g_excess_int = -98958779127223787204333007227262)"
+    },
+    {
+      "name": "NC2_perturb_t",
+      "rejected": true,
+      "reason": "Pure-integer lower bound <= 2 (g_excess_int = -1451681124070430246213504673581206135178798698200900168525708128751635650937)"
+    },
+    {
+      "name": "NC3_truncate_Ndeg80",
+      "rejected": true,
+      "reason": "Pure-integer lower bound <= 2 (g_excess_int = -3531763442750534536169060414411587404786142258785821966)"
+    },
+    {
+      "name": "NC4_weaken_above_sota",
+      "rejected": true,
+      "reason": "r_ub does not strictly beat SOTA UB"
+    }
+  ],
+  "negative_controls_passed": "4/4",
+  "wall_time_s": 0.86
+}

@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.1",
+  "review_round": 2,
+  "round1_date_utc": "2026-12-12T22:52:00Z",
+  "round2_date_utc": "2026-12-12T23:02:00Z",
+  "paper_id": "paper3_formal_conjectures_oeis_refutations",
+  "venue_standard": "Journal of Automated Reasoning / CPP / ITP (Independent Adversarial Referee)",
+  "round1_verdict": "MAJOR_REVISION",
+  "verdict": "ACCEPT",
+  "read_only_papers_dir_preserved": true,
+  "round1_audited_artifacts": {
+    "tex_lines": 1070,
+    "tex_bytes": 147814,
+    "tex_sha256": "16d2bb029091f8f1163b3b874fa853167b4a079fe5281e10dc617f5ce530f94b",
+    "pdf_pages": 29,
+    "pdf_bytes": 891137,
+    "pdf_sha256": "a44905f337ec732d100d82a38a2e7b61f6d754e6c818ef3ec75840b3fd501d26"
+  },
+  "audited_artifacts": {
+    "tex_path": "papers/paper3_formal_conjectures_oeis_refutations/formal_conjectures_oeis_refutations.tex",
+    "tex_lines": 1072,
+    "tex_bytes": 151142,
+    "tex_sha256": "055fc75a017eb1850444451c4b46e8d19712f87381c15736ab68409c236db9ac",
+    "pdf_path": "papers/paper3_formal_conjectures_oeis_refutations/formal_conjectures_oeis_refutations.pdf",
+    "pdf_pages": 29,
+    "pdf_bytes": 897235,
+    "pdf_sha256": "df6c17efba81256e92be95f39b83665f07bfd913873774fc8ac83caa76a0a6cc"
+  },
+  "round2_verification": {
+    "all_18_findings_resolved": true,
+    "resolved_counts": {
+      "CRITICAL": "1/1",
+      "MAJOR": "8/8",
+      "MINOR": "6/6",
+      "NIT": "3/3"
+    },
+    "tex_sha256_match": true,
+    "pdf_sha256_match": true,
+    "pdf_pages": 29,
+    "table1_cohort_totals_verified": {
+      "files": 59,
+      "lines": 43295,
+      "bytes": 2215211,
+      "print_axioms": 466,
+      "thm_lem_total": 1254
+    },
+    "table2_pillar_partition_verified": {
+      "sec2_wowii": {"mods": 14, "loc": 10180},
+      "sec3_nt_oeis": {"mods": 19, "loc": 13136},
+      "sec4_groups": {"mods": 5, "loc": 3618},
+      "sec5_ant_rh": {"mods": 6, "loc": 3699},
+      "sec6_solver": {"mods": 15, "loc": 12662, "core_mods": 8, "core_loc": 10297, "sym_witness_mods": 7, "sym_witness_loc": 2365},
+      "exact_sum_mods": 59,
+      "exact_sum_loc": 43295
+    },
+    "table3_oeis_verified": {
+      "rows": 11,
+      "lines": 5186,
+      "column3_header": "Ax",
+      "prose_highlights_count": 4
+    },
+    "table4_wave7_eq677_verified": {
+      "baseline_bytes": 34054216,
+      "baseline_mb": 34.05,
+      "baseline_mib": 32.48,
+      "compression_ratio": "369.4x"
+    },
+    "table5_master59_verified": {
+      "rows": 59,
+      "sum_loc": 43295,
+      "sum_ax": 466,
+      "sum_tl": 1254
+    },
+    "table7_lrat33_verified": {
+      "rows": 33,
+      "sum_bytes": 376596579
+    },
+    "latex_pdf_audit": {
+      "errors": 0,
+      "warnings": 0,
+      "undefined_refs_or_cites": 0,
+      "pdf_question_mark_glitches": 0,
+      "overfull_hboxes": 0,
+      "underfull_hboxes_total": 15,
+      "underfull_hboxes_badness_10000": 0,
+      "literal_backslash_leaks": 0,
+      "unreferenced_tables": 0,
+      "unreferenced_appendices": 0,
+      "bibitems_total": 27,
+      "bibitems_cited": 27,
+      "bibitems_uncited": 0
+    },
+    "privacy_secret_hygiene": {
+      "emails": 0,
+      "tokens_or_keys": 0,
+      "local_user_paths": 0,
+      "private_ips": 0,
+      "usernames": 0,
+      "stale_or_banned_branding": 0
+    },
+    "non_blocking_camera_ready_note": "Line 607 in Section 6.2 still writes '92 declarations' (unattributed count) for Srg85AutomorphismStructural.lean while Tables 1 and 5 report 94 (including 2 inline @[simp] lemmas); purely cosmetic copy-edit."
+  },
+  "round1_findings_resolution": [
+    {"id": "CRITICAL-1", "severity": "CRITICAL", "status": "RESOLVED", "verified_lines": [69, 446, 476, 478, 485, 488, 682, 766]},
+    {"id": "MAJOR-1", "severity": "MAJOR", "status": "RESOLVED", "verified_lines": [284, 817]},
+    {"id": "MAJOR-2", "severity": "MAJOR", "status": "RESOLVED", "verified_lines": [200, 202, 208, 842]},
+    {"id": "MAJOR-3", "severity": "MAJOR", "status": "RESOLVED", "verified_lines": [218]},
+    {"id": "MAJOR-4", "severity": "MAJOR", "status": "RESOLVED", "verified_lines": [281, 284, 826]},
+    {"id": "MAJOR-5", "severity": "MAJOR", "status": "RESOLVED", "verified_lines": [69, 162, 624, 628, 630, 633, 756]},
+    {"id": "MAJOR-6", "severity": "MAJOR", "status": "RESOLVED", "verified_lines": [158, 159, 162, 189, 294, 594]},
+    {"id": "MAJOR-7", "severity": "MAJOR", "status": "RESOLVED", "verified_lines": [369, 372, 376, 382, 399]},
+    {"id": "MAJOR-8", "severity": "MAJOR", "status": "RESOLVED", "verified_lines": [299, 385, 418, 427, 661, 671, 866]},
+    {"id": "MINOR-1", "severity": "MINOR", "status": "RESOLVED", "verified_lines": [69, 191, 194, 778]},
+    {"id": "MINOR-2", "severity": "MINOR", "status": "RESOLVED", "verified_lines": [535]},
+    {"id": "MINOR-3", "severity": "MINOR", "status": "RESOLVED", "verified_lines": [335]},
+    {"id": "MINOR-4", "severity": "MINOR", "status": "RESOLVED", "verified_lines": [67, 135, 136, 140, 142, 680, 697, 744, 747, 749, 752, 773]},
+    {"id": "MINOR-5", "severity": "MINOR", "status": "RESOLVED", "verified_lines": [981]},
+    {"id": "MINOR-6", "severity": "MINOR", "status": "RESOLVED", "verified_lines": []},
+    {"id": "NIT-1", "severity": "NIT", "status": "RESOLVED", "verified_lines": [83]},
+    {"id": "NIT-2", "severity": "NIT", "status": "RESOLVED", "verified_lines": [119]},
+    {"id": "NIT-3", "severity": "NIT", "status": "RESOLVED", "verified_lines": []}
+  ],
+  "report_path": "outputs/wave10_20261212/peer_reviews/paper3_referee_report.md"
+}

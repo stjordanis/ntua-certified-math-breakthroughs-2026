@@ -1,0 +1,46 @@
+{
+  "witness_file": "c1b_v4_N219136.json",
+  "witness_sha256": "1e37d4ecf956a6ff94b207ac0a066941038dd6ae47a8ba428a9d229073c2d85a",
+  "beats_Qua2026_exact": true,
+  "exact_delta_vs_Qua2026": -1.2765220413922865e-11,
+  "dual_engine_bit_identical": true,
+  "python_kronecker": {
+    "engine": "Zero-Float Python Stdlib Carry-Free Kronecker Big-Int + Direct O(N) Re-Sum",
+    "witness_file": "c1b_v4_N219136.json",
+    "witness_sha256": "1e37d4ecf956a6ff94b207ac0a066941038dd6ae47a8ba428a9d229073c2d85a",
+    "N": 219136,
+    "D": "10000000000000000",
+    "exact_mass_verified": true,
+    "box_bounds_verified": true,
+    "direct_resum_verified_lags": 10,
+    "negative_controls_passed": {
+      "nc1_mass_move": true,
+      "nc2_tightened_claim_refuted": true,
+      "nc3_mass_defect_caught": true
+    },
+    "all_negative_controls_passed": true,
+    "max_integer_overlap_T": "4172950933737654916622406031872241142",
+    "argmax_signed_shift_k": -56320,
+    "exact_numerator": "2086475466868827458311203015936120571",
+    "exact_denominator": "5478400000000000000000000000000000000",
+    "exact_fraction": "2086475466868827458311203015936120571/5478400000000000000000000000000000000",
+    "ceil_18": "0.380854896843755013",
+    "ceil_22": "0.3808548968437550121042",
+    "verify_sec": 44.339
+  },
+  "wolframscript_15": {
+    "verifier": "WolframScript 15.0 Exact Integer ListConvolve[q, Reverse[D - q]]",
+    "N": 219136,
+    "D": "10000000000000000",
+    "ok_length": true,
+    "ok_range_0_D": true,
+    "ok_exact_mass": true,
+    "max_integer_overlap_T": "4172950933737654916622406031872241142",
+    "argmax_lag_k": -56320,
+    "exact_numerator": "2086475466868827458311203015936120571",
+    "exact_denominator": "5478400000000000000000000000000000000",
+    "decimal_25": "0.3808548968437550121041",
+    "passed": true,
+    "wall_sec": 8.58
+  }
+}

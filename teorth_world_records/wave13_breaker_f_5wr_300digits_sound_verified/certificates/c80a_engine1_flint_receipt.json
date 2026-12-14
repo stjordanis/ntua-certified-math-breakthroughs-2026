@@ -1,0 +1,45 @@
+{
+  "engine": "Engine 1: python-flint 0.9.0 (350-bit Arb + acb.integral + Mills tails)",
+  "cert_sha256": "bf38beac893915e011999dfa310cb329fff0ff72c6a74ff98b68918d8b36c40b",
+  "status": "PASS",
+  "details": {
+    "rect": {
+      "maps_inside": true,
+      "env_neg": true,
+      "is_contraction": true,
+      "E2_enclosure": "[-1.087 +/- 3.19e-4]",
+      "T_rect_enclosure": "[0.564 +/- 2.70e-4]",
+      "dT_dq_enclosure": "[0.74 +/- 9.29e-3]"
+    },
+    "lb_g_lo": "[5.3484e-55 +/- 4.15e-60]",
+    "lb_g_hi": "[-7.47544e-55 +/- 8.93e-61]",
+    "lb_F": "[5e-51 +/- 2.00e-52]",
+    "ub_g_lo": "[5.6985e-55 +/- 4.04e-60]",
+    "ub_g_hi": "[-7.1253e-55 +/- 3.98e-60]",
+    "ub_F": "[-6e-51 +/- 1.12e-52]"
+  },
+  "negative_controls": [
+    {
+      "name": "NC1_alpha_lb_above_star_F_sign",
+      "rejected": true,
+      "reason": "LB sign failed: F(alpha_lb, [q_lo, q_hi]) = [-6e-51 +/- 1.12e-52] not > 0"
+    },
+    {
+      "name": "NC2_alpha_ub_below_star_F_sign",
+      "rejected": true,
+      "reason": "LB IVT failed: g(q_lo) = [-2.039766856e-51 +/- 7.93e-61] not > 0"
+    },
+    {
+      "name": "NC3_corrupt_q_bracket",
+      "rejected": true,
+      "reason": "LB IVT failed: g(q_lo) = [-2.029924e-54 +/- 8.33e-61] not > 0"
+    },
+    {
+      "name": "NC4_weaken_below_sota",
+      "rejected": true,
+      "reason": "alpha_lb (0.8330785997394) does not strictly beat SOTA LB (0.8330785997395)"
+    }
+  ],
+  "negative_controls_passed": "4/4",
+  "wall_time_s": 53.645
+}

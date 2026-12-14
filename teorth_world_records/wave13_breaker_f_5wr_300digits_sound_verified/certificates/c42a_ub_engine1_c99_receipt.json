@@ -1,0 +1,25 @@
+{
+  "engine": "Engine 1: Standalone C99 + libmpfr.so.6 (320-bit directed rounding) + 4-prime 232-bit exact NTT + exact Chebyshev residual norm + 4 pthreads",
+  "status": "PASS",
+  "main": {
+    "passed": true,
+    "M_0_hi": 1.271366e-16,
+    "M_1_hi": 8.084865e-16,
+    "M_max_hi": 3.648264e-07,
+    "eps_p1_hi": 5.353372e-12,
+    "eps_den_hi": 3.079414e-13,
+    "p1_abs_ub": "0.187563369549146072",
+    "den_lb": "0.273272286577181320",
+    "F_ub": "0.686360742607435399",
+    "margin_T_minus_Fub": "1.925646e-10",
+    "wall_time_s": 246.93
+  },
+  "negative_controls": [
+    {"name": "NC1_T_too_low", "rejected": true, "reason": "F_ub >= T (margin=-4.253236e-09)"},
+    {"name": "NC2_perturb_psi0", "rejected": true, "reason": "F_ub >= T (margin=-6.586293e-08)"},
+    {"name": "NC3_violate_Re_gamma", "rejected": true, "reason": "Bakeas hypothesis Re(gamma) > 0 violated"},
+    {"name": "NC4_T_at_sota", "rejected": true, "reason": "T not strictly below SOTA UB"}
+  ],
+  "negative_controls_passed": "4/4",
+  "total_wall_time_s": 736.94
+}

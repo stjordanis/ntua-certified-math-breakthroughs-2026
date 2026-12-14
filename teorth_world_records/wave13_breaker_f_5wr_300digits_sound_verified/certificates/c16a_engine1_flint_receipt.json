@@ -1,0 +1,37 @@
+{
+  "engine": "Engine 1: python-flint 0.9.0 Arb (115 dps / ~382 bits)",
+  "certificate_path": "outputs/wave13_20261213\\teorth_analytic_breaker_f/certificates/c16a_double_wr_cert.json",
+  "certificate_sha256": "6eb2e20f1e5660d968a270725c7fcf00534de0eb2b90e0e71ec29d2d887c139d",
+  "status": "PASS",
+  "wall_seconds": 11.642,
+  "details": {
+    "L_lb_enclosed": "[2.1562255281542129561227786454810810172761976288953056451401991 +/- 2.75e-62]",
+    "delta_star_enclosed": "[3.92883616571835534060883671757273942652996610738120522452000 +/- 9.12e-61]",
+    "worst_ub_endpoint_enclosed": "[2.15622552815421295612277864548108101727619762889530576589005 +/- 2.55e-60]",
+    "tail_ub_enclosed": "[2.102457433530937334430356 +/- 4.62e-25]",
+    "num_intervals_checked": 487
+  },
+  "negative_controls": [
+    {
+      "id": "NC1_inflate_LB",
+      "rejected": true,
+      "reason": "LB check failed: L=[2.15622552815421295612277864548108101727619762889530564514020 +/- 9.28e-61] <= target=[2.15622552815421295612277864548108101727619762889530580000000 +/- 3e-64]"
+    },
+    {
+      "id": "NC2_deflate_UB",
+      "rejected": true,
+      "reason": "UB endpoint check failed at interval 227: uL=[2.156225528154212956122778645481081017276197628895305681266 +/- 1.22e-58], uR=[2.156225528154212956122778645481081017276197628895305681266 +/- 1.22e-58]"
+    },
+    {
+      "id": "NC3_cover_gap",
+      "rejected": true,
+      "reason": "Invalid interval/mu at 10"
+    },
+    {
+      "id": "NC4_corrupt_center_mu",
+      "rejected": true,
+      "reason": "UB endpoint check failed at interval 231: uL=[2.226603676206628477837862814933445861978129896386106985473 +/- 1.27e-58], uR=[2.226603676206628477837862815070631130290360910794155691079 +/- 2.86e-58]"
+    }
+  ],
+  "negative_controls_rejected": "4/4"
+}

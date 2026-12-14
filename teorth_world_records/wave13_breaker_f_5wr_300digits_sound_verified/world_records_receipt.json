@@ -1,0 +1,305 @@
+{
+  "campaign": "Wave-13 Analytic & Conic World-Record Breaker F",
+  "date": "2026-12-13",
+  "target_repository": "teorth/optimizationproblems (live Dec 12, 2026 SOTA snapshot)",
+  "epistemic_tier": "Tier 2 (MATH-INV-01): Certified finite/analytic bounds via triple zero-shared-code zero-float verification",
+  "summary": {
+    "constants_broken": 5,
+    "individual_bounds_strictly_improved": 8,
+    "independent_verifier_runs_passed": "15/15",
+    "adversarial_negative_controls_rejected": "49/49",
+    "colab_sessions_launched": 0,
+    "colab_sessions_active": 0
+  },
+  "world_records": [
+    {
+      "rank": 1,
+      "constant_id": "C_{16a}",
+      "name": "Brezis-Gallouet-Wainger remainder constant on T^2",
+      "directions": [
+        "LB",
+        "UB"
+      ],
+      "bounds_improved": 2,
+      "sota_dec12_2026": {
+        "ref": "[Pat2026d]",
+        "lb": "2.156225528154212956*",
+        "ub": "2.15622552815421296*",
+        "gap": "4e-18"
+      },
+      "new_world_record": {
+        "lb_exact_rational": "673820477548191548788368326712837817898811759029783/312500000000000000000000000000000000000000000000000",
+        "ub_exact_rational": "10781127640771064780613893227405405086380988144476529/5000000000000000000000000000000000000000000000000000",
+        "lb_decimal": "2.1562255281542129561227786454810810172761976288953056",
+        "ub_decimal": "2.1562255281542129561227786454810810172761976288953058",
+        "gap_exact": "1/5000000000000000000000000000000000000000000000000000",
+        "strict_margin_lb_vs_table": "+1.227786e-19",
+        "strict_margin_ub_vs_table": "-3.877221e-18",
+        "width_reduction_vs_sota": "2e34x tighter (52 exact digits)"
+      },
+      "certificate_file": "certificates/c16a_double_wr_cert.json",
+      "certificate_sha256": "6eb2e20f1e5660d968a270725c7fcf00534de0eb2b90e0e71ec29d2d887c139d",
+      "engines": [
+        {
+          "engine": "Engine 1: python-flint 0.9.0 Arb (115 dps / ~382 bits)",
+          "receipt_file": "certificates/c16a_engine1_flint_receipt.json",
+          "receipt_sha256": "a985074bc9bb8de35ada0b56724e158b1440b97080f5e1c330a8feb960fe12bc",
+          "status": "PASS",
+          "negative_controls_rejected": "4/4",
+          "wall_time_s": 11.642
+        },
+        {
+          "engine": "Engine 2: Pure-Python mpmath.iv (95 dps, Euler-Maclaurin Bernoulli tails, zero FLINT)",
+          "receipt_file": "certificates/c16a_engine2_mpmath_receipt.json",
+          "receipt_sha256": "99cd9e9efb88ea5772de11722eb6685d032631d9101811b906626bf97825dcb6",
+          "status": "PASS",
+          "negative_controls_rejected": "4/4",
+          "wall_time_s": 98.38
+        },
+        {
+          "engine": "Engine 3: WolframScript 15.0 (95-digit built-in Interval + Hurwitz Zeta)",
+          "receipt_file": "certificates/c16a_engine3_wolfram_receipt.json",
+          "receipt_sha256": "2c6e1894a9b4ccefed36c18fe39619b1914d2a43c83fcf7501c2c34b4da3d4ae",
+          "status": "PASS",
+          "negative_controls_rejected": "2/2",
+          "wall_time_s": 13.459
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "constant_id": "C_{80a}",
+      "name": "Zero-margin Ising perceptron capacity threshold alpha_* (under [Shm2026] Thm 1.1)",
+      "directions": [
+        "LB",
+        "UB"
+      ],
+      "bounds_improved": 2,
+      "sota_dec12_2026": {
+        "ref": "[Fen2026] on [Shm2026] Thm 1.1",
+        "lb": "0.8330785997395*",
+        "ub": "0.8330785997396*",
+        "gap": "1e-13"
+      },
+      "new_world_record": {
+        "lb_exact_rational": "41653929986978961684454344663348295402606637513133/50000000000000000000000000000000000000000000000000",
+        "ub_exact_rational": "83307859973957923368908689326696590805213275026267/100000000000000000000000000000000000000000000000000",
+        "lb_decimal": "0.83307859973957923368908689326696590805213275026266000000",
+        "ub_decimal": "0.83307859973957923368908689326696590805213275026267000000",
+        "gap_exact": "1/10^50",
+        "strict_margin_lb_vs_sota": "+7.923369e-14",
+        "strict_margin_ub_vs_sota": "-2.076631e-14",
+        "width_reduction_vs_sota": "1e37x tighter (50 exact digits)"
+      },
+      "certificate_file": "certificates/c80a_double_wr_cert.json",
+      "certificate_sha256": "bf38beac893915e011999dfa310cb329fff0ff72c6a74ff98b68918d8b36c40b",
+      "engines": [
+        {
+          "engine": "Engine 1: python-flint 0.9.0 (350-bit Arb + acb.integral + Mills tails)",
+          "receipt_file": "certificates/c80a_engine1_flint_receipt.json",
+          "receipt_sha256": "cf0de93d32d74a8ce10eb84003f46b30c0e57262b27539b6e3a4b888427696c9",
+          "status": "PASS",
+          "negative_controls_rejected": "4/4",
+          "wall_time_s": 53.645
+        },
+        {
+          "engine": "Engine 2: Standalone C99 + libmpfr.so.6 (320-bit directed rounding, Order-32 Riccati/tanh Taylor, h=0.01, L=20, 8 pthreads)",
+          "receipt_file": "certificates/c80a_engine2_c99_receipt.json",
+          "receipt_sha256": "73a99ab8959700b62aef22a14d95ce78cb5e62596010bca41f8a59e1afcac390",
+          "status": "PASS",
+          "negative_controls_rejected": "3/3",
+          "wall_time_s": 275.49
+        },
+        {
+          "engine": "Engine 3: WolframScript 15.0 (95-digit Interval[] + CenteredInterval[] Poisson-Summation Trapezoidal, a=1/2, h=1/50, L=19)",
+          "receipt_file": "certificates/c80a_engine3_wolfram_receipt.json",
+          "receipt_sha256": "564eb8d75218f427e4fc53085f0310c7391b044a107ecfe3c6999ad608ee6943",
+          "status": "PASS",
+          "negative_controls_rejected": "2/2",
+          "wall_time_s": 18.913
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "constant_id": "C_{59a}",
+      "name": "Bidisc Bohr radius K_2 (Upper Bound; untouched by Wave-9 LB)",
+      "directions": [
+        "UB"
+      ],
+      "bounds_improved": 1,
+      "sota_dec12_2026": {
+        "ref": "[Feng2026g]",
+        "ub": "0.302825279490987594821834194063173855726*",
+        "ub_exact_rational": "302825279490987594821834194063173855726/1000000000000000000000000000000000000000"
+      },
+      "new_world_record": {
+        "ub_exact_rational": "3028252794909875948218341940631738557256672769117227532257507839/10000000000000000000000000000000000000000000000000000000000000000",
+        "ub_decimal": "0.302825279490987594821834194063173855725667276911722753225750783900",
+        "strict_margin_ub_vs_sota": "-3.327231e-40",
+        "witness_summary": "Explicit degree-148 finite Schur witness (11175 terms, Cayley E=10^75, excess ~1.1186e-138)"
+      },
+      "certificate_file": "certificates/c59a_ub_wr_cert.json",
+      "certificate_sha256": "e9e0be6b4340310589bd58100e29a9b5c5ea9703d6a0ac2d2087d307bf191ba5",
+      "engines": [
+        {
+          "engine": "Engine 1: python-flint 0.9.0 (380-bit Arb exact finite Schur witness)",
+          "receipt_file": "certificates/c59a_ub_engine1_flint_receipt.json",
+          "receipt_sha256": "cdcc578a2ad8c823afb00c47ac2b799825b8f02a0058bbeb834fbe7d85b4c39e",
+          "status": "PASS",
+          "negative_controls_rejected": "4/4",
+          "wall_time_s": 0.246
+        },
+        {
+          "engine": "Engine 2: Pure Python stdlib int/Fraction/math.isqrt (ZERO floats, ZERO external libs, scale 10^95)",
+          "receipt_file": "certificates/c59a_ub_engine2_exact_int_receipt.json",
+          "receipt_sha256": "4c9205e85452e3a6a15541b59ee9545e10471978c6ccd9e2e27ad89fe38a9ccc",
+          "status": "PASS",
+          "negative_controls_rejected": "4/4",
+          "wall_time_s": 0.86
+        },
+        {
+          "engine": "Engine 3: WolframScript 15.0 (symbolic unitary-colligation proof + 105-digit built-in Interval[])",
+          "receipt_file": "certificates/c59a_ub_engine3_wolfram_receipt.json",
+          "receipt_sha256": "fcecde558d54a6d714570228c7d8ea129e2b89295fc55dfe27454e6c3931ab33",
+          "status": "PASS",
+          "negative_controls_rejected": "2/2",
+          "wall_time_s": 5.6424
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "constant_id": "C_{42a}",
+      "name": "Turan pure power sum constant (Upper Bound via Bakeas Theorem A)",
+      "directions": [
+        "UB"
+      ],
+      "bounds_improved": 1,
+      "sota_dec12_2026": {
+        "ref": "[C42rev26] (Vatopoulos 99-piece A_D96_4.json, exact FP ~0.686360743325)",
+        "ub": "0.6863607438*",
+        "ub_exact_rational": "3431803719/5000000000"
+      },
+      "new_world_record": {
+        "ub_exact_rational": "1715901857/2500000000",
+        "ub_decimal": "0.6863607428",
+        "strict_margin_ub_vs_sota": "-1.000000e-9",
+        "strict_margin_ub_vs_sota99_fp": "-5.250000e-10",
+        "certified_F_ub_engine1_c99": "0.686360742607435399",
+        "certified_F_ub_engine2_flint": "[0.686360742607568383 +/- 2.58e-19]",
+        "certified_margin_T_minus_Fub": "+1.924e-10 (>35x above eps_p1=5.38e-12)",
+        "witness_summary": "102 exact rational knots on N=147,456 (inserting 1/147456 and 3/147456 near t^beta singularity), 3-tier P=24/10/5 exact Chebyshev-norm contraction"
+      },
+      "certificate_file": "certificates/c42a_ub_wr_cert.json",
+      "certificate_sha256": "efe893f315a2adb86568c8841e21eff4a3107e224799d54457ce08b3860368dd",
+      "engines": [
+        {
+          "engine": "Engine 1: Standalone C99 + libmpfr.so.6 (320-bit directed rounding) + 4-prime 232-bit exact NTT + exact Chebyshev residual norm + 4 pthreads",
+          "receipt_file": "certificates/c42a_ub_engine1_c99_receipt.json",
+          "receipt_sha256": "2b45e46a1dc131a1718fd4fb76488636170c5f814f62f2cc924486d8485dc35a",
+          "status": "PASS",
+          "negative_controls_rejected": "4/4",
+          "wall_time_s": 736.94
+        },
+        {
+          "engine": "Engine 2: python-flint 0.9.0 (256-bit Arb + exact fmpz_poly integer convolutions + exact Chebyshev-basis residual norm)",
+          "receipt_file": "certificates/c42a_ub_engine2_flint_receipt.json",
+          "receipt_sha256": "055f6944ff1a510600e32b4967162c1b2bb7afdbfbd6345d7784b8f2e5a7b197",
+          "status": "PASS",
+          "negative_controls_rejected": "4/4",
+          "wall_time_s": 955.09
+        },
+        {
+          "engine": "Engine 3: WolframScript 15.0 (symbolic convolution/tangent/phase identities + 100-digit Interval[] Bakeas audit + exact cell-0 series)",
+          "receipt_file": "certificates/c42a_ub_engine3_wolfram_receipt.json",
+          "receipt_sha256": "61d4dc841107f7457602f8e65331519dfefacc55ca6b146831649879ec6320dd",
+          "status": "PASS",
+          "negative_controls_rejected": "2/2",
+          "wall_time_s": 6.4944
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "constant_id": "C_{83a}",
+      "name": "The Wirsing Constant (|lambda_2| of the Gauss-Kuzmin-Wirsing transfer operator)",
+      "directions": [
+        "LB",
+        "UB"
+      ],
+      "bounds_improved": 2,
+      "sota_dec12_2026": {
+        "ref": "[GKW2026] Isaia Nisoli (arXiv:2602.19435, 175 certified digits)",
+        "lb_exact_rational": "3036630028987326585974481219015562331108773522536578951882454814672269952942469109843408119343636368110982722637106169384746148597458013160652653818182378791324461398964764296/10^175",
+        "ub_exact_rational": "3036630028987326585974481219015562331108773522536578951882454814672269952942469109843408119343636368110982722637106169384746148597458013160652653818182378791324461398964764298/10^175",
+        "gap": "2e-175"
+      },
+      "new_world_record": {
+        "lb_exact_rational": "303663002898732658597448121901556233110877352253657895188245481467226995294246910984340811934363636811098272263710616938474614859745801316065265381818237879132446139896476429740950446293759490487029772877251105833517592204447240865911965077810558929579186714752925653642591844121784234492057255294269/10^300",
+        "ub_exact_rational": "303663002898732658597448121901556233110877352253657895188245481467226995294246910984340811934363636811098272263710616938474614859745801316065265381818237879132446139896476429740950446293759490487029772877251105833517592204447240865911965077810558929579186714752925653642591844121784234492057255294270/10^300",
+        "lb_decimal": "0.303663002898732658597448121901556233110877352253657895188245481467226995294246910984340811934363636811098272263710616938474614859745801316065265381818237879132446139896476429740950446293759490487029772877251105833517592204447240865911965077810558929579186714752925653642591844121784234492057255294269",
+        "ub_decimal": "0.303663002898732658597448121901556233110877352253657895188245481467226995294246910984340811934363636811098272263710616938474614859745801316065265381818237879132446139896476429740950446293759490487029772877251105833517592204447240865911965077810558929579186714752925653642591844121784234492057255294270",
+        "gap_exact": "1/10^300",
+        "strict_margin_lb_vs_sota": "+1.409504e-175",
+        "strict_margin_ub_vs_sota": "-5.904955e-176",
+        "width_reduction_vs_sota": "2e125x tighter (300 exact certified digits; +125 new certified digits beyond [GKW2026])",
+        "certified_residual_eps_ub": "6.750872034e-158",
+        "certified_temple_radius_ub": "2.355282121e-314",
+        "certified_hs_norm2_ub": 1.104347514233975,
+        "certified_spectral_gap_lb": 0.19349814959016032,
+        "witness_summary": "N=520 exact rational Laguerre trial eigenfunction in Babenko-Mayer-Roepstorff self-adjoint L^2(t/(e^t-1)dt) + Parseval weight bound s/(e^s-1) <= e^{-s} + s e^{-s} + Weber HS trace spectral gap + Temple inequality"
+      },
+      "certificate_file": "certificates/c83a_double_wr_cert.json",
+      "certificate_sha256": "f2a16d454739cc713b1936f19862b5685523b883e7432e0b77a1ad6f6f42c64b",
+      "engines": [
+        {
+          "engine": "Engine 1: python-flint 0.9.0 (650-dps Arb ball arithmetic, self-adjoint Babenko-Mayer-Roepstorff + Temple)",
+          "receipt_file": "certificates/c83a_double_wr_engine1_flint_receipt.json",
+          "receipt_sha256": "9d4694dea456a36b194b96fd4b55ae40a37f29324626cb7a6efce9005bc9567f",
+          "status": "PASS",
+          "negative_controls_rejected": "4/4",
+          "wall_time_s": 27.16
+        },
+        {
+          "engine": "Engine 2: Standalone C99 + libmpfr.so.6 (2200-bit directed-rounding intervals, zero Python/FLINT/GMP)",
+          "receipt_file": "certificates/c83a_double_wr_engine2_c99_receipt.json",
+          "receipt_sha256": "50526458d8fe9853c47d2fed4139a267061b4a34a12c4312099f71ef9bb83535",
+          "status": "PASS",
+          "negative_controls_rejected": "4/4",
+          "wall_time_s": 22.72
+        },
+        {
+          "engine": "Engine 3: WolframScript 15.0 (Exact Symbolic Proofs of Babenko-Mayer-Roepstorff + Laguerre-Bessel + Parseval + Weber HS Trace Identities + 820-Digit Monotone-Split Exact Interval[] Verification)",
+          "receipt_file": "certificates/c83a_double_wr_engine3_wolfram_receipt.json",
+          "receipt_sha256": "2c4429e85ed5251b5b87fa7da7eda1efa22ee998588c23d623d9ac261bed834b",
+          "status": "PASS",
+          "negative_controls_rejected": "2/2",
+          "wall_time_s": 73.91
+        }
+      ]
+    }
+  ],
+  "hpc_and_structural_deferrals": [
+    {
+      "constant_id": "C_{86a}",
+      "sota_dec12_2026": "LB 901112340327/500000000000 = 1.802224680654* ([Feng2026c86])",
+      "reason": "Built 16-digit zero-cancellation Arb potential U_eta (2.3e-12 vs 160-bit Arb) and 360-bit FLINT Arb LLL hunter; confirmed 14-poly PDAS measure hits [K2026] 128-poly McKee-Liang-Wu ceiling (<1.802224705451) with 0 violating new polynomials found and all 10 worst dips at analytical exclusion edges r +/- c_q/(pi*rho(r)). Breaking 1.802224680654 requires HPC-scale degree 10-14 totally real / complex-root polynomial discovery + dense SLP/RSOCP column generation."
+    },
+    {
+      "constant_id": "C_{10b}",
+      "sota_dec12_2026": "LB 1.4* ([HJN26]), UB 702449/500000 = 1.404898* ([Du2026-10b], Lean 4.36.0 formalized)",
+      "reason": "Live Dec 12 SOTA already pins K_G^C to [1.4*, 1.404898*] (width 0.0049, NOT 1.33807); strictly beating either endpoint requires large-scale multi-block complex Gaussian dual / Hermitian SDP beyond single-session budget."
+    },
+    {
+      "constant_id": "C_{94a}",
+      "sota_dec12_2026": "UB 1.570399837926* ([Song2026], 3000 scenarios, tiny cutoff 1/240), LB 1.5427809064... ([BBDEL2021])",
+      "reason": "[Song2026] already pushed [Kir2026] Lean-4-backed framework to 341 large + 641 small classes via 4h outer search; [BBDEL2021] adversary tree has documented structural rigidity ([Mar2026])."
+    },
+    {
+      "constant_id": "C_{57c} / C_{68a} / C_{13a} / C_{13b} / C_{12a}",
+      "sota_dec12_2026": "57c LB 1531/2500=0.6124* ([Du2026-57c]), 68a LB 0.52755* ([Wik2026b]), 13a LB 0.239* ([K2026]), 13b LB 0.8372* ([BlancoGomez2026]), 12a LB 0.6656*",
+      "reason": "Deferred in favor of higher-yield exact-rational analytic/spectral breakthroughs (5 untouched constants / 8 bounds triple-certified)."
+    }
+  ]
+}

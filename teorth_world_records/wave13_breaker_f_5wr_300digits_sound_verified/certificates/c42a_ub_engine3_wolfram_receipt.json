@@ -1,0 +1,15 @@
+{
+	"engine":"Engine 3: WolframScript 15.0 (symbolic convolution\/tangent\/phase identities + 100-digit Interval[] Bakeas audit + exact cell-0 series)",
+	"status":"PASS",
+	"symbolic_identities_proved":true,
+	"T_target_dec":"0.686360742800000",
+	"strict_margin_vs_sota_ub":"-1.e-9",
+	"a_Re_gamma_lo":"0.08950757485729131",
+	"d_half_max_hi":"0.5903005571242544",
+	"l0_h_hi":"0.01707260300703851",
+	"cell0_den_exact":"0.000021477207133005315352",
+	"nc1_rejected":true,
+	"nc2_rejected":true,
+	"negative_controls_passed":"2\/2",
+	"wall_time_s":6.4944
+}

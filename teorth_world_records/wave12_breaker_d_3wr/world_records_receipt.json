@@ -1,0 +1,224 @@
+{
+  "wave": "Wave-12",
+  "agent": "Analytic & Conic World-Record Breaker D",
+  "date_utc": "2026-12-13",
+  "sota_baseline_date": "2026-12-12",
+  "colab_sessions_active": 0,
+  "colab_sessions_used": 0,
+  "total_verified_world_records": 3,
+  "world_records": [
+    {
+      "constant_id": "93a",
+      "name": "Positive sign uncertainty constant in dimension one (A_+(1)^2)",
+      "direction": "upper_bound",
+      "tier": "Tier 2: Certified Finite-Witness Analytic Proof (MATH-INV-01)",
+      "solver_engine": "JordanSolver CleanRoomConicHSD (Wave-11 ZERO-MOSEK native conic IPM)",
+      "construction": "Self-Fourier even-Laguerre perturbation (K=250 exact dyadic-rational modes, denominator 2^60, T_0=2000, t_1=953361/500000=1.906722) added to SHA-256 pinned [BCK2026] degree-16,384 polynomial",
+      "exact_bound_num": "303464231402064859",
+      "exact_bound_den": "1000000000000000000",
+      "exact_bound_decimal": "0.303464231402064859",
+      "previous_sota_ref": "[Du2026-93a]",
+      "previous_sota_num": "60695981701005691",
+      "previous_sota_den": "200000000000000000",
+      "previous_sota_decimal": "0.303479908505028455",
+      "margin_exact_num": "-3919275740899",
+      "margin_exact_den": "250000000000000000",
+      "margin_decimal": "-1.5677102963596e-05",
+      "gain_multiple_vs_bck_over_du": 2.5445,
+      "certificate_path": "outputs/wave12_20261213/teorth_analytic_breaker_d/certificates/c93a_ub_K250_cert.json",
+      "certificate_sha256": "f7a327e618abbeca687b0a43b0f579bcd4ab30898d15310c5d6adecdbec43442",
+      "bck_base_sha256": "ae71adf610b66f2742021b8abcb7fb0156d79936db44b727eee18fe4891213a8",
+      "independent_verifiers": [
+        {
+          "name": "Engine 1: Julia GMP Pure-BigInt VCA + Deg-640 + 192-bit C-MPFR Block-32 Binary-Tree Order-3 Taylor-Model",
+          "status": "PASS",
+          "receipt_path": "outputs/wave12_20261213/teorth_analytic_breaker_d/certificates/c93a_K250_engine1_julia_receipt.json",
+          "receipt_sha256": "938a3a658ca537bd9ce98d8f477980c05860af88f3b7d7bbea04adcba5f4b866",
+          "cells": 17386,
+          "min_lb": "1.160669e-10",
+          "negative_controls_rejected": "4/4",
+          "elapsed_sec": 1026.17
+        },
+        {
+          "name": "Engine 2A: Standalone C99 (gcc -O3) + System libmpfr 4.2.1 + pthreads Block-32 Binary-Tree Order-3 Taylor-Model",
+          "status": "PASS",
+          "receipt_path": "outputs/wave12_20261213/teorth_analytic_breaker_d/certificates/c93a_K250_engine2a_c99_receipt.json",
+          "receipt_sha256": "167893f3319495b7334b1514333f342c7c92bb44fc371b8f42b0130659e8c931",
+          "cells": 17511,
+          "min_lb": "1.181005e-08",
+          "negative_controls_rejected": "2/2",
+          "elapsed_sec": 642.72
+        },
+        {
+          "name": "Engine 2B: Standalone WolframScript 15.0 Symbolic CountRoots + Exact Parseval M_4 + Pure-Integer Deg-640 + Interval[Pi]",
+          "status": "PASS",
+          "receipt_path": "outputs/wave12_20261213/teorth_analytic_breaker_d/certificates/c93a_K250_engine2b_wolfram_receipt.json",
+          "receipt_sha256": "9979d1a8e265276c23f9931cd524db249c74b9132e223b268657b2c1375855ee",
+          "symbolic_CountRoots_tail": 0,
+          "prefix_deg640_leaves": 23,
+          "negative_controls_rejected": "4/4",
+          "elapsed_sec": 35.58
+        }
+      ]
+    },
+    {
+      "constant_id": "97a",
+      "name": "Reciprocal Fourier extremal constant at A=4 (1 / C^+(4))",
+      "direction": "lower_bound",
+      "tier": "Tier 2: Certified Finite-Witness Analytic Proof (MATH-INV-01)",
+      "solver_engine": "106-bit IEEE Double-Double (D64, hardware-FMA TwoProd) 10-thread Mehrotra Predictor-Corrector LP Solver",
+      "construction": "Split-knot zero-ramp discontinuous piecewise-linear psi on [1, 20] (M=1,059 segments, 30 split Remez switch knots, n_p=1,090 rational heights in [-3, 1]) + L=18 exact sine-tail terms on (20, Inf) with sum|a_k| = 33.5853 < 20*pi",
+      "dual_C4_upper_bound_num": "11750175499",
+      "dual_C4_upper_bound_den": "10000000000",
+      "dual_C4_upper_bound_decimal": "1.1750175499",
+      "exact_bound_num": "10000000000",
+      "exact_bound_den": "11750175499",
+      "exact_bound_decimal": "0.85105111841529950922",
+      "previous_sota_ref": "[Du2026-97a]",
+      "previous_sota_C4_num": "11750175505",
+      "previous_sota_C4_den": "10000000000",
+      "previous_sota_num": "10000000000",
+      "previous_sota_den": "11750175505",
+      "previous_sota_decimal": "0.85105111798072670574",
+      "margin_C4_exact_num": "-3",
+      "margin_C4_exact_den": "5000000000",
+      "margin_C4_decimal": "-6.0000e-10",
+      "margin_exact_num": "12000000000",
+      "margin_exact_den": "27613324865560190399",
+      "margin_decimal": "+4.3457280347e-10",
+      "dual_primal_gap_closed_pct": 25.96,
+      "certificate_path": "outputs/wave12_20261213/teorth_analytic_breaker_d/certificates/c97a_lb_cert.json",
+      "certificate_sha256": "9463ba274cc98de3d9e303e4848fab4d4d9f9ce566793f81685df9ff394137ef",
+      "independent_verifiers": [
+        {
+          "name": "Engine 1: Standalone Julia GMP Exact Rationals + 192-bit Directed-Rounding C-MPFR Order-12 Taylor-Model",
+          "status": "PASS",
+          "receipt_path": "outputs/wave12_20261213/teorth_analytic_breaker_d/certificates/c97a_lb_engine1_julia_receipt.json",
+          "receipt_sha256": "4bd6fa8a9b807de5ceadf90a55059d3951127f235f4cf4bc04a9ee8e9e9cc0e2",
+          "cells": 2308,
+          "max_depth": 6,
+          "worst_enclosure_ub": "1.1750175498362",
+          "tail_x_max": "72",
+          "tail_upper_bound": "0.693320",
+          "negative_controls_rejected": "4/4",
+          "elapsed_sec": 33.99
+        },
+        {
+          "name": "Engine 2A: Standalone C99 (gcc -O3) + System libmpfr 4.2.1 + pthreads Order-12 Taylor-Model",
+          "status": "PASS",
+          "receipt_path": "outputs/wave12_20261213/teorth_analytic_breaker_d/certificates/c97a_lb_engine2a_c99_receipt.json",
+          "receipt_sha256": "11e08c47b938bad37e6c008536bb090aa2893d09346f333cab7cfe87410e2485",
+          "cells": 2308,
+          "max_depth": 6,
+          "worst_enclosure_ub": "1.1750175498362",
+          "tail_x_max": "72",
+          "tail_upper_bound": "0.693320",
+          "negative_controls_rejected": "4/4",
+          "elapsed_sec": 9.93
+        },
+        {
+          "name": "Engine 2B: Standalone WolframScript 15.0 Exact Rationals + 45-digit Built-in Interval[SinIntegral] Order-12 Taylor-Model",
+          "status": "PASS",
+          "receipt_path": "outputs/wave12_20261213/teorth_analytic_breaker_d/certificates/c97a_lb_engine2b_wolfram_receipt.json",
+          "receipt_sha256": "b185194b958efec75edf34107583548e554e545726aa090698534ea499ed9d34",
+          "cells": 2308,
+          "max_depth": 6,
+          "worst_enclosure_ub": "1.1750175498362",
+          "tail_x_max": "72",
+          "tail_upper_bound": "0.69332002",
+          "negative_controls_rejected": "4/4",
+          "elapsed_sec": 673.86
+        }
+      ]
+    },
+    {
+      "constant_id": "51a",
+      "name": "Erdos maximum-term constant (Erdos Problem #513)",
+      "direction": "lower_bound",
+      "tier": "Tier 2: Certified Finite-Witness Analytic Proof (MATH-INV-01)",
+      "solver_engine": "High-precision 100-dps Remez/equioscillation parameter optimization in [HT2026] Theorem 2.8 family",
+      "construction": "Two-parameter He-Tang scaling-identity entire function with K = 17840927211168413477696287/5000000000000000000000000, alpha = 39615431118102280804564879/10000000000000000000000000, N_trunc = 16 (tail <= 5.98e-85)",
+      "exact_bound_num": "2925394098372567965912019",
+      "exact_bound_den": "5000000000000000000000000",
+      "exact_bound_decimal": "0.5850788196745135931824038",
+      "previous_sota_ref": "[R2026b] (replayed [Can2026d])",
+      "previous_sota_table_decimal": "0.5850788196744",
+      "previous_sota_actual_function_ub": "0.585078819674513477028434145441",
+      "margin_vs_table_exact_num": "567965912019",
+      "margin_vs_table_exact_den": "5000000000000000000000000",
+      "margin_vs_table_decimal": "+1.135931824038e-13",
+      "margin_vs_actual_function_decimal": "+1.1615397e-16",
+      "certificate_path": "outputs/wave12_20261213/teorth_analytic_breaker_d/certificates/c51a_lb_cert.json",
+      "certificate_sha256": "be3f68168ee318f9e7b7c477be740e573f5d7344e50ac2debf7a948b293ff2a2",
+      "independent_verifiers": [
+        {
+          "name": "Engine 1: Python mpmath.iv (110-dps outward-interval algebraic Chebyshev Q(x) on [0, 1])",
+          "status": "PASS",
+          "receipt_path": "outputs/wave12_20261213/teorth_analytic_breaker_d/certificates/c51a_lb_cert.json",
+          "receipt_sha256": "be3f68168ee318f9e7b7c477be740e573f5d7344e50ac2debf7a948b293ff2a2",
+          "cells": 247,
+          "tail_upper_bound": "5.9782654107805856912e-85",
+          "negative_controls_rejected": "4/4",
+          "elapsed_sec": 25.78
+        },
+        {
+          "name": "Engine 2: Standalone WolframScript 15.0 (100-digit exact Interval[] algebraic Q(x) on [0, 1])",
+          "status": "PASS",
+          "receipt_path": "outputs/wave12_20261213/teorth_analytic_breaker_d/certificates/c51a_wolfram_receipt.json",
+          "receipt_sha256": "7b9ec59aaf3d0581ede648ee6c2018ceb9a95c8e637b7da3699cf9abfb98f9aa",
+          "cells": 170,
+          "tail_upper_bound": "5.97826541078059e-85",
+          "negative_controls_rejected": "1/1 (NC1 impossible target)",
+          "elapsed_sec": 3.50
+        }
+      ]
+    }
+  ],
+  "already_solved_skipped": [
+    {
+      "constant_id": "92a",
+      "name": "Largest probability P(X_1 + X_2 + X_3 < 2 X_4) for iid X",
+      "status": "SOLVED_EXACTLY",
+      "reference": "[ZB2026]",
+      "exact_value": "(r^3 - 6r^2 + 6r) / 4 = 0.4006953723... where r^4 - 4r^3 - 3r^2 - 2r + 2 = 0",
+      "lean4_theorem": "BeatAvg.Four.C_eq_Bstar",
+      "compute_wasted_sec": 0
+    }
+  ],
+  "tier3_diagnostics_and_hpc_calibrations": [
+    {
+      "constant_id": "86a",
+      "name": "Schur-Siegel-Smyth trace constant (LB)",
+      "live_sota_ref": "[Feng2026c86]",
+      "live_sota_value": "901112340327/500000000000 = 1.802224680654*",
+      "structural_barrier": "[K2026] proved a primal ceiling < 1.802224705451 across the entire 128-polynomial McKee-Liang-Wu family (only +2.48e-8 above [Feng2026c86]).",
+      "local_tier3_diagnostic": "1.80221545 (non-solution diagnostic using N=1,600 spectral nodes + 1,230 pullback polynomials; strictly Tier 3)",
+      "daidalos_certcomb_v2_1_budget_core_hours": 5000,
+      "hpc_strategy": "Degree 9-14 totally real + LLL complex-root auxiliary polynomial column generation beyond the 128-poly MLW family + JordanSolver high-resolution rational hat/spectral energy optimization."
+    },
+    {
+      "constant_id": "94a",
+      "name": "Online bin packing asymptotic competitive ratio (UB)",
+      "live_sota_ref": "[Song2026] (and Palomar Lean 4 [Kir2026])",
+      "live_sota_value": "1.570399837926* ([Song2026], 3,000 scenarios, tiny cutoff 1/240, 341 large + 641 small classes); 1.570479158429 ([Kir2026], Lean 4)",
+      "daidalos_certcomb_v2_1_budget_core_hours": 2500,
+      "hpc_strategy": "Lowering tiny cutoff to 1/320..1/400 (4,000-6,000 scenarios) with parallel multi-scenario bilinear LP/pricing search and exact rational GMP verification."
+    },
+    {
+      "constant_id": "68a",
+      "name": "Korenblum's constant (LB/UB)",
+      "live_sota_ref": "[Wik2026b] (LB) / [Wang2008] (UB)",
+      "live_sota_value": "0.52755* <= kappa < 0.6778994 (un-asterisked LB 0.4263 [Wik2026])",
+      "daidalos_certcomb_v2_1_budget_core_hours": 1500,
+      "hpc_strategy": "Contractive multiplier SDP on weighted Hardy spaces of the annulus (JordanSolver CleanRoomConicHSD) + sharper multi-zero Bergman extremal constructions for UB."
+    },
+    {
+      "constant_id": "1d",
+      "name": "Signed third autocorrelation constant (LB & UB)",
+      "live_sota_ref": "[Du2026-1d] (UB) / [Kir2026b] (LB)",
+      "live_sota_value": "LB 1000000000081/750000000000 = 4/3 + 1.08e-10* ([Kir2026b]); UB 1.451299567137482* ([Du2026-1d], N=13,107,200)",
+      "daidalos_certcomb_v2_1_budget_core_hours": 8000,
+      "hpc_strategy": "For LB: multi-frequency positive-quadrature mass removal beyond [Tom2026]'s 2,048-part nested-contour certificate; for UB: N >= 26,214,400 GPU Fourier-preconditioned L-BFGS + exact 4-prime NTT/Kronecker check."
+    }
+  ]
+}

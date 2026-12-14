@@ -1,0 +1,15 @@
+{
+  "constant": "C_21c",
+  "engine": "Engine 2: Standalone C99 + GNU libmpfr.so.6 1408-bit directed rounding + Analytic-Strip Poisson Summation",
+  "status": "PASS",
+  "off_axis_q_ub": "4.208e-24",
+  "krawczyk_2d_q_ub": "4.771e-36",
+  "negative_controls_rejected": "4/4",
+  "negative_controls": [
+    {"id": "NC1_off_axis_at_t_ub", "rejected": true, "detail": "Complex Banach LB failed (q=4.208e-24)"},
+    {"id": "NC2_t_ub_below_tstar", "rejected": true, "detail": "2D box outside (t_lb, t_ub)"},
+    {"id": "NC3_y0_zero_on_real_axis", "rejected": true, "detail": "off-axis disc touches real axis"},
+    {"id": "NC4_corrupted_z0", "rejected": true, "detail": "2D Krawczyk failed (q2d=1.814e-03)"}
+  ],
+  "wall_seconds": 18.319
+}

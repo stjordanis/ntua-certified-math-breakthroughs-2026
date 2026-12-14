@@ -1,0 +1,40 @@
+{
+  "constant": "C_21b",
+  "engine": "Engine 1: python-flint 0.9.0 Arb + Petras complex-ellipse acb.integral (220 dps)",
+  "certificate_sha256": "b8f2e2f7db7bd5be2a4b2e2066342fc1a1d1055933670634e3771afcbc52933c",
+  "status": "PASS",
+  "metrics": {
+    "off_axis_q_ub": 1.0988803689548046e-26,
+    "off_axis_krad_over_rho": 1.0988803689548046e-26,
+    "off_axis_y_lb": 9.100171667923649e-51,
+    "M3_off_ub": 1.144363733529809e+21,
+    "krawczyk_2d_q_ub": 8.778702314768275e-46,
+    "krawczyk_2d_kt_over_rho": 7.81000850654665e-46,
+    "krawczyk_2d_kz_over_rho": 8.77870231476858e-46,
+    "H2_lb": 4.804490234441528e-08
+  },
+  "negative_controls": [
+    {
+      "id": "NC1_off_axis_at_t_ub",
+      "rejected": true,
+      "detail": "Complex Banach LB failed: q=1.099e-26, k_rad=1.099e-50 vs rho=1.000e-76"
+    },
+    {
+      "id": "NC2_t_ub_below_tstar",
+      "rejected": true,
+      "detail": "2D Krawczyk box not strictly inside (t_lb, t_ub)"
+    },
+    {
+      "id": "NC3_y0_zero_on_real_axis",
+      "rejected": true,
+      "detail": "off-axis disc touches real axis (y0 - rho <= 0)"
+    },
+    {
+      "id": "NC4_corrupted_z0",
+      "rejected": true,
+      "detail": "2D Krawczyk failed: q2d=3.695e-05, kt=4.175e-11, kz=9.138e-06"
+    }
+  ],
+  "negative_controls_rejected": "4/4",
+  "wall_seconds": 23.783
+}

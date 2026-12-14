@@ -1,0 +1,14 @@
+{
+	"verifier":"WolframScript 15.0 Exact Integer ListConvolve[q, Reverse[D - q]]",
+	"N":6848,
+	"D":"1125899906842624",
+	"ok_length":true,
+	"ok_range_0_D":true,
+	"ok_exact_mass":true,
+	"max_integer_overlap_T":"1653076173716276148260152454012464",
+	"argmax_lag_k":242,
+	"exact_numerator":"103317260857267259266259528375779",
+	"exact_denominator":"271277228448841091920294485950464",
+	"decimal_25":"0.3808548968449498145977",
+	"passed":true
+}

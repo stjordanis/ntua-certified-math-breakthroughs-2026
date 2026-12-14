@@ -1,0 +1,61 @@
+{
+  "campaign_1a_v4": {
+    "N109568": {
+      "path": "/content/c1b_v4_N109568.json",
+      "N": 109568,
+      "D": 10000000000000000,
+      "fp64_score": 0.38085489684375595,
+      "lag": 30704,
+      "delta_vs_Qua2026": -1.2764289625266656e-11,
+      "sha256": "b9fe99861771c172089f1304c009f81fca417ee70e898cb3f9d0d3d758e58829"
+    },
+    "N219136": {
+      "path": "/content/c1b_v4_N219136.json",
+      "N": 219136,
+      "D": 10000000000000000,
+      "fp64_score": 0.38085489684375506,
+      "lag": 62432,
+      "delta_vs_Qua2026": -1.2765177803686356e-11,
+      "sha256": "1e37d4ecf956a6ff94b207ac0a066941038dd6ae47a8ba428a9d229073c2d85a"
+    }
+  },
+  "campaign_1b_scratch_zero_blur": {
+    "N16384": {
+      "path": "/content/c1b_scratch_v4_N16384.json",
+      "N": 16384,
+      "D": 10000000000000000,
+      "fp64_score": 0.3808817786713872,
+      "lag": -2687,
+      "delta_vs_Qua2026": 2.688181486693031e-05,
+      "sha256": "307332cfb2198732141a9556bb6e6f9e23dbc5db108db51631d9dc6bd20f68c4"
+    },
+    "N32768": {
+      "path": "/content/c1b_scratch_v4_N32768.json",
+      "N": 32768,
+      "D": 10000000000000000,
+      "fp64_score": 0.3808817786430453,
+      "lag": -8160,
+      "delta_vs_Qua2026": 2.6881786525045914e-05,
+      "sha256": "2a7237027fb6be44a34c75521eeed4f5f2883322bff408f198f43daf04c28728"
+    },
+    "N65536": {
+      "path": "/content/c1b_scratch_v4_N65536.json",
+      "N": 65536,
+      "D": 10000000000000000,
+      "fp64_score": 0.38088177863211314,
+      "lag": -13760,
+      "delta_vs_Qua2026": 2.6881775592901835e-05,
+      "sha256": "adbb50c1403add9b2d0b0cc8a964bcd9ce796de250fc6663a86e9893c155d4e0"
+    },
+    "N131072": {
+      "path": "/content/c1b_scratch_v4_N131072.json",
+      "N": 131072,
+      "D": 10000000000000000,
+      "fp64_score": 0.3808817786179747,
+      "lag": -26368,
+      "delta_vs_Qua2026": 2.688176145443366e-05,
+      "sha256": "032a6cc53e638f446caa0ac0c49cccff7519ef82c90d21a7c4086afdddba9ac1"
+    }
+  },
+  "total_wall_sec": 271.56
+}

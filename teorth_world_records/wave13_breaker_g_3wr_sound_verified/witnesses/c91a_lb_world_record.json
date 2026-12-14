@@ -1,0 +1,40 @@
+{
+  "constant": "91a",
+  "name": "Average Binary Edit Distance Lower Bound (Gap-Debt + Canonical op_lex + Even Walsh First Moment)",
+  "sota_reference": "[Pin2026] 0.265988*",
+  "certified_lb_rational": "5397/20000",
+  "certified_lb_decimal": "0.269850",
+  "margin_vs_sota": "+0.003862",
+  "W_DEP": 4,
+  "R_WIN": 4,
+  "n_states": 1674936,
+  "n_walsh": 8,
+  "x_num": 44663232,
+  "x_den": 100000000,
+  "t_num": 111488653,
+  "t_den": 100000000,
+  "gamma_num": 5397,
+  "gamma_den": 20000,
+  "theta_den": 100000000,
+  "walsh_masks": [
+    3,
+    5,
+    9,
+    15,
+    17,
+    23,
+    27,
+    29
+  ],
+  "theta_num": [
+    3437996,
+    1973752,
+    927973,
+    241491,
+    584833,
+    -92134,
+    215371,
+    -93191
+  ],
+  "v_bin": "c91a_v_int64.bin"
+}

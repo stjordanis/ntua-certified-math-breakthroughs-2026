@@ -1,0 +1,465 @@
+{
+  "schema_version": "wave15_soundness_referee_verdict/1.0",
+  "audit_date_utc": "2026-12-13T23:45:00Z",
+  "role": "Wave-15 Independent Hostile Zero-Trust Soundness Referee",
+  "target_release": "Zenodo v1.1 (10.5281/zenodo.25161967) & ZIB MIPLIB 2017 Review",
+  "invariants_honored": {
+    "memgraph_mutated": false,
+    "canonical_external_repos_mutated": false,
+    "papers_mutated": false,
+    "writes_confined_to_output_dir": true,
+    "zero_pii_hostnames_raw_local_paths": true
+  },
+  "summary": {
+    "wave13_newly_audited_claims": 8,
+    "wave13_newly_audited_sound_verified": 8,
+    "wave13_consolidated_breaker_g_claims": 3,
+    "wave13_consolidated_sound_verified": 3,
+    "total_wave13_claims_sound_verified": 11,
+    "rejected_claims": 0,
+    "needs_repair_mathematical_claims": 0,
+    "mandatory_v1_1_verifier_patches": [
+      "xmas10_half16_replay.cpp -> xmas10_half16_replay_hardened_v1_1.cpp (live 3-bit broken-profile component overflow at nc=9 fixed with 4-bit 64-bit packing; mathematical OPT >= -498 bounds independently re-verified bit-exact on both xmas10 & xmas10-2)",
+      "verify_10c_engine1_arb.py -> verify_10c_hardened_v1_1.py (Wave-14b patch re-verified: C10C_HARDENED_V1_1_CERTIFIED_OK, 7/7 NCs)",
+      "verify_91a_engine1_c99_int128.c -> verify_91a_engine1_hardened_v1_1.c (Wave-14b patch re-verified: C91A_ENGINE1_HARDENED_V1_1_CERTIFIED_OK, 6/6 NCs + forged PoC rejected)"
+    ],
+    "non_blocking_v1_1_hygiene_notes": [
+      "verify_42a_engine1_c99.c & verify_42a_engine2_flint.py: replace double/float S_B/S_M sums with MPFR_RNDU/arb (max rounding delta < 1e-21 vs +1.924e-10 certified margin)",
+      "verify_genus_certificate.py: keep Convention A and Convention B deg>=4 corner-linking tables separate (genus-sym-g62-2.mps.gz independently verified 100% pure Convention A)",
+      "verify_xmas10_certificate.py: explicitly assert flow_bal_lb_when_on == set(range(1,899)) and 1-to-1 flow bijection (both verified on raw xmas10 & xmas10-2 MPS)",
+      "verify_59a_engine2_exact_int.py, verify_16a_engine1_flint.py, verify_80a_engine1_flint.py: replace main() asserts with explicit RuntimeError raises for python -O safety"
+    ]
+  },
+  "claims": [
+    {
+      "id": "W13-MIPLIB-1",
+      "part": "A",
+      "name": "genus-sym-g62-2 (OPT = -38 CLOSED)",
+      "epistemic_tier": "Tier 2 (Certified Finite Instance Global Optimality)",
+      "verdict": "SOUND_VERIFIED",
+      "verifier_patch_required": false,
+      "artifacts": {
+        "raw_mps": {
+          "path": "outputs/wave13_20261213/miplib_open_closer/instances/genus-sym-g62-2.mps.gz",
+          "bytes": 1596247,
+          "sha256": "fa5e5a27ac21e571f6561fc9a26b6148f0c88276e656baf1cd51633cd3168d2e",
+          "decompressed_sha256": "c03915e8f586de14ee51e4e0ebfb7f0557b0a1d46ef36bd798ed051cba361fc6"
+        },
+        "dual_cert_json": {
+          "path": "outputs/wave13_20261213/miplib_open_closer/certificates/genus-sym-g62-2_cert_bundle.json",
+          "bytes": 6727423,
+          "sha256": "394b59cab026b904774220bafade808c6b06f59db8bb431629308a860ba6f9a0"
+        },
+        "dual_cert_gz": {
+          "path": "outputs/wave13_20261213/miplib_open_closer/certificates/genus-sym-g62-2_cert_bundle.json.gz",
+          "bytes": 2316764,
+          "sha256": "2266d6f924288b67da3e049536b34c691fbcc2647249c446e4e7f45746305d75"
+        },
+        "primal_sol": {
+          "path": "outputs/wave13_20261213/miplib_open_closer/certificates/genus-sym-g62-2_sol5_38.sol.gz",
+          "bytes": 2071,
+          "sha256": "13e9fec7ef58e0f9b86e46411a3930c27a15301b74e4621f3e35e4f9b10633b4"
+        },
+        "verifier": {
+          "path": "outputs/wave13_20261213/miplib_open_closer/scripts/verify_genus_certificate.py",
+          "sha256": "81361a9144900ca372dfbafe3eed202a0940acb762ba99e536b1bdb00baf809c"
+        }
+      },
+      "commands_run": [
+        "python outputs/wave15_20261214/soundness_referee_wave13_complete/audit_genus_cleanroom.py",
+        "python outputs/wave13_20261213/miplib_open_closer/scripts/verify_genus_certificate.py outputs/wave13_20261213/miplib_open_closer/instances/genus-sym-g62-2.mps.gz outputs/wave13_20261213/miplib_open_closer/certificates/genus-sym-g62-2_cert_bundle.json",
+        "python -O outputs/wave13_20261213/miplib_open_closer/scripts/verify_genus_certificate.py outputs/wave13_20261213/miplib_open_closer/instances/genus-sym-g62-2.mps.gz outputs/wave13_20261213/miplib_open_closer/certificates/genus-sym-g62-2_cert_bundle.json",
+        "python outputs/wave13_20261213/miplib_open_closer/scripts/canary_genus_verifier.py"
+      ],
+      "verification_results": {
+        "dual_python_std_pass": true,
+        "dual_python_std_sec": 9.0,
+        "dual_python_O_pass": true,
+        "dual_python_O_sec": 9.48,
+        "canaries_forged_accepted": "0/10",
+        "strict_deg_ge4_convention": "100% pure Convention A (32/32 vertices)",
+        "primal_exact_obj": -38,
+        "primal_int_and_bound_violations": 0,
+        "primal_non_triangle_row_violations": "0/78467",
+        "primal_triangle_rows_raw_mps_residual": "1/10^15 (1e-15 on 5 rows c3242,c3255,c3258,c3266,c3272 due to raw MPS -0.333333333333333)",
+        "primal_exact_one_third_violations": "0/78472",
+        "dual_tolerance_soundness": "Exact F(pi) <= 38 (obj >= -38) for ALL tol in [0, 1/3) and exact -1/3; worst leaf margin 0.000304 below 172"
+      }
+    },
+    {
+      "id": "W13-MIPLIB-2",
+      "part": "A",
+      "name": "xmas10 (OPT >= -498 WR Dual + Exact -497 Primal)",
+      "epistemic_tier": "Tier 2 (Certified Finite Dual Bound + Exact Zero-Violation Primal)",
+      "verdict": "SOUND_VERIFIED",
+      "verifier_patch_required": true,
+      "verifier_patch_artifact": {
+        "path": "outputs/wave15_20261214/soundness_referee_wave13_complete/xmas10_half16_replay_hardened_v1_1.cpp",
+        "sha256": "bc1bfd5e2648310e4154eec4a41f64b3848bc35b23dadf476ecc46fa2fc78356",
+        "bug_caught": "Legacy 3-bit xmas10_half16_replay.cpp overflows at 9 simultaneous broken-profile components on H=16 (observed 7 times on strip [0,15]; constructive 167-cell acyclic PoC caused legacy replay to return NEG_INF=-288230376151711744, while 4-bit hardened replay returns exact 167)."
+      },
+      "artifacts": {
+        "raw_mps": {
+          "path": "outputs/wave13_20261213/miplib_open_closer/instances/xmas10.mps.gz",
+          "bytes": 226412,
+          "sha256": "145390d17984c22c426e82b45f63ede4e311f5f064a1e99c3222b9fee87ef414",
+          "decompressed_sha256": "84d3f349b4da1bce21265ebc5cc702d9d8f9e0fceae5ae6343ba3823ab171f00"
+        },
+        "primal_sol": {
+          "path": "outputs/wave13_20261213/miplib_open_closer/certificates/xmas10_sol2_497.sol.gz",
+          "bytes": 6039,
+          "sha256": "d460fb75d5ac0026ecb3f12ecc3d9583d47276a09f61393b5e5365a25c67d5aa"
+        },
+        "dual_cert_500": {
+          "path": "outputs/wave13_20261213/miplib_open_closer/certificates/xmas10_dw_h10_10_10_cert.json",
+          "sha256": "4144ea11a687dd3a66bd140241cfd36437782fe07d9a82acca342a729e50d978"
+        },
+        "dual_cert_498_tr": {
+          "path": "outputs/wave13_20261213/miplib_open_closer/certificates/xmas10_half_h16_14_tr_cert.json",
+          "sha256": "6a3d31076f14bfc48227fa9e67f15e99dc21ba9af00ce4b492ecf8718d778300"
+        },
+        "legacy_verifier": {
+          "path": "outputs/wave13_20261213/miplib_open_closer/scripts/verify_xmas10_certificate.py",
+          "sha256": "f4dfe1788941e2804794f02f6b833c469333e16e56bc457c0cee29ca7feed1ae"
+        },
+        "legacy_replay_cpp": {
+          "path": "outputs/wave13_20261213/miplib_open_closer/scripts/xmas10_half16_replay.cpp",
+          "sha256": "076a0d4cfbb217831723721ab60c8f7710228d06d825b52d24ff18dc494439be"
+        }
+      },
+      "commands_run": [
+        "python outputs/wave15_20261214/soundness_referee_wave13_complete/audit_xmas10_cleanroom.py",
+        "python3 outputs/wave13_20261213/miplib_open_closer/scripts/verify_xmas10_certificate.py outputs/wave13_20261213/miplib_open_closer/instances/xmas10.mps.gz outputs/wave13_20261213/miplib_open_closer/certificates/xmas10_dw_h10_10_10_cert.json <xmas10_cert_replay_v2>",
+        "python3 outputs/wave13_20261213/miplib_open_closer/scripts/canary_xmas10_verifier.py outputs/wave13_20261213/miplib_open_closer/instances/xmas10.mps.gz outputs/wave13_20261213/miplib_open_closer/certificates/xmas10_dw_h10_10_10_cert.json <xmas10_cert_replay_v2>",
+        "python3 outputs/wave13_20261213/miplib_open_closer/scripts/verify_xmas10_certificate.py outputs/wave13_20261213/miplib_open_closer/instances/xmas10.mps.gz outputs/wave13_20261213/miplib_open_closer/certificates/xmas10_half_h16_14_tr_cert.json <cleanroom_xmas10_dp_4bit>",
+        "python3 outputs/wave15_20261214/soundness_referee_wave13_complete/test_xmas10_3bit_overflow_poc.py <legacy_3bit> <hardened_4bit>"
+      ],
+      "verification_results": {
+        "primal_exact_obj": -497,
+        "primal_violations": "0/9080 rows, 0 int, 0 bound",
+        "raw_mps_flow_bijection_and_interior_bal_1_898": true,
+        "cert_500_verified_sec": 22.68,
+        "canaries_forged_accepted": "0/18",
+        "cert_498_tr_4bit_cleanroom_bit_exact_pass": true,
+        "cert_498_tr_exact_bound": "498318329/1000000 (const=1543401, strips=[270427939, 226346989]) -> OPT >= -498",
+        "cert_498_tr_4bit_wall_sec": 386.22,
+        "strip0_max_nc_seen": 9,
+        "strip0_states_with_nc_ge_9": 7,
+        "poc_3bit_bug_reproduced_and_4bit_patch_verified": true
+      }
+    },
+    {
+      "id": "W13-MIPLIB-3",
+      "part": "A",
+      "name": "xmas10-2 (OPT >= -498 WR Dual + Exact -497 Primal)",
+      "epistemic_tier": "Tier 2 (Certified Finite Dual Bound + Exact Zero-Violation Primal)",
+      "verdict": "SOUND_VERIFIED",
+      "verifier_patch_required": true,
+      "verifier_patch_artifact": {
+        "path": "outputs/wave15_20261214/soundness_referee_wave13_complete/xmas10_half16_replay_hardened_v1_1.cpp",
+        "sha256": "bc1bfd5e2648310e4154eec4a41f64b3848bc35b23dadf476ecc46fa2fc78356"
+      },
+      "artifacts": {
+        "raw_mps": {
+          "path": "outputs/wave13_20261213/miplib_open_closer/instances/xmas10-2.mps.gz",
+          "bytes": 190983,
+          "sha256": "6d47c225fcef5745db70fd0f6adbeafc6a0b23f6edbd253be895c16042e5ee45",
+          "decompressed_sha256": "30908caeca50a99f59d0b0216015ace8fed0771d823e8c6dd9347363e6064e12"
+        },
+        "primal_sol": {
+          "path": "outputs/wave13_20261213/miplib_open_closer/certificates/xmas10-2_exact_497.sol.gz",
+          "bytes": 5404,
+          "sha256": "8546e09890047e305cb02bac7d22f1dc995a6d0bd021be9ac9ecc436ff238984"
+        },
+        "dual_cert_498_tr2": {
+          "path": "outputs/wave13_20261213/miplib_open_closer/certificates/xmas10_half_h16_14_tr2_cert.json",
+          "sha256": "ff1fe73c0d1e73e4643c41557f550f091871cecf3878f69dc1dc7f3c198c80bb"
+        }
+      },
+      "commands_run": [
+        "python outputs/wave15_20261214/soundness_referee_wave13_complete/audit_xmas10_cleanroom.py",
+        "python3 -O outputs/wave13_20261213/miplib_open_closer/scripts/verify_xmas10_certificate.py outputs/wave13_20261213/miplib_open_closer/instances/xmas10-2.mps.gz outputs/wave13_20261213/miplib_open_closer/certificates/xmas10_dw_h10_10_10_cert.json <xmas10_cert_replay_v2>",
+        "python3 -O outputs/wave13_20261213/miplib_open_closer/scripts/verify_xmas10_certificate.py outputs/wave13_20261213/miplib_open_closer/instances/xmas10-2.mps.gz outputs/wave13_20261213/miplib_open_closer/certificates/xmas10_half_h16_14_tr2_cert.json <cleanroom_xmas10_dp_4bit>"
+      ],
+      "verification_results": {
+        "primal_exact_obj": -497,
+        "primal_violations": "0/8184 rows, 0 int, 0 bound",
+        "raw_mps_grid_matches_xmas10_sha256": true,
+        "cert_500_O_verified_sec": 26.25,
+        "cert_498_tr2_4bit_cleanroom_O_bit_exact_pass": true,
+        "cert_498_tr2_exact_bound": "498219278/1000000 (const=1561938, strips=[270346637, 226310703]) -> OPT >= -498",
+        "cert_498_tr2_4bit_wall_sec": 472.33,
+        "strip0_max_nc_seen": 9,
+        "strip0_states_with_nc_ge_9": 7
+      }
+    },
+    {
+      "id": "W13-BF-1",
+      "part": "B",
+      "name": "C_{83a} (Wirsing GKW Constant |lambda_2| — 300 Exact Certified Digits, LB & UB)",
+      "epistemic_tier": "Tier 2 (Certified Spectral Enclosure)",
+      "verdict": "SOUND_VERIFIED",
+      "verifier_patch_required": false,
+      "artifacts": {
+        "certificate": {
+          "path": "outputs/wave13_20261213/teorth_analytic_breaker_f/certificates/c83a_double_wr_cert.json",
+          "bytes": 68049,
+          "sha256": "f2a16d454739cc713b1936f19862b5685523b883e7432e0b77a1ad6f6f42c64b"
+        },
+        "engine1_flint": {
+          "path": "outputs/wave13_20261213/teorth_analytic_breaker_f/scripts/verify_83a_engine1_flint.py",
+          "sha256": "69a3a7543fa98ffd226f51fbd62213866fdfd3324103fec995946eb3a0f4fa36"
+        }
+      },
+      "commands_run": [
+        "python outputs/wave15_20261214/soundness_referee_wave13_complete/audit_83a_59a.py"
+      ],
+      "verification_results": {
+        "engine1_flint_reexec_pass": true,
+        "engine1_main_wall_sec": 14.37,
+        "engine1_ncs_rejected": "4/4",
+        "hs_norm2_ub": 1.104347514233975,
+        "spectral_gap_lb": 0.19349814959016032,
+        "eps_ub": "6.750872034e-158",
+        "temple_rad_ub": "2.355282121e-314",
+        "cleanroom_mpmath_direct_bessel_quad_35d_max_err": 0.0,
+        "matches_nisoli_2026_all_175_digits": true,
+        "strict_beats_nisoli_2026_lb_and_ub": true
+      }
+    },
+    {
+      "id": "W13-BF-2",
+      "part": "B",
+      "name": "C_{59a} UB (Bidisc Bohr Radius K_2 — 64 Exact Certified Digits)",
+      "epistemic_tier": "Tier 2 (Certified Finite Rational Schur Witness)",
+      "verdict": "SOUND_VERIFIED",
+      "verifier_patch_required": false,
+      "artifacts": {
+        "certificate": {
+          "path": "outputs/wave13_20261213/teorth_analytic_breaker_f/certificates/c59a_ub_wr_cert.json",
+          "bytes": 967,
+          "sha256": "e9e0be6b4340310589bd58100e29a9b5c5ea9703d6a0ac2d2087d307bf191ba5"
+        },
+        "engine2_pure_int": {
+          "path": "outputs/wave13_20261213/teorth_analytic_breaker_f/scripts/verify_59a_engine2_exact_int.py",
+          "sha256": "7807b8092a3973a2b19572ff542afd70271ac9532db3fedc516eede0b3b5e91a"
+        }
+      },
+      "commands_run": [
+        "python outputs/wave15_20261214/soundness_referee_wave13_complete/audit_83a_59a.py"
+      ],
+      "verification_results": {
+        "engine2_pure_int_reexec_pass": true,
+        "engine2_ncs_rejected": "4/4",
+        "cleanroom_3x3_unitary_colligation_mpmath_iv_pass": true,
+        "cleanroom_f_excess_lo": 1.1185780340030287e-138,
+        "strict_beats_feng2026g": true,
+        "margin_vs_feng2026g": -3.3272308827724678e-40
+      }
+    },
+    {
+      "id": "W13-BF-3",
+      "part": "B",
+      "name": "C_{42a} UB (Turan Pure Power Sum — 1715901857/2500000000 = 0.6863607428, 102 Knots)",
+      "epistemic_tier": "Tier 2 (Bakeas Theorem A Limiting Volterra Criterion)",
+      "verdict": "SOUND_VERIFIED",
+      "verifier_patch_required": false,
+      "artifacts": {
+        "certificate": {
+          "path": "outputs/wave13_20261213/teorth_analytic_breaker_f/certificates/c42a_ub_wr_cert.json",
+          "bytes": 3723,
+          "sha256": "efe893f315a2adb86568c8841e21eff4a3107e224799d54457ce08b3860368dd"
+        },
+        "engine1_c99": {
+          "path": "outputs/wave13_20261213/teorth_analytic_breaker_f/scripts/verify_42a_engine1_c99.c",
+          "sha256": "034dd1f9e68234d5ae9693dd2e1b57750bff5fbba409a6e4f52408f3a55a3d29"
+        },
+        "engine2_flint": {
+          "path": "outputs/wave13_20261213/teorth_analytic_breaker_f/scripts/verify_42a_engine2_flint.py",
+          "sha256": "64fb8530686f0ba482effddcd6dd62a7fd13dd8dec6a82e1a3c9019c07eed13b"
+        },
+        "engine3_wolfram": {
+          "path": "outputs/wave13_20261213/teorth_analytic_breaker_f/scripts/verify_42a_engine3_wolfram.wl",
+          "sha256": "5571fd5db9590cd61e936aa9d66e6b4a40756ad85f7b3152e69313258e56ecb5"
+        }
+      },
+      "commands_run": [
+        "julia outputs/wave15_20261214/soundness_referee_wave13_complete/audit_42a_breaker_f_cleanroom.jl",
+        "python outputs/wave15_20261214/soundness_referee_wave13_complete/audit_42a_breaker_f_fast.py"
+      ],
+      "verification_results": {
+        "bakeas_hypotheses_256bit_directed_rounding_pass": true,
+        "strict_beats_c42rev26_and_breaker_g": true,
+        "cell0_den_256bit_matches_wolfram_20_digits": "2.1477207133005315352e-5",
+        "cleanroom_p1_abs": 0.1875633695437926,
+        "engine1_p1_abs_ub": 0.1875633695491461,
+        "cleanroom_den": 0.2732722866498638,
+        "engine1_den_lb": 0.2732722865771813,
+        "cleanroom_F": 0.6863607424052931,
+        "engine1_F_ub": 0.6863607426074354,
+        "engine2_F_ub": 0.6863607426075684,
+        "target_T": 0.6863607428,
+        "T_minus_cleanroom_F": 3.947e-10,
+        "non_blocking_hygiene_note": "S_B/S_M double sums in Phase 5 shift F_ub by < 1e-21 vs +1.924e-10 certified margin; recommend MPFR_RNDU/arb upgrade in v1.1."
+      }
+    },
+    {
+      "id": "W13-BF-4",
+      "part": "B",
+      "name": "C_{16a} (Brezis-Gallouet-Wainger T^2 — 52 Exact Certified Digits, LB & UB)",
+      "epistemic_tier": "Tier 2 (Certified Variational Enclosure)",
+      "verdict": "SOUND_VERIFIED",
+      "verifier_patch_required": false,
+      "artifacts": {
+        "certificate": {
+          "path": "outputs/wave13_20261213/teorth_analytic_breaker_f/certificates/c16a_double_wr_cert.json",
+          "bytes": 124917,
+          "sha256": "6eb2e20f1e5660d968a270725c7fcf00534de0eb2b90e0e71ec29d2d887c139d"
+        },
+        "engine1_flint": {
+          "path": "outputs/wave13_20261213/teorth_analytic_breaker_f/scripts/verify_16a_engine1_flint.py",
+          "sha256": "ce538e556217f3377b38595291968be807ef61a39e7510e2e1d695f424169a2f"
+        }
+      },
+      "commands_run": [
+        "python outputs/wave15_20261214/soundness_referee_wave13_complete/audit_16a_80a.py"
+      ],
+      "verification_results": {
+        "definition_fidelity_vs_16a_md": "Exact match to [BDZ2013] Thm 3.8 / [Pat2026d] (max over delta >= 1 on [0,2pi]^2)",
+        "engine1_flint_reexec_pass": true,
+        "engine1_intervals_checked": 487,
+        "engine1_ncs_rejected": "4/4",
+        "cleanroom_mpmath_euler_maclaurin_60d": "2.1562255281542129561227786454810810172761976288953056451402",
+        "strictly_inside_52d_bracket": true,
+        "ub_5_interval_spotcheck_pass": true,
+        "strict_beats_pat2026d_lb_and_ub": true
+      }
+    },
+    {
+      "id": "W13-BF-5",
+      "part": "B",
+      "name": "C_{80a} (Zero-Margin Ising Perceptron Capacity alpha_* — 50 Exact Certified Digits, LB & UB)",
+      "epistemic_tier": "Tier 2 (Certified Gardner Root Bracket under [Shm2026] Thm 1.1)",
+      "verdict": "SOUND_VERIFIED",
+      "verifier_patch_required": false,
+      "artifacts": {
+        "certificate": {
+          "path": "outputs/wave13_20261213/teorth_analytic_breaker_f/certificates/c80a_double_wr_cert.json",
+          "bytes": 1896,
+          "sha256": "bf38beac893915e011999dfa310cb329fff0ff72c6a74ff98b68918d8b36c40b"
+        },
+        "engine1_flint": {
+          "path": "outputs/wave13_20261213/teorth_analytic_breaker_f/scripts/verify_80a_engine1_flint.py",
+          "sha256": "fec728d879b793e2728e6b010ff1d5a025f739180d2fa30221b4f9d6db35e42b"
+        }
+      },
+      "commands_run": [
+        "python outputs/wave15_20261214/soundness_referee_wave13_complete/audit_16a_80a.py"
+      ],
+      "verification_results": {
+        "transfer_basis_fidelity_vs_80a_md": "Identical [Shm2026] Thm 1.1 transfer basis as live SOTA [Fen2026] (explicit caveat preserved)",
+        "engine1_flint_reexec_pass": true,
+        "engine1_ncs_rejected": "4/4",
+        "shmalo_rect_contraction_dT_dq": "[0.74 +/- 9.29e-3]",
+        "shmalo_rect_envelope_E2": "[-1.087 +/- 3.19e-4]",
+        "cleanroom_mpmath_75dps_bracket_pass": true,
+        "cleanroom_lb_F": "+4.88997086701e-51",
+        "cleanroom_ub_F": "-5.97780933147e-51",
+        "strict_beats_fen2026_lb_and_ub": true
+      }
+    },
+    {
+      "id": "W13-BG-1",
+      "part": "C",
+      "name": "C_{10c} UB (Spencer Discrepancy — All-n 1157/400 & Asymptotic 14121/5000)",
+      "epistemic_tier": "Tier 2 (Certified Barrier / Potential)",
+      "verdict": "SOUND_VERIFIED",
+      "verifier_patch_required": false,
+      "artifacts": {
+        "witness": {
+          "path": "outputs/wave13_20261213/teorth_combinatorial_breaker_g/witnesses/c10c_ub_world_record.json",
+          "bytes": 1441,
+          "sha256": "ffe38ffbbf833ba096d1dfd61d2ee55e6ced26690df60f98b7212e1a44b273fd"
+        },
+        "hardened_v1_1_verifier": {
+          "path": "outputs/wave14_20261213/wsl_pro_fleet/w14b_soundness_finalizer/verify_10c_hardened_v1_1.py",
+          "bytes": 27154,
+          "sha256": "0dfa9e1c488bfae9438f4012bc5c21ec38a0a7df85be4df9ccbbdcd5817bc334"
+        }
+      },
+      "commands_run": [
+        "python outputs/wave14_20261213/wsl_pro_fleet/w14b_soundness_finalizer/verify_10c_hardened_v1_1.py --witness outputs/wave13_20261213/teorth_combinatorial_breaker_g/witnesses/c10c_ub_world_record.json"
+      ],
+      "verification_results": {
+        "verdict_token": "C10C_HARDENED_V1_1_CERTIFIED_OK",
+        "backend": "flint.arb(256-bit)",
+        "ncs_rejected": "7/7 (including NC7 nonconvex gluing counterexample)",
+        "wall_sec": 28.1
+      }
+    },
+    {
+      "id": "W13-BG-2",
+      "part": "C",
+      "name": "C_{91a} LB (Average Binary Edit Distance — 5397/20000 = 0.269850)",
+      "epistemic_tier": "Tier 2 (Certified Collatz-Wielandt Spectral Majorant)",
+      "verdict": "SOUND_VERIFIED",
+      "verifier_patch_required": false,
+      "artifacts": {
+        "witness_json": {
+          "path": "outputs/wave13_20261213/teorth_combinatorial_breaker_g/witnesses/c91a_lb_world_record.json",
+          "bytes": 784,
+          "sha256": "b7559de2c6ef746b65cccc28c85b981659e0341c88b3edb0ea564af2e4d8c28f"
+        },
+        "witness_bin": {
+          "path": "outputs/wave13_20261213/teorth_combinatorial_breaker_g/witnesses/c91a_v_int64.bin",
+          "bytes": 13399488,
+          "sha256": "1f0db3db7aa2df0ae88945ce02f7a2308cb3bd2f3d1596708846eeff540a9405"
+        },
+        "hardened_v1_1_verifier_c": {
+          "path": "outputs/wave14_20261213/wsl_pro_fleet/w14b_soundness_finalizer/verify_91a_engine1_hardened_v1_1.c",
+          "bytes": 40078,
+          "sha256": "4064605ea7d30d81cf8dded8f2762e2d038d16a206de5c474b00c563c47eaac2"
+        },
+        "forged_poc_bin": {
+          "path": "outputs/wave14_20261213/wsl_pro_fleet/w14_soundness_referee_wave13/c91a_forged_v_poc.bin",
+          "bytes": 13399488,
+          "sha256": "d3cd11a307cd051cd260f83bfc559377c477c44397fecde4886ab6ca57e302b4"
+        }
+      },
+      "commands_run": [
+        "outputs/wave14_20261213/wsl_pro_fleet/w14b_soundness_finalizer/v91_e1_hardened_v1_1 outputs/wave13_20261213/teorth_combinatorial_breaker_g/witnesses/c91a_lb_world_record.json outputs/wave13_20261213/teorth_combinatorial_breaker_g/witnesses/c91a_v_int64.bin",
+        "outputs/wave14_20261213/wsl_pro_fleet/w14b_soundness_finalizer/v91_e1_hardened_v1_1 outputs/wave13_20261213/teorth_combinatorial_breaker_g/witnesses/c91a_lb_world_record.json outputs/wave14_20261213/wsl_pro_fleet/w14_soundness_referee_wave13/c91a_forged_v_poc.bin"
+      ],
+      "verification_results": {
+        "verdict_token": "C91A_ENGINE1_HARDENED_V1_1_CERTIFIED_OK",
+        "states_verified": 1674936,
+        "edges_verified": 6454129,
+        "cw_violations": 0,
+        "ncs_rejected": "6/6",
+        "forged_poc_rejected": true,
+        "forged_poc_rc": 1
+      }
+    },
+    {
+      "id": "W13-BG-3",
+      "part": "C",
+      "name": "C_{42a} UB (Breaker G — 686360743/1000000000 = 0.6863607430, 110 pieces; superseded by Breaker F 0.6863607428)",
+      "epistemic_tier": "Tier 2 (Bakeas Theorem A Limiting Volterra Criterion)",
+      "verdict": "SOUND_VERIFIED",
+      "verifier_patch_required": false,
+      "artifacts": {
+        "witness_json": {
+          "path": "outputs/wave13_20261213/teorth_combinatorial_breaker_g/witnesses/c42a_ub_world_record.json",
+          "bytes": 4161,
+          "sha256": "a3f02b94e8b821a9be4e14ccaecf634421b3b664d2c17f32a433ef03e0a55b68"
+        }
+      },
+      "commands_run": [
+        "Consolidated from Wave-14 clean-room Julia audit (audit_42a.jl, audit_42a_denom.jl) and Wave-13 dual zero-float receipts (4/4 NCs each)"
+      ],
+      "verification_results": {
+        "status": "SOUND_VERIFIED (superseded within Wave-13 by Breaker F 1715901857/2500000000 = 0.6863607428)"
+      }
+    }
+  ]
+}

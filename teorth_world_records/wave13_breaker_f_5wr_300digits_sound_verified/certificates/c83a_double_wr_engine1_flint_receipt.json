@@ -1,0 +1,44 @@
+{
+  "engine": "Engine 1: python-flint 0.9.0 (650-dps Arb ball arithmetic, self-adjoint Babenko-Mayer-Roepstorff + Temple)",
+  "status": "PASS",
+  "cert_sha256": "f2a16d454739cc713b1936f19862b5685523b883e7432e0b77a1ad6f6f42c64b",
+  "main": {
+    "label": "MAIN",
+    "passed": true,
+    "hs_norm2_ub": 1.104347514233975,
+    "other_eig_abs_ub": 0.11016485330857236,
+    "spectral_gap_lb": 0.19349814959016032,
+    "phi_norm2": "[2.1455581195591088069 +/- 1.53e-20]",
+    "pg_err_ub": "4.871354854e-326",
+    "eps_ub": "6.750872034e-158",
+    "temple_rad_ub": "2.355282121e-314",
+    "C83_certified_310d": "[0.303663002898732658597448121901556233110877352253657895188245481467226995294246910984340811934363636811098272263710616938474614859745801316065265381818237879132446139896476429740950446293759490487029772877251105833517592204447240865911965077810558929579186714752925653642591844121784234492057255294269100406577880 +/- 7.65e-314]",
+    "margin_C83_minus_Clb": "1.004065779e-301",
+    "margin_Cub_minus_C83": "8.995934221e-301",
+    "wall_time_s": 6.37
+  },
+  "negative_controls": [
+    {
+      "name": "NC1_Clb_too_high",
+      "rejected": true,
+      "reason": "Certified C_83 lower endpoint does not exceed C_lb (margin=[-8.995934221e-301 +/- 2.00e-311])"
+    },
+    {
+      "name": "NC2_Cub_too_low",
+      "rejected": true,
+      "reason": "Certified C_83 upper endpoint does not fall below C_ub (margin=[-1.004065779e-301 +/- 2.00e-311])"
+    },
+    {
+      "name": "NC3_corrupt_eigenvector",
+      "rejected": true,
+      "reason": "Certified C_83 lower endpoint does not exceed C_lb (margin=[+/- 7.79e-70])"
+    },
+    {
+      "name": "NC4_Clb_at_sota",
+      "rejected": true,
+      "reason": "C_lb does not strictly beat [GKW2026] SOTA LB"
+    }
+  ],
+  "negative_controls_passed": "4/4",
+  "total_wall_time_s": 27.16
+}

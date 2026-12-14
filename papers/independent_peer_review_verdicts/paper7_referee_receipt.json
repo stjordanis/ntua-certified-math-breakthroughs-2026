@@ -1,0 +1,382 @@
+{
+  "paper_id": "paper7_teorth_optimization_and_alphaevolve_records",
+  "reviewer_role": "Independent Adversarial Scientific Peer Reviewer (Math. Comp. / Experimental Math. Standard)",
+  "review_date_utc": "2026-12-13T00:18:00Z",
+  "verdict": "ACCEPT",
+  "round1_verdict": "MINOR_REVISION",
+  "final_verdict": "ACCEPT",
+  "verdict_rationale": "Round 2 Re-Review PASSED unconditionally (14/14 Round 1 findings verified resolved across .tex, 27-page .pdf, .log, and README.md with zero regressions). All 11 teorth/optimizationproblems world records, the 4.64M-bin C_2 (AE-3) lower bound, all 48/48 disk SHA-256 digests + 2/2 build SHA-256 digests, all 5 Soundness Referee precision caveats, all Appendix A proofs, strict outward rounding across all tables and prose, 74/74 bibitems, 14/14 tables, 0 log errors/warnings/boxes, 0 margin violations, and 0 privacy/path/hostname leaks are independently verified.",
+  "read_only_papers_dir_preserved": true,
+  "reviewed_artifacts": {
+    "tex_path": "papers/paper7_teorth_optimization_and_alphaevolve_records/teorth_optimization_and_alphaevolve_records.tex",
+    "tex_bytes": 159195,
+    "tex_lines": 1286,
+    "tex_sha256": "c4700386c7a67005bf62ff04f0b0bc3a8bf2ad692d4e859729042370f84cb100",
+    "pdf_path": "papers/paper7_teorth_optimization_and_alphaevolve_records/teorth_optimization_and_alphaevolve_records.pdf",
+    "pdf_pages": 27,
+    "pdf_bytes": 1143469,
+    "pdf_sha256": "771d95f1a538bff0aba2c010aa7104f2b7c275d7985f4790d411de49c12e5a25",
+    "readme_path": "papers/paper7_teorth_optimization_and_alphaevolve_records/README.md",
+    "readme_bytes": 11956,
+    "readme_lines": 71,
+    "readme_sha256": "ad92c88ed41de545c637c3ef3d3aba2d9e7e63e55156fab0101b8a81bb236ed4",
+    "log_path": "papers/paper7_teorth_optimization_and_alphaevolve_records/teorth_optimization_and_alphaevolve_records.log",
+    "log_bytes": 30890,
+    "log_lines": 758,
+    "log_sha256": "78a2ab9e8db8580cceb4d655fa81989c5805190ea7fa98a8d2ec4fc20175dce8"
+  },
+  "round1_reviewed_artifacts": {
+    "review_date_utc": "2026-12-12T23:59:59Z",
+    "tex_path": "papers/paper7_teorth_optimization_and_alphaevolve_records/teorth_optimization_and_alphaevolve_records.tex",
+    "tex_bytes": 157414,
+    "tex_lines": 1282,
+    "tex_sha256": "b608164e81804f962eb46f0126df74fcce036bf688d3ea5768cc23e76ce6859d",
+    "pdf_path": "papers/paper7_teorth_optimization_and_alphaevolve_records/teorth_optimization_and_alphaevolve_records.pdf",
+    "pdf_pages": 27,
+    "pdf_bytes": 1139736,
+    "pdf_sha256": "cf35418cf76c0461d482d055d84fce1aa539eba6d08ecf66f1f7aa48e9a53b21",
+    "readme_path": "papers/paper7_teorth_optimization_and_alphaevolve_records/README.md",
+    "readme_bytes": 9465
+  },
+  "round2_re_review": {
+    "review_date_utc": "2026-12-13T00:18:00Z",
+    "verdict": "ACCEPT",
+    "round1_findings_resolved": "14/14",
+    "open_critical": 0,
+    "open_major": 0,
+    "open_minor": 0,
+    "open_nit": 0,
+    "regressions_detected": 0,
+    "regression_audit": {
+      "authorship_branding_privacy": "PASS",
+      "privacy_leaks_tex": 0,
+      "privacy_leaks_pdf_pdftotext": 0,
+      "privacy_leaks_readme": 0,
+      "sha256_manifest_verified": "48/48",
+      "readme_build_sha256_verified": "2/2",
+      "soundness_caveats_honored": "5/5",
+      "log_errors": 0,
+      "log_warnings": 0,
+      "overfull_underfull_boxes": 0,
+      "missing_characters": 0,
+      "bibitems_total": 74,
+      "bibitems_cited": 74,
+      "undefined_citations": 0,
+      "tables_total": 14,
+      "tables_referenced": 14,
+      "undefined_refs": 0,
+      "pdf_pages": 27,
+      "pdf_qq_occurrences": 0,
+      "pdf_literal_escape_leaks": 0,
+      "pdf_margin_violations": 0,
+      "tammes_outward_ub_verified": "6/6",
+      "smale7_outward_verified": "20/20",
+      "c89c_bare_decimal_outward_verified": true
+    },
+    "fix_verifications": [
+      {
+        "id": "MAJOR-1",
+        "status": "VERIFIED_RESOLVED",
+        "revised_locations": ["README.md:1-71"],
+        "notes": "All hallucinated bounds and [Tao2026] citations eradicated; every headline rational/decimal bound, margin, precision, and AE-68 beat count matches .tex, .pdf, and disk receipts bit-for-bit."
+      },
+      {
+        "id": "MAJOR-2",
+        "status": "VERIFIED_RESOLVED",
+        "revised_locations": ["tex:106", "tex:178", "tex:501", "tex:658", "tex:944-949", "tex:970"],
+        "notes": "All 6/6 Tammes cos_max UBs rounded upward (+1.03e-21 to +9.87e-21 margin above wolframscript_15.max_dot_60dps); Smale N=16 V_log fixed to -72.212304323901213744 (+7.37e-19 outward, 20/20 Table 12 entries pass); bare decimal C_89c UB rounded upward to ...7775 * 2^-14 across L106, L178, L501 while Thm 4.5 L480 retains exact rational."
+      },
+      {
+        "id": "MAJOR-3",
+        "status": "VERIFIED_RESOLVED",
+        "revised_locations": ["tex:474", "tex:726-729"],
+        "notes": "Appendix A.1 uses u = (v_{R_p}, +sigma_p v_{C_p})^T giving +sigma_p v_{R_p}^* M_p v_{C_p} + conj(sigma_p) v_{C_p}^* M_p^T v_{R_p}; Section 4.5 L474 fixed to 'strictly above Parmar's 49/113 = 0.43362831858... (by +2.179e-5)'."
+      },
+      {
+        "id": "MINOR-1",
+        "status": "VERIFIED_RESOLVED",
+        "revised_locations": ["tex:294"],
+        "notes": "Fixed to exterior root distance |r| - 1 = 6.4722e-4 with interior reflection 1/conj(r) at 1 - 1/|r| = 6.4680e-4."
+      },
+      {
+        "id": "MINOR-2",
+        "status": "VERIFIED_RESOLVED",
+        "revised_locations": ["tex:100", "tex:108", "tex:642", "tex:645"],
+        "notes": "Standardized to 7 distinct problem instances beating AlphaEvolve-2025 across 10 dagger-marked certified witnesses, with fresh 60-dps Hexagons n=13..17 separated."
+      },
+      {
+        "id": "MINOR-3",
+        "status": "VERIFIED_RESOLVED",
+        "revised_locations": ["tex:944"],
+        "notes": "Tammes n=15 d_min LB fixed to 0.9026561882299 (exact 13-digit floor)."
+      },
+      {
+        "id": "MINOR-4",
+        "status": "VERIFIED_RESOLVED",
+        "revised_locations": ["tex:680"],
+        "notes": "Table 6 C_97a prints 0.851051117980^* (= 1/1.175017550339) and coarse reciprocal LP B_LP = 1.175017550029 < 1/SOTA."
+      },
+      {
+        "id": "MINOR-5",
+        "status": "VERIFIED_RESOLVED",
+        "revised_locations": ["tex:212", "tex:385", "tex:395", "tex:1095-1099"],
+        "notes": "Split T2026 into Tang2026 (L212) and Tol2026 (L385, L395); 74/74 bibitems cited with 0 uncited/undefined."
+      },
+      {
+        "id": "MINOR-6",
+        "status": "VERIFIED_RESOLVED",
+        "revised_locations": ["tex:807", "tex:819"],
+        "notes": "Updated to 3,584 panels (12x256 + 8x64), added left tail 0 < (r^2)''(x) < 1 for x <= -10 via r(x) < 2*phi(x), and printed distinct outward endpoints f'(alpha) in [-1.08677803, -1.08677801] < 0."
+      },
+      {
+        "id": "NIT-1",
+        "status": "VERIFIED_RESOLVED",
+        "revised_locations": ["tex:238", "tex:698"],
+        "notes": "L238 names MOSEK 11.2.9 for float discovery decoupled from exact certification; L698 says JordanSolver-certified certificate."
+      },
+      {
+        "id": "NIT-2",
+        "status": "VERIFIED_RESOLVED",
+        "revised_locations": ["tex:918"],
+        "notes": "Table 10 AE-50 updated to R^2 <= 12.889229907719760 (no ellipsis after rounded digit)."
+      },
+      {
+        "id": "NIT-3",
+        "status": "VERIFIED_RESOLVED",
+        "revised_locations": ["tex:107", "tex:179-180", "tex:530", "tex:535"],
+        "notes": "Consistent 53-decimal-place two-sided enclosure specified by outward-rounded 55-decimal-place endpoints."
+      },
+      {
+        "id": "NIT-4",
+        "status": "VERIFIED_RESOLVED",
+        "revised_locations": ["tex:526", "tex:662"],
+        "notes": "Inline definition of S_p(mu) added on L526; Receipt-serialization note explaining dual_60dps_agreed=false added on L662."
+      },
+      {
+        "id": "NIT-5",
+        "status": "VERIFIED_RESOLVED",
+        "revised_locations": ["tex:916-917"],
+        "notes": "Table 10 AE-49 rows updated to / (approx 2*10^24) approx decimal with explicit Section 6.2 cross-references."
+      }
+    ],
+    "non_blocking_copyedit_note": "The \\code{#1} macro wraps \\nolinkurl{#1} without [obeyspaces], so spaces inside multi-word \\code{...} spans (e.g., \\code{MOSEK 11.2.9} on L238, \\code{long double} on L150/L357) render without inter-word spaces in PDF text (MOSEK11.2.9, longdouble). Purely cosmetic and non-blocking for ACCEPT."
+  },
+  "round1_checklist_summary": {
+    "1_authorship_branding_privacy": {
+      "status": "PASS_WITH_NIT",
+      "author_verified": "Stylianos Iordanis",
+      "affiliation_verified": "National Technical University of Athens (NTUA)",
+      "orcid_verified": "0000-0002-1217-5591",
+      "jordansolver_branding_verified": true,
+      "privacy_leaks_tex": 0,
+      "privacy_leaks_pdf_pdftotext": 0,
+      "privacy_leaks_readme": 0
+    },
+    "2_sha256_manifest_and_inline_hashes": {
+      "status": "PASS",
+      "table14_full_sha256_verified": "26/26",
+      "inline_64hex_verified": "2/2",
+      "tables_11_12_16hex_verified": "20/20",
+      "readme_build_sha256_verified": "2/2",
+      "total_mismatches": 0
+    },
+    "3_programmatic_numerical_cross_verification": {
+      "status": "REVISE",
+      "c59a_verified": true,
+      "c59a_gap_closed_pct": 89.36200303,
+      "c82a_9_poles_4_polys_budget_verified": true,
+      "c82a_q4_root_sign_error_line_294": true,
+      "c3b_146_digits_17pt_support_verified": true,
+      "c3c_71_digits_NA_verified": true,
+      "c3a_all_params_verified": true,
+      "c70a_n1e40_and_exp_inv_2e_verified": true,
+      "c89c_deg9_poly_and_exact_rationals_verified": true,
+      "c89c_p_opt_above_49_113_prose_reversed_line_474": true,
+      "c89c_bare_decimal_ub_outward_violation": true,
+      "c16a_599_zero_gap_intervals_and_K0_6400_tail_verified": true,
+      "c80a_24dig_brackets_verified": true,
+      "c2_464m_49dig_reduced_fraction_verified": true,
+      "ae68_exact_fractions_verified": true,
+      "ae68_distinct_instances_beaten_actual": 7,
+      "ae68_distinct_instances_claimed_line_645": 8,
+      "tammes_cos_max_ub_outward_violations": 6,
+      "tammes_n15_d_min_digit_typo": true,
+      "smale7_n16_v_log_ub_outward_violation": true,
+      "readme_hallucinated_bounds_lines": [35, 36, 37, 38, 42, 43, 48]
+    },
+    "4_appendix_a_mathematical_rigor": {
+      "status": "REVISE",
+      "appendix_a1_c59a_sign_flip_lines_725_728": true,
+      "appendix_a2_c82a_signed_poisson_airtight": true,
+      "appendix_a3_c16a_midpoint_jensen_and_abel_tail_airtight": true,
+      "appendix_a4_c80a_identities_verified": true,
+      "appendix_a4_panel_count_mismatch_and_left_tail_omission_line_818": true
+    },
+    "5_soundness_caveat_fidelity": {
+      "status": "PASS",
+      "caveats_honored": "5/5",
+      "c82a_wolfram_static_I01_disclosed": true,
+      "c16a_outward_56504_vs_json_56503_disclosed": true,
+      "c80a_pure_iv_mills_ratio_and_shm2026_thm11_disclosed": true,
+      "c70a_exact_440187_wl15_wrapping_and_pin2026_prose_disclosed": true,
+      "c2_exact_pl_integral_and_einsteinarena_sota_disclosed": true
+    },
+    "6_latex_pdf_typography": {
+      "status": "PASS_WITH_MINOR",
+      "log_errors": 0,
+      "log_warnings": 0,
+      "overfull_underfull_boxes": 0,
+      "missing_characters": 0,
+      "bibitems_total": 73,
+      "bibitems_cited": 73,
+      "undefined_citations": 0,
+      "tables_total": 14,
+      "tables_referenced": 14,
+      "undefined_refs": 0,
+      "pdf_qq_occurrences": 0,
+      "pdf_literal_escape_leaks": 0,
+      "pdf_margin_violations": 0,
+      "conflated_bibitem_T2026": true
+    }
+  },
+  "round1_finding_counts": {
+    "CRITICAL": 0,
+    "MAJOR": 3,
+    "MINOR": 6,
+    "NIT": 5
+  },
+  "round2_remaining_finding_counts": {
+    "CRITICAL": 0,
+    "MAJOR": 0,
+    "MINOR": 0,
+    "NIT": 0
+  },
+  "round1_findings_archived": [
+    {
+      "id": "MAJOR-1",
+      "severity": "MAJOR",
+      "file": "README.md",
+      "lines": [35, 36, 37, 38, 40, 42, 43, 48],
+      "title": "Hallucinated and impossible numerical bounds in README.md contradicting .tex, .pdf, and disk receipts",
+      "details": "README.md prints fabricated values for C_3b (1.77898137... +2.43e-4 over nonexistent [Tao2026]), C_3c (1.78772936..., exceeding proven UB 1.75!), C_3a (1.49101501..., exceeding proven UB 4/3!), C_70a (1.20194473..., exceeding analytic ceiling exp(1/(2e)) = 1.20194336847...!), C_80a LB/UB (0.833078599071..., below [Fen2026]!), and all 5 geometric packing beats in line 48 (Heilbronn n=13,14, Max-Min 2D n=16, Circles sq 26 & rect 21), plus lists Hexagons n=13..17 as beats and claims 100-digit WL15.",
+      "fix": "Regenerate README.md summary tables and bullets verbatim from .tex and verified JSON receipts."
+    },
+    {
+      "id": "MAJOR-2",
+      "severity": "MAJOR",
+      "file": "teorth_optimization_and_alphaevolve_records.tex",
+      "lines": [106, 178, 501, 658, 943, 944, 945, 946, 947, 948, 969],
+      "title": "1-ULP outward-rounding direction violations on printed upper bounds (Tammes n=15..20, Smale N=16 V_log, bare decimal C_89c)",
+      "details": "All 6 Tammes cos_max UBs in Table 11 (and n=20 on L658) are truncated downward below their certified upper endpoints by 1.3e-22 to 9.0e-21; Smale N=16 V_log (-72.212304323901213745) is rounded down below actual -72.21230432390121374473... by -2.63e-19; bare C_89c decimal UB 0.740687762935215575117774 * 2^-14 (L106, L178, L501) sits 4.22e-25 * 2^-14 below the exact rational witness without ellipsis.",
+      "fix": "Round all 6 Tammes cos_max UBs up by 1 ULP; change Smale N=16 V_log to -72.212304323901213744; round bare C_89c decimal UB up to ...7775 * 2^-14 or append \\ldots matching Theorem 4.5."
+    },
+    {
+      "id": "MAJOR-3",
+      "severity": "MAJOR",
+      "file": "teorth_optimization_and_alphaevolve_records.tex",
+      "lines": [474, 725, 726, 727, 728, 730],
+      "title": "Sign flip in Appendix A.1 matrix-cube proof and reversed minimizer inequality on L474",
+      "details": "On L725-728, evaluating u^* Z_p u at u = (v_{R_p}, -sigma_p v_{C_p})^T yields P_p + Q_p - (sigma_p M_p + conj(sigma_p) M_p^T) >= 0, which gives the opposite sign from sigma_p M_p + conj(sigma_p) M_p^T >= -(P_p + Q_p) used on L730. On L474, prose states p_opt = 0.433650113... is 'slightly below' 49/113 = 0.433628318..., when it is strictly above by +2.179e-5.",
+      "fix": "Use u = (v_{R_p}, +sigma_p v_{C_p})^T and flip the two minus signs in L727-728 to plus signs; change 'slightly below' to 'slightly above' on L474."
+    },
+    {
+      "id": "MINOR-1",
+      "severity": "MINOR",
+      "file": "teorth_optimization_and_alphaevolve_records.tex",
+      "lines": [294],
+      "title": "Sign error in P_4(z) off-circle root radial distance (1 - |r| vs |r| - 1)",
+      "details": "The closest root of P_4(z) = Q_4(z(1-z)) to T lies outside D at |r| = 1.00064722107 > 1 (|r| - 1 = +6.4722e-4, 1 - |r| = -6.4722e-4), while its interior reflection 1/conj(r) lies at 1 - 1/|r| = 6.4680e-4.",
+      "fix": "Replace '1 - |r| = 6.4722e-4' with '|r| - 1 = 6.4722e-4' (noting its interior reflection lies at 1 - 1/|r| = 6.4680e-4)."
+    },
+    {
+      "id": "MINOR-2",
+      "severity": "MINOR",
+      "file": "teorth_optimization_and_alphaevolve_records.tex",
+      "lines": [100, 108, 642, 645],
+      "title": "Inconsistent '8 distinct problem instances' beat count over AlphaEvolve-2025 (actual is 7 distinct instances across 10 witnesses)",
+      "details": "L645 counts C_2 plus 6 geometric instances as '8 distinct problem instances' (1 + 6 = 7; 8 was Wave-9's witness count counting C2_526k and C2_263k separately). L108 omits C_2 while parenthetically mentioning Hexagons n=13..17 which do not beat AE-2025.",
+      "fix": "State 7 distinct AE-2025 problem instances beaten across 10 dagger-marked witnesses (8 Wave-9 + 2 upgraded Wave-10A C_2 witnesses) and separate Hexagons n=13..17."
+    },
+    {
+      "id": "MINOR-3",
+      "severity": "MINOR",
+      "file": "teorth_optimization_and_alphaevolve_records.tex",
+      "lines": [943],
+      "title": "Transcription typo in Tammes n=15 d_min LB (13th decimal digit '5' vs '9')",
+      "details": "Table 11 prints 0.9026561882295 whereas track2_dual_60dps_receipt.json gives 0.902656188229965972... (valid LB but wrong 13th digit).",
+      "fix": "Change 0.9026561882295 to 0.9026561882299."
+    },
+    {
+      "id": "MINOR-4",
+      "severity": "MINOR",
+      "file": "teorth_optimization_and_alphaevolve_records.tex",
+      "lines": [679],
+      "title": "Omitted reciprocal context in Table 6 C_97a entry ('1.175017550029 < SOTA' vs '0.851051117980*')",
+      "details": "Table 6 prints SOTA as 0.851051117980* without showing (= 1/1.175017550339), making '1.175017550029 < SOTA' appear arithmetically inverted.",
+      "fix": "Print '0.851051117980* (= 1/1.175017550339)' in column 3 and 'coarse reciprocal LP B_LP = 1.175017550029 < 1/SOTA' in column 4."
+    },
+    {
+      "id": "MINOR-5",
+      "severity": "MINOR",
+      "file": "teorth_optimization_and_alphaevolve_records.tex",
+      "lines": [212, 385, 395, 1094, 1095],
+      "title": "Conflated bibliography entry \\bibitem{T2026} merging two unrelated authors/papers",
+      "details": "Combines Leo Tang (C_59a unitary colligation) and Carlos Toledo (C_3b replay) under one citation key T2026.",
+      "fix": "Split into separate \\bibitem{Tang2026} and \\bibitem{Tol2026} entries."
+    },
+    {
+      "id": "MINOR-6",
+      "severity": "MINOR",
+      "file": "teorth_optimization_and_alphaevolve_records.tex",
+      "lines": [806, 818],
+      "title": "Appendix A.4 panel count (2,400 vs 3,584), missing x <= -10 tail, and identical printed f'(alpha) endpoints",
+      "details": "audit_c80a_uniqueness_and_cal.py actually evaluates 3,584 panels (12*256 + 8*64) on [-10,10] and bounds both x >= 10 (< 7) and x <= -10 (< 1 via r(x) < 2*phi(x)); L806 prints f'(alpha) in [-1.08677802, -1.08677802] with identical endpoints.",
+      "fix": "Update 2,400 to 3,584, note the x <= -10 tail, and print distinct outward-rounded endpoints for f'(alpha)."
+    },
+    {
+      "id": "NIT-1",
+      "severity": "NIT",
+      "file": "teorth_optimization_and_alphaevolve_records.tex",
+      "lines": [230, 697],
+      "title": "Tighten JordanSolver discovery-vs.-certification wording (MATH-INV-03)",
+      "details": "L697 calls c59a_lb_cert.json 'our JordanSolver certificate' rather than 'JordanSolver-certified certificate', and Section 2.2 omits naming the upstream float interior-point SDP solver.",
+      "fix": "Change L697 to 'JordanSolver-certified certificate' and name the upstream float SDP solver in Section 2.2."
+    },
+    {
+      "id": "NIT-2",
+      "severity": "NIT",
+      "file": "teorth_optimization_and_alphaevolve_records.tex",
+      "lines": [917],
+      "title": "Ellipsis after rounded-up digit in Table 10 AE-50 Max-Min 2D n=16",
+      "details": "Prints R^2 = 12.889229907719760\\ldots when exact value is 12.8892299077197596548...",
+      "fix": "Write 12.8892299077197596\\ldots or drop \\ldots."
+    },
+    {
+      "id": "NIT-3",
+      "severity": "NIT",
+      "file": "teorth_optimization_and_alphaevolve_records.tex",
+      "lines": [107, 179, 180, 530, 535],
+      "title": "Standardize C_16a 53-digit enclosure vs 55-digit bound wording",
+      "details": "Alternates between 53-digit enclosure and 55-digit bound without noting 55 fractional digits agreeing to 53 decimal places.",
+      "fix": "Use consistent '55-decimal-place bounds agreeing to 53 decimal places'."
+    },
+    {
+      "id": "NIT-4",
+      "severity": "NIT",
+      "file": "teorth_optimization_and_alphaevolve_records.tex",
+      "lines": [526, 658],
+      "title": "Define S_1(mu), S_2(mu) inline on L526 and optionally note track2 JSON dual_60dps_agreed string-truncation artifact",
+      "details": "S_1, S_2 are used without inline definition on L526; track2_dual_60dps_receipt.json records dual_60dps_agreed=false solely due to 35-digit mpmath string truncation vs 1e-45 threshold.",
+      "fix": "Add inline definition of S_p(mu) on L526 and one parenthetical note on 35-digit serialization in Section 6.3."
+    },
+    {
+      "id": "NIT-5",
+      "severity": "NIT",
+      "file": "teorth_optimization_and_alphaevolve_records.tex",
+      "lines": [915, 916],
+      "title": "Approximate denominator followed by '=' in Table 10 AE-49 rows",
+      "details": "Writes num / (\\approx 2 \\cdot 10^{24}) = dec instead of \\approx dec.",
+      "fix": "Replace '=' with '\\approx' or reference Section 6.2 for exact 25-digit denominators."
+    }
+  ]
+}

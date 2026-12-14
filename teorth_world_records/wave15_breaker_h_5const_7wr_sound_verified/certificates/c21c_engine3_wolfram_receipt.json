@@ -1,0 +1,38 @@
+{
+	"constant":"C_21c",
+	"engine":"Engine 3: WolframScript 15.0 symbolic + 400-digit Interval[] (eta=1\/5, h=1\/640)",
+	"symbolic_identities":{
+		"heat_eq":true,
+		"q15_ibp_kernel":true
+	},
+	"status":"PASS",
+	"metrics":{
+		"off_axis_q_ub":"          -24\n4.20790 10",
+		"krawczyk_2d_q_ub":"          -36\n4.77073 10",
+		"H2_lb_str":"                -81\n4.54584038139 10"
+	},
+	"negative_controls_rejected":"4\/4",
+	"negative_controls":[
+		{
+			"id":"NC1_off_axis_at_t_ub",
+			"rejected":true,
+			"detail":"Complex Banach LB failed"
+		},
+		{
+			"id":"NC2_t_ub_below_tstar",
+			"rejected":true,
+			"detail":"2D box outside (t_lb, t_ub)"
+		},
+		{
+			"id":"NC3_y0_zero_on_real_axis",
+			"rejected":true,
+			"detail":"off-axis disc touches real axis"
+		},
+		{
+			"id":"NC4_corrupted_z0",
+			"rejected":true,
+			"detail":"2D Krawczyk failed"
+		}
+	],
+	"wall_seconds":11.7313
+}

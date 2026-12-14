@@ -1,0 +1,73 @@
+{
+  "schema_version": "paper_peer_review_receipt/1.0",
+  "manuscript_id": "paper9_v1.0",
+  "manuscript_title": "Frontier AI-Lab Mathematical Discovery Methodologies (2024-2026) vs. a Sovereign Closed-Loop Certification Architecture: A Living Scientific Survey, Forensic Audit, and Methodological Synthesis",
+  "review_round": 3,
+  "audit_date_utc": "2026-12-13T12:03:00Z",
+  "reviewer_role": "Independent Adversarial Peer Reviewer (Hostile Survey & Methodology Referee)",
+  "verdict": "ACCEPT",
+  "read_only_discipline_honored": true,
+  "audited_artifacts": {
+    "tex_path": "papers/paper9_ai_math_discovery_methodologies_and_sovereign_workflow/ai_math_discovery_methodologies_and_sovereign_workflow.tex",
+    "tex_bytes": 188365,
+    "tex_sha256": "aa56b952d811d0cf75fdc9203c7dd018471e900595275399863b930a30596470",
+    "tex_sha256_matches_readme": true,
+    "pdf_path": "papers/paper9_ai_math_discovery_methodologies_and_sovereign_workflow/ai_math_discovery_methodologies_and_sovereign_workflow.pdf",
+    "pdf_pages": 32,
+    "pdf_bytes": 1199541,
+    "pdf_sha256": "7e74229771ede493e8bf505a8978c06c9ad3e78fe2608a48124ce6b5fe41e668",
+    "pdf_sha256_matches_readme": true,
+    "readme_path": "papers/paper9_ai_math_discovery_methodologies_and_sovereign_workflow/README.md",
+    "readme_bytes": 8675,
+    "readme_sha256": "1a99231db2a549c2614bbffed278a92fb093b2a201d439a6cbb8e7c4dad1b2c4"
+  },
+  "automated_qa_checks": {
+    "latex_errors": 0,
+    "latex_warnings": 0,
+    "overfull_underfull_boxes": 0,
+    "bibitems_total": 38,
+    "bibitems_cited": 38,
+    "bibitems_uncited": 0,
+    "undefined_citations": 0,
+    "undefined_refs": 0,
+    "unreferenced_tables": [],
+    "unreferenced_figures": [],
+    "pdftotext_chars": 132233,
+    "double_qmark_count": 0,
+    "literal_markdown_bold_count": 0,
+    "literal_escaped_brace_count": 0,
+    "replacement_glyph_count": 0,
+    "arxiv_ids_checked": 18,
+    "arxiv_ids_verified": 18,
+    "urls_checked": 40,
+    "urls_verified": 40,
+    "anthropic_61_miplib_exact_match": true,
+    "memgraph_wave12_exact_match": true,
+    "portfolio_10_papers_272_pages_exact_match": true,
+    "wp13_budget_sums_exact_match": true,
+    "zero_wave13_fabricated_claims": true,
+    "pii_email_path_host_ip_token_leaks": 0,
+    "tikz_visual_figure1_pass": true,
+    "tikz_visual_figure2_pass": true,
+    "tikz_visual_figure3_pass": true,
+    "appendix_references_float_ordering_pass": true,
+    "appendix_page_map": {
+      "appendix_a": "pp. 24-26 (Tables 12-13)",
+      "appendix_b": "pp. 27-28 (Tables 14-15)",
+      "appendix_c": "pp. 29-30 (Tables 16-19)",
+      "references": "pp. 31-32 ([1]-[38] unbroken)"
+    }
+  },
+  "resolution_summary": {
+    "total_findings_across_rounds": 14,
+    "resolved_count": 14,
+    "open_count": 0,
+    "resolved_ids": [
+      "MAJ-01", "MAJ-02", "MAJ-03",
+      "MIN-01", "MIN-02", "MIN-03", "MIN-04", "MIN-05",
+      "NIT-01", "NIT-02", "NIT-03", "NIT-04",
+      "R2-MIN-01", "R2-NIT-01"
+    ]
+  },
+  "open_findings": []
+}

@@ -1,0 +1,47 @@
+{
+  "engine": "Engine 2: python-flint 0.9.0 (256-bit Arb + exact fmpz_poly integer convolutions + exact Chebyshev-basis residual norm)",
+  "status": "PASS",
+  "cert_sha256": "efe893f315a2adb86568c8841e21eff4a3107e224799d54457ce08b3860368dd",
+  "main": {
+    "label": "MAIN",
+    "passed": true,
+    "T_target": 0.6863607428,
+    "a_Re_gamma": 0.0895075748572913,
+    "r0_tilde_hi": 1.739267607539014e-13,
+    "r_max_m1": 1.8241536994700782e-07,
+    "M_0_hi": 1.7542423491450366e-13,
+    "M_1_hi": 4.826953752214659e-13,
+    "M_max_hi": 3.6482644614189177e-07,
+    "eps_p1": 5.381699756378351e-12,
+    "eps_den": 3.1961503726870736e-13,
+    "p1_abs_ub": "[0.1875633695491744001037 +/- 4.69e-23]",
+    "den_lb": "[0.273272286577169646 +/- 5.73e-19]",
+    "F_ub": "[0.686360742607568383 +/- 2.58e-19]",
+    "margin_T_minus_Fub": 1.9243161674216498e-10,
+    "wall_time_s": 298.93
+  },
+  "negative_controls": [
+    {
+      "name": "NC1_T_too_low",
+      "rejected": true,
+      "reason": "F_ub >= T (margin=[-4.253398585e-9 +/- 7.17e-19])"
+    },
+    {
+      "name": "NC2_perturb_psi0",
+      "rejected": true,
+      "reason": "F_ub >= T (margin=[-6.5862991325e-8 +/- 5.19e-19])"
+    },
+    {
+      "name": "NC3_violate_Re_gamma_pos",
+      "rejected": true,
+      "reason": "Bakeas hypothesis Re(gamma) > 0 failed: a = [-0.28562685184636683595701599179382400973394684742078374613344958893038997880167753 +/- 1.94e-81]"
+    },
+    {
+      "name": "NC4_T_at_sota",
+      "rejected": true,
+      "reason": "T=0.686360743800 not strictly below SOTA UB 0.686360743800"
+    }
+  ],
+  "negative_controls_passed": "4/4",
+  "total_wall_time_s": 955.09
+}

@@ -1,0 +1,446 @@
+{
+  "wave": "Wave-9 Colab GPU Frontier Sweeper A",
+  "timestamp_utc": "2026-12-12T16:10:51.780701+00:00",
+  "epistemic_standard": "MATH-INV-01..04 & solver-independent-validation",
+  "compute_receipt": {
+    "gpu_1": {
+      "account": "colab-gpu-worker",
+      "sessions_used": [
+        "w9-c2-gpu",
+        "w9-c2-gpu2"
+      ],
+      "hardware": "NVIDIA Tesla T4 (PyTorch 2.14.1+cu130)",
+      "teardown_verified": "No active sessions found on server."
+    },
+    "gpu_2": {
+      "account": "colab-gpu-worker",
+      "sessions_used": [
+        "w9-geom-gpu",
+        "w9-geom-gpu2"
+      ],
+      "hardware": "NVIDIA Tesla T4 (PyTorch 2.14.1+cu130)",
+      "teardown_verified": "No active sessions found on server."
+    },
+    "isolation_confirmed": "Only colab-gpu-worker and colab-gpu-worker touched; Memgraph, papers/, proprietary-solver-workspace untouched."
+  },
+  "live_sota_audit": {
+    "teorth_optimizationproblems_commit": "b722cb9a (2026-12-12)",
+    "note": "Checked all 140 constants/*.md in teorth/optimizationproblems; C_2 (AE-3), AE-35, AE-36, AE-48, AE-49, AE-50 are tracked in AlphaEvolve Repository of Problems, EinsteinArena (C_2), and Erich Friedman Packing Center (AE-35/36/48/49/50)."
+  },
+  "summary_counts": {
+    "total_certified_witnesses": 16,
+    "strictly_beat_alphaevolve_2025": 8,
+    "strictly_beat_wave6": 3,
+    "dual_verifier_pass_rate": "16/16 (100%)"
+  },
+  "records": [
+    {
+      "id": "AE-3_C2_526k",
+      "problem": "Second Autocorrelation Inequality C_2 (AE Problem 3)",
+      "direction": "maximize_lower_bound",
+      "math_inv_tier": "Tier 2: Certified Exact Rational Step-Function Witness",
+      "alphaevolve_2025_baseline": 0.961021077784,
+      "wave6_baseline": 0.961025354708,
+      "live_2026_sota_note": "Not in teorth/optimizationproblems (commit b722cb9a); EinsteinArena late-2026 SOTA: 0.96272 (n=1.6M iterated Dinkelbach), 0.9634327 (n=2M Hyra-basin comb)",
+      "certified_value_float": 0.9617864472501626,
+      "exact_numerator": "2115921697013391092727282834061098481",
+      "exact_denominator": "2199991175861345348246385693403931136",
+      "outward_30_digit_interval": [
+        "0.961786447250162633212352516363",
+        "0.961786447250162633212352516364"
+      ],
+      "delta_vs_alphaevolve_2025": 0.0007653694661625687,
+      "delta_vs_wave6": 0.0007610925421626114,
+      "beats_alphaevolve_2025": true,
+      "beats_wave6": true,
+      "beats_late_2026_einsteinarena_sota": false,
+      "n_bins": 526668,
+      "nnz": 456844,
+      "scale": 10000000,
+      "verifiers": {
+        "python_3prime_ntt_crt_plus_direct_spotchecks": "PASS",
+        "wolframscript_15_listconvolve_exact": true
+      },
+      "witness_file": "witnesses/c2_v5_526k_exact_int.json",
+      "witness_sha256": "0f6adf4e1e53b8db9db472fc1bf2edcea5c02180d818ce7ee3d9a73ed64b34d3"
+    },
+    {
+      "id": "AE-3_C2_263k",
+      "problem": "Second Autocorrelation Inequality C_2 (AE Problem 3, compact n=263k)",
+      "direction": "maximize_lower_bound",
+      "math_inv_tier": "Tier 2: Certified Exact Rational Step-Function Witness",
+      "alphaevolve_2025_baseline": 0.961021077784,
+      "wave6_baseline": 0.961025354708,
+      "certified_value_float": 0.9617780706784941,
+      "exact_numerator": "1270809240444963865868973618077421973",
+      "exact_denominator": "1321312347606825053279331704134329456",
+      "outward_30_digit_interval": [
+        "0.961778070678494035813776908082",
+        "0.961778070678494035813776908083"
+      ],
+      "delta_vs_alphaevolve_2025": 0.0007569928944940463,
+      "beats_alphaevolve_2025": true,
+      "beats_wave6": true,
+      "n_bins": 263334,
+      "nnz": 224519,
+      "verifiers": {
+        "python_3prime_ntt_crt_plus_direct_spotchecks": "PASS",
+        "wolframscript_15_listconvolve_exact": true
+      },
+      "witness_file": "witnesses/c2_v4_263k_exact_int.json",
+      "witness_sha256": "6fc90d7e24238de5bc6f7c789e430d8caaa46c8488e85e99221650e85ec4f4cb"
+    },
+    {
+      "id": "AE-48_Heilbronn_Triangle_n11",
+      "problem": "Heilbronn Triangle Problem in Unit-Area Triangle (AE Problem 48, n=11)",
+      "direction": "maximize_min_triangle_area",
+      "math_inv_tier": "Tier 2: Certified Exact Rational Simplex Witness",
+      "alphaevolve_2025_baseline": 0.036529889880030114,
+      "pre_ae_sota": 0.036,
+      "certified_value_float": 0.0365298898796707,
+      "exact_numerator": "7305977975934140547909",
+      "exact_denominator": "200000000000000000000000",
+      "outward_25_digit_interval": [
+        "0.0365298898796707027395450",
+        "0.0365298898796707027395450"
+      ],
+      "delta_vs_alphaevolve_2025": -3.594138875406827e-13,
+      "beats_pre_ae_sota": true,
+      "matches_alphaevolve_2025_to_1e-12": true,
+      "verifiers": {
+        "python_exact_fraction_plus_60dps_equilateral_iv": "PASS",
+        "wolframscript_15_exact_symbolic_equilateral": true
+      },
+      "witness_file": "witnesses/heilbronn_triangle_11_exact.json",
+      "witness_sha256": "60bff3a0e6701b63e1ccdef002c0f21ce0ea4eeaeb0cd8367559aab1c589df9d"
+    },
+    {
+      "id": "AE-49_heilbronn_convex_13",
+      "problem": "AE-49 Heilbronn Convex n=13",
+      "direction": "maximize_min_triangle_area_over_convex_hull",
+      "math_inv_tier": "Tier 2: Certified Exact Rational Witness",
+      "alphaevolve_2025_baseline": 0.03093688903489562,
+      "pre_ae_sota": 0.0306,
+      "certified_value_float": 0.030937207921295652,
+      "exact_numerator": "61874415842572946371263",
+      "exact_denominator": "1999999999999406584144073",
+      "outward_25_digit_interval": [
+        "0.0309372079212956525004908",
+        "0.0309372079212956525004909"
+      ],
+      "delta_vs_alphaevolve_2025": 3.1888640003238655e-07,
+      "beats_alphaevolve_2025": true,
+      "hull_vertex_count": 10,
+      "verifiers": {
+        "python_exact_fraction_hull_and_all_triples": "PASS",
+        "wolframscript_15_exact_rational_hull_and_all_triples": true
+      },
+      "witness_file": "witnesses/heilbronn_convex_13_exact.json",
+      "witness_sha256": "a9bb7470bf95ee9667b220b5782cb6e790216b21fcd1a23cf692a7b443390310"
+    },
+    {
+      "id": "AE-49_heilbronn_convex_14",
+      "problem": "AE-49 Heilbronn Convex n=14",
+      "direction": "maximize_min_triangle_area_over_convex_hull",
+      "math_inv_tier": "Tier 2: Certified Exact Rational Witness",
+      "alphaevolve_2025_baseline": 0.02783557145848212,
+      "pre_ae_sota": 0.0277,
+      "certified_value_float": 0.027835580517203688,
+      "exact_numerator": "55671161034421758326184",
+      "exact_denominator": "2000000000000516774894675",
+      "outward_25_digit_interval": [
+        "0.0278355805172036867984970",
+        "0.0278355805172036867984971"
+      ],
+      "delta_vs_alphaevolve_2025": 9.058721568006023e-09,
+      "beats_alphaevolve_2025": true,
+      "hull_vertex_count": 10,
+      "verifiers": {
+        "python_exact_fraction_hull_and_all_triples": "PASS",
+        "wolframscript_15_exact_rational_hull_and_all_triples": true
+      },
+      "witness_file": "witnesses/heilbronn_convex_14_exact.json",
+      "witness_sha256": "dae7c479262156fc81f5805f55ce0ce5dd722cd228dc2e982922ce1fc3af741e"
+    },
+    {
+      "id": "AE-50_maxmin_2d_16",
+      "problem": "AE-50 Max-Min Ratio 2D n=16",
+      "direction": "minimize_max_over_min_distance_squared",
+      "math_inv_tier": "Tier 2: Certified Exact Rational Witness",
+      "alphaevolve_2025_baseline_r2": 12.88926611203463,
+      "certified_r2_float": 12.88922990771976,
+      "exact_r2_numerator": "12889229907699438998839501",
+      "exact_r2_denominator": "999999999998423439091226",
+      "r2_outward_25_digit_interval": [
+        "12.8892299077197596548562126",
+        "12.8892299077197596548562127"
+      ],
+      "ratio_60dps_interval": [
+        "3.590157365314194643910476",
+        "3.590157365314194643910476"
+      ],
+      "delta_r2_vs_alphaevolve_2025": -3.6204314870502685e-05,
+      "beats_alphaevolve_2025": true,
+      "verifiers": {
+        "python_exact_fraction_plus_60dps_iv": "PASS",
+        "wolframscript_15_exact_rational": true
+      },
+      "witness_file": "witnesses/maxmin_2d_16_exact.json",
+      "witness_sha256": "4d0b6d5dd2b3680681ce0e3e7f563776b3ea0a7729b40745d737147f48a9e0d4"
+    },
+    {
+      "id": "AE-50_maxmin_3d_14",
+      "problem": "AE-50 Max-Min Ratio 3D n=14",
+      "direction": "minimize_max_over_min_distance_squared",
+      "math_inv_tier": "Tier 2: Certified Exact Rational Witness",
+      "alphaevolve_2025_baseline_r2": 4.165783474580072,
+      "certified_r2_float": 4.165783474587675,
+      "exact_r2_numerator": "2082891737291040036023773",
+      "exact_r2_denominator": "499999999999328433615803",
+      "r2_outward_25_digit_interval": [
+        "4.1657834745876752723382989",
+        "4.1657834745876752723382990"
+      ],
+      "ratio_60dps_interval": [
+        "2.041025103860233090087158",
+        "2.041025103860233090087158"
+      ],
+      "delta_r2_vs_alphaevolve_2025": 7.602807272633072e-12,
+      "beats_alphaevolve_2025": false,
+      "verifiers": {
+        "python_exact_fraction_plus_60dps_iv": "PASS",
+        "wolframscript_15_exact_rational": true
+      },
+      "witness_file": "witnesses/maxmin_3d_14_exact.json",
+      "witness_sha256": "c9d208ea6ce38c233f55b9ff45e8eb04ffcc609d276624d78ce43fc4601eac44"
+    },
+    {
+      "id": "AE-36_circles_square_26",
+      "problem": "AE-36 Circle Packing square_26",
+      "direction": "maximize_sum_of_radii",
+      "math_inv_tier": "Tier 2: Certified Exact Rational Witness (zero sqrt error)",
+      "alphaevolve_2025_baseline": 2.6359811349176083,
+      "certified_sum_r_float": 2.63598266732,
+      "exact_sum_r_numerator": "65899566683",
+      "exact_sum_r_denominator": "25000000000",
+      "delta_vs_alphaevolve_2025": 1.5324023916463148e-06,
+      "beats_alphaevolve_2025": true,
+      "min_wall_gap": 1e-11,
+      "min_pair_sq_gap": 6.747986024976e-12,
+      "verifiers": {
+        "python_exact_fraction_d2_ge_rsum2": "PASS",
+        "wolframscript_15_exact_rational": true
+      },
+      "witness_file": "witnesses/circles_square_26_exact.json",
+      "witness_sha256": "bd3a4899b227679d055bea60eb776b2958e71cd9552711c11b06195a167c50cb"
+    },
+    {
+      "id": "AE-36_circles_square_32",
+      "problem": "AE-36 Circle Packing square_32",
+      "direction": "maximize_sum_of_radii",
+      "math_inv_tier": "Tier 2: Certified Exact Rational Witness (zero sqrt error)",
+      "alphaevolve_2025_baseline": 2.9395727712063207,
+      "certified_sum_r_float": 2.939572770446,
+      "exact_sum_r_numerator": "1469786385223",
+      "exact_sum_r_denominator": "500000000000",
+      "delta_vs_alphaevolve_2025": -7.603206952921937e-10,
+      "beats_alphaevolve_2025": false,
+      "min_wall_gap": 1e-11,
+      "min_pair_sq_gap": 6.1416791392e-14,
+      "verifiers": {
+        "python_exact_fraction_d2_ge_rsum2": "PASS",
+        "wolframscript_15_exact_rational": true
+      },
+      "witness_file": "witnesses/circles_square_32_exact.json",
+      "witness_sha256": "c440b5791c00f266176cde15c1ceca202b53931828efd173177c7449970f7b6a"
+    },
+    {
+      "id": "AE-36_circles_rect_21",
+      "problem": "AE-36 Circle Packing rect_21",
+      "direction": "maximize_sum_of_radii",
+      "math_inv_tier": "Tier 2: Certified Exact Rational Witness (zero sqrt error)",
+      "alphaevolve_2025_baseline": 2.3658306759108325,
+      "certified_sum_r_float": 2.365832135843,
+      "exact_sum_r_numerator": "2365832135843",
+      "exact_sum_r_denominator": "1000000000000",
+      "delta_vs_alphaevolve_2025": 1.459932167602318e-06,
+      "beats_alphaevolve_2025": true,
+      "min_wall_gap": 1e-11,
+      "min_pair_sq_gap": 7.668514680012e-12,
+      "verifiers": {
+        "python_exact_fraction_d2_ge_rsum2": "PASS",
+        "wolframscript_15_exact_rational": true
+      },
+      "witness_file": "witnesses/circles_rect_21_exact.json",
+      "witness_sha256": "c40d110eba51a2f5112f0cbe19bd2784a2c6c689902fec31f645d6cb471f6e5e"
+    },
+    {
+      "id": "AE-35_Hexagons_n12",
+      "problem": "AE-35 Hexagon Packing n=12",
+      "direction": "minimize_outer_hexagon_side_length",
+      "math_inv_tier": "Tier 2: Certified 60-dps Interval Strictly-Disjoint Rational Packing",
+      "alphaevolve_2025_baseline": 3.9419123,
+      "wave6_baseline": 3.94175053677,
+      "friedman_2026_sota": 3.94164,
+      "friedman_2026_source": "Erich Friedman refined",
+      "certified_S_float": 3.94174118509,
+      "S_cert_rat_num": "394174118509",
+      "S_cert_rat_den": "100000000000",
+      "S_exact_tight_hi": "3.941741185077692226819919",
+      "beats_alphaevolve_2025": true,
+      "beats_wave6": true,
+      "beats_friedman_2026_sota": false,
+      "gap_above_2026_sota": 0.0001011850900001221,
+      "min_pairwise_sat_gap_lo_mpmath": "2.74486335205e-8",
+      "min_containment_cross_lo_mpmath": "4.20144053183e-11",
+      "min_pairwise_sat_gap_lo_wolfram": "                -8\n2.74486335205 10",
+      "min_containment_cross_lo_wolfram": "                -11\n4.20144053183 10",
+      "verifiers": {
+        "python_60dps_mpmath_iv_sat_and_cross": "PASS",
+        "wolframscript_15_60dps_interval_sat_and_cross": true
+      },
+      "witness_file": "witnesses/hex_n12_exact.json",
+      "witness_sha256": "ab1afb712fd94803c8f742ed22df26fc627cb6c904a0a5fe03528aa886738eff"
+    },
+    {
+      "id": "AE-35_Hexagons_n13",
+      "problem": "AE-35 Hexagon Packing n=13",
+      "direction": "minimize_outer_hexagon_side_length",
+      "math_inv_tier": "Tier 2: Certified 60-dps Interval Strictly-Disjoint Rational Packing",
+      "alphaevolve_2025_baseline": 4.0,
+      "wave6_baseline": 4.0,
+      "friedman_2026_sota": 4.0,
+      "friedman_2026_source": "Trivial lattice (exact symbolic S=4 certified in Wave 6; Wave 9 fresh-from-scratch S=4.0096259)",
+      "certified_S_float": 4.00962591789,
+      "S_cert_rat_num": "400962591789",
+      "S_cert_rat_den": "100000000000",
+      "S_exact_tight_hi": "4.009625917873097843859281",
+      "beats_alphaevolve_2025": false,
+      "beats_wave6": false,
+      "beats_friedman_2026_sota": false,
+      "gap_above_2026_sota": 0.009625917890000224,
+      "min_pairwise_sat_gap_lo_mpmath": "1.93598674001e-8",
+      "min_containment_cross_lo_mpmath": "5.86916876519e-11",
+      "min_pairwise_sat_gap_lo_wolfram": "                -8\n1.93598674001 10",
+      "min_containment_cross_lo_wolfram": "                -11\n5.86916876519 10",
+      "verifiers": {
+        "python_60dps_mpmath_iv_sat_and_cross": "PASS",
+        "wolframscript_15_60dps_interval_sat_and_cross": true
+      },
+      "witness_file": "witnesses/hex_n13_exact.json",
+      "witness_sha256": "eee4fa944e0760e6515f0abadca97705012c09cd24b2276e19ba9090e795c5a4"
+    },
+    {
+      "id": "AE-35_Hexagons_n14",
+      "problem": "AE-35 Hexagon Packing n=14",
+      "direction": "minimize_outer_hexagon_side_length",
+      "math_inv_tier": "Tier 2: Certified 60-dps Interval Strictly-Disjoint Rational Packing",
+      "alphaevolve_2025_baseline": null,
+      "wave6_baseline": null,
+      "friedman_2026_sota": 4.26899,
+      "friedman_2026_source": "Dominik Kamp (Apr 2026)",
+      "certified_S_float": 4.2746500581,
+      "S_cert_rat_num": "42746500581",
+      "S_cert_rat_den": "10000000000",
+      "S_exact_tight_hi": "4.27465005808434218796122",
+      "beats_alphaevolve_2025": false,
+      "beats_wave6": false,
+      "beats_friedman_2026_sota": false,
+      "gap_above_2026_sota": 0.005660058100000143,
+      "min_pairwise_sat_gap_lo_mpmath": "5.75975527624e-8",
+      "min_containment_cross_lo_mpmath": "5.7964524062e-11",
+      "min_pairwise_sat_gap_lo_wolfram": "                -8\n5.75975527624 10",
+      "min_containment_cross_lo_wolfram": "                -11\n5.79645240620 10",
+      "verifiers": {
+        "python_60dps_mpmath_iv_sat_and_cross": "PASS",
+        "wolframscript_15_60dps_interval_sat_and_cross": true
+      },
+      "witness_file": "witnesses/hex_n14_exact.json",
+      "witness_sha256": "0ba5bc3534f450abbc562d634fc0ab73df3b6aaae442169e995cc1324b632e2a"
+    },
+    {
+      "id": "AE-35_Hexagons_n15",
+      "problem": "AE-35 Hexagon Packing n=15",
+      "direction": "minimize_outer_hexagon_side_length",
+      "math_inv_tier": "Tier 2: Certified 60-dps Interval Strictly-Disjoint Rational Packing",
+      "alphaevolve_2025_baseline": null,
+      "wave6_baseline": null,
+      "friedman_2026_sota": 4.44727,
+      "friedman_2026_source": "Alex Kravatsky et al. (Feb 2026)",
+      "certified_S_float": 4.46175850229,
+      "S_cert_rat_num": "446175850229",
+      "S_cert_rat_den": "100000000000",
+      "S_exact_tight_hi": "4.461758502279581632487096",
+      "beats_alphaevolve_2025": false,
+      "beats_wave6": false,
+      "beats_friedman_2026_sota": false,
+      "gap_above_2026_sota": 0.01448850229000076,
+      "min_pairwise_sat_gap_lo_mpmath": "3.82881091189e-8",
+      "min_containment_cross_lo_mpmath": "4.0256532569e-11",
+      "min_pairwise_sat_gap_lo_wolfram": "                -8\n3.82881091189 10",
+      "min_containment_cross_lo_wolfram": "                -11\n4.02565325690 10",
+      "verifiers": {
+        "python_60dps_mpmath_iv_sat_and_cross": "PASS",
+        "wolframscript_15_60dps_interval_sat_and_cross": true
+      },
+      "witness_file": "witnesses/hex_n15_exact.json",
+      "witness_sha256": "ff13dd69776f17639c4ffc5102a7c7220b6e481d8bdb7a80f8b41efa1d883733"
+    },
+    {
+      "id": "AE-35_Hexagons_n16",
+      "problem": "AE-35 Hexagon Packing n=16",
+      "direction": "minimize_outer_hexagon_side_length",
+      "math_inv_tier": "Tier 2: Certified 60-dps Interval Strictly-Disjoint Rational Packing",
+      "alphaevolve_2025_baseline": null,
+      "wave6_baseline": null,
+      "friedman_2026_sota": 4.52745,
+      "friedman_2026_source": "Aapo Lipponen (Oct 2026)",
+      "certified_S_float": 4.53844314891,
+      "S_cert_rat_num": "453844314891",
+      "S_cert_rat_den": "100000000000",
+      "S_exact_tight_hi": "4.5384431488918208063811",
+      "beats_alphaevolve_2025": false,
+      "beats_wave6": false,
+      "beats_friedman_2026_sota": false,
+      "gap_above_2026_sota": 0.010993148909999917,
+      "min_pairwise_sat_gap_lo_mpmath": "1.69281240459e-8",
+      "min_containment_cross_lo_mpmath": "7.14516309555e-11",
+      "min_pairwise_sat_gap_lo_wolfram": "                -8\n1.69281240459 10",
+      "min_containment_cross_lo_wolfram": "                -11\n7.14516309555 10",
+      "verifiers": {
+        "python_60dps_mpmath_iv_sat_and_cross": "PASS",
+        "wolframscript_15_60dps_interval_sat_and_cross": true
+      },
+      "witness_file": "witnesses/hex_n16_exact.json",
+      "witness_sha256": "c2bde5db9202f5db1ae4cbd859ba2c4cd22f0d83009cb8e3a592ac79c666d15a"
+    },
+    {
+      "id": "AE-35_Hexagons_n17",
+      "problem": "AE-35 Hexagon Packing n=17",
+      "direction": "minimize_outer_hexagon_side_length",
+      "math_inv_tier": "Tier 2: Certified 60-dps Interval Strictly-Disjoint Rational Packing",
+      "alphaevolve_2025_baseline": null,
+      "wave6_baseline": null,
+      "friedman_2026_sota": 4.6136,
+      "friedman_2026_source": "Alex Kravatsky et al. (Feb 2026)",
+      "certified_S_float": 4.62138127646,
+      "S_cert_rat_num": "231069063823",
+      "S_cert_rat_den": "50000000000",
+      "S_exact_tight_hi": "4.621381276441916128533522",
+      "beats_alphaevolve_2025": false,
+      "beats_wave6": false,
+      "beats_friedman_2026_sota": false,
+      "gap_above_2026_sota": 0.007781276460000264,
+      "min_pairwise_sat_gap_lo_mpmath": "5.48404064956e-8",
+      "min_containment_cross_lo_mpmath": "7.23758777478e-11",
+      "min_pairwise_sat_gap_lo_wolfram": "                -8\n5.48404064956 10",
+      "min_containment_cross_lo_wolfram": "                -11\n7.23758777478 10",
+      "verifiers": {
+        "python_60dps_mpmath_iv_sat_and_cross": "PASS",
+        "wolframscript_15_60dps_interval_sat_and_cross": true
+      },
+      "witness_file": "witnesses/hex_n17_exact.json",
+      "witness_sha256": "431b03d818d857c26c71002acfab92c36814926f96e61c941d223480fc3c1895"
+    }
+  ]
+}

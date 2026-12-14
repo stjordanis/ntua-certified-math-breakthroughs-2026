@@ -1,0 +1,184 @@
+name: Verify Certified Archive Integrity
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify-integrity:
+    name: SHA-256, Lean 4 (0 sorry), Python -O Verifiers & Zero-Leak Audit
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install poppler-utils (pdftotext)
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+
+      - name: Verify full repository SHA256SUMS.txt
+        run: |
+          sha256sum -c audits_and_manifests/SHA256SUMS.txt
+          (cd miplib2017_zib_package && sha256sum -c SHA256SUMS.txt)
+
+      - name: Verify Lean 4 modules (115 files, 0 sorry/admit/native_decide)
+        run: |
+          python3 - <<'PY'
+          import pathlib, re, sys
+
+          def strip_lean_comments(src: str) -> str:
+              out, i, n, depth = [], 0, len(src), 0
+              while i < n:
+                  if depth == 0 and src[i:i+2] == "--":
+                      nl = src.find("\n", i)
+                      if nl == -1:
+                          break
+                      out.append("\n")
+                      i = nl + 1
+                  elif src[i:i+2] == "/-":
+                      depth += 1
+                      i += 2
+                  elif depth > 0 and src[i:i+2] == "-/":
+                      depth -= 1
+                      i += 2
+                  elif depth == 0:
+                      out.append(src[i])
+                      i += 1
+                  else:
+                      i += 1
+              return "".join(out)
+
+          lean_files = sorted(pathlib.Path("lean4_modules").rglob("*.lean"))
+          assert len(lean_files) == 115, f"Expected 115 .lean files, found {len(lean_files)}"
+          bad = []
+          total_lines = 0
+          for lf in lean_files:
+              raw = lf.read_text(encoding="utf-8")
+              total_lines += len(raw.splitlines())
+              code = strip_lean_comments(raw)
+              m = re.search(r"\b(sorry|admit|native_decide)\b", code)
+              if m:
+                  bad.append((str(lf), m.group(1)))
+          if bad:
+              print("FAILED Lean 4 check:", bad)
+              sys.exit(1)
+          print(f"PASS: {len(lean_files)} Lean 4 modules ({total_lines:,} lines), 0 sorry/admit/native_decide.")
+          PY
+
+      - name: Verify hardened v1.1 Python verifiers (0 asserts via AST, python3 -O compile)
+        run: |
+          python3 -O - <<'PY'
+          import ast, pathlib, py_compile, sys
+
+          hv_dir = pathlib.Path("teorth_world_records/00_hardened_verifiers_v1_1_python_O_ready")
+          py_files = sorted(hv_dir.glob("*.py"))
+          if not py_files:
+              print("No Python files found in hardened verifiers directory!")
+              sys.exit(1)
+          bad = []
+          for pf in py_files:
+              tree = ast.parse(pf.read_text(encoding="utf-8"), filename=str(pf))
+              asserts = [n.lineno for n in ast.walk(tree) if isinstance(n, ast.Assert)]
+              if asserts:
+                  bad.append((str(pf), asserts))
+              py_compile.compile(str(pf), doraise=True)
+          if bad:
+              print("FAILED: assert statements found in hardened verifiers:", bad)
+              sys.exit(1)
+          print(f"PASS: {len(py_files)} hardened Python verifiers checked via AST (0 asserts) & python3 -O py_compile.")
+          PY
+
+      - name: Run zero-leak, file-size (<50 MiB), binary, and pdftotext audit
+        run: |
+          python3 - <<'PY'
+          import pathlib, re, shutil, subprocess, sys
+
+          root = pathlib.Path(".").resolve()
+          max_bytes = 50 * 1024 * 1024
+          text_exts = {
+              ".md", ".txt", ".json", ".py", ".c", ".cpp", ".h", ".wl", ".jl",
+              ".lean", ".toml", ".sh", ".csv", ".yml", ".yaml", ".cff",
+          }
+          forbidden_names = (
+              ".patch", "jordansolver_" + "math_fork", "cleanroom_" + "solver",
+              "kdb_" + "julia", ".env", ".pem", ".key", "xmas10_half16_replay.cpp",
+          )
+          solver_pats = [
+              re.compile(r"\bmodule\s+CleanRoom" + r"(?:Solver|Conic|SDP|PDLP|Cert|LLM4MIP)"),
+              re.compile(r"\busing\s+CleanRoom" + r"Solver\b"),
+              re.compile(r"jordansolver_" + r"math_fork", re.I),
+              re.compile(r"kdb_" + r"julia", re.I),
+          ]
+          pdf_solver_pats = [
+              re.compile(r"\bmodule\s+CleanRoom" + r"Solver\b"),
+              re.compile(r"\busing\s+CleanRoom" + r"Solver\b"),
+              re.compile(r"jordansolver_" + r"math_fork", re.I),
+              re.compile(r"kdb_" + r"julia", re.I),
+              re.compile(r"\bCRS_LU_" + r"ENGINE\b"),
+          ]
+          pii_common = [
+              re.compile(r"[A-Za-z0-9._%+-]+@gm" + r"ail\.com", re.I),
+              re.compile(r"st" + r"jor", re.I),
+              re.compile(r"ste" + r"liox", re.I),
+              re.compile(r"old" + r"pc", re.I),
+              re.compile(r"old" + r"imac", re.I),
+              re.compile(r"\b192\.168\.\d+\.\d+\b"),
+              re.compile(r"C:" + r"[/\\]Users", re.I),
+              re.compile(r"/ho" + r"me/ste" + r"liox", re.I),
+              re.compile(r"(?:\bAIza[0-9A-Za-z\-_]{20,}\b|\bsk-[A-Za-z0-9]{20,}\b|\bghp_[A-Za-z0-9]{20,}\b)"),
+          ]
+          text_only_pii = [
+              re.compile(r"/mn" + r"t/[a-z]/", re.I),
+              re.compile(r"(?<![A-Za-z])[A-Za-z]:\\(?![ntr0'\x22\\])"),
+              re.compile(r"math-unsolved_" + r"problems-gemini", re.I),
+          ]
+          pdf_only_pii = [
+              re.compile(r"/mn" + r"t/[a-z]/(?:Users|math-unsolved_" + r"problems-gemini|cleanroom_" + r"solver)", re.I),
+          ]
+
+          pdftotext = shutil.which("pdftotext")
+          violations = []
+          files_checked = 0
+          pdfs_checked = 0
+
+          for f in sorted(root.rglob("*")):
+              if not f.is_file():
+                  continue
+              rel = f.relative_to(root).as_posix()
+              if rel.startswith(".git/"):
+                  continue
+              files_checked += 1
+              sz = f.stat().st_size
+              if sz >= max_bytes:
+                  violations.append((rel, "FILE_TOO_LARGE", str(sz)))
+              low = rel.lower()
+              if any(tok in low for tok in forbidden_names):
+                  violations.append((rel, "FORBIDDEN_FILENAME", ""))
+              head = f.read_bytes()[:4]
+              if head in (b"\x7fELF", b"MZ\x90\x00"):
+                  violations.append((rel, "BINARY_EXECUTABLE", ""))
+              if f.suffix.lower() in text_exts:
+                  txt = f.read_text(encoding="utf-8", errors="replace")
+                  for pat in solver_pats + pii_common + text_only_pii:
+                      m = pat.search(txt)
+                      if m:
+                          violations.append((rel, "TEXT_LEAK", m.group(0)))
+              elif f.suffix.lower() == ".pdf":
+                  pdfs_checked += 1
+                  res = subprocess.run([pdftotext, str(f), "-"], capture_output=True, text=True, errors="replace")
+                  for pat in pdf_solver_pats + pii_common + pdf_only_pii:
+                      m = pat.search(res.stdout)
+                      if m:
+                          violations.append((rel, "PDF_LEAK", m.group(0)))
+
+          if violations:
+              print("ZERO-LEAK AUDIT FAILED:", violations[:20])
+              sys.exit(1)
+          print(f"PASS: CLEAN_ZERO_LEAK ({files_checked} files, {pdfs_checked} PDFs scanned via pdftotext, 0 violations).")
+          PY

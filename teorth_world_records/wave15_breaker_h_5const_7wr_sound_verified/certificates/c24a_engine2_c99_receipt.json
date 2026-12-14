@@ -1,0 +1,24 @@
+{
+  "constant": "C_24a",
+  "engine": "Engine 2: Standalone C99 + libmpfr.so.6 (320-bit directed rounding) + Peano Order-2 + M=1024/Nu=2100 Telescoping",
+  "status": "CERTIFIED_OK",
+  "c_ub_decimal": "6.83842",
+  "sota_ub_decimal": "6.83885",
+  "strict_beat_verified": true,
+  "positive_check": {
+    "ok": true,
+    "Z_a_interval": ["5.491875991399711234", "5.491876014636683188"],
+    "h_gauss_interval": ["2.000011475763411909", "2.000011492766145000"],
+    "E_sharp_ub": "1.129533851739897e-05",
+    "margin_lower": "1.804248945095365e-07",
+    "margin_upper": "1.974276276014159e-07"
+  },
+  "negative_controls": {
+    "NC1_below_gaussian_limit_6.8383": {"rejected": true, "margin_lower": "-1.444705197327927e-05"},
+    "NC2_below_sharp_defect_threshold_6.83841": {"rejected": true, "margin_lower": "-1.031372437641914e-06"},
+    "NC3_invalid_a_violates_18a_lt_1": {"rejected": true, "reason": "Domain hypothesis violated (a>0, C>6, 9a<=2, 18a<1)"},
+    "NC4_invalid_C_le_6": {"rejected": true, "reason": "Domain hypothesis violated (a>0, C>6, 9a<=2, 18a<1)"}
+  },
+  "negative_controls_rejected": "4/4",
+  "elapsed_seconds": 74.234
+}

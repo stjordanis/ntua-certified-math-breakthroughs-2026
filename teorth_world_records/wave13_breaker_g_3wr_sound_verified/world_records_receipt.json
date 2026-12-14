@@ -1,0 +1,289 @@
+{
+  "agent": "Wave-13 Discrete, Combinatorial & GPU World-Record Breaker G",
+  "date_utc": "2026-12-13",
+  "sota_snapshot_date": "2026-12-12",
+  "output_root": "outputs/wave13_20261213/teorth_combinatorial_breaker_g",
+  "colab_sessions_launched": 0,
+  "colab_active_sessions_verified_at_exit": 0,
+  "memgraph_mutated": false,
+  "canonical_cleanroom_mutated": false,
+  "world_records_count": 3,
+  "world_records": [
+    {
+      "id": "10c",
+      "constant": "C_10c",
+      "name": "Spencer Discrepancy Constant Upper Bound (All-n and Asymptotic)",
+      "direction": "upper_bound",
+      "math_inv_01_tier": "Tier 2 (Certified Computational Analytic Certificate; Dual Zero-Float Verified)",
+      "live_sota": {
+        "all_n_rational": "2899/1000",
+        "all_n_decimal": "2.899",
+        "asymptotic_rational": "28297/10000",
+        "asymptotic_decimal": "2.8297",
+        "reference": "[Iqb2026e] (8 Dec 2026)"
+      },
+      "new_world_record": {
+        "all_n_rational": "1157/400",
+        "all_n_decimal": "2.8925",
+        "all_n_certified_peak": "2.89240005365 (at n = 64; n >= 300 monotone UB 2.8896972925; 1 <= n <= 8 trivial <= sqrt(8) < 2.82843)",
+        "asymptotic_coeff_rational": "14121/5000",
+        "asymptotic_coeff_decimal": "2.8242",
+        "asymptotic_add_rational": "13/10",
+        "asymptotic_add_decimal": "1.30",
+        "asymptotic_certified_formula": "2.8241962189*sqrt(n) + 1.29292297",
+        "margin_all_n_rational": "-13/2000",
+        "margin_all_n_decimal": "-0.0065",
+        "margin_asymptotic_rational": "-11/2000",
+        "margin_asymptotic_decimal": "-0.0055"
+      },
+      "method": "ODE-fitted rational-Gaussian potential phi_plus (c = 451/400, 7 exponents {1,2,4,6,8,12,16}, x0 = 13867/10000, tail gluing x_tail = 5, g3 = 280) + degree-6 concave barriers rho_all and rho_asym certified by exact Fraction Bernstein polynomials and adaptive interval branch-and-bound over all (r, x) domains plus all finite n = 9..299.",
+      "witness_files": [
+        {
+          "path": "outputs/wave13_20261213/teorth_combinatorial_breaker_g/witnesses/c10c_ub_world_record.json",
+          "bytes": 1441,
+          "sha256": "ffe38ffbbf833ba096d1dfd61d2ee55e6ced26690df60f98b7212e1a44b273fd"
+        }
+      ],
+      "dual_verification": {
+        "engine_1": {
+          "script": "outputs/wave13_20261213/teorth_combinatorial_breaker_g/scripts/verify_10c_engine1_arb.py",
+          "sha256": "0e082379042750594881734c16b07d9df4ecfa903e1640b7676d1303af1fb93e",
+          "stack": "Python + 256-bit python-flint Arb ball arithmetic + exact Fraction Bernstein",
+          "status": "PASS",
+          "verdict_token": "C10C_ENGINE1_ARB_CERTIFIED_OK",
+          "runtime_sec": 23.42,
+          "compact_leaves": 29078,
+          "max_depth": 18,
+          "min_cleared_lb": "2.348568e-7",
+          "tail_val_lb": "9.98454",
+          "negative_controls_rejected": "6/6"
+        },
+        "engine_2": {
+          "script": "outputs/wave13_20261213/teorth_combinatorial_breaker_g/scripts/verify_10c_engine2_wolfram.wl",
+          "sha256": "9fea4716376990a572b4e865d6a1b8972b6d0e4325a5b18c74d1e1a03f91b4b8",
+          "stack": "WolframScript 15.0 exact rational algebra + 80-digit Interval[] arithmetic (zero shared code with Engine 1)",
+          "status": "PASS",
+          "verdict_token": "WOLFRAM_C10C_ENGINE3_CERTIFIED_OK",
+          "runtime_sec": 143.0,
+          "compact_leaves": 16054,
+          "max_depth": 17,
+          "tail_val_lb": "9.9845406198",
+          "negative_controls_rejected": "3/3"
+        }
+      }
+    },
+    {
+      "id": "42a",
+      "constant": "C_42",
+      "name": "Turan's Pure Power Sum Constant Upper Bound (Bakeas Theorem A Limiting Criterion)",
+      "direction": "upper_bound",
+      "math_inv_01_tier": "Tier 2 (Certified Limiting Volterra Inequality Witness under Bakeas Theorem A; Dual Zero-Float Verified)",
+      "live_sota": {
+        "ub_rational": "3431803719/5000000000",
+        "ub_decimal": "0.6863607438",
+        "reference": "[C42rev26]"
+      },
+      "new_world_record": {
+        "ub_rational": "686360743/1000000000",
+        "ub_decimal": "0.6863607430",
+        "margin_rational": "-4/5000000000",
+        "margin_decimal": "-8.0e-10",
+        "engine1_certified_F_ub": "0.68636074299699",
+        "engine2_certified_F_ub": "0.68636074298046",
+        "engine1_margin_below_T": "+3.009e-12",
+        "engine2_margin_below_T": "+1.954e-11"
+      },
+      "method": "110-piece exact rational phase profile psi on N = 147,456 uniform grid (12-digit exact rational psi_num/10^12, dyadic rational knots u_idx/147456) with 3-zone dyadic trial polynomial (P_lo=4 bulk, P_hi=16 exact 320-bit boundary layer on cells 0..255, P_hi1=10 echo boundary layer on cells 73728..73759), Pinho/Bakeas weighted Volterra a posteriori error bound E(1) <= 6.576e-11, and exact antiderivative convex-tangent denominator lower bound with geometric near-zero and M_SUB=8 sub-grid refinement.",
+      "witness_files": [
+        {
+          "path": "outputs/wave13_20261213/teorth_combinatorial_breaker_g/witnesses/c42a_ub_world_record.json",
+          "bytes": 4161,
+          "sha256": "a3f02b94e8b821a9be4e14ccaecf634421b3b664d2c17f32a433ef03e0a55b68"
+        },
+        {
+          "path": "outputs/wave13_20261213/teorth_combinatorial_breaker_g/witnesses/c42a_trial_lo_N147456_P4.bin",
+          "bytes": 11796480,
+          "sha256": "b2fbadfc81f1c35dda1caba4f85f4d1d21527b288dfb1604c70b2239b224b456"
+        },
+        {
+          "path": "outputs/wave13_20261213/teorth_combinatorial_breaker_g/witnesses/c42a_trial_bl_N256_P16.bin",
+          "bytes": 49152,
+          "sha256": "f28eb46ce68d2f9b1d39586e5beacdca8d0f92bc8a661234bfa342ef5ef48710"
+        },
+        {
+          "path": "outputs/wave13_20261213/teorth_combinatorial_breaker_g/witnesses/c42a_trial_bl1_N32_P10.bin",
+          "bytes": 3072,
+          "sha256": "99ab2cd14225920a494c45eed28e2d5f81a98472c81af512c6f31f98ff4f012e"
+        }
+      ],
+      "dual_verification": {
+        "engine_1": {
+          "script": "outputs/wave13_20261213/teorth_combinatorial_breaker_g/scripts/verify_42a_engine1_arb.py",
+          "sha256": "2eff6f704d4e349d3a19d10340c0796c8d85753cd59aa60f83ff303275b61498",
+          "stack": "192-bit python-flint Arb/acb_poly FFT convolution + exact Chebyshev residual + midpoint convex tangent (N_SUB=4096, M_SUB=8)",
+          "status": "PASS",
+          "verdict_token": "C42A_ENGINE1_ARB_CERTIFIED_OK",
+          "main_runtime_sec": 311.1,
+          "total_with_nc_sec": 1007.0,
+          "bar_r0": "1.600e-19",
+          "max_r": "9.150e-12 (@n=73729)",
+          "E1_ub": "6.574e-11",
+          "p1_abs_ub": "0.186809604291",
+          "denom_lb": "0.272174080754",
+          "certified_F_ub": "0.68636074299699",
+          "negative_controls_rejected": "4/4"
+        },
+        "engine_2": {
+          "script": "outputs/wave13_20261213/teorth_combinatorial_breaker_g/scripts/verify_42a_engine2_gmp_mpfr.py",
+          "sha256": "d26dd16adcca8913a62cfd225c36d2731b57a46f488c9c0b86002baf3fbe78f4",
+          "stack": "Zero-flint standalone GNU GMP (gmpy2.mpz) exact signed Kronecker integer convolution + 200-bit GNU MPFR directed rounding + independent left-endpoint convex tangent (N_SUB=8192, M_SUB=8)",
+          "status": "PASS",
+          "verdict_token": "C42A_ENGINE2_GMP_MPFR_CERTIFIED_OK",
+          "main_runtime_sec": 394.9,
+          "total_with_nc_sec": 1064.9,
+          "bar_r0": "1.171e-18",
+          "max_r": "9.150e-12 (@n=73729)",
+          "E1_ub": "6.576e-11",
+          "p1_abs_ub": "0.186809604291",
+          "denom_lb": "0.272174080761",
+          "certified_F_ub": "0.68636074298046",
+          "negative_controls_rejected": "4/4"
+        }
+      },
+      "caveat": "Certifies the limiting Volterra inequality of Bakeas's Theorem A (same analytic reduction framework as [Vat26] and [C42rev26]; no explicit finite threshold N claimed)."
+    },
+    {
+      "id": "91a",
+      "constant": "C_91",
+      "name": "Average Binary Edit Distance Lower Bound (Gap-Debt + Canonical op_lex + Even Walsh First Moment)",
+      "direction": "lower_bound",
+      "math_inv_01_tier": "Tier 2 (Certified Transfer-Matrix Spectral-Radius Majorant + Exhaustive DP Soundness Proof; Dual Zero-Float Verified)",
+      "live_sota": {
+        "lb_decimal": "0.265988",
+        "reference": "[Pin2026]"
+      },
+      "new_world_record": {
+        "lb_rational": "5397/20000",
+        "lb_decimal": "0.269850",
+        "margin_decimal": "+0.003862",
+        "certified_spectral_gamma_lb": "0.269851096761",
+        "automaton_params": {
+          "W_DEP": 4,
+          "R_WIN": 4,
+          "n_states": 1674936,
+          "n_edges": 6454129,
+          "n_even_walsh": 8,
+          "x": "44663232/100000000",
+          "t": "111488653/100000000",
+          "prefix_convergence_ratio": "0.537 < 1"
+        }
+      },
+      "method": "Exact online half-integer L-frontier gap-debt automaton (W=4, R=4) encoding the context-compatible, bit-complement-invariant canonical total order (cost, op_lex) with Match/Sub < Del < Ins, augmented by all 8 span-4 even Walsh input-correlation statistics. Certified via strict integer Collatz-Wielandt majorant A*v < v across all 1,674,936 states, exact rational exponent inequality t^(2*q)*x^p > 1, prefix convergence t*x*exp(sum|theta|) = 0.537 < 1, and exhaustive exact Wagner-Fischer DP soundness audits.",
+      "witness_files": [
+        {
+          "path": "outputs/wave13_20261213/teorth_combinatorial_breaker_g/witnesses/c91a_lb_world_record.json",
+          "bytes": 784,
+          "sha256": "b7559de2c6ef746b65cccc28c85b981659e0341c88b3edb0ea564af2e4d8c28f"
+        },
+        {
+          "path": "outputs/wave13_20261213/teorth_combinatorial_breaker_g/witnesses/c91a_v_int64.bin",
+          "bytes": 13399488,
+          "sha256": "1f0db3db7aa2df0ae88945ce02f7a2308cb3bd2f3d1596708846eeff540a9405"
+        }
+      ],
+      "dual_verification": {
+        "engine_1": {
+          "script": "outputs/wave13_20261213/teorth_combinatorial_breaker_g/scripts/verify_91a_engine1_c99_int128.c",
+          "sha256": "713fcc290506edf2e36748da3ff685ba5dd495eb1d4965c69bdf50ca7b30feb0",
+          "stack": "Standalone C99 __int128 + heap BigU big-integer arithmetic (ZERO floating-point types, ZERO <math.h>)",
+          "status": "PASS",
+          "verdict_token": "C91A_ENGINE1_C99_INT128_CERTIFIED_OK",
+          "runtime_sec": 75.0,
+          "dp_soundness_exhaustive_pairs": 261121,
+          "dp_soundness_random_long_pairs": 100000,
+          "dp_soundness_failures": 0,
+          "rebuilt_states": 1674936,
+          "rebuilt_edges": 6454129,
+          "cw_violations": 0,
+          "min_rel_slack_e15": "2678178472 (@ state 277336)",
+          "negative_controls_rejected": "4/4"
+        },
+        "engine_2": {
+          "script": "outputs/wave13_20261213/teorth_combinatorial_breaker_g/scripts/verify_91a_engine2_julia_mpfr.jl",
+          "sha256": "77ecc92daf10de119951d162b38343efd2ced2f32ed88e6cf838cf4cac77090d",
+          "stack": "Standalone Julia (BigInt + Int128 + 256-bit GNU MPFR directed rounding, zero shared code with Engine 1)",
+          "status": "PASS",
+          "verdict_token": "C91A_ENGINE2_JULIA_MPFR_CERTIFIED_OK",
+          "runtime_sec": 4.52,
+          "dp_soundness_exhaustive_pairs": 261121,
+          "dp_soundness_random_long_pairs": 20000,
+          "dp_soundness_failures": 0,
+          "rebuilt_states": 1674936,
+          "rebuilt_edges": 6454129,
+          "cw_violations": 0,
+          "min_rel_slack_e15": "2678178477 (@ state 277336)",
+          "negative_controls_rejected": "4/4"
+        }
+      },
+      "exploratory_note": "An uncertified bonus sweep at W=4, R=5 (3,022,426 states, 16 even Walsh stats) reached gamma_LB ~ 0.2698649 (+7e-6 over W=4, R=4 at 2x witness size); the official dual-certified world record retains the compact W=4, R=4 witness 5397/20000 = 0.269850."
+    }
+  ],
+  "other_assigned_constants": [
+    {
+      "id": "100a",
+      "name": "Density of Planar Sets Avoiding a Unit Equilateral Triangle",
+      "live_sota_ub": "138079361/250000000 = 0.552317444* [Mil2026]",
+      "status": "EXPLORED_NO_RECORD (Tier 3)",
+      "notes": "Built C99 exact branch-and-bound cutting-plane LP oracle (c100a_oracle.c, bench_100a_patches.py, scout_100a_zomega_eta.py, scout_100a_minkowski_lp.py). Evaluated M_3way_tri (m18_in: 0.5668), m21_in_best (0.5665), U25 (0.5678), and proved Z7_tri has alpha_Delta = 2/3. Surpassing [Mil2026]'s 24-pt Moser-spindle union (3.14M masks, 17,177 all-degree monomials, 300 moves) requires dedicated multi-hour large-patch optimization."
+    },
+    {
+      "id": "5b",
+      "name": "Sidon Density in (4,5)-Sets (Erdos #757)",
+      "live_sota": "LB 7/13* [Iqb2026n]; UB 5/9 [EPD26],[OPL26]",
+      "status": "EXPLORED_NO_RECORD (Tier 3)",
+      "notes": "Built exact mod-p nullspace + 2-point max-plus gluing searcher (scout_5b_ub.py, 104 dense (4,5)-sets seeded from Pasch P6); best self-similar ratio found was 11/18 = 0.6111 > 5/9 = 0.5556. Tightening LB > 7/13 requires discharging/transversal proof beyond hypergraph class K."
+    },
+    {
+      "id": "95a",
+      "name": "Schrijver-Seymour-Winkler Ring Loading Constant",
+      "live_sota": "LB 9/8 = 1.125 [Mak2026]; UB 13/10 [D2022]",
+      "status": "EXPLORED_NO_RECORD (Tier 3)",
+      "notes": "Built exact 128-bit corridor-bitset DP (hunt_95a_lb.c, 200/200 verified vs brute force) and trust-region bilevel LP + exact C99 minimax branch-and-bound oracle (c95a_oracle.c, hunt_95a_bilevel_lp.py for m=14..20). Continuous and discrete starts settled in the 1.0 basin without beating 9/8."
+    },
+    {
+      "id": "23b",
+      "name": "Rate at Which kappa(n) Approaches 1",
+      "live_sota": "LB 5/23 [Lin2026],[DoC2026]; UB 1/2 [Pat2026]",
+      "status": "ANALYTIC_BARRIER_DEFERRED",
+      "notes": "Analytic Hadamard-gap exponent barrier (epsilon = 3/23); independent entrywise rounding is provably capped at (k/n)^(1/4), requiring a new correlated rounding / analytic prime-gap theorem rather than finite optimization."
+    },
+    {
+      "id": "99a",
+      "name": "Levine's Hat Game for Two Players",
+      "live_sota": "LB 7/20 = 0.35 [KY2014]; UB 1785064249/5079674880 = 0.35141309...* [Song2026b]",
+      "status": "HPC_DEFERRED (DAIDALOS CERTCOMB-v2.1)",
+      "notes": "UB [Song2026b] required 225 machine-hours and 212 GB RAM for exact strategy-tree LP/B&B; LB 7/20 is widely conjectured optimal."
+    },
+    {
+      "id": "31a",
+      "name": "Binary Chvatal-Sankoff Constant",
+      "live_sota": "LB 0.800198854* [Fra2026] (6.05B states, 27.35 GB); UB 0.82370286* [Du2026-31a] (1.115B states)",
+      "status": "HPC_DEFERRED (DAIDALOS CERTCOMB-v2.1)",
+      "notes": "Both sides exceed single-workstation RAM/compute budgets by an order of magnitude (multi-billion-state automata)."
+    },
+    {
+      "id": "31b",
+      "name": "4-Letter Chvatal-Sankoff Constant",
+      "live_sota": "LB 0.629155079* [Par2026c] (6.26B states, 208 GiB RAM); UB 0.678862* [Kir2026] (282.7M states)",
+      "status": "HPC_DEFERRED (DAIDALOS CERTCOMB-v2.1)",
+      "notes": "Multi-hundred-million to multi-billion state automata requiring large-memory HPC cluster."
+    },
+    {
+      "id": "91a_ub",
+      "name": "Average Binary Edit Distance Upper Bound",
+      "live_sota": "UB 0.2993752* [Iqb2026c] (W=9, 3.01B states GPU Bellman MDP)",
+      "status": "HPC_DEFERRED (DAIDALOS CERTCOMB-v2.1)",
+      "notes": "Upper bound requires multi-billion-state GPU Bellman MDP; Wave-13 Breaker G instead smashed the Lower Bound (5397/20000 = 0.269850 vs 0.265988*)."
+    }
+  ]
+}

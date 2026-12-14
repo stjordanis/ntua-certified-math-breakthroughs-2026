@@ -1,0 +1,15 @@
+{
+  "engine": "Engine 2: Standalone C99 + libmpfr.so.6 (320-bit directed rounding, Order-32 Riccati/tanh Taylor, h=0.01, L=20, 8 pthreads)",
+  "cert_sha256": "bf38beac893915e011999dfa310cb329fff0ff72c6a74ff98b68918d8b36c40b",
+  "status": "PASS",
+  "stdout": [
+    "[MAIN_LB] pass=1  g(q_lo)=[5.017647e-55, 5.679080e-55] (>0:1)  g(q_hi)=[-7.806153e-55, -7.144720e-55] (<0:1)  F=[4.86946270e-51, 4.91047903e-51] (sign_ok:1)",
+    "[MAIN_UB] pass=1  g(q_lo)=[5.367818e-55, 6.029251e-55] (>0:1)  g(q_hi)=[-7.455982e-55, -6.794549e-55] (<0:1)  F=[-5.99831750e-51, -5.95730116e-51] (sign_ok:1)",
+    "[NC1_LB_at_alpha_ub] pass=0  g(q_lo)=[5.367818e-55, 6.029251e-55] (>0:1)  g(q_hi)=[-7.455982e-55, -6.794549e-55] (<0:1)  F=[-5.99831750e-51, -5.95730116e-51] (sign_ok:0)",
+    "[NC2_UB_at_alpha_lb] pass=0  g(q_lo)=[5.017647e-55, 5.679080e-55] (>0:1)  g(q_hi)=[-7.806153e-55, -7.144720e-55] (<0:1)  F=[4.86946270e-51, 4.91047903e-51] (sign_ok:0)",
+    "[NC3_bad_q_bracket] pass=0  g(q_lo)=[-7.806153e-55, -7.144720e-55] (>0:0)  g(q_hi)=[-7.806153e-55, -7.144720e-55] (<0:1)  F=[4.88975237e-51, 4.89018937e-51] (sign_ok:1)",
+    "SUMMARY: main_lb=1 main_ub=1 nc_rejected=3/3 all_ok=1 elapsed=274.893s"
+  ],
+  "negative_controls_passed": "3/3",
+  "wall_time_s": 275.49
+}

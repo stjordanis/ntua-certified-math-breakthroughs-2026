@@ -1,0 +1,394 @@
+{
+  "wave": "Wave-10A",
+  "agent": "Subagent 18: Colab GPU Fleet Breaker A",
+  "date_utc": "2026-12-12",
+  "epistemic_standard": "MATH-INV-01..04 (Tier 2: Certified Structural Lemmas & Finite Exact/Interval Witnesses)",
+  "colab_fleet_isolation_and_teardown": {
+    "assigned_accounts_only": [
+      "colab-gpu-worker",
+      "colab-gpu-worker",
+      "colab-gpu-worker"
+    ],
+    "untouched_accounts_confirmed": [
+      "colab-gpu-worker",
+      "colab-gpu-worker",
+      "colab-gpu-worker",
+      "colab-gpu-worker",
+      "colab-gpu-worker",
+      "colab-gpu-worker"
+    ],
+    "sessions_used": {
+      "colab-gpu-worker": [
+        "w10-c2-t4 (Tesla T4: 580k->1.16M->2.32M L-BFGS-B + FLBFGS -> 0.961796251812)"
+      ],
+      "colab-gpu-worker": [
+        "w10-opt-b / w10-opt-b2 (Tesla T4: C_68a + 24-seed C_2 comb basin hunt)",
+        "w10-c2-go (Tesla T4: 580k->1.16M->2.32M->4.64M Unbiased Slack L-BFGS-B -> 0.961796390537 + C99 5-prime NTT & libgmp Kronecker)"
+      ],
+      "colab-gpu-worker": [
+        "w10-opt-c / w10-opt-c2 (Tesla T4: C_89c VT64 4096-block lift + C_68a generalized Rayleigh sweep n=8..11)"
+      ]
+    },
+    "final_teardown_verification": {
+      "colab-gpu-worker": "No active sessions found on server.",
+      "colab-gpu-worker": "No active sessions found on server.",
+      "colab-gpu-worker": "No active sessions found on server."
+    }
+  },
+  "skipped_teorth_ids_respected": [
+    "1a",
+    "1b",
+    "3b",
+    "3c",
+    "3e",
+    "42a",
+    "51a",
+    "59a",
+    "82a",
+    "89d",
+    "93a",
+    "95a",
+    "97a"
+  ],
+  "summary_counts": {
+    "total_certified_records": 8,
+    "live_dec12_teorth_world_records_beaten": 7,
+    "distinct_live_teorth_constants_beaten": 5,
+    "unasterisked_main_table_records_beaten": 2,
+    "ae3_c2_multi_million_point_records_beating_wave9": 1,
+    "dual_or_triple_zero_float_pass_rate": "8/8 (100%)"
+  },
+  "records": [
+    {
+      "id": "C_70a",
+      "source": "teorth/optimizationproblems/constants/70a.md",
+      "name": "Reverse Brunn-Minkowski Constant (Lower Bound)",
+      "bound_direction": "lower_bound",
+      "table_status_dec12": "UN-ASTERISKED MAIN TABLE",
+      "tier": "Tier 2 (Certified Finite-Dimension Exact Interval Witness)",
+      "live_dec12_sota": {
+        "reference": "[Pin2026]",
+        "main_table": "1.20194336",
+        "exact_finite_n1e12": "1.2019433684431505669948027797",
+        "uncertified_prose": "1.20194336847"
+      },
+      "our_certified_value": "1.201943368470314467194241139381297080431",
+      "delta_vs_live_sota": "+2.71639001994383596e-11 vs [Pin2026] exact finite (strictly beats table 1.20194336, exact finite, AND uncertified prose 1.20194336847; within 9.04e-39 of exp(1/(2e)))",
+      "witness_summary": "Explicit finite dimension n = 10^40, k_cube = 6321205588285576784044762298385391325542, alpha = k_cube/(n - k_cube)",
+      "calibration_verified": "30-digit exact match with [Pin2026] & [RPL2026] at n = 10^12 (1.2019433684431505669948027797...)",
+      "dual_zero_float_certification": {
+        "engine_1": "Python 80-dps mpmath.iv outward interval + Robbins exact factorial bounds (witnesses/certify_c70a_exact.py): PASSED",
+        "engine_2": "WolframScript 15.0 100-digit Interval + Robbins exact factorial bounds (witnesses/verify_c70a_wl.wls): PASSED"
+      },
+      "witness_files": [
+        "c70a_exact_cert.json",
+        "certify_c70a_exact.py",
+        "verify_c70a_wl.wls"
+      ]
+    },
+    {
+      "id": "C_89c",
+      "source": "teorth/optimizationproblems/constants/89c.md",
+      "name": "Ramsey Multiplicity Constant of K_6 (Upper Bound)",
+      "bound_direction": "upper_bound",
+      "table_status_dec12": "UN-ASTERISKED MAIN TABLE",
+      "tier": "Tier 2 (Certified Exact Rational Graphon Witness)",
+      "live_dec12_sota": {
+        "reference": "[Par2026] (PALOMAR-2026-12-02-000004 v1)",
+        "main_table": "0.7406877630 * 2^-14",
+        "exact_rational": "291642684592835492281149 / 6451130939727446197512699904",
+        "scaled_2pow14": "0.740687762969339756074995 * 2^-14",
+        "parameter_p": "49/113"
+      },
+      "our_certified_value": {
+        "exact_rational": "940835550105526570361692840248298749950051483 / 20811265453938913247998046385366851096361929015296",
+        "scaled_2pow14": "0.740687762935215575117774 * 2^-14",
+        "decimal": "0.0000452079933432138412547469740256",
+        "parameter_p": "7575/17468",
+        "exact_degree_9_polynomial": "(12651662 - 1035435 p + 1190490 p^2 - 8730 p^3 + 27135 p^4 - 6561 p^5 + 1920 p^6 - 480 p^7 + 105 p^8 - 10 p^9) / 2^38"
+      },
+      "delta_vs_live_sota": "-3.41241809572e-11 * 2^-14 (exact margin: -130210731044850157743811887459863291295445234366631189/62517914206155705540484027825817141646204585892230610923185984503808)",
+      "calibration_verified": "Bit-for-bit exact rational match with [Par2026] p=49/113 in BOTH Python 16-prime CRT (all 32 x0) AND WolframScript 15.0 direct arbitrary-precision Integer contraction",
+      "dual_zero_float_certification": {
+        "engine_1": "Python 16-prime exact CRT + 2 check primes, FULL symmetry-free all-32-x0 contraction (witnesses/certify_c89c_fast.py): PASSED",
+        "engine_2": "WolframScript 15.0 direct arbitrary-precision Integer 32x32 tensor contraction, zero CRT/zero floats (witnesses/verify_c89c_wl.wls): PASSED (bit-for-bit exact match on p=49/113 and p*=7575/17468)"
+      },
+      "witness_files": [
+        "c89c_exact_cert.json",
+        "certify_c89c_fast.py",
+        "verify_c89c_wl.wls"
+      ]
+    },
+    {
+      "id": "C_16a_LB",
+      "source": "teorth/optimizationproblems/constants/16a.md",
+      "name": "Brezis-Gallouet-Wainger Remainder Constant on T^2 (Lower Bound)",
+      "bound_direction": "lower_bound",
+      "table_status_dec12": "Asterisked frontier 2.156225528154212956* [Pat2026d] (un-asterisked: 2.156224 [Pat2026])",
+      "tier": "Tier 2 (Certified Exact Rational Trial Function + Outward Interval)",
+      "live_dec12_sota": "2.156225528154212956* [Pat2026d]",
+      "our_certified_value": "2.1562255281542129561227786454810810172761976288953056451",
+      "delta_vs_live_sota": "+1.2277864548e-19 (+35 certified digits beyond [Pat2026d], enclosure width 9.75e-70)",
+      "witness_summary": "Exact rational Lagrange multiplier mu* = 122110470513647523753797676359038390935857322 / 1000000000000000000000000000000000000000000000",
+      "calibration_verified": "Exact 26-digit match with [Pat2026d] at mu = 0x1.f42a1bd5af466p-4",
+      "dual_zero_float_certification": {
+        "engine_1": "Python 85-dps mpmath.iv row-sum + alternating Hurwitz-zeta Euler-Maclaurin (witnesses/certify_c16a_exact.py): PASSED",
+        "engine_2": "WolframScript 15.0 95-digit Interval row-sum + Euler-Maclaurin (witnesses/verify_c16a_wl.wls): PASSED (width 1.91e-66)"
+      },
+      "witness_files": [
+        "c16a_exact_cert.json",
+        "certify_c16a_exact.py",
+        "verify_c16a_wl.wls"
+      ]
+    },
+    {
+      "id": "C_16a_UB",
+      "source": "teorth/optimizationproblems/constants/16a.md",
+      "name": "Brezis-Gallouet-Wainger Remainder Constant on T^2 (Upper Bound)",
+      "bound_direction": "upper_bound",
+      "table_status_dec12": "Asterisked frontier 2.15622552815421296* [Pat2026d] (un-asterisked: ~2.15627 [BDZ2013])",
+      "tier": "Tier 2 (Certified 599-Interval Convexity Cover + Elementary Analytic Tail)",
+      "live_dec12_sota": "2.15622552815421296* [Pat2026d]",
+      "our_certified_value": "2.1562255281542129561227786454810810172761976288953056504",
+      "delta_vs_live_sota": "-3.8772213545e-18 (+35 certified digits beyond [Pat2026d]; total LB-to-UB gap = 5.3e-54!)",
+      "witness_summary": "599 exact rational zero-gap covering intervals tiling [1, 131072] (convexity in delta => endpoints suffice) + exact K_0=6400 (N_ex=20080) Gauss-circle Abel-summation tail proving L(delta) <= 2.14491213 < 2.15 for ALL delta >= 2^17",
+      "calibration_verified": "Exact match with [Pat2026d]",
+      "dual_zero_float_certification": {
+        "engine_1": "Python 85-dps mpmath.iv + uniform convex midpoint-Jensen G(mu) upper bound (witnesses/certify_c16a_exact.py): PASSED (599 intervals, 0 gaps)",
+        "engine_2": "WolframScript 15.0 95-digit Interval independent verification of ALL 599 intervals, 0 gaps, and K_0=6400 tail (witnesses/verify_c16a_wl.wls): PASSED"
+      },
+      "witness_files": [
+        "c16a_exact_cert.json",
+        "certify_c16a_exact.py",
+        "verify_c16a_wl.wls"
+      ]
+    },
+    {
+      "id": "C_80a_LB",
+      "source": "teorth/optimizationproblems/constants/80a.md",
+      "name": "Ising Perceptron Capacity Threshold (Lower Bound)",
+      "bound_direction": "lower_bound",
+      "table_status_dec12": "Asterisked frontier 0.8330785997395* [Fen2026] (via [Shm2026] Thm 1.1)",
+      "tier": "Tier 2 (Certified ODE Taylor-Model + Centered-Form MVT Interval Bracket)",
+      "live_dec12_sota": "0.8330785997395* [Fen2026] (f > +8.57e-14)",
+      "our_certified_value": "0.833078599739579233689086",
+      "exact_rational": "833078599739579233689086 / 1000000000000000000000000",
+      "delta_vs_live_sota": "+7.9233689086e-14 (+11 certified digits beyond [Fen2026]; certified free energy f in [+9.70780563e-25, +9.70785245e-25] > 0)",
+      "calibration_verified": "Exact match with [Fen2026] LB (f in [+8.61016e-14, +8.61173e-14] > +8.57e-14) and UB (f in [-2.25762e-14, -2.25605e-14] < -2.22e-14)",
+      "dual_zero_float_certification": {
+        "engine_1": "Python 65-dps mpmath.iv degree-22 ODE Taylor-model + Birnbaum tails |z|>=15 + IVT + Stein centered-form MVT (witnesses/certify_c80a_final.py): PASSED",
+        "engine_2": "WolframScript 15.0 65-digit 8-kernel Interval degree-22 ODE Taylor-model + Birnbaum tails + IVT + centered-form MVT + NIntegrate-55 cross-check (witnesses/verify_c80a_wl.wls): PASSED (identical 15-digit interval)"
+      },
+      "witness_files": [
+        "c80a_exact_cert.json",
+        "certify_c80a_fast.py",
+        "certify_c80a_final.py",
+        "verify_c80a_wl.wls"
+      ]
+    },
+    {
+      "id": "C_80a_UB",
+      "source": "teorth/optimizationproblems/constants/80a.md",
+      "name": "Ising Perceptron Capacity Threshold (Upper Bound)",
+      "bound_direction": "upper_bound",
+      "table_status_dec12": "Asterisked frontier 0.8330785997396* [Fen2026] (via [Shm2026] Thm 1.1)",
+      "tier": "Tier 2 (Certified ODE Taylor-Model + Centered-Form MVT Interval Bracket)",
+      "live_dec12_sota": "0.8330785997396* [Fen2026] (f < -2.22e-14)",
+      "our_certified_value": "0.833078599739579233689087",
+      "exact_rational": "833078599739579233689087 / 1000000000000000000000000",
+      "delta_vs_live_sota": "-2.0766310913e-14 (+11 certified digits beyond [Fen2026]; certified free energy f in [-1.15997456e-25, -1.15992775e-25] < 0)",
+      "calibration_verified": "Exact match with [Fen2026]",
+      "dual_zero_float_certification": {
+        "engine_1": "Python 65-dps mpmath.iv degree-22 ODE Taylor-model + Birnbaum tails + IVT + Stein centered-form MVT (witnesses/certify_c80a_final.py): PASSED",
+        "engine_2": "WolframScript 15.0 65-digit 8-kernel Interval degree-22 ODE Taylor-model + Birnbaum tails + IVT + centered-form MVT + NIntegrate-55 cross-check (witnesses/verify_c80a_wl.wls): PASSED (identical 15-digit interval)"
+      },
+      "witness_files": [
+        "c80a_exact_cert.json",
+        "certify_c80a_fast.py",
+        "certify_c80a_final.py",
+        "verify_c80a_wl.wls"
+      ]
+    },
+    {
+      "id": "C_3a",
+      "source": "teorth/optimizationproblems/constants/3a.md",
+      "name": "Gyarmati-Hennecart-Ruzsa Sum-Difference Constant (Lower Bound)",
+      "bound_direction": "lower_bound",
+      "table_status_dec12": "Asterisked frontier 1.214181425095* [Pin2026b] (un-asterisked: 1.21418 [O2026])",
+      "tier": "Tier 2 (Certified Explicit Finite GHR Two-Temperature Cyclic-Compression Seed)",
+      "live_dec12_sota": {
+        "unasterisked": "1.21418 [O2026]",
+        "asterisked_frontier": "1.214181425095* [Pin2026b] (exact finite: 1.2141814250959737101931899130)"
+      },
+      "our_certified_value": "1.214181425095973803711645348691511",
+      "delta_vs_live_sota": "+9.3518455437905e-17 vs [Pin2026b] exact finite (+1.4250959738e-6 vs un-asterisked [O2026])",
+      "witness_summary": "M = {71s+72t <= 20000 : s,t in <4,5>} (|M|=16658, |M+M|=36658, |M-M|=40001), w=(2215,2216), N=10^35, n0=3677541796545723895824971994031354, L=1693337043709947537161207186612635174816",
+      "calibration_verified": "Exact bit-for-bit match on |M|=9762, |M+M|=22866, |M-M|=26209, 24-digit n0=367754137957285538018148, 30-digit L=169333710531632437801745855912, and 28-digit theta with [Pin2026b] in BOTH Python & WL15",
+      "dual_zero_float_certification": {
+        "engine_1": "Python 85-dps mpmath.iv + Robbins exact factorial bounds (witnesses/certify_c3a_exact.py): PASSED",
+        "engine_2": "WolframScript 15.0 100-digit Interval + Robbins exact factorial bounds (witnesses/verify_c3a_wl.wls): PASSED (bit-for-bit 32-digit agreement)"
+      },
+      "witness_files": [
+        "c3a_exact_cert.json",
+        "certify_c3a_exact.py",
+        "verify_c3a_wl.wls"
+      ]
+    },
+    {
+      "id": "AE-3 (C_2)",
+      "source": "AlphaEvolve-68 / Wave-9 baseline (outputs/wave9_20261212/colab_alphaevolve_records/REPORT.md)",
+      "name": "Second Autocorrelation Constant C_2 (Lower Bound, n = 4,640,000 bins)",
+      "bound_direction": "lower_bound",
+      "table_status_dec12": "Beats Wave-9 (0.9617864473 at 526k), Wave-6 (0.9610253547), & AlphaEvolve-2025 (0.9610210778); honestly below external late-2026 EinsteinArena Hyra-basin records (0.96272 / 0.96343)",
+      "tier": "Tier 2 (Triple-Certified Exact Integer Step-Function Witness)",
+      "live_dec12_sota": {
+        "alphaevolve_2025": "0.9610210778",
+        "wave6_baseline": "0.9610253547",
+        "wave9_baseline_526k": "0.9617864472501626",
+        "external_einsteinarena_hyra_basin": "0.96272 (1.6M) / 0.96343 (2M)"
+      },
+      "our_certified_value": {
+        "n_bins": 4640000,
+        "exact_rational": "1299970475090241227029660153634818873314968054761 / 1351606730780197669776969490030181658363211827936",
+        "floor_40_digits": "0.9617963905372459371614706037407239158903",
+        "S": "54582051594882",
+        "M_max": "604908059940366824352",
+        "N_num": "5199881900360964908118640614539275493259872219044",
+        "compact_580k_witness_exact_rational": "5078009290305681676937488389169175008773977954 / 5279713408444249461309814616548745425961129775",
+        "compact_580k_floor_40_digits": "0.9617963888312636512920124229459086068404"
+      },
+      "delta_vs_wave9": "+9.943287083e-6",
+      "delta_vs_alphaevolve_2025": "+0.0007753127372",
+      "delta_vs_wave6": "+0.0007710358372 (181.3x Wave 6's gain over AlphaEvolve-2025)",
+      "triple_zero_float_certification": {
+        "engine_1": "C99 5-prime 62-bit NTT + 2-prime 124-bit Garner CRT + 3 independent check-primes (0/9,279,999 failures) + sum(c)==S^2 + libgmp GCD (witnesses/verify_c2_ntt_crt.c): PASSED (155.89s)",
+        "engine_2": "Independent C99 libgmp 128-bit Kronecker-packed Sch\u00f6nhage-Strassen mpz_mul (witnesses/verify_c2_gmp_kronecker.c): PASSED (6.39s, BIT-FOR-BIT EXACT MATCH)",
+        "engine_3": "Independent local WolframScript 15.0 exact Integer ListConvolve (witnesses/verify_c2_wl.wls): PASSED (9.37s convolution, BIT-FOR-BIT EXACT MATCH on S, M, N, num_reduced, den_reduced for BOTH 4.64M and 580k!)"
+      },
+      "witness_files": [
+        "c2_4.64M_int.bin.gz",
+        "c2_4.64M_ntt_cert.json",
+        "c2_4.64M_gmp_cert.json",
+        "c2_580k_int.bin.gz",
+        "c2_580k_ntt_cert.json",
+        "c2_580k_gmp_cert.json",
+        "verify_c2_ntt_crt.c",
+        "verify_c2_gmp_kronecker.c",
+        "verify_c2_wl.wls"
+      ]
+    }
+  ],
+  "honest_negative_results": [
+    {
+      "id": "C_68a (Korenblum Constant)",
+      "live_sota": "< 0.6778994 [Wang 2008]",
+      "finding": "Exact calibration reproduced Wang (2008)'s n=10 degree-1 Blaschke threshold 0.677899422953 (audited_ratio = 1.0000000000). Scale-invariant generalized Rayleigh quotient GPU sweeps over degrees D=1..4 Blaschke and free rational multipliers for n=8,9,10,11 at c=0.677890 all remained strictly below 1.0 (peak 0.999878 at n=10, D=1), confirming Wang (2008) as a sharp local extremizer within this multiplier family. An earlier un-audited gradient-step bug producing a fake >1.0 value was caught and rejected by our 65,536-point strict audit."
+    },
+    {
+      "id": "AE-3 (C_2) Multi-Basin Comb Hunt & VT64 Lift for C_89c",
+      "finding": "(1) 24 diverse synthetic periodic/chirped/Cantor/boundary-singularity comb initializations at n=32,768 on T4 GPU reached at most 0.7868 (and our zero-prior random-noise 131k seed reached 0.946999, +0.0393 above Wave-9's 0.9077 zero-prior run), confirming the Wave-9 comb basin is locally trapped at ~0.9617964 and that reaching external EinsteinArena 0.96272/0.96343 requires discovering a qualitatively distinct global comb topology. (2) 12 GPU-accelerated VT64 4096-block lifts of [Par2026] on C_89c stayed strictly above our newly certified p* = 7575/17468 record."
+    }
+  ],
+  "witness_sha256_manifest": {
+    "c16a_exact_cert.json": {
+      "bytes": 150072,
+      "sha256": "430e6ec7994baf8e541f11ac2dd74cb66f590233ae81546802a866d80c8855a6"
+    },
+    "c2_4.64M_gmp_cert.json": {
+      "bytes": 491,
+      "sha256": "a875117b4eaa6c3a13982fb98fc8d31d39ac73000cf76c6d369d8ca878b41245"
+    },
+    "c2_4.64M_int.bin.gz": {
+      "bytes": 618484,
+      "sha256": "64384de2beb4fba8cb602451874077102b12eeb3c380cb976358ad625d06e906"
+    },
+    "c2_4.64M_ntt_cert.json": {
+      "bytes": 551,
+      "sha256": "9916705527f9d1b923e382a5532bff4ae8754088967bd4ce16236beb8fd520ee"
+    },
+    "c2_580k_gmp_cert.json": {
+      "bytes": 478,
+      "sha256": "b36cea476f7135c8d526e6aaf1310241df9a7aebe86f8fa6be1d40e9f57995a4"
+    },
+    "c2_580k_int.bin.gz": {
+      "bytes": 587314,
+      "sha256": "92e96d677687442f960105c00b36a35a0066d559db82cbd91b731ed77f7ff783"
+    },
+    "c2_580k_ntt_cert.json": {
+      "bytes": 537,
+      "sha256": "822843c11d0a87002b56123570d94238e56dcf1e38b364fe19b78a2268194f80"
+    },
+    "c3a_exact_cert.json": {
+      "bytes": 674,
+      "sha256": "98a9aaadc9a2a344b281bd8625c23e9734fe9dfc193f10a2be93a91e3cbe88a5"
+    },
+    "c70a_exact_cert.json": {
+      "bytes": 1037,
+      "sha256": "eb629b4ea9a2fca9454c83ed4738ec876c9e9c413c2ec6e69fb189d704fbbb8f"
+    },
+    "c80a_exact_cert.json": {
+      "bytes": 1094,
+      "sha256": "d40bbea3b92979151c2380fe8d9cb187404d3003efb256679a7360616661196f"
+    },
+    "c89c_exact_cert.json": {
+      "bytes": 1350,
+      "sha256": "7a4a74d036aa4476bfc4a49e82bb96c8538a26c624b69a39d88e60823621ee0e"
+    },
+    "certify_c16a_exact.py": {
+      "bytes": 17565,
+      "sha256": "d730f35c9597a00d2504bef5b78f1f0e529325eead77b61f25d9b54429bf6eec"
+    },
+    "certify_c3a_exact.py": {
+      "bytes": 13858,
+      "sha256": "3b75667ea9deefdee24c6b2e665282ecd224946e1181d1200efb4520cea1aa3d"
+    },
+    "certify_c70a_exact.py": {
+      "bytes": 5976,
+      "sha256": "5ba76afcfa5f7550eefc1f595b56d999e4848c7c25073f138db2cd50a85cc27d"
+    },
+    "certify_c80a_fast.py": {
+      "bytes": 14295,
+      "sha256": "14c44dbc509cdaaab5513d0a8d8154dbd0baad6b2b98828035715ae33e6d2e02"
+    },
+    "certify_c80a_final.py": {
+      "bytes": 6367,
+      "sha256": "80f866561c399a8296ed5bc7dde181d949673febdd2cef724e06c2363f24a0f8"
+    },
+    "certify_c89c_fast.py": {
+      "bytes": 13296,
+      "sha256": "0cd290a19fe14c96d0bd76b8204ea36f80322855a1474417b6e9443075bc20c5"
+    },
+    "verify_c16a_wl.wls": {
+      "bytes": 8785,
+      "sha256": "54748235b3225411c374fc12f08f48b38470b64cc140ebe51df2445f5d389ef8"
+    },
+    "verify_c2_gmp_kronecker.c": {
+      "bytes": 2982,
+      "sha256": "293db0834671b170278b7948249e72e38edb9dd5fecdb8b9e513a79a06924cea"
+    },
+    "verify_c2_ntt_crt.c": {
+      "bytes": 5291,
+      "sha256": "79defde14d5f7f256e594d12ac06c10dc74f5907076e4646a6bfe964c97be4d8"
+    },
+    "verify_c2_wl.wls": {
+      "bytes": 2268,
+      "sha256": "3f6f3670e39a2d751398f23908656e7c12152a5d4f488c9e1d4e09be31ac25f9"
+    },
+    "verify_c3a_wl.wls": {
+      "bytes": 5683,
+      "sha256": "3434a8e503e16ca9162de1b5b38b4f1057550fb945250bb802ede92680e9dcd4"
+    },
+    "verify_c70a_wl.wls": {
+      "bytes": 2228,
+      "sha256": "0855d2d9b1eca8731e863b39214bc27dc005af81108479fdc2065e902741673f"
+    },
+    "verify_c80a_wl.wls": {
+      "bytes": 10503,
+      "sha256": "6ea8866f186b4b2b1c54441676bd76e1244b587bcea8bd3c450dc56c2a8d1b36"
+    },
+    "verify_c89c_wl.wls": {
+      "bytes": 8874,
+      "sha256": "594486d76faab32284549c1e6e033408e2f4c3fb3194581d76f43adc828b12b8"
+    }
+  }
+}

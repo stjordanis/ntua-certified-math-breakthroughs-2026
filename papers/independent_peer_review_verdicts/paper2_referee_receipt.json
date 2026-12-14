@@ -1,0 +1,451 @@
+{
+  "schema_version": "referee_receipt_v2",
+  "audit_date_utc": "2026-12-12T23:05:00Z",
+  "round_2_audit_date_utc": "2026-12-12T23:25:00Z",
+  "manuscript": {
+    "id": "paper2_cleanroom_certsat_combinatorial_frontiers",
+    "title": "Exact Rational Conic, VIPR, and Strict-LRAT Certification Across Discrete and Geometric Frontiers with JordanSolver",
+    "author_audited": "Stylianos Iordanis",
+    "affiliation_audited": "National Technical University of Athens (NTUA)",
+    "orcid_audited": "0000-0002-1217-5591",
+    "tex_path": "papers/paper2_cleanroom_certsat_combinatorial_frontiers/cleanroom_certsat_combinatorial_frontiers.tex",
+    "tex_bytes": 160621,
+    "tex_lines": 1347,
+    "tex_sha256": "db5541ed4dbaac6b70062e6045bd28a1e2eeae2f9ca6fa3d91bc0e68f770f7a5",
+    "pdf_path": "papers/paper2_cleanroom_certsat_combinatorial_frontiers/cleanroom_certsat_combinatorial_frontiers.pdf",
+    "pdf_pages": 27,
+    "pdf_bytes": 971596,
+    "pdf_sha256": "3467fffbc5c104547cd0f4e4f502d89390b08345868f7707f292dcea2bbba889",
+    "round_1_tex_sha256": "2afcbfcf439c0cd402fcf4549a32258d23d9fb4577208a520f576ab3af3d2198",
+    "round_1_pdf_sha256": "02087d65a0f6e637285e45783879cf7ccef2acc61284a45b5d163dd32ea1c37e",
+    "round_1_pdf_pages": 26,
+    "papers_dir_modified": false
+  },
+  "editorial_verdict": "ACCEPT",
+  "round_1_editorial_verdict": "MAJOR_REVISION",
+  "final_editorial_verdict": "ACCEPT",
+  "review_standard": "INFORMS Journal on Computing / Mathematical Programming Computation",
+  "checklist_results": {
+    "1_authorship_affiliation_branding": {
+      "status": "PARTIAL_FAIL",
+      "author_exact_match": true,
+      "affiliation_exact_match": true,
+      "orcid_exact_match": true,
+      "jordansolver_branding_clean": true,
+      "legacy_cleanroomsolver_leaks": 0,
+      "math_inv_03_provenance_issues": [
+        "MAJOR-05: Abstract L90 & Sec 8.3 L735 label 6 SAT witnesses + 4 UNSAT proofs as '10/10 West strict-LRAT proofs'",
+        "MAJOR-06: Table 2 caption conflates float64 vs exact residual audits",
+        "MINOR-02: Wave-6 local-8core-workstation lrat-check-strict binary compiled from STRICT 1-7 source (75eb12a0...), not STRICT 1-8 master (4e5b4f68...)"
+      ]
+    },
+    "2_programmatic_receipt_and_sha256_verification": {
+      "status": "PARTIAL_FAIL",
+      "sha256_hashes_checked": 105,
+      "sha256_hashes_matched": 105,
+      "sha256_hashes_mismatched": 0,
+      "tables_total": 22,
+      "tables_verified_cell_by_cell_clean": [
+        "tab:provenance-matrix (Table 1)",
+        "tab:cohn-elkies (Table 4)",
+        "tab:vdw-schur-ramsey (Table 9)",
+        "tab:app-bv-all (Table 10, 32 rows clean; count contradicts prose 33 / disk 35)",
+        "tab:app-lovasz24 (Table 11, 24/24)",
+        "tab:app-delsarte13 (Table 12, 13/13)",
+        "tab:app-native-bv5 (Table 13, 5/5)",
+        "tab:app-ce-all (Table 14, 11/11)",
+        "tab:app-book-witnesses (Table 16, 14/14)",
+        "tab:app-girth5-sym29 (Table 17, 29/29)",
+        "tab:app-girth5-gpu10 (Table 18, 10/10)",
+        "tab:app-vipr6 (Table 19, 6/6)",
+        "tab:app-grassl-q19 (Table 20, 19/19)",
+        "tab:app-grassl-c26 (Table 21, 26/26)"
+      ],
+      "tables_with_discrepancies": [
+        "tab:mosek-caught (Table 2, L182/L193)",
+        "tab:kissing-summary (Table 3, L270 mpmath.iv overclaim)",
+        "tab:grassl-gpu (Table 5, L450 358.4M vs 256.0M)",
+        "tab:sidon-master (Table 7, L587-591 Wave-5 Check (s) & 106.4 vs 106.5 MB)",
+        "tab:book-exclusions-summary (Table 8, L654/656/657/658/659/662/663 sizes, SI units & class counts)",
+        "tab:app-lrat-sha (Table 15, L990 check_s 1.44 vs 1.7849)",
+        "tab:app-verifiers (Table 22, L1229 33 BV certs & L1230 mpmath.iv overclaim)"
+      ]
+    },
+    "3_mathematical_rigor_and_epistemic_honesty": {
+      "status": "FAIL",
+      "sturm_julia_code_audited_sound": true,
+      "bv_julia_code_audited_sound": true,
+      "vipr_and_strict_lrat_audited_sound": true,
+      "bounded_timeouts_honest": true,
+      "zero_new_records_honest": true,
+      "critical_math_flaws": [
+        "CRITICAL-01: R(B_6, B_8) <= 29 proved in 10 lines by Goodman + mod-3 integrality (f(14)=378 unique max => e_R=e_B=203 => T_R+T_B <= 338+473=811 < 812); problem is NOT open in [29,30], and R(B_6,B_8)=29 is exact with author's N=28 witness",
+        "CRITICAL-02: Section 3.1 eqs (248)/(251) omit '1 +' and augmented cross terms from g(u), misstate 1/3 factor, and leave informal prose placeholder in B_raw, breaking Theorem 3.1 derivation"
+      ]
+    },
+    "4_latex_pdf_readability": {
+      "status": "PARTIAL_FAIL",
+      "pdf_pages": 26,
+      "latex_errors": 0,
+      "latex_warnings": 0,
+      "undefined_refs": 0,
+      "undefined_citations": 0,
+      "question_mark_leaks": 0,
+      "overfull_hboxes": 0,
+      "underfull_hboxes": 2,
+      "literal_backslash_leaks_in_pdftotext": 0,
+      "total_bibitems": 27,
+      "cited_bibitems": 24,
+      "uncited_bibitems": [
+        "Lovasz1979",
+        "CruzFilipe2017",
+        "Biere2024"
+      ],
+      "unreferenced_table_labels": [
+        "tab:app-girth5-sym29 (implicitly covered by range Tables 16--18 on L959, 0 direct \\ref)"
+      ]
+    },
+    "5_privacy_secret_hygiene": {
+      "status": "FAIL",
+      "emails_found": 0,
+      "ips_found": 0,
+      "tokens_or_credentials_found": 0,
+      "privacy_leaks": [
+        {
+          "line": 434,
+          "pdf_text_line": 1165,
+          "type": "private_colab_account_name",
+          "leaked_token": "colab-gpu-worker"
+        },
+        {
+          "line": 1211,
+          "pdf_text_line": 4296,
+          "type": "local_user_filesystem_path",
+          "leaked_token": "[REDACTED_LOCAL_HOME]"
+        }
+      ],
+      "internal_hostnames_flagged_nit": [
+        "local-8core-workstation",
+        "secondary-workstation",
+        "workstation-2",
+        "arm-cloud-node"
+      ]
+    }
+  },
+  "findings_counts": {
+    "CRITICAL": 3,
+    "MAJOR": 7,
+    "MINOR": 6,
+    "NIT": 2,
+    "TOTAL": 18
+  },
+  "findings": [
+    {
+      "id": "CRITICAL-01",
+      "severity": "CRITICAL",
+      "category": "mathematical_rigor",
+      "lines": [90, 621, 629, 632, 634, 637, 644, 661, 665, 675, 994, 1094, 1304, 1305],
+      "summary": "False 'OPEN in [29, 30]' claim for R(B_6, B_8) at N=29 (and Goodman-ruled Book Ramsey SAT targets); R(B_6, B_8) <= 29 follows unconditionally in 10 lines by Goodman + mod-3 integrality (so R(B_6, B_8) = 29 is exact with author's N=28 witness). Also wrong LMP2024 title/missing 4th author Steven Van Overberghe."
+    },
+    {
+      "id": "CRITICAL-02",
+      "severity": "CRITICAL",
+      "category": "mathematical_rigor",
+      "lines": [242, 248, 251, 256],
+      "summary": "Section 3.1 omits '1 +' and augmented (F_0)_{0,j} cross terms from g(u), misstates 1/3 factor, and puts prose placeholder '+ 1/3 sum diagonal terms' in B_raw, breaking the derivation of Theorem 3.1 eq. (256) despite the underlying Julia code (verify_bv_cleanroom_sdpexact.jl) being sound."
+    },
+    {
+      "id": "CRITICAL-03",
+      "severity": "CRITICAL",
+      "category": "privacy_sec_inv",
+      "lines": [434, 1211],
+      "summary": "Private Google Colab account handle 'colab-gpu-worker' (L434) and local user filesystem path '[REDACTED_LOCAL_HOME]' (L1211) leaked in both .tex and compiled .pdf."
+    },
+    {
+      "id": "MAJOR-01",
+      "severity": "MAJOR",
+      "category": "verification_overclaim",
+      "lines": [86, 270, 300, 1230],
+      "summary": "Paper claims 50-dps Python mpmath.iv performed interval LDL^T on 'every certificate matrix' across 20/20 flagship BV certs, whereas crosscheck_bv_k11_k14_mpmath.py (L26 check_S_blocks=False) and receipts show all 15 d=10,11 certs skipped all 17 Putinar SOS blocks (verifying only 13/30 or 14/31 matrices)."
+    },
+    {
+      "id": "MAJOR-02",
+      "severity": "MAJOR",
+      "category": "numerical_table_error",
+      "lines": [625, 635, 654, 656, 657, 658, 659, 662, 663, 665],
+      "summary": "Table 8 (tab:book-exclusions-summary) has 8 errors: R(B_6,B_8) p=13 prints 319 KB (actual 242.8 KB) and p=11 prints 1.68 MB (actual 3.59 MB, >2x off); 4 R(B_6,B_7) sizes violate L164 decimal SI prefixes (92.5->94.7 KB, 2.07->2.11 MB, 3.17->3.25 MB, 42.28->43.30 MB); R(B_6,B_7) D5/Z5 count is 8 not 9/10 (remaining bucket is 37 not 36); L635 prose '24' contradicts Table 8 L665 '25'."
+    },
+    {
+      "id": "MAJOR-03",
+      "severity": "MAJOR",
+      "category": "numerical_table_error",
+      "lines": [434, 450],
+      "summary": "Table 5 L450 (GRASSL-BKLC-GF2-37-11) prints 358.4M moves instead of actual 256.0M (153.6M + 102.4M), making column sum 1,315.84M contradict L434 total 1,213,440,000 (1.21B) by +102.4M."
+    },
+    {
+      "id": "MAJOR-04",
+      "severity": "MAJOR",
+      "category": "numerical_consistency",
+      "lines": [266, 785, 796, 828, 1229],
+      "summary": "BV certificate count contradiction: L266 & Table 22 L1229 claim '33 BV certs (17 in d=5..10 + 16 in d=11..14)', whereas Table 10 has 32 rows (16+16) and receipts contain 35 certs (19+16, including 3 unscaled d=10 baselines)."
+    },
+    {
+      "id": "MAJOR-05",
+      "severity": "MAJOR",
+      "category": "provenance_math_inv_03",
+      "lines": [90, 735],
+      "summary": "Abstract L90 and Sec 8.3 heading L735 mislabel the 10-instance West SAT benchmark suite (4 strict-LRAT UNSAT proofs + 6 SAT witnesses) as '10/10 West strict-LRAT proofs'."
+    },
+    {
+      "id": "MAJOR-06",
+      "severity": "MAJOR",
+      "category": "factual_caption_error",
+      "lines": [182, 189, 193],
+      "summary": "Table 2 caption falsely states 'Every Tier 4 row violates a known explicit spherical packing lower bound K_LB(n)', whereas row 3 (K(6) d=10) claims 75.024 > 72 (E_6). Also conflates float64 vs exact residual audits in column 6."
+    },
+    {
+      "id": "MAJOR-07",
+      "severity": "MAJOR",
+      "category": "latex_citations",
+      "lines": [1268, 1283, 1286],
+      "summary": "Three uncited bibliography items: Lovasz1979 (L1268), CruzFilipe2017 (L1283), and Biere2024 (L1286)."
+    },
+    {
+      "id": "MINOR-01",
+      "severity": "MINOR",
+      "category": "numerical_table_error",
+      "lines": [990],
+      "summary": "Appendix B Table 15 L990 (R(B_6,B_7) N=27 D5_5orb_2a) prints check time 1.44s vs receipt check_s = 1.7849s (1.78s)."
+    },
+    {
+      "id": "MINOR-02",
+      "severity": "MINOR",
+      "category": "provenance_math_inv_03",
+      "lines": [1193, 1211],
+      "summary": "Wave-6 local-8core-workstation lrat-check-strict binary (5c35ba48...) was built from STRICT 1-7 source (75eb12a0...), prior to the STRICT 8 patch in master source (4e5b4f68...) used in Wave-10A."
+    },
+    {
+      "id": "MINOR-03",
+      "severity": "MINOR",
+      "category": "numerical_table_error",
+      "lines": [587, 588, 589, 590, 591],
+      "summary": "Table 7 Wave-5 Sidon Check (s) values (0.002, 0.011, 0.118, 0.289, 2.580) do not match mission1_sidon_results.json (0.030, 0.024, 0.125, 0.297, 3.253) or independent_verification.json (0.016, 0.023, 0.116, 0.277, 2.879); also N=65 CaD LRAT 106,452,604 B rounds to 106.5 MB, not 106.4 MB."
+    },
+    {
+      "id": "MINOR-04",
+      "severity": "MINOR",
+      "category": "mathematical_exposition",
+      "lines": [370, 402, 935],
+      "summary": "L402 promises exact rational values P(0), Phat(0) in Appendix A, whereas Table 14 prints only decimal ratios P(0)/Phat(0); L370 omits mentioning verification of P(0) > 0 (which the Julia code does verify)."
+    },
+    {
+      "id": "MINOR-05",
+      "severity": "MINOR",
+      "category": "prose_arithmetic_precision",
+      "lines": [85, 218, 675, 687, 747],
+      "summary": "Prose arithmetic slips: L675 GPU Book flips sum to 880.64M (not 875M); L687 girth-5 n=10 CleanRoomCertSAT speedup is 1,560x (9.361/0.006, not CaDiCaL's 1,300x); L85/218 6,000x contraction vs measured 4,646x (unscaled Cheb) / 21,239x (uncontracted mono); L747 WEST-STRONGEDGE has 3 generated cuts but 1 active rnd step in pruned VIPR proof."
+    },
+    {
+      "id": "MINOR-06",
+      "severity": "MINOR",
+      "category": "notation_clarity",
+      "lines": [86, 230, 263, 266, 299, 300, 1230],
+      "summary": "Variable d used simultaneously for Bachoc-Vallentin harmonic degree (d=8..11) and Euclidean dimension (d=3..14, 24) throughout Section 3, culminating in L266 'across degrees d=8,9,10,11 (17 in d=5..10 and 16 in d=11..14)'."
+    },
+    {
+      "id": "NIT-01",
+      "severity": "NIT",
+      "category": "latex_cross_reference",
+      "lines": [959, 1043],
+      "summary": "Table 17 (tab:app-girth5-sym29) has 0 direct \\ref occurrences (implicitly covered by range Tables 16--18 on L959)."
+    },
+    {
+      "id": "NIT-02",
+      "severity": "NIT",
+      "category": "editorial_polish",
+      "lines": [81, 117, 137, 317, 448, 450, 453, 503, 1188],
+      "summary": "2 minor Underfull hboxes in .log (L503-504, L1188); L317 truncates 69.958950 to 69.9589; Table 5 lists primary-only rates beside combined move counts; commit f7815697 & 93/77 cards unverifiable in non-git snapshot; consider anonymizing internal hostnames local-8core-workstation/secondary-workstation/workstation-2/arm-cloud-node."
+    }
+  ],
+  "receipts_cross_checked": [
+    "outputs/wave9_20261212/discrete_sdp_frontier/discrete_sdp_receipt.json",
+    "outputs/wave9_20261212/discrete_sdp_frontier/certsat_discrete_results.json",
+    "outputs/wave9_20261212/discrete_sdp_frontier/independent_discrete_verification.json",
+    "outputs/wave9_20261212/discrete_sdp_frontier/independent_schur_gpu_verification.json",
+    "outputs/wave9_20261212/discrete_sdp_frontier/verify_bv_cleanroom_sdpexact.jl",
+    "outputs/wave10_20261212/colab_jordansolver_breaker_b/breaker_b_receipt.json",
+    "outputs/wave10_20261212/colab_jordansolver_breaker_b/grassl/grassl_45_ipm_exact_certs.json",
+    "outputs/wave10_20261212/colab_jordansolver_breaker_b/grassl/grassl_gpu_marathon_results.json",
+    "outputs/wave10_20261212/colab_jordansolver_breaker_b/grassl/grassl_odd_lb_followup.json",
+    "outputs/wave10_20261212/colab_jordansolver_breaker_b/scripts/crosscheck_bv_k11_k14_mpmath.py",
+    "outputs/wave10_20261212/colab_jordansolver_breaker_b/scripts/verify_cohn_elkies_julia_exact.jl",
+    "outputs/wave10_20261212/oracle_arm_frontier/oracle_arm_receipt.json",
+    "outputs/wave9_20261212/pure_lean_miner_b/discoveries_receipt.json",
+    "outputs/wave9_20261212/pure_lean_miner_b/certsat/strict_lrat_audit.json",
+    "outputs/quick_wins_20261212/workstation1_sat_frontier/workstation1_report.json",
+    "outputs/quick_wins_20261212/workstation1_sat_frontier/certsat_N72_7t_receipt.json",
+    "outputs/solver_attacks_20261212/sat_lrat_pilot/sidon/mission1_sidon_results.json",
+    "outputs/solver_attacks_20261212/sat_lrat_pilot/girth5/mission2_girth5_results.json",
+    "outputs/solver_attacks_20261212/sat_lrat_pilot/verification/independent_verification.json"
+  ],
+  "round_2_re_review": {
+    "audit_date_utc": "2026-12-12T23:25:00Z",
+    "verdict": "ACCEPT",
+    "findings_total": 18,
+    "findings_verified_fixed": 18,
+    "findings_remaining": 0,
+    "regressions_detected": 0,
+    "manuscript_v2_verification": {
+      "tex_bytes": 160621,
+      "tex_lines": 1347,
+      "tex_sha256": "db5541ed4dbaac6b70062e6045bd28a1e2eeae2f9ca6fa3d91bc0e68f770f7a5",
+      "pdf_pages": 27,
+      "pdf_bytes": 971596,
+      "pdf_sha256": "3467fffbc5c104547cd0f4e4f502d89390b08345868f7707f292dcea2bbba889",
+      "latex_errors": 0,
+      "latex_warnings": 0,
+      "overfull_hboxes": 0,
+      "underfull_hboxes": 0,
+      "undefined_refs": 0,
+      "undefined_citations": 0,
+      "question_mark_leaks": 0,
+      "missing_characters": 0,
+      "literal_backslash_leaks_in_pdftotext": 0,
+      "bibitems_cited": 27,
+      "bibitems_total": 27,
+      "uncited_bibitems": [],
+      "tables_directly_referenced": 22,
+      "tables_total": 22,
+      "unreferenced_table_labels": [],
+      "sha256_full64_checked": 42,
+      "sha256_full64_matched": 42,
+      "sha256_hash_shash_macros_checked": 108,
+      "sha256_hash_shash_macros_matched": 108,
+      "sha256_total_distinct_tokens_matched": 141,
+      "sha256_mismatches": 0,
+      "privacy_leaks_tex": 0,
+      "privacy_leaks_pdf": 0,
+      "internal_hostnames_tex": 0,
+      "internal_hostnames_pdf": 0,
+      "legacy_cleanroomsolver_leaks": 0
+    },
+    "finding_dispositions": [
+      {
+        "id": "CRITICAL-01",
+        "status": "VERIFIED_FIXED",
+        "v2_lines": [90, 631, 642, 653, 655, 657, 664, 688, 1034, 1055, 1114, 1324, 1325],
+        "notes": "All OPEN [29,30] claims retracted; Theorem 7.1 (thm:b6b8-exact) proves R(B_6,B_8)=29 via Goodman + mod-3 integrality + N=28 witness; Goodman-ruled vs non-Goodman-ruled targets partitioned at L655; LMP2024 title/4th author Van Overberghe fixed at L1324-1325."
+      },
+      {
+        "id": "CRITICAL-02",
+        "status": "VERIFIED_FIXED",
+        "v2_lines": [244, 250, 255, 267, 281],
+        "notes": "Section 3.1 completely rewritten to match verify_bv_cleanroom_sdpexact.jl with explicit augmented F_0, exact g(u) including '1 +' and cross terms, exact B_raw = 1 + sum a_k + (F_0)_{0,0}, and airtight 4-line proof of Theorem 3.1."
+      },
+      {
+        "id": "CRITICAL-03",
+        "status": "VERIFIED_FIXED",
+        "v2_lines": [456, 1231],
+        "notes": "0 occurrences of colab-gpu-worker, [REDACTED_LOCAL_HOME], researcher, local-8core-workstation, secondary-workstation, workstation-2, or arm-cloud-node in .tex, 27-page .pdf, or README.md."
+      },
+      {
+        "id": "MAJOR-01",
+        "status": "VERIFIED_FIXED",
+        "v2_lines": [86, 152, 292, 322, 1250],
+        "notes": "Exact mpmath.iv scope documented: 28/28 blocks at d=8, 13-14 primary harmonic/univariate blocks (F_0..F_d, Q_0, Q_1; check_S_blocks=False) at d=10,11 plus direct 50-dps Gegenbauer evaluation; full 28-31 blocks factored in exact Rational{BigInt} by proprietary_sdp_exact_verify."
+      },
+      {
+        "id": "MAJOR-02",
+        "status": "VERIFIED_FIXED",
+        "v2_lines": [660, 673, 674, 676, 677, 678, 679, 682, 683, 685],
+        "notes": "All 8 Table 8 and prose errors fixed: decimal SI sizes (94.7 KB, 2.11 MB, 3.25 MB, 43.30 MB, 242.8 KB, 3.59 MB), R(B_6,B_7) counts 8 + 37 (sum 61, noting D5_1orb subsumed by Z5_1orb), R(B_6,B_8) count 25 in both prose L660 and table L685 (sum 38)."
+      },
+      {
+        "id": "MAJOR-03",
+        "status": "VERIFIED_FIXED",
+        "v2_lines": [456, 470, 472, 475],
+        "notes": "Table 5 L472 corrected 358.4M -> 256.0M (44.2M/s); classical column sum now equals 1,213.44M matching L456 (1.21B); combined effective rates synchronized across L470/472/475."
+      },
+      {
+        "id": "MAJOR-04",
+        "status": "VERIFIED_FIXED",
+        "v2_lines": [86, 288, 803, 807, 1249],
+        "notes": "Reconciled to 35 archived exact BV certs (32 progression rows in Table 10 + 3 superseded unscaled d=10 baselines mono_k6_d10, mono_k9_d10, mono_k10_d10)."
+      },
+      {
+        "id": "MAJOR-05",
+        "status": "VERIFIED_FIXED",
+        "v2_lines": [90, 755, 771],
+        "notes": "Explicitly separated 10-instance native West SAT benchmark suite into 4 strict-LRAT UNSAT proofs + 6 independently verified SAT witnesses."
+      },
+      {
+        "id": "MAJOR-06",
+        "status": "VERIFIED_FIXED",
+        "v2_lines": [182, 189, 193, 198],
+        "notes": "Table 2 caption accurately describes five of six Tier 4 rows below K_LB(n) and K(6) d=10 (75.024 > 72) rejected for infeasibility (max H = +0.061, exact eps_3 = 0.2087), tagging (flt) vs (exact) in column 6."
+      },
+      {
+        "id": "MAJOR-07",
+        "status": "VERIFIED_FIXED",
+        "v2_lines": [225, 226, 341, 1213],
+        "notes": "All 27/27 bibitems cited (Lovasz1979 L341, CruzFilipe2017 L226/L1213, Biere2024 L225)."
+      },
+      {
+        "id": "MINOR-01",
+        "status": "VERIFIED_FIXED",
+        "v2_lines": [1010],
+        "notes": "Table 15 L1010 fixed 20.12/1.44 -> 20.12/1.78 matching receipt check_s = 1.7849s."
+      },
+      {
+        "id": "MINOR-02",
+        "status": "VERIFIED_FIXED",
+        "v2_lines": [1231, 1254],
+        "notes": "Appendix D L1231 and Table 22 L1254 clearly distinguish Wave-6 Host-A STRICT 1-7 source (75eb12a0...) from Wave-10A STRICT 1-8 master (4e5b4f68...)."
+      },
+      {
+        "id": "MINOR-03",
+        "status": "VERIFIED_FIXED",
+        "v2_lines": [609, 610, 611, 612, 613, 614],
+        "notes": "Table 7 updated to verbatim mission1_sidon_results.json Check (s) (0.030, 0.024, 0.125, 0.297, 3.253, 6.499) and strict decimal SI rounding (430.0 KB, 11.95 MB, 106.5 MB, 188.6 MB, 308.1 MB)."
+      },
+      {
+        "id": "MINOR-04",
+        "status": "VERIFIED_FIXED",
+        "v2_lines": [392, 424, 947],
+        "notes": "L392 adds explicit f(0)=P(0)>0 and Qtilde(0)>=0 check; L424 & L947 accurately describe Appendix A Table 14 as reporting P(0)/Phat(0) and exact t_0 with full rationals in JSON receipts."
+      },
+      {
+        "id": "MINOR-05",
+        "status": "VERIFIED_FIXED",
+        "v2_lines": [85, 218, 695, 707, 767],
+        "notes": "All four arithmetic slips fixed: 880.6M GPU Book flips (L695), 1,560x CleanRoomCertSAT / 1,303x CaDiCaL (L707), 4,646x unscaled Cheb / 21,239x uncontracted mono at K(6) d=10 (L85, L218), and 3 generated cuts / 1 active rnd step in pruned 42-line VIPR proof (L767)."
+      },
+      {
+        "id": "MINOR-06",
+        "status": "VERIFIED_FIXED",
+        "v2_lines": [86, 230, 234, 285, 288, 292, 321, 322, 357, 1250],
+        "notes": "Explicit notation conventions at L234 and L357 consistently reserve n for Euclidean dimension and d for harmonic degree."
+      },
+      {
+        "id": "NIT-01",
+        "status": "VERIFIED_FIXED",
+        "v2_lines": [979],
+        "notes": "L979 explicitly references Tables tab:app-book-witnesses, tab:app-girth5-sym29, and tab:app-girth5-gpu10 (22/22 directly referenced)."
+      },
+      {
+        "id": "NIT-02",
+        "status": "VERIFIED_FIXED",
+        "v2_lines": [117, 339, 470, 472, 475],
+        "notes": "0 Underfull hboxes in .log; L339 rounded to 69.9590; Table 5 combined effective rates updated; archival version metadata note at L117; internal hostnames replaced uniformly."
+      }
+    ],
+    "non_blocking_companion_readme_notes": [
+      {
+        "file": "papers/paper2_cleanroom_certsat_combinatorial_frontiers/README.md",
+        "line": 13,
+        "severity": "NON_BLOCKING_README_NIT",
+        "detail": "README.md line 13 attributes 4,646x to K(9) d=10 and 21,239x to K(10) d=10, whereas both contraction ratios belong to K(6) d=10 (as correctly stated in .tex L85 & L218 and the compiled 27-page .pdf). Does not affect manuscript ACCEPT."
+      }
+    ]
+  }
+}

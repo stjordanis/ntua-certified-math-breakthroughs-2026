@@ -1,0 +1,67 @@
+{
+	"constant":"C_6a",
+	"engine":"Engine 3: WolframScript 15.0 Symbolic Boundary Proofs + 140-digit\/40-digit Interval[]",
+	"status":"CERTIFIED_OK",
+	"c_lb_decimal":"0.38288525996679779655820455520290980187032023097207",
+	"sota_lb_decimal":"0.3828852549667978",
+	"strict_beat_verified":true,
+	"symbolic_proofs":{
+		"lemma_6_1_Wr_xy_identity":true,
+		"G_prime_and_G_double_prime_identities":true,
+		"neg_log_1_minus_r_ge_r":true,
+		"exp_2v_rv_ge_2v":true,
+		"small_v_G_envelope":true,
+		"small_v_W0_and_G16_tail_ratios":true,
+		"large_v_G16_tail_ratio":true
+	},
+	"positive_check":{
+		"ok":true,
+		"F0_tc_tc_lower":"1.2989253282289832794e-50",
+		"B_global_lb_lower":"1.2989253282289832794e-50",
+		"B_cells":939,
+		"B_min_lmin":"0.00006015004729",
+		"prop_A4_cells":1,
+		"prop_A4_min":"0.1685433027",
+		"prop_A5_W_cells":233,
+		"prop_A5_G16_cells":243,
+		"complement_cells":2323,
+		"complement_pruned":132,
+		"complement_min":"8.34477872e-8"
+	},
+	"negative_controls":{
+		"NC1_supercritical_c_above_C_star":{
+			"rejected":true,
+			"detail":{
+				"ok":false,
+				"reason":"Point or scalar check failed",
+				"F0_tc_tc_lo":"-3.40704757881221297e-50"
+			}
+		},
+		"NC2_old_CS2026_ell0_off_peak":{
+			"rejected":true,
+			"detail":{
+				"ok":false,
+				"reason":"Point or scalar check failed",
+				"F0_tc_tc_lo":"-1.07128151912932402e-10"
+			}
+		},
+		"NC3_invalid_tau_ge_1":{
+			"rejected":true,
+			"detail":{
+				"ok":false,
+				"reason":"Parameter domain failed"
+			}
+		},
+		"NC4_corrupted_alpha_perturbation":{
+			"rejected":true,
+			"detail":{
+				"ok":false,
+				"reason":"Point or scalar check failed",
+				"F0_tc_tc_lo":"-2.14951519192457881e-13"
+			}
+		}
+	},
+	"negative_controls_rejected":"4\/4",
+	"elapsed_seconds":1.6642e1,
+	"cert_sha256":"cc1757d9f333b376811d0e7a5f88c4679888a0ead229c10ff5560ab8e0b6c123"
+}

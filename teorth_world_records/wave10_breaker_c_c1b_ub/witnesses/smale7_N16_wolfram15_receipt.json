@@ -1,0 +1,7 @@
+{
+	"verifier":"WolframScript 15.0 70-digit Arbitrary Precision",
+	"mode":"smale7",
+	"N":16,
+	"E_log_half_sum_60dps":"-36.1061521619506068723685369098060811548594364294437550",
+	"V_log_double_sum_60dps":"-72.2123043239012137447370738196121623097188728588875101"
+}

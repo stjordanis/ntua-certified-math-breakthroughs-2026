@@ -1,0 +1,25 @@
+{
+  "engine": "Standalone ISO C99 exact __int128 + x86-64 80-bit long double outward interval arithmetic (4-ULP op / 16-ULP libm, Taylor-3 + CJet3)",
+  "passed": true,
+  "target_rational": "24983253/100000000",
+  "B_exact": "510207477373/1000000000000",
+  "B_float": 0.510207477373000,
+  "I00_interval": ["-1.3602378154155948e-03", "-1.3602378154155932e-03"],
+  "I01_interval": ["1.3602378150732119e-03", "1.3602378150735746e-03"],
+  "energy_term_interval": ["-1.973967230687943e-12", "-1.971866428629465e-12"],
+  "I01_cc_panels": 95,
+  "I01_cc_evals": 9807,
+  "I01_analytic_err_bound": 4.255921e-17,
+  "G_certified_panels": 16840,
+  "G_max_depth": 23,
+  "certified_min_G_lb": "0.2498325304763136",
+  "certified_total_lb": "0.2498325304743396",
+  "benchmark_2poly_lb": "0.2384986501216526",
+  "elapsed_seconds": 91.8494,
+  "negative_controls": {
+    "NC1_overclaim": {"rejected": true, "reason": "Counterexample at th=0.450438020104: G <= 0.249832542240372 < req=0.249832550001974"},
+    "NC2_pole_outside_D": {"rejected": true, "reason": "Pole 0 not strictly inside unit disk"},
+    "NC3_budget_ge_1": {"rejected": true, "reason": "Budget B >= 1: 1.186291098698"},
+    "NC4_corrupted_a1": {"rejected": true, "reason": "Counterexample at th=1.507219827411: G <= 0.252650207995365 < req=0.252654774336493"}
+  }
+}

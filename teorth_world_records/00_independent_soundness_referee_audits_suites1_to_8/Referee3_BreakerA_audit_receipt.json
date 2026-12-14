@@ -1,0 +1,202 @@
+{
+  "audit_id": "wave10_breaker_a_soundness_audit",
+  "date_utc": "2026-12-12",
+  "auditor_role": "Independent Adversarial Mathematical Soundness Referee (zero shared code)",
+  "target_dir": "outputs/wave10_20261212/colab_gpu_breaker_a",
+  "overall_verdict": "ALL_8_SOUND_VERIFIED",
+  "summary": {
+    "total_records_audited": 8,
+    "sound_verified": 8,
+    "critical_defect_found": 0,
+    "non_fatal_findings_logged": 4,
+    "manifest_sha256_verified": "25/25 (0 mismatches, 0 unlisted)"
+  },
+  "records": [
+    {
+      "index": 1,
+      "id": "C_70a",
+      "side": "LB",
+      "verdict": "SOUND_VERIFIED",
+      "tier": "Tier 2",
+      "claimed_bound": "1.201943368470314467194241139381297080431",
+      "cleanroom_interval": [
+        "1.201943368470314467194241139381297080431146937135071201762051",
+        "1.201943368470314467194241139381297080431146937135071201762051"
+      ],
+      "margin_above_claim": "+1.46937135e-40",
+      "gain_vs_live_sota_finite": "+2.71639001994e-11",
+      "gap_below_exp_inv_2e": "9.0402168e-39",
+      "cleanroom_script": "outputs/wave10_20261212/breaker_a_soundness_audit/scripts/audit_sha256_and_c70a.py",
+      "non_fatal_notes": [
+        "Informational typo in c70a_exact_cert.json line 9: analytic_ceiling_exp_inv_2e prints ...4398... instead of true ...440187... (does not affect LB).",
+        "verify_c70a_wl.wls wraps significance-arithmetic bignums in Interval post-hoc; Python 80-dps and clean-room 100-dps mpmath.iv provide true outward-rounded certification.",
+        "Finite n=10^40 witness strictly beats [Pin2026] table (1.20194336), exact finite n=10^12, and 12-digit prose (1.20194336847), while sitting 9.04e-39 below the analytic ceiling exp(1/(2e)) already proved in [Pin2026] prose."
+      ]
+    },
+    {
+      "index": 2,
+      "id": "C_89c",
+      "side": "UB",
+      "verdict": "SOUND_VERIFIED",
+      "tier": "Tier 2",
+      "parameter_p": "7575/17468",
+      "claimed_exact_rational": "940835550105526570361692840248298749950051483 / 20811265453938913247998046385366851096361929015296",
+      "claimed_scaled_2pow14": "0.740687762935215575117774 * 2^-14",
+      "cleanroom_scaled_2pow14": "0.7406877629352155751177744 * 2^-14",
+      "improvement_vs_par2026": "-3.412418095722e-11 * 2^-14",
+      "checks_passed": [
+        "Literal 2048x2048 matrix symmetry, entries in {0, 7575/17468, 1} subset [0,1], uniform row counts (992, 32, 1024)",
+        "Structural degree<=9 proof via F_4 bipartite cut (K_{3,3} max 9 edges)",
+        "Brute-force 8^5 exact Fraction u-averaging character identity on 12 random tuples",
+        "Zero-modulo exact int64 check (all 32 x0) at p in {0, 1/2, 1}",
+        "Full 32-x0 20-prime disjoint-CRT (<10^8) bit-for-bit match on [Par2026] 49/113 and Breaker A 7575/17468",
+        "10 distinct rational evaluations uniquely pinning degree-9 polynomial f_Par(p) over 2^38"
+      ],
+      "cleanroom_script": "outputs/wave10_20261212/breaker_a_soundness_audit/scripts/audit_c89c.py",
+      "non_fatal_notes": [
+        "Verified zero int64 overflow in certify_c89c_fast.py (32 * (1.342e8)^2 = 5.76e17 << 2^63-1)."
+      ]
+    },
+    {
+      "index": 3,
+      "id": "C_16a_LB",
+      "side": "LB",
+      "verdict": "SOUND_VERIFIED",
+      "tier": "Tier 2",
+      "claimed_bound": "2.1562255281542129561227786454810810172761976288953056451",
+      "cleanroom_lb_endpoint": "2.1562255281542129561227786454810810172761976288953056451401991",
+      "margin_above_claim": "+4.0199073e-56",
+      "cleanroom_script": "outputs/wave10_20261212/breaker_a_soundness_audit/scripts/audit_c16a.py",
+      "non_fatal_notes": [
+        "certify_c16a_exact.py line 134 uses 2*pi/M^3 in S2 exponential tail where coth(pi*s_m)-1 slightly exceeds 2*exp(-2*pi*s_m), strictly absorbed by +pi^2/M^2 slack in 5*pi^2/M^2; clean-room script uses 3*pi/M^3 + 5*pi^2/M^2."
+      ]
+    },
+    {
+      "index": 4,
+      "id": "C_16a_UB",
+      "side": "UB",
+      "verdict": "SOUND_VERIFIED",
+      "tier": "Tier 2",
+      "claimed_bound_report_and_receipt": "2.1562255281542129561227786454810810172761976288953056504",
+      "cleanroom_worst_endpoint_idx276": "2.1562255281542129561227786454810810172761976288953056503246547",
+      "margin_below_report_claim": "+7.53453e-56",
+      "intervals_verified": 599,
+      "gaps_found": 0,
+      "tail_D0": 131072,
+      "tail_K0": 6400,
+      "tail_N_ex": 20080,
+      "cleanroom_tail_ub": "2.144912128543517053",
+      "cleanroom_scripts": [
+        "outputs/wave10_20261212/breaker_a_soundness_audit/scripts/audit_c16a.py",
+        "outputs/wave10_20261212/breaker_a_soundness_audit/scripts/audit_c16a_tail.py"
+      ],
+      "non_fatal_notes": [
+        "NON-FATAL DEFECT D1: c16a_exact_cert.json field 'ub_certified' was formatted with round-to-nearest mp.nstr(..., 56), yielding '...503' which sits 2.465e-56 BELOW the actual worst endpoint '...503246547'; REPORT.md, world_records_receipt.json, and verify_c16a_wl.wls properly round UP to '...504', so the reported headline UB is 100% sound. Similarly JSON 'tail_ub' truncated '...517053' to '...517' (well below 2.15)."
+      ]
+    },
+    {
+      "index": 5,
+      "id": "C_80a_LB",
+      "side": "LB",
+      "verdict": "SOUND_VERIFIED",
+      "tier": "Tier 2",
+      "claimed_bound": "833078599739579233689086 / 1000000000000000000000000",
+      "cleanroom_f_interval_pure_iv": [
+        "9.70782899736082143e-25",
+        "9.7078290907483939663e-25"
+      ],
+      "cleanroom_uniqueness_F_prime_on_shm2026_box": [
+        "-0.3032097232",
+        "-0.206972839"
+      ],
+      "cleanroom_df_dalpha": "-1.08677801985",
+      "cleanroom_scripts": [
+        "outputs/wave10_20261212/breaker_a_soundness_audit/scripts/audit_c80a.py",
+        "outputs/wave10_20261212/breaker_a_soundness_audit/scripts/audit_c80a_uniqueness_and_cal.py"
+      ],
+      "non_fatal_notes": [
+        "NON-FATAL STRENGTHENING D2: Eliminated Breaker A's heuristic non-interval mp.erfc inflation via pure-mpmath.iv Mills-ratio asymptotic (u=20) + positive backward Taylor integration, computed qh_box = a_iv * G2(q_box) directly, and proved F'(q) < -0.2069 on full [Shm2026] box.",
+        "Bridge caveat (disclosed): C_80 = alpha* relies on [Shm2026] Theorem 1.1 (same as [Fen2026])."
+      ]
+    },
+    {
+      "index": 6,
+      "id": "C_80a_UB",
+      "side": "UB",
+      "verdict": "SOUND_VERIFIED",
+      "tier": "Tier 2",
+      "claimed_bound": "833078599739579233689087 / 1000000000000000000000000",
+      "cleanroom_f_interval_pure_iv": [
+        "-1.1599512011222797057e-25",
+        "-1.1599511077347071694e-25"
+      ],
+      "fen2026_calibration_cleanroom": {
+        "lb_f": ["8.6109431731102047345e-14", "8.6109431731151279645e-14"],
+        "ub_f": ["-2.2568370253725405148e-14", "-2.2568370253676096465e-14"]
+      },
+      "cleanroom_scripts": [
+        "outputs/wave10_20261212/breaker_a_soundness_audit/scripts/audit_c80a.py",
+        "outputs/wave10_20261212/breaker_a_soundness_audit/scripts/audit_c80a_uniqueness_and_cal.py"
+      ],
+      "non_fatal_notes": [
+        "Same strengthening D2 and [Shm2026] Theorem 1.1 bridge caveat as C_80a_LB."
+      ]
+    },
+    {
+      "index": 7,
+      "id": "C_3a",
+      "side": "LB",
+      "verdict": "SOUND_VERIFIED",
+      "tier": "Tier 2",
+      "claimed_bound_receipt": "1.214181425095973803711645348691511",
+      "cleanroom_theta_16_lb": "1.21418142509597380371164534869151120564226",
+      "margin_above_receipt_claim": "+2.0564226e-34",
+      "gain_vs_pin2026b_finite": "+9.3518455436e-17",
+      "gain_vs_pin2026b_B13104_limit": "+9.35126650003e-17",
+      "verified_counts": {
+        "M_size": 16658,
+        "M_plus_M_size": 36658,
+        "M_minus_M_size": 40001,
+        "n0": "3677541796545723895824971994031354",
+        "L": "1693337043709947537161207186612635174816"
+      },
+      "cleanroom_script": "outputs/wave10_20261212/breaker_a_soundness_audit/scripts/audit_c3a.py",
+      "non_fatal_notes": [
+        "Independently proved exact Bertrand prime + Ruzsa linear projection + dilation V = 2A_c constants (4, 16) unconditionally."
+      ]
+    },
+    {
+      "index": 8,
+      "id": "AE-3 (C_2)",
+      "side": "LB",
+      "verdict": "SOUND_VERIFIED",
+      "tier": "Tier 2",
+      "n_bins": 4640000,
+      "formula_verified": "Exact continuous piecewise-linear integral (2*sum(c^2) + sum(c_r * c_{r+1})) / (3 * S^2 * M_max); confirmed NOT discrete proxy (+7.460246e-08 higher)",
+      "cleanroom_4prime_ntt_primes": [167772161, 469762049, 754974721, 1107296257],
+      "unconditional_crt_headroom_ok": true,
+      "check_prime_failures": 0,
+      "exact_4.64M": {
+        "S": "54582051594882",
+        "M_max": "604908059940366824352",
+        "argmax_lag": 8556895,
+        "num_reduced": "1299970475090241227029660153634818873314968054761",
+        "den_reduced": "1351606730780197669776969490030181658363211827936",
+        "C2_floor_40digits": "0.9617963905372459371614706037407239158903",
+        "wrong_discrete_proxy": "0.9617964651397090"
+      },
+      "exact_580k": {
+        "S": "6822756321205",
+        "M_max": "75613504838441022874",
+        "argmax_lag": 1072427,
+        "C2_floor_40digits": "0.9617963888312636512920124229459086068404",
+        "wrong_discrete_proxy": "0.9618011633891691"
+      },
+      "cleanroom_script": "outputs/wave10_20261212/breaker_a_soundness_audit/scripts/audit_c2_ae3.py",
+      "non_fatal_notes": []
+    }
+  ],
+  "cross_cutting_code_hygiene_notes": [
+    "D3 (AUD-INV-03): Several archived Breaker A scripts hardcode Subagent 18's Windows scratch directory path instead of Path(__file__).resolve().parent; non-fatal to mathematical validity but should be parameterized before public release."
+  ]
+}

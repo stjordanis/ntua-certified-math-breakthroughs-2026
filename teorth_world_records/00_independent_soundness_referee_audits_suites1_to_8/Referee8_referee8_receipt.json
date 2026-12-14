@@ -1,0 +1,900 @@
+{
+  "wave": "Wave-16",
+  "date_utc": "2026-12-14",
+  "role": "Hostile Zero-Shared-Code Soundness Referee #8",
+  "overall_verdict": "SOUND_VERIFIED",
+  "invariants_and_hygiene": {
+    "exclusive_write_root": "outputs/wave16_20261214/soundness_referee_wave15_closures",
+    "zero_shared_code_with_wave15_closer": true,
+    "memgraph_mutations": 0,
+    "canonical_repo_or_closer_edits": 0,
+    "elf_binaries_in_output_tree": 0,
+    "temp_elf_binary_deleted": "/tmp/referee8_xmas10_dp",
+    "py_files_ast_audited": 19,
+    "total_asserts_across_all_py_files": 0,
+    "total_security_violations_sec_inv_01_03_plan_inv_02": 0,
+    "cleanroom_cpp20_sha256": "2b3807b7bc57100e5d63636996b81646ed3e6d655f3283a91e66d59ea4747156",
+    "cleanroom_cpp20_bytes": 43437,
+    "audited_py_inventory": {
+      "hardened_verifiers_v1_1/verify_16a_engine1_flint_v1_1.py": {
+        "sha256": "813452cd8c55dc3a0732d3c749ef750437a5a8e288cdc41e2e7ff3fed64b4dfc",
+        "bytes": 11499,
+        "assert_count": 0,
+        "security_violations": 0
+      },
+      "hardened_verifiers_v1_1/verify_16a_engine2_mpmath_v1_1.py": {
+        "sha256": "ed6f4ad57f2d44565b1d117f45acf34cd20b2256fc0e3bf3ab8a1db6f54b906a",
+        "bytes": 13460,
+        "assert_count": 0,
+        "security_violations": 0
+      },
+      "hardened_verifiers_v1_1/verify_21bc_engine1_flint_v1_1.py": {
+        "sha256": "985de052c07d42f51aac35e2c9246bb23af36f87296c6857c5c38331ddac699d",
+        "bytes": 32204,
+        "assert_count": 0,
+        "security_violations": 0
+      },
+      "hardened_verifiers_v1_1/verify_24a_engine1_flint_v1_1.py": {
+        "sha256": "0517eda2e44ddb41252cf0275bfba23814ce5133b19ba303218ab01a42410574",
+        "bytes": 7674,
+        "assert_count": 0,
+        "security_violations": 0
+      },
+      "hardened_verifiers_v1_1/verify_55a_engine1_flint_v1_1.py": {
+        "sha256": "240c85d61ddf0e980fc454c2c221d40ebc52e3a21e8a8a5679d1484bb61ccff3",
+        "bytes": 12234,
+        "assert_count": 0,
+        "security_violations": 0
+      },
+      "hardened_verifiers_v1_1/verify_55a_engine2_mpmath_v1_1.py": {
+        "sha256": "fc777ce254d77e85f672ede95b821b4bbbb18f535313986c93a3d969862e7ead",
+        "bytes": 11861,
+        "assert_count": 0,
+        "security_violations": 0
+      },
+      "hardened_verifiers_v1_1/verify_59a_engine1_flint_v1_1.py": {
+        "sha256": "249a6188ee4bcd8bb1e109824b7911edc6fce4de7f3995031b5e00aa9df9de15",
+        "bytes": 8161,
+        "assert_count": 0,
+        "security_violations": 0
+      },
+      "hardened_verifiers_v1_1/verify_59a_engine2_exact_int_v1_1.py": {
+        "sha256": "06c43f003987b7a8501f4f5df9b28d013a1d8a9ca391b4b122bbd6ea0d703eff",
+        "bytes": 10177,
+        "assert_count": 0,
+        "security_violations": 0
+      },
+      "hardened_verifiers_v1_1/verify_6a_engine1_flint_v1_1.py": {
+        "sha256": "908691fdd1d8211ad4c3f4f9c1e215190655d447a323fc9f18a8ee64def3e52a",
+        "bytes": 19459,
+        "assert_count": 0,
+        "security_violations": 0
+      },
+      "hardened_verifiers_v1_1/verify_80a_engine1_flint_v1_1.py": {
+        "sha256": "3a1faaee24390ee7580f59cc547a2abeb02c1d9f38a161fe2f8a6aeb2b56a8d7",
+        "bytes": 14632,
+        "assert_count": 0,
+        "security_violations": 0
+      },
+      "scripts/audit_xmas10_step1_mps_primal_bb.py": {
+        "sha256": "3d1bbc551b30f158f553983b027655961f0af33dad3c90fc3791988060ae2efd",
+        "bytes": 30162,
+        "assert_count": 0,
+        "security_violations": 0
+      },
+      "scripts/build_hardened_v1_1_verifiers.py": {
+        "sha256": "b3f04bf3dcf5bf6825ce0a01234f5765bdac638580c239a228b9da9684f17de8",
+        "bytes": 25774,
+        "assert_count": 0,
+        "security_violations": 0
+      },
+      "scripts/canary_c1a_referee8.py": {
+        "sha256": "e45d0ef2ec0a06f20e36c222f18e2fce464bb62472c9c602d68b2506b1840661",
+        "bytes": 15968,
+        "assert_count": 0,
+        "security_violations": 0
+      },
+      "scripts/canary_xmas10_referee8.py": {
+        "sha256": "7a8edd0a3aaa5ccc578ca559c611c13284dd6943f371be9afc62a62349874f49",
+        "bytes": 10156,
+        "assert_count": 0,
+        "security_violations": 0
+      },
+      "scripts/finalize_receipt_and_cleanup.py": {
+        "sha256": "089782a64a0f3db57014127dd3435d330c13f7fc7a2392287fd8dac332fbd39b",
+        "bytes": 15793,
+        "assert_count": 0,
+        "security_violations": 0
+      },
+      "scripts/test_hardened_v1_1_under_opt.py": {
+        "sha256": "c3b88c6e832e18f978f5c32a4e6540195b6a920c510e9220fa5fd2bf23acef30",
+        "bytes": 10420,
+        "assert_count": 0,
+        "security_violations": 0
+      },
+      "scripts/verify_c1a_cleanroom_referee8.py": {
+        "sha256": "724d3372554e014f486c129ed95c26c00f94b1f56dab9b667416d697d270c782",
+        "bytes": 44527,
+        "assert_count": 0,
+        "security_violations": 0
+      },
+      "scripts/verify_c1a_engine2_mpmath_iv100.py": {
+        "sha256": "c303ade68f4c10afe5b5eb4714756b29cb7c1b084effd0321d8765cd5db9b1fe",
+        "bytes": 13752,
+        "assert_count": 0,
+        "security_violations": 0
+      },
+      "scripts/verify_xmas10_cleanroom_referee8.py": {
+        "sha256": "5a21f01c63076a9ca6e1480309b15e1c1294052ce46e560240be51b875241d55",
+        "bytes": 17509,
+        "assert_count": 0,
+        "security_violations": 0
+      }
+    }
+  },
+  "mission_1_xmas10_and_xmas10_2_opt497": {
+    "verdict": "SOUND_VERIFIED",
+    "epistemic_tier": "Tier 2 (Certified Finite Instance Global Optimality: OPT = -497 on both xmas10 and xmas10-2)",
+    "immutable_input_hashes": {
+      "xmas10_mps_gz": {
+        "sha256": "145390d17984c22c426e82b45f63ede4e311f5f064a1e99c3222b9fee87ef414",
+        "bytes": 226412
+      },
+      "xmas10_mps_raw": {
+        "sha256": "84d3f349b4da1bce21265ebc5cc702d9d8f9e0fceae5ae6343ba3823ab171f00",
+        "bytes": 1677997
+      },
+      "xmas10_sol_gz": {
+        "sha256": "d460fb75d5ac0026ecb3f12ecc3d9583d47276a09f61393b5e5365a25c67d5aa",
+        "bytes": 6039
+      },
+      "xmas10_2_mps_gz": {
+        "sha256": "6d47c225fcef5745db70fd0f6adbeafc6a0b23f6edbd253be895c16042e5ee45",
+        "bytes": 190983
+      },
+      "xmas10_2_mps_raw": {
+        "sha256": "30908caeca50a99f59d0b0216015ace8fed0771d823e8c6dd9347363e6064e12",
+        "bytes": 1387291
+      },
+      "xmas10_2_sol_gz": {
+        "sha256": "8546e09890047e305cb02bac7d22f1dc995a6d0bd021be9ac9ecc436ff238984",
+        "bytes": 5404
+      },
+      "dual_bb_cert_json": {
+        "sha256": "85bc6c23c363682c0be30e804eaf77fab3b8673fa111d0cb545b15e30367c7fd",
+        "bytes": 74729
+      }
+    },
+    "exact_fraction_primal_and_mps_audit": {
+      "python_std_status": "PASS_MPS_PRIMAL_AND_BB_PARTITION",
+      "python_opt_status": "PASS_MPS_PRIMAL_AND_BB_PARTITION",
+      "xmas10_exact_obj": "-497",
+      "xmas10_rows_checked": 9080,
+      "xmas10_row_violations": 0,
+      "xmas10_2_exact_obj": "-497",
+      "xmas10_2_rows_checked": 8184,
+      "xmas10_2_row_violations": 0,
+      "r3742_verified_verbatim_both_mps": true,
+      "grids_identical_between_both_mps": true,
+      "grid_sha256": "f2f8d93aaa548316c05ef17e6b8e4529cc3eced3a2a54c420a9dfb36ce49e4a3"
+    },
+    "bb_partition_completeness": {
+      "n_leaves": 10,
+      "branch_vars": [
+        [
+          10,
+          14
+        ],
+        [
+          14,
+          9
+        ],
+        [
+          15,
+          5
+        ],
+        [
+          15,
+          6
+        ],
+        [
+          15,
+          7
+        ],
+        [
+          16,
+          8
+        ],
+        [
+          16,
+          12
+        ],
+        [
+          16,
+          17
+        ],
+        [
+          16,
+          20
+        ]
+      ],
+      "n_branch_vars": 9,
+      "r3742_valid_truth_table_states": 192,
+      "uncovered_states": 0,
+      "overlapping_states": 0,
+      "exact_disjoint_partition": true,
+      "leaf_state_counts": {
+        "R3742_011_r16c8=0_r15c5=0": 16,
+        "R3742_011_r16c8=1_r15c5=0_r16c17=0": 8,
+        "R3742_011_r16c8=1_r15c5=0_r16c17=1_r15c6=0": 4,
+        "R3742_011_r16c8=1_r15c5=0_r16c17=1_r15c6=1": 4,
+        "R3742_011_r16c8=0_r15c5=1_r16c20=0": 8,
+        "R3742_011_r16c8=0_r15c5=1_r16c20=1": 8,
+        "R3742_011_r16c8=1_r15c5=1_r15c7=0": 8,
+        "R3742_011_r16c8=1_r15c5=1_r15c7=1": 8,
+        "R3742_101": 64,
+        "R3742_110": 64
+      }
+    },
+    "cleanroom_cpp20_4bit_dp_replay": {
+      "selftest_9comp": "SELFTEST_9COMP_PASS expected=286 full_val=286 max_nc=9 states_nc_ge_9=1 sat_val=286",
+      "xmas10_std_exact_full_comp": {
+        "python_mode": "python3 (std)",
+        "dp_mode": "--exact-full-comp (4-bit/slot, 1..15 components)",
+        "leaves_verified": 10,
+        "worst_leaf_name": "R3742_011_r16c8=1_r15c5=1_r15c7=0",
+        "worst_leaf_rational": "497963355/1000000",
+        "certified_global_opt": -497,
+        "elapsed_sec": 364.417,
+        "bit_exact_match_all_10_leaves": true,
+        "leaves": [
+          {
+            "idx": 0,
+            "name": "R3742_011_r16c8=0_r15c5=0",
+            "const": 3308194,
+            "strips": [
+              287358579,
+              207224742
+            ],
+            "total": 497891515,
+            "max_nc_strip0": 8,
+            "peak_states_strip0": 8269902,
+            "elapsed_sec": 168.92
+          },
+          {
+            "idx": 1,
+            "name": "R3742_011_r16c8=0_r15c5=1_r16c20=0",
+            "const": 22949113,
+            "strips": [
+              268353708,
+              206473252
+            ],
+            "total": 497776073,
+            "max_nc_strip0": 8,
+            "peak_states_strip0": 8269902,
+            "elapsed_sec": 165.586
+          },
+          {
+            "idx": 2,
+            "name": "R3742_011_r16c8=0_r15c5=1_r16c20=1",
+            "const": 42302360,
+            "strips": [
+              268364857,
+              187163435
+            ],
+            "total": 497830652,
+            "max_nc_strip0": 8,
+            "peak_states_strip0": 8269902,
+            "elapsed_sec": 166.195
+          },
+          {
+            "idx": 3,
+            "name": "R3742_011_r16c8=1_r15c5=0_r16c17=0",
+            "const": 21621283,
+            "strips": [
+              288548464,
+              187650033
+            ],
+            "total": 497819780,
+            "max_nc_strip0": 8,
+            "peak_states_strip0": 8269902,
+            "elapsed_sec": 168.541
+          },
+          {
+            "idx": 4,
+            "name": "R3742_011_r16c8=1_r15c5=0_r16c17=1_r15c6=0",
+            "const": 42895220,
+            "strips": [
+              287081881,
+              167531566
+            ],
+            "total": 497508667,
+            "max_nc_strip0": 8,
+            "peak_states_strip0": 8144883,
+            "elapsed_sec": 144.181
+          },
+          {
+            "idx": 5,
+            "name": "R3742_011_r16c8=1_r15c5=0_r16c17=1_r15c6=1",
+            "const": 62508699,
+            "strips": [
+              267939701,
+              167496973
+            ],
+            "total": 497945373,
+            "max_nc_strip0": 8,
+            "peak_states_strip0": 8269902,
+            "elapsed_sec": 170.642
+          },
+          {
+            "idx": 6,
+            "name": "R3742_011_r16c8=1_r15c5=1_r15c7=0",
+            "const": 42894039,
+            "strips": [
+              267501924,
+              187567392
+            ],
+            "total": 497963355,
+            "max_nc_strip0": 8,
+            "peak_states_strip0": 8269902,
+            "elapsed_sec": 168.34
+          },
+          {
+            "idx": 7,
+            "name": "R3742_011_r16c8=1_r15c5=1_r15c7=1",
+            "const": 63215519,
+            "strips": [
+              247422698,
+              187092622
+            ],
+            "total": 497730839,
+            "max_nc_strip0": 8,
+            "peak_states_strip0": 8269902,
+            "elapsed_sec": 169.033
+          },
+          {
+            "idx": 8,
+            "name": "R3742_101",
+            "const": 2942878,
+            "strips": [
+              286432388,
+              207513762
+            ],
+            "total": 496889028,
+            "max_nc_strip0": 8,
+            "peak_states_strip0": 7427705,
+            "elapsed_sec": 175.835
+          },
+          {
+            "idx": 9,
+            "name": "R3742_110",
+            "const": 2922566,
+            "strips": [
+              268926558,
+              226103536
+            ],
+            "total": 497952660,
+            "max_nc_strip0": 8,
+            "peak_states_strip0": 8329015,
+            "elapsed_sec": 194.752
+          }
+        ]
+      },
+      "xmas10_2_opt_sat_sentinel": {
+        "python_mode": "python3 -O",
+        "dp_mode": "--sat-sentinel (4-bit/slot, 1..14 + sentinel 15)",
+        "leaves_verified": 10,
+        "worst_leaf_name": "R3742_011_r16c8=1_r15c5=1_r15c7=0",
+        "worst_leaf_rational": "497963355/1000000",
+        "certified_global_opt": -497,
+        "elapsed_sec": 326.309,
+        "bit_exact_match_all_10_leaves": true,
+        "parity_with_full_comp_all_10_leaves": true
+      }
+    },
+    "hostile_forged_negative_controls": {
+      "python_mode": "python3 -O",
+      "total_attacks": 13,
+      "rejected": 13,
+      "accepted": 0,
+      "attacks": [
+        {
+          "attack": "NC1_drop_one_leaf_R3742_110",
+          "python_mode": "-O",
+          "rejected": true,
+          "rc": 1,
+          "reason": "RuntimeError: VERIFICATION_FAILURE: r3742_split must have 3 children, got 2"
+        },
+        {
+          "attack": "NC2_flip_branch_polarity",
+          "python_mode": "-O",
+          "rejected": true,
+          "rc": 1,
+          "reason": "RuntimeError: VERIFICATION_FAILURE: Leaf R3742_011_r16c8=0_r15c5=0 branch_fixes {(10, 14): 0, (14, 9): 1, (16, 12): 1, (16, 8): 0, (15, 5): 1} != tree path {(10, 14): 0, (14, 9): 1, (16, 12): 1, (16, 8): 0, (15, 5): 0}!"
+        },
+        {
+          "attack": "NC3_weaken_R3742_sense_E_to_L",
+          "python_mode": "-O",
+          "rejected": true,
+          "rc": 1,
+          "reason": "RuntimeError: VERIFICATION_FAILURE: R3742 mismatch: L {'C314': Fraction(1, 1), 'C429': Fraction(1, 1), 'C492': Fraction(1, 1)} = 2"
+        },
+        {
+          "attack": "NC4_illegal_extra_branch_fix",
+          "python_mode": "-O",
+          "rejected": true,
+          "rc": 1,
+          "reason": "RuntimeError: VERIFICATION_FAILURE: Leaf R3742_101 branch_fixes {(10, 14): 1, (14, 9): 0, (16, 12): 1, (5, 5): 0} != tree path {(10, 14): 1, (14, 9): 0, (16, 12): 1}!"
+        },
+        {
+          "attack": "NC5_negative_dual_al",
+          "python_mode": "-O",
+          "rejected": true,
+          "rc": 1,
+          "reason": "RuntimeError: REFEREE8_REJECTED: al[0][6] = -1 < 0 violates inequality dual nonnegativity!"
+        },
+        {
+          "attack": "NC6_negative_dual_g3",
+          "python_mode": "-O",
+          "rejected": true,
+          "rc": 1,
+          "reason": "RuntimeError: REFEREE8_REJECTED: g3[0][5] = -5 < 0 violates inequality dual nonnegativity!"
+        },
+        {
+          "attack": "NC7_forged_const_term_scaled",
+          "python_mode": "-O",
+          "rejected": true,
+          "rc": 1,
+          "reason": "RuntimeError: REFEREE8_REJECTED: Leaf R3742_011_r16c8=1_r15c5=1_r15c7=0: const_term_scaled mismatch: cert=42844039 vs recomputed=42894039"
+        },
+        {
+          "attack": "NC8_mutate_primal_variable",
+          "python_mode": "-O",
+          "rejected": true,
+          "rc": 1,
+          "reason": "RuntimeError: VERIFICATION_FAILURE: Row violations: 3 (max=39)"
+        },
+        {
+          "attack": "NC9_primal_non_binary_0_5",
+          "python_mode": "-O",
+          "rejected": true,
+          "rc": 1,
+          "reason": "RuntimeError: VERIFICATION_FAILURE: Integrality violations: 1"
+        },
+        {
+          "attack": "NC10_corrupt_mps_obj_coeff",
+          "python_mode": "-O",
+          "rejected": true,
+          "rc": 1,
+          "reason": "RuntimeError: VERIFICATION_FAILURE: OBJ is not exactly -sum(C0..C899)"
+        },
+        {
+          "attack": "NC11_swap_R3742_variable_sign",
+          "python_mode": "-O",
+          "rejected": true,
+          "rc": 1,
+          "reason": "RuntimeError: VERIFICATION_FAILURE: R3742 mismatch: E {'C314': Fraction(1, 1), 'C429': Fraction(1, 1), 'C492': Fraction(-1, 1)} = 2"
+        },
+        {
+          "attack": "NC12_live_4bit_dp_perturbed_mu_breaks_498",
+          "python_mode": "-O",
+          "rejected": true,
+          "rc": 1,
+          "reason": "RuntimeError: REFEREE8_REJECTED: Leaf R3742_011_r16c8=1_r15c5=1_r15c7=0 FAILS pruning threshold: 498463353 >= 498000000!"
+        },
+        {
+          "attack": "NC13_dp_binary_H17_overflow_guard",
+          "python_mode": "-O",
+          "rejected": true,
+          "rc": 97,
+          "reason": "FATAL_INVALID_H: 17"
+        }
+      ]
+    }
+  },
+  "mission_2_c1a_ge_1403_over_1000": {
+    "verdict": "SOUND_VERIFIED",
+    "epistemic_tier": "Tier 2 (Certified Computational Theorem: unconditional C_{1a} >= 1403/1000 = 1.403)",
+    "immutable_cert_hash": {
+      "sha256": "d6596417fab1ef41bfa248bb35dda54b3b66dde22f9d71585ce17a9ed22ffd32",
+      "bytes": 22672273
+    },
+    "target_omega": "1403/1000",
+    "partition_14d": {
+      "n_leaves": 113,
+      "pairs_checked": 6328,
+      "pairwise_interior_overlaps": 0,
+      "exact_volume": "8192",
+      "exact_cover_verified": true
+    },
+    "positive_real_density_soundness_controls": {
+      "all_passed": true,
+      "cases": [
+        {
+          "case": "uniform_f2",
+          "cfg": "super60_a6",
+          "omega": "2001/1000",
+          "n_vars": 3940,
+          "n_cuts": 379,
+          "n_blocks": 398,
+          "min_bnd_slack": 0.0,
+          "min_cut_slack": 0.0,
+          "min_eig": -1.6763723131089924e-15,
+          "worst_blk": "T_f",
+          "feasible_verified": true
+        },
+        {
+          "case": "asym_2step_b1pos",
+          "cfg": "super60_a6",
+          "omega": "2251/1000",
+          "n_vars": 3940,
+          "n_cuts": 379,
+          "n_blocks": 398,
+          "min_bnd_slack": 0.0,
+          "min_cut_slack": 0.000383118416853262,
+          "min_eig": -1.516205368910711e-15,
+          "worst_blk": "T_f",
+          "feasible_verified": true
+        },
+        {
+          "case": "asym_2step_super56",
+          "cfg": "super56",
+          "omega": "2251/1000",
+          "n_vars": 3532,
+          "n_cuts": 379,
+          "n_blocks": 334,
+          "min_bnd_slack": 0.0,
+          "min_cut_slack": 0.000383118416853262,
+          "min_eig": -1.7825894490667438e-15,
+          "worst_blk": "T_f",
+          "feasible_verified": true
+        },
+        {
+          "case": "asym_2step_slab40",
+          "cfg": "slab40",
+          "omega": "2251/1000",
+          "n_vars": 1084,
+          "n_cuts": 378,
+          "n_blocks": 200,
+          "min_bnd_slack": 0.0,
+          "min_cut_slack": 0.000383118416853262,
+          "min_eig": -1.249683461061485e-15,
+          "worst_blk": "Mat_b5_Tf",
+          "feasible_verified": true
+        }
+      ]
+    },
+    "cleanroom_pure_python_fraction": {
+      "std": {
+        "leaves_verified": 113,
+        "worst_leaf_idx": 82,
+        "worst_farkas_exact": "-55727574047481958161/64000000000000000000000000",
+        "worst_farkas_float_display": -8.707433444919056e-07,
+        "ldlt_blocks_checked": 10198,
+        "sos_blocks_checked": 31554,
+        "elapsed_sec": 92.076,
+        "status": "SOUND_VERIFIED"
+      },
+      "opt": {
+        "leaves_verified": 113,
+        "worst_leaf_idx": 82,
+        "worst_farkas_exact": "-55727574047481958161/64000000000000000000000000",
+        "worst_farkas_float_display": -8.707433444919056e-07,
+        "ldlt_blocks_checked": 10198,
+        "sos_blocks_checked": 31554,
+        "elapsed_sec": 87.713,
+        "status": "SOUND_VERIFIED"
+      },
+      "std_opt_exact_bitwise_match": true
+    },
+    "second_engine_verification": {
+      "mpmath_iv_100dps_tightest_20": {
+        "leaves_checked": 20,
+        "all_strictly_negative": true,
+        "worst_leaf_82_hi": "-0.0000008707433444919055772056801",
+        "tightest_super60_leaf_110_hi": "-0.000001112208842532619200362421"
+      },
+      "wolframscript_15_exact_rational_tightest_5": {
+        "leaves_checked": 5,
+        "all_exact_match_python": true,
+        "results": [
+          {
+            "leaf_idx": 82,
+            "cfg": "super56",
+            "wolfram_exact_farkas": "-55727574047481958161/64000000000000000000000000",
+            "wolfram_20dps": "-8.7074334449190559627e-7",
+            "psd_checked": 124,
+            "elapsed_sec": 12.53,
+            "matches_python_fraction_bitwise": true
+          },
+          {
+            "leaf_idx": 110,
+            "cfg": "super60_a6",
+            "wolfram_exact_farkas": "-56945092737670104007/51200000000000000000000000",
+            "wolfram_20dps": "-1.1122088425326192189e-6",
+            "psd_checked": 134,
+            "elapsed_sec": 13.741,
+            "matches_python_fraction_bitwise": true
+          },
+          {
+            "leaf_idx": 81,
+            "cfg": "super56",
+            "wolfram_exact_farkas": "-2307812082598696241/1280000000000000000000000",
+            "wolfram_20dps": "-1.8029781895302314383e-6",
+            "psd_checked": 124,
+            "elapsed_sec": 13.093,
+            "matches_python_fraction_bitwise": true
+          },
+          {
+            "leaf_idx": 104,
+            "cfg": "super60_a6",
+            "wolfram_exact_farkas": "-41593161464590283/6400000000000000000000",
+            "wolfram_20dps": "-6.4989314788422317187e-6",
+            "psd_checked": 134,
+            "elapsed_sec": 13.254,
+            "matches_python_fraction_bitwise": true
+          },
+          {
+            "leaf_idx": 111,
+            "cfg": "super56",
+            "wolfram_exact_farkas": "-3146311815818490561/320000000000000000000000",
+            "wolfram_20dps": "-9.8322244244327830031e-6",
+            "psd_checked": 124,
+            "elapsed_sec": 12.208,
+            "matches_python_fraction_bitwise": true
+          }
+        ]
+      }
+    },
+    "hostile_forged_negative_controls": {
+      "python_mode": "python -O",
+      "total_attacks": 11,
+      "rejected": 11,
+      "accepted": 0,
+      "attacks": [
+        {
+          "attack": "NC1_drop_one_leaf",
+          "python_mode": "-O",
+          "rejected": true,
+          "rc": 1,
+          "reason": "RuntimeError: C1A_REFEREE8_REJECTED: Expected 113 leaves, got 112"
+        },
+        {
+          "attack": "NC2_shrink_box_1e4",
+          "python_mode": "-O",
+          "rejected": true,
+          "rc": 1,
+          "reason": "RuntimeError: C1A_REFEREE8_REJECTED: 14D partition volume 5119744/625 != 8192!"
+        },
+        {
+          "attack": "NC3_duplicate_equal_vol_leaf_45_over_46",
+          "python_mode": "-O",
+          "rejected": true,
+          "rc": 1,
+          "reason": "RuntimeError: C1A_REFEREE8_REJECTED: 14D partition has 1 overlapping leaf pairs!"
+        },
+        {
+          "attack": "NC4a_raise_target_1404_cli",
+          "python_mode": "-O",
+          "rejected": true,
+          "rc": 1,
+          "reason": "RuntimeError: C1A_REFEREE8_REJECTED: Expected target 1403/1000, got 351/250"
+        },
+        {
+          "attack": "NC4b_raise_target_1404_math",
+          "python_mode": "-O",
+          "rejected": true,
+          "rc": 1,
+          "reason": "RuntimeError: C1A_REFEREE8_REJECTED: Leaf 82 (super56) NOT strictly infeasible: farkas_exact = 7114116075394164314103/64000000000000000000000000 >= 0!"
+        },
+        {
+          "attack": "NC5_negative_lam_l",
+          "python_mode": "-O",
+          "rejected": true,
+          "rc": 1,
+          "reason": "RuntimeError: C1A_REFEREE8_REJECTED: Leaf 0 lam_l_nz[1]=-2 violates >= 0!"
+        },
+        {
+          "attack": "NC6_negative_lam_u",
+          "python_mode": "-O",
+          "rejected": true,
+          "rc": 1,
+          "reason": "RuntimeError: C1A_REFEREE8_REJECTED: Leaf 0 lam_u_nz[0]=-9982 violates >= 0!"
+        },
+        {
+          "attack": "NC7_negative_mu",
+          "python_mode": "-O",
+          "rejected": true,
+          "rc": 1,
+          "reason": "RuntimeError: C1A_REFEREE8_REJECTED: Leaf 0 mu_nz[0]=-18 violates >= 0!"
+        },
+        {
+          "attack": "NC8_break_psd_ldlt",
+          "python_mode": "-O",
+          "rejected": true,
+          "rc": 1,
+          "reason": "RuntimeError: C1A_REFEREE8_REJECTED: Non-PSD matrix rejected by exact rational LDLT"
+        },
+        {
+          "attack": "NC9_perturb_U_int_leaf82",
+          "python_mode": "-O",
+          "rejected": true,
+          "rc": 1,
+          "reason": "RuntimeError: C1A_REFEREE8_REJECTED: Leaf 82 (super56) NOT strictly infeasible: farkas_exact = 635513302457653960103/6400000000000000000000000 >= 0!"
+        },
+        {
+          "attack": "NC10_b1_negative_domain_escape",
+          "python_mode": "-O",
+          "rejected": true,
+          "rc": 1,
+          "reason": "RuntimeError: C1A_REFEREE8_REJECTED: Leaf 0 b_1 out of [0,1]: [-1/100,1]"
+        }
+      ]
+    }
+  },
+  "mission_3_python_opt_hardening_v1_1": {
+    "verdict": "ALL_V1_1_VERIFIERS_OPT_HARDENED_AND_VERIFIED",
+    "hardened_dir": "outputs/wave16_20261214/soundness_referee_wave15_closures/hardened_verifiers_v1_1",
+    "scripts_hardened": 10,
+    "test_cases": 11,
+    "valid_passed_under_opt": 11,
+    "forged_rejected_under_opt": 11,
+    "total_asserts_remaining": 0,
+    "matrix": [
+      {
+        "label": "verify_21bc_engine1_flint_v1_1.py [C_21b]",
+        "script": "verify_21bc_engine1_flint_v1_1.py",
+        "constant": "C_21b",
+        "script_sha256": "985de052c07d42f51aac35e2c9246bb23af36f87296c6857c5c38331ddac699d",
+        "assert_count": 0,
+        "valid_cert_opt_pass": true,
+        "valid_elapsed_sec": 36.534,
+        "valid_tail": "C21B_C21C_ENGINE1_FLINT_V1_1_CERTIFIED_OK",
+        "forged_cert_opt_rejected": true,
+        "forged_rc": 1,
+        "forged_elapsed_sec": 0.33,
+        "forged_reason": "RuntimeError: VERIFICATION_FAILED: C_21b main FAILED: {'reason': 'off-axis disc touches real axis (y0 - rho <= 0)'}"
+      },
+      {
+        "label": "verify_21bc_engine1_flint_v1_1.py [C_21c]",
+        "script": "verify_21bc_engine1_flint_v1_1.py",
+        "constant": "C_21c",
+        "script_sha256": "985de052c07d42f51aac35e2c9246bb23af36f87296c6857c5c38331ddac699d",
+        "assert_count": 0,
+        "valid_cert_opt_pass": true,
+        "valid_elapsed_sec": 112.567,
+        "valid_tail": "C21B_C21C_ENGINE1_FLINT_V1_1_CERTIFIED_OK",
+        "forged_cert_opt_rejected": true,
+        "forged_rc": 1,
+        "forged_elapsed_sec": 0.283,
+        "forged_reason": "RuntimeError: VERIFICATION_FAILED: C_21c main FAILED: {'reason': 'off-axis disc touches real axis'}"
+      },
+      {
+        "label": "verify_24a_engine1_flint_v1_1.py",
+        "script": "verify_24a_engine1_flint_v1_1.py",
+        "constant": "C_24a",
+        "script_sha256": "0517eda2e44ddb41252cf0275bfba23814ce5133b19ba303218ab01a42410574",
+        "assert_count": 0,
+        "valid_cert_opt_pass": true,
+        "valid_elapsed_sec": 12.045,
+        "valid_tail": "[Engine 1 FLINT] C_24a CERTIFIED_OK in 11.804s | margin=[1.027515768635032e-7 +/- 1.32e-24] | NCs=4/4",
+        "forged_cert_opt_rejected": true,
+        "forged_rc": 1,
+        "forged_elapsed_sec": 5.607,
+        "forged_reason": "RuntimeError: VERIFICATION_FAILED: Positive check FAILED: {'ok': False, 'checks': {'a_gt_0': True, 'C_gt_6': True, 'bmin_ge_pi_over_2': True, 'kappa_le_pi_over_2': True, 'u_exp_increasing_on_0_6': Tru"
+      },
+      {
+        "label": "verify_55a_engine1_flint_v1_1.py",
+        "script": "verify_55a_engine1_flint_v1_1.py",
+        "constant": "C_55a",
+        "script_sha256": "240c85d61ddf0e980fc454c2c221d40ebc52e3a21e8a8a5679d1484bb61ccff3",
+        "assert_count": 0,
+        "valid_cert_opt_pass": true,
+        "valid_elapsed_sec": 28.606,
+        "valid_tail": "[Engine 1 FLINT] C_55a CERTIFIED_OK in 28.329s | margin=[5.6702216586466658334e-51 +/- 3.09e-71] | NCs=4/4 | t_ni_sha256=13fcdadaf08e6d5e",
+        "forged_cert_opt_rejected": true,
+        "forged_rc": 1,
+        "forged_elapsed_sec": 2.892,
+        "forged_reason": "RuntimeError: VERIFICATION_FAILED: Positive check FAILED: {'ok': False, 'checks': {'gamma_gt_0': True, 'y0_gt_0': True, 'A_gt_1': True, 'z0_gt_0': True, 'z0_gt_q': False, 'A_gt_a': False, 'r_lt_1': Tr"
+      },
+      {
+        "label": "verify_55a_engine2_mpmath_v1_1.py",
+        "script": "verify_55a_engine2_mpmath_v1_1.py",
+        "constant": "C_55a",
+        "script_sha256": "fc777ce254d77e85f672ede95b821b4bbbb18f535313986c93a3d969862e7ead",
+        "assert_count": 0,
+        "valid_cert_opt_pass": true,
+        "valid_elapsed_sec": 119.126,
+        "valid_tail": "[Engine 2 mpmath.iv] C_55a CERTIFIED_OK in 118.8s | margin_lo=[5.6702216586466658334308404663960967656900472256778297700148173395966389705179670610761131573439542258967732212088479",
+        "forged_cert_opt_rejected": true,
+        "forged_rc": 1,
+        "forged_elapsed_sec": 29.349,
+        "forged_reason": "RuntimeError: VERIFICATION_FAILED: Positive check FAILED: {'ok': False, 'checks': {'gamma_gt_0': True, 'y0_gt_0': True, 'A_gt_1': True, 'z0_gt_0': True, 'z0_gt_q': False, 'A_gt_a': False, 'r_lt_1': Tr"
+      },
+      {
+        "label": "verify_6a_engine1_flint_v1_1.py",
+        "script": "verify_6a_engine1_flint_v1_1.py",
+        "constant": "C_6a",
+        "script_sha256": "908691fdd1d8211ad4c3f4f9c1e215190655d447a323fc9f18a8ee64def3e52a",
+        "assert_count": 0,
+        "valid_cert_opt_pass": true,
+        "valid_elapsed_sec": 1.293,
+        "valid_tail": "[Engine 1 FLINT] C_6a CERTIFIED_OK in 1.051s | B_lb=[1.2989253282289832794e-50 +/- 1.60e-70] | cells=B:1922+C:2915 | NCs=4/4",
+        "forged_cert_opt_rejected": true,
+        "forged_rc": 1,
+        "forged_elapsed_sec": 0.237,
+        "forged_reason": "RuntimeError: VERIFICATION_FAILED: Positive check FAILED: {'ok': False, 'checks': {'tau0_in_0_1': True, 'alpha0_in_0_1': True, 'beta0_in_0_1': True, 'alpha_plus_beta_eq_1': True, 'alpha0_ge_half_over_"
+      },
+      {
+        "label": "verify_59a_engine1_flint_v1_1.py",
+        "script": "verify_59a_engine1_flint_v1_1.py",
+        "constant": "C_59a",
+        "script_sha256": "249a6188ee4bcd8bb1e109824b7911edc6fce4de7f3995031b5e00aa9df9de15",
+        "assert_count": 0,
+        "valid_cert_opt_pass": true,
+        "valid_elapsed_sec": 0.456,
+        "valid_tail": "Saved outputs/wave16_20261214/soundness_referee_wave15_closures/logs\\m3_valid_6_59a_verify_59a_engine1_flint_v1_1.json in 0.22s \u2014 ALL CHECKS + 4/4 ",
+        "forged_cert_opt_rejected": true,
+        "forged_rc": 1,
+        "forged_elapsed_sec": 0.337,
+        "forged_reason": "RuntimeError: VERIFICATION_FAILED: Finite Schur majorant <= 1: g_excess = [-9.895877912722378720433e-64 +/- 3.01e-86]"
+      },
+      {
+        "label": "verify_59a_engine2_exact_int_v1_1.py",
+        "script": "verify_59a_engine2_exact_int_v1_1.py",
+        "constant": "C_59a",
+        "script_sha256": "06c43f003987b7a8501f4f5df9b28d013a1d8a9ca391b4b122bbd6ea0d703eff",
+        "assert_count": 0,
+        "valid_cert_opt_pass": true,
+        "valid_elapsed_sec": 0.977,
+        "valid_tail": "Saved outputs/wave16_20261214/soundness_referee_wave15_closures/logs\\m3_valid_7_59a_verify_59a_engine2_exact_int_v1_1.json in 0.82s \u2014 ALL CHECKS + ",
+        "forged_cert_opt_rejected": true,
+        "forged_rc": 1,
+        "forged_elapsed_sec": 0.4,
+        "forged_reason": "RuntimeError: VERIFICATION_FAILED: Pure-integer lower bound <= 2 (g_excess_int = -98958779127223787204333007227262)"
+      },
+      {
+        "label": "verify_16a_engine1_flint_v1_1.py",
+        "script": "verify_16a_engine1_flint_v1_1.py",
+        "constant": "C_16a",
+        "script_sha256": "813452cd8c55dc3a0732d3c749ef750437a5a8e288cdc41e2e7ff3fed64b4dfc",
+        "assert_count": 0,
+        "valid_cert_opt_pass": true,
+        "valid_elapsed_sec": 8.138,
+        "valid_tail": "Saved receipt to outputs/wave16_20261214/soundness_referee_wave15_closures/logs\\m3_valid_8_16a_verify_16a_engine1_flint_v1_1.json",
+        "forged_cert_opt_rejected": true,
+        "forged_rc": 1,
+        "forged_elapsed_sec": 0.272,
+        "forged_reason": "RuntimeError: VERIFICATION_FAILED: Main verification failed: LB check failed: L=[2.15622552815421295612277864548108101727619762889530564514020 +/- 9.28e-61] <= target=[2.156225528154212956122778645481"
+      },
+      {
+        "label": "verify_16a_engine2_mpmath_v1_1.py",
+        "script": "verify_16a_engine2_mpmath_v1_1.py",
+        "constant": "C_16a",
+        "script_sha256": "ed6f4ad57f2d44565b1d117f45acf34cd20b2256fc0e3bf3ab8a1db6f54b906a",
+        "assert_count": 0,
+        "valid_cert_opt_pass": true,
+        "valid_elapsed_sec": 49.095,
+        "valid_tail": "Saved receipt to outputs/wave16_20261214/soundness_referee_wave15_closures/logs\\m3_valid_9_16a_verify_16a_engine2_mpmath_v1_1.json",
+        "forged_cert_opt_rejected": true,
+        "forged_rc": 1,
+        "forged_elapsed_sec": 0.548,
+        "forged_reason": "RuntimeError: VERIFICATION_FAILED: Engine 2 failed: LB failed: L.a=[2.156225528154212956122778645481081017276197628895305645140199072562297421294010861121805992328464444, 2.156225528154212956122778645"
+      },
+      {
+        "label": "verify_80a_engine1_flint_v1_1.py",
+        "script": "verify_80a_engine1_flint_v1_1.py",
+        "constant": "C_80a",
+        "script_sha256": "3a1faaee24390ee7580f59cc547a2abeb02c1d9f38a161fe2f8a6aeb2b56a8d7",
+        "assert_count": 0,
+        "valid_cert_opt_pass": true,
+        "valid_elapsed_sec": 29.269,
+        "valid_tail": "Saved outputs/wave16_20261214/soundness_referee_wave15_closures/logs\\m3_valid_10_80a_verify_80a_engine1_flint_v1_1.json in 29.00s \u2014 ALL CHECKS + 4/",
+        "forged_cert_opt_rejected": true,
+        "forged_rc": 1,
+        "forged_elapsed_sec": 5.576,
+        "forged_reason": "RuntimeError: VERIFICATION_FAILED: Main verification failed: LB IVT failed: g(q_lo) = [-2.029924e-54 +/- 8.33e-61] not > 0"
+      }
+    ]
+  }
+}
