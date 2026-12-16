@@ -1,0 +1,52 @@
+{
+  "constant": "C_71a",
+  "name": "Fourier Entropy-Influence constant (monotone and general Boolean functions)",
+  "epistemic_tier": "Tier 2 (Certified Finite Explicit Monotone Construction + Unconditional Exact Interval Proof)",
+  "baseline_record_ref": "Kaw2026-71a",
+  "baseline_record_rational": "6521851167681/1000000000000",
+  "target_C_rational": "65218511676814/10000000000000",
+  "strict_improvement_rational": "4/10000000000000",
+  "core_construction": "9-variable monotone AG(2,3) 2-vs-2 line partition (247 ones, 247 minus-ones, 9 isolated gap edges)",
+  "basic_spine_indices": {
+    "j_B": 16,
+    "j_A": 17,
+    "j_E": 16,
+    "j_Z": 16
+  },
+  "tower_depths": [7, 7, 7, 7, 8, 8, 7],
+  "inner_gate_B_signal_bits": [1, 2, 3, 4, 5, 6],
+  "D_signal_bits_U": [1, 2, 3, 6],
+  "D_inner_B_edges_V": [4, 5, 7, 8],
+  "A_Y_layer": 1,
+  "A_Y_bits_U": [1, 2, 3, 6],
+  "hi_end_ks": [8, 9, 9, 9],
+  "lo_end_ks": [7, 9, 9, 9],
+  "invariant_interval": {
+    "b_min": "40257/100000000",
+    "b_star": "44200/100000000",
+    "b_max": "46082/100000000",
+    "b_mid": "431695/1000000000"
+  },
+  "lyapunov_polynomial_phi": {
+    "formula": "Phi(b) = A1*(b - b_mid) - A2*(b - b_mid)^2 + A3*(b - b_mid)^3 - delta",
+    "A1": "395/100",
+    "A2": "7000/1",
+    "A3": "8120000/1",
+    "delta": "110/1000000"
+  },
+  "eq4_private_loss_bound": {
+    "x_abs_max": "1/100",
+    "coeff_upper_bound": "4/125"
+  },
+  "subdivision": {
+    "n_sub_hi": 96,
+    "n_sub_lo": 64
+  },
+  "seed_G0": {
+    "n_vars": 15,
+    "formula": "z OR ((y_1 AND ... AND y_11) AND (y_12 OR y_13 OR y_14))",
+    "expected_mean_rational": "7/16384",
+    "expected_influence_rational": "16457/16384"
+  },
+  "interval_precision_bits": 128
+}

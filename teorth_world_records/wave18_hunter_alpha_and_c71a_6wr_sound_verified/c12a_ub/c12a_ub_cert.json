@@ -1,0 +1,50 @@
+{
+  "schema_version": "c12a_ub_cert_v1",
+  "constant": "C_12a",
+  "side": "UB",
+  "description": "Beardwood-Halton-Hammersley Euclidean TSP constant beta_2 upper bound via 3-strip alternating re-joining on the clipped convex parabola domain D = [4/5, 11/5] x [-7/5, 7/5] cap {F_{a,b}(+/-W) <= 6}, exact monotone corner integration of C_+/C_-, exact disk-intersection K_0 lower envelope, exp(-V_t(b; a_lo(b))) kept inside the b-integral for p_t, and exact short-overlap independence (halving the short-range overlap factor from 2 to 1).",
+  "epistemic_tier": "Tier 2 (Conditional on [Du2026-12a] g_* = 2085559/2500000 and [Gu2026] Sections 6.2-6.3 3-strip alternating re-joining theorem; all new analytic & numerical steps 100% zero-float dual-certified).",
+  "upstream_dependencies": [
+    {
+      "reference": "[Du2026-12a]",
+      "claim": "Window-6 strip-TSP pre-chaining cost <= g_* = 2085559/2500000 = 0.8342236 (W = 49/20, main-path edge span <= 5, doubled side edges kept)",
+      "status": "Unrefereed computer-assisted MDP preprint (same dependency as [Gu2026])"
+    },
+    {
+      "reference": "[Gu2026]",
+      "claim": "Sections 6.2-6.3 alternating 3-strip re-joining theorem (17) and selection-rule measurability",
+      "status": "Analytic proof independently replayed by [Kaw2026-12a]"
+    }
+  ],
+  "parameters": {
+    "W_du2026": "49/20",
+    "g_star_du2026": "2085559/2500000",
+    "a_min": "4/5",
+    "a_max": "11/5",
+    "B": "7/5",
+    "R_cap": "6",
+    "r_slice": "7/5",
+    "L_cool": 20
+  },
+  "grid": {
+    "N_b_t1": 400,
+    "N_a_t2": 240,
+    "N_b_t2": 240,
+    "N_a_t3": 240,
+    "N_b_t3": 240,
+    "N_z_K0": 512,
+    "N_b_pt": 112,
+    "N_t_short": 320,
+    "N_t_long_short": 320,
+    "N_t_long_tail": 256
+  },
+  "claimed_bounds": {
+    "prior_teorth_wr_gu2026": "83422/100000",
+    "p_lo": "42040627/10000000000",
+    "p_ub": "68003938/10000000000",
+    "K0_hi": "3634993778/10000000000",
+    "saving_lo": "441745/100000000000",
+    "beta_ub": "8342191826/10000000000",
+    "headline_ub": "8342192/10000000"
+  }
+}

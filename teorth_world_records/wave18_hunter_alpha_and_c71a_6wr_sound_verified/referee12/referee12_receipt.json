@@ -1,0 +1,149 @@
+{
+  "referee_id": "Wave-18 Independent Hostile Soundness Referee #12",
+  "zero_shared_code_with_5804d0a3": true,
+  "zero_shared_code_with_hunter_alpha": true,
+  "hunter_alpha_dir_read_only_verified": true,
+  "audit_date_utc": "2026-12-16",
+  "live_github_audit": {
+    "repo": "teorth/optimizationproblems",
+    "open_prs_scanned": 40,
+    "competing_open_prs_on_20c_75a_53a_12a": 0,
+    "all_5_strictly_beat_live_main": true
+  },
+  "static_ast_hash_audit": {
+    "deliverables_checked": 15,
+    "sha256_mismatches": 0,
+    "byte_size_mismatches": 0,
+    "json_floats_across_all_5_certs": 0,
+    "py_ast_asserts": 0,
+    "py_float_literals_or_calls": 0,
+    "py_forbidden_security_primitives": 0,
+    "py_hardcoded_paths": 0,
+    "jl_asserts": 0,
+    "jl_float_tokens_or_literals": 0,
+    "jl_hardcoded_paths": 0,
+    "manifest_copy_paste_errors": 0
+  },
+  "forged_negative_controls": {
+    "distinct_forged_attacks": 35,
+    "attacks_per_wr": 7,
+    "windows_python_ha_rejected": "35/35",
+    "windows_python_r12_rejected": "35/35",
+    "windows_python_O_ha_rejected": "35/35",
+    "windows_python_O_r12_rejected": "35/35",
+    "total_forged_checks": 140,
+    "total_forged_accepted": 0
+  },
+  "cross_os_wsl_verification": {
+    "wsl_kernel": "Linux 6.18.33.2-microsoft-standard-WSL2 x86_64",
+    "wsl_python3_O": {
+      "version": "Python 3.12.3",
+      "ram_cap_ulimit_v_kb": 2097152,
+      "verifiers_passed": "5/5",
+      "builtin_neg_controls_rejected": "50/50"
+    },
+    "wsl_julia_engine2": {
+      "version": "julia 1.12.7",
+      "heap_size_hint": "1G",
+      "verifiers_passed": "5/5",
+      "builtin_neg_controls_rejected": "30/30"
+    }
+  },
+  "verdicts": {
+    "WR-45": {
+      "constant": "C_20c",
+      "side": "UB",
+      "verdict": "SOUND_VERIFIED",
+      "epistemic_tier": "Tier 2 (Universal transfer & [BK2026] unconditional; < 5.8981 conditional on KLS14, properly disclosed)",
+      "independent_engine3_script": "verify_ref12_c20c.py",
+      "independent_results": {
+        "method": "128-bit binary dyadic outward intervals, Størmer pi, deg-15/16 exp, grid-free adaptive bisection (350 leaves)",
+        "I_iv": ["2.81301274614914", "2.81301274614915"],
+        "C_buser_iv": ["2.518799087767", "2.518799087768"],
+        "C_20c_BK2026_iv": ["7.935362448822", "7.935362448823"],
+        "C_20c_KLS14_iv": ["5.898026242880", "5.898026242881"]
+      },
+      "audit_notes": []
+    },
+    "WR-46": {
+      "constant": "C_75a",
+      "side": "UB",
+      "verdict": "SOUND_VERIFIED",
+      "epistemic_tier": "Tier 2 (Conditional on KKO K1/K2 + Song arXiv:2609.34600v1 Def. 4.2 & §4, identical to [Gu2026])",
+      "independent_engine3_script": "verify_ref12_c75a.py",
+      "independent_results": {
+        "method": "Exact Fraction + direct Song .tex cross-check + exact n=3 Subcases 3.1/3.2 with c_horiz = p*(1 - gamma*(1+alpha))",
+        "mix_saving": "5.0733879222e-18",
+        "single_saving": "5.0632981645e-18",
+        "gu2026_saving": "4.9003740127e-18",
+        "hierarchy_invariant_2row_mixing_sound": true,
+        "exact_n3_subcases_31_32_certified": true
+      },
+      "audit_notes": [
+        "Non-fatal verifier hardening note: Hunter Alpha's verifier line 103 checks proxy chi*(1+d)+chi*sigma <= sigma instead of exact n=3 Subcases 3.1/3.2 keeping c_horiz = p*(1 - gamma*(1+alpha)) > a. Referee #12 verified both exact Subcases 3.1 and 3.2 strictly hold with margin >= +5e-6 * a across all 12 rows and all 52 intervals; theorem and certificate are 100% sound."
+      ]
+    },
+    "WR-47": {
+      "constant": "C_53a",
+      "side": "UB",
+      "verdict": "SOUND_VERIFIED",
+      "epistemic_tier": "Tier 2 (100% Unconditional exact finite rational proof; zero unrefereed conjectures)",
+      "independent_engine3_script": "verify_ref12_c53a.py",
+      "independent_results": {
+        "method": "Exhaustive 1,764 rank-2 + 1,512 rank-3 quadric classification + 2,065 dual-LP origins (27 GL_3 orbits, 30 leaves) + 41 elliptic cylinder origins + Lemma F0 + C_7 len-6 ZSF uniqueness + Reserve-and-Absorb + 239 divisors + direct 2..10000 sweep",
+        "all_8_quadric_families_exhaustive": true,
+        "total_dual_origins": 2065,
+        "total_gl3_orbits": 27,
+        "elliptic_cyl_max": 24,
+        "A7_certified": 31,
+        "global_max_rational": "463/142",
+        "bottleneck_n": 143,
+        "direct_sweep_2_to_10000_max": "463/142 at n=143"
+      },
+      "audit_notes": [
+        "Minor metadata note: manifest.json WR-47 name writes 'D(C_n^3) / (n-1)' informally; all math and verifiers strictly certify (D(C_n^3) - 1)/(n - 1)."
+      ]
+    },
+    "WR-48": {
+      "constant": "C_12a",
+      "side": "LB",
+      "verdict": "SOUND_VERIFIED",
+      "epistemic_tier": "Tier 2 (Conditional on [KC2026] B_5 >= 66562728386664149/10^17 + [Gu2026] §§1-2, 3.1)",
+      "independent_engine3_script": "verify_ref12_c12a_lb.py",
+      "independent_results": {
+        "method": "100-bit binary dyadic outward intervals, Størmer pi, full conservative (kappa, a) box, exact convexity 2nd-derivative certification",
+        "class2_lb": "0.000160477493",
+        "class3_lb": "0.000119966343",
+        "added_lb": "0.000140221918",
+        "total_lb": "0.665767505785",
+        "digits_exact_across_3_engines": "12/12"
+      },
+      "audit_notes": []
+    },
+    "WR-49": {
+      "constant": "C_12a",
+      "side": "UB",
+      "verdict": "SOUND_VERIFIED",
+      "epistemic_tier": "Tier 2 (Conditional on [Du2026-12a] g_* = 2085559/2500000 + [Gu2026] §§6.2-6.3)",
+      "independent_engine3_script": "verify_ref12_c12a_ub.py",
+      "independent_results": {
+        "method": "100-bit binary dyadic outward intervals with strict a_max_dn fix in h_min_hi_strict",
+        "p_lo": "0.004204062777",
+        "p_ub": "0.006800393724",
+        "K0_hi": "0.363499377756",
+        "saving_lo": "0.000004417451",
+        "beta_ub": "0.834219182548",
+        "short_overlap_halving_2_to_1_sound": true,
+        "digits_exact_across_3_engines": "12/12"
+      },
+      "audit_notes": [
+        "Non-fatal 10^-25 rounding-direction note: Hunter Alpha Python Engine 1 line 378 passes a_hi=frac_up(11/5) to h_min_hi when u in (2.2, 2.45] (decreasing in a_max; ~10^-25 effect vs 1.74e-8 headline margin). Both Julia Engine 2 (exact decimal 10^36) and Referee #12 strictly fixed 100-bit dyadic engine confirm 12/12 identical digits: beta_ub = 0.834219182548 < 0.8342192."
+      ]
+    }
+  },
+  "summary_counts": {
+    "SOUND_VERIFIED": 5,
+    "SCOPE_RESTRICTED": 0,
+    "REJECTED": 0
+  }
+}

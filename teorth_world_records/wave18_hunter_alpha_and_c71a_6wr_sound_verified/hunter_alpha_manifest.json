@@ -1,0 +1,262 @@
+{
+  "wave": "Wave-18",
+  "agent": "OpenCode Pure-Math Hunter Alpha",
+  "date_utc": "2026-12-16",
+  "live_teorth_verified_date": "2026-12-16",
+  "open_prs_scanned": 40,
+  "competing_open_prs_on_targets": 0,
+  "zero_collision_vs_held_44_wrs": true,
+  "zero_collision_vs_sibling_edbaf570": true,
+  "ip_firewall_pure_open_math_only": true,
+  "new_certified_wrs": 5,
+  "new_wr_ids": ["WR-45", "WR-46", "WR-47", "WR-48", "WR-49"],
+  "new_disjoint_constants": ["C_20c", "C_75a", "C_53a", "C_12a"],
+  "all_static_and_ast_checks_pass": true,
+  "world_records": [
+    {
+      "id": "WR-45",
+      "constant": "C_20c",
+      "side": "UB",
+      "name": "KLS isoperimetric constant upper bound via K=8 spectral-weighted Buser transfer",
+      "epistemic_tier": "Tier 2 (Universal Buser transfer & [BK2026] C_P <= 25 unconditional; sharper C_20c < 5.8981 conditional on KLS14 C_P <= 13810833/10^6)",
+      "upstream_dependencies": [
+        "Universal transfer psi_mu^2 / C_P(mu) <= 2.5187990878 < 2.5188: 100% unconditional (Proposition 4.1 of [Iqb2026r] / Ledoux-Milman RCD(0,inf) heat semigroup).",
+        "Unconditional KLS corollary C_20c <= 7.93536245 < 7.9354: uses [BK2026] C_P <= 25.",
+        "Conditional KLS headline C_20c <= 5.89802624 < 5.8981: conditional on KLS14 (C_P <= 13810833/10^6, unrefereed Lean 4, same dependency as [Iqb2026r])."
+      ],
+      "prior_live_teorth_record": {
+        "bound": "< 5.8989* (cond. KLS14), < 7.9365* (uncond. [BK2026]), universal < 2.5195",
+        "reference": "[Iqb2026r]"
+      },
+      "new_certified_bound": {
+        "I_ub_rational": "281301274614922/100000000000000",
+        "universal_buser_transfer": "< 2.5188 (2.5187990878)",
+        "unconditional_bk2026": "< 7.9354 (7.93536245)",
+        "conditional_kls14": "< 5.8981 (5.89802624)"
+      },
+      "exact_margin": "I(w) drops 2.813388248674 -> 2.813012746149 (-3.755e-4, eliminating 78.2% of remaining gap to infinite-dimensional LP dual lower bound >= 2.8129080678); universal transfer -6.725e-4; unconditional -0.00114; conditional -0.00087",
+      "competing_open_prs": 0,
+      "certificate": {
+        "path": "c20c_ub/c20c_ub_cert.json",
+        "bytes": 15872,
+        "sha256": "4f393e06cd73a2dd463efd8d87714763a5bc4bc811745b613ee99ef48bb079af",
+        "zero_json_floats": true
+      },
+      "verifier_engine1_python": {
+        "path": "c20c_ub/verify_c20c_ub_independent.py",
+        "bytes": 13673,
+        "sha256": "8fcf65071ff52b0dcf66c5d8b8e373596ceffeccd096d36ed358384af5578039",
+        "exit_python3": 0,
+        "exit_python3_O": 0,
+        "ast_asserts": 0,
+        "float_nodes": 0,
+        "calibrations_passed": "2/2 (Thm 1 8/pi + [Iqb2026r] K=5)",
+        "negative_controls_rejected": "10/10"
+      },
+      "verifier_engine2_julia": {
+        "path": "c20c_ub/verify_c20c_ub_engine2.jl",
+        "bytes": 11654,
+        "sha256": "56b67936309703b4d5fe17c4d75df9fa738c21311f236d983942101277802d42",
+        "exit_julia": 0,
+        "jl_asserts": 0,
+        "negative_controls_rejected": "6/6"
+      }
+    },
+    {
+      "id": "WR-46",
+      "constant": "C_75a",
+      "side": "UB",
+      "name": "Metric TSP Subtour-LP integrality gap upper bound breaking 3/2 - 5e-18",
+      "epistemic_tier": "Tier 2 (Conditional on KKO K1/K2 and Song arXiv:2609.34600v1 Definition 4.2 & Section 4, identical dependency to [Gu2026]; all algebraic/rational optimization & verification 100% zero-float dual-certified)",
+      "upstream_dependencies": [
+        "Karlin-Klein-Oveis Gharan (KKO) K1/K2 max-entropy / hierarchy reduction (published).",
+        "Song (arXiv:2609.34600v1) Definition 4.2 parameter table and Section 4 payment/max-flow bounds (unrefereed preprint, identical dependency to [Gu2026])."
+      ],
+      "prior_live_teorth_record": {
+        "bound": "3/2 - 4.90 * 10^-18* (exact rational saving 4.90037401e-18)",
+        "reference": "[Gu2026]"
+      },
+      "new_certified_bound": {
+        "headline_2row_hierarchy_mix": "<= 3/2 - 5.073 * 10^-18 (exact certified saving >= 5.07338792e-18)",
+        "corollary_zero_mixing_single_row": "<= 3/2 - 5.063 * 10^-18 (exact certified saving >= 5.06329816e-18)"
+      },
+      "exact_margin": "+1.7301e-19 (+3.53% larger saving via 2-row hierarchy-invariant Type D / Type P mixing; +3.32% with zero mixing); first bound breaking 3/2 - 5 * 10^-18",
+      "competing_open_prs": 0,
+      "certificate": {
+        "path": "c75a_ub/c75a_ub_cert.json",
+        "bytes": 43757,
+        "sha256": "77b335e19eb9f5bf5bffe6760c470d3ee4d86a80bcd4879a0769080be6baf36c",
+        "zero_json_floats": true
+      },
+      "verifier_engine1_python": {
+        "path": "c75a_ub/verify_c75a_ub_independent.py",
+        "bytes": 18471,
+        "sha256": "44c9fdea758b1a24d3ec1d8a947469e8497cfb015580e5938cda47ead46655e3",
+        "exit_python3": 0,
+        "exit_python3_O": 0,
+        "ast_asserts": 0,
+        "float_nodes": 0,
+        "calibrations_passed": "1/1 ([Gu2026] exact Row-3 saving 392029921791/80000000157600000077618000000)",
+        "negative_controls_rejected": "10/10"
+      },
+      "verifier_engine2_julia": {
+        "path": "c75a_ub/verify_c75a_ub_engine2.jl",
+        "bytes": 11859,
+        "sha256": "e3ec986ecd494a24fd35805c3c6966ebe8f51b73d0dd40f8faa3ad1553f23010",
+        "exit_julia": 0,
+        "jl_asserts": 0,
+        "negative_controls_rejected": "6/6"
+      }
+    },
+    {
+      "id": "WR-47",
+      "constant": "C_53a",
+      "side": "UB",
+      "name": "Unconditional Davenport constant (D(C_n^3) - 1) / (n - 1) global upper bound 463/142 via eta(C_7^3) <= 95",
+      "epistemic_tier": "Tier 2 (100% Unconditional exact finite rational proof; zero unrefereed conjectures; builds on classical peer-reviewed Freeze-Schmid / Edel-Elsholtz-Geroldinger-Kubertin-Rackham / Cauchy-Davenport + [Eri53a2026] Lean-checked multiplicative recursion)",
+      "upstream_dependencies": [
+        "Peer-reviewed classical zero-sum theorems (Olson, Edel et al. eta(C_p^2)=3p-2, Freeze-Schmid stabilization, Cauchy-Davenport).",
+        "[Eri53a2026] Lean-checked multiplicative bound framework for C_n^3 across divisors of 720720 and Q >= 17."
+      ],
+      "prior_live_teorth_record": {
+        "bound": "62/19 (~3.263158)* (attained at n = 77 = 7 * 11, A(7) = 32)",
+        "reference": "[Eri53a2026]"
+      },
+      "new_certified_bound": {
+        "exact_rational": "463/142 (~3.26056338, bottleneck n = 143 = 11 * 13)",
+        "new_prime_7_bound": "eta(C_7^3) <= 95 -> A(7) = 31 (c(7) = 19); n=77 drops 62/19 -> 13/4 = 3.25; n=1001 drops -> 1623/500 = 3.246"
+      },
+      "exact_margin": "-7/2698 (-0.00259451) unconditional global drop over ALL n >= 2",
+      "competing_open_prs": 0,
+      "certificate": {
+        "path": "c53a_ub/c53a_ub_cert.json",
+        "bytes": 1240232,
+        "sha256": "e5a243de98a170fe880c757d6ae8ad94c9b7843de014a31fe78ef962db98dfbb",
+        "zero_json_floats": true
+      },
+      "verifier_engine1_python": {
+        "path": "c53a_ub/verify_c53a_ub_independent.py",
+        "bytes": 24429,
+        "sha256": "3cbaa7c54365972d9bdab71e70e1a225a9d4e8a5c2b34a7a56193edb36dda48a",
+        "exit_python3": 0,
+        "exit_python3_O": 0,
+        "ast_asserts": 0,
+        "float_nodes": 0,
+        "calibrations_passed": "1/1 ([Eri53a2026] A(7)=32 -> 62/19 at n=77)",
+        "negative_controls_rejected": "10/10"
+      },
+      "verifier_engine2_julia": {
+        "path": "c53a_ub/verify_c53a_ub_engine2.jl",
+        "bytes": 19731,
+        "sha256": "5d567c92efd6c4579d10381095f02d37030647a47ea393aa9d7939c7eec8aa65",
+        "exit_julia": 0,
+        "jl_asserts": 0,
+        "negative_controls_rejected": "6/6"
+      }
+    },
+    {
+      "id": "WR-48",
+      "constant": "C_12a",
+      "side": "LB",
+      "name": "Beardwood-Halton-Hammersley TSP constant beta_2 lower bound > 0.665767 via zero-wrapping radial stratification",
+      "epistemic_tier": "Tier 2 (Conditional on [KC2026] B_5 >= 66562728386664149/10^17 and [Gu2026] Sections 1-2 & 3.1 exact closed 4-point Poisson-group surplus identity; all new analytic & numerical steps 100% zero-float dual-certified in binary 2^80 Python & decimal 10^36 Julia)",
+      "upstream_dependencies": [
+        "[KC2026] B_5 >= 66562728386664149/10^17 for IEEE-754 double kappa=0.54, a=0.08 (unrefereed preprint + Lean 4 native_decide shards, same dependency as [Gu2026]).",
+        "[Gu2026] Sections 1-2 & 3.1 closed 4-point Poisson-group surplus identity (independently replayed by [Kaw2026-12a])."
+      ],
+      "prior_live_teorth_record": {
+        "bound": "> 0.66575* (exact [Kaw2026-12a] replay > 0.6657529784, added surplus +0.0001256984)",
+        "reference": "[Gu2026]"
+      },
+      "new_certified_bound": {
+        "headline_rational": "> 665767/1000000 (0.665767)",
+        "tight_certified_decimal": "0.665767505785 (12/12 digits identical across binary 2^80 Python and decimal 10^36 Julia)",
+        "added_4pt_surplus": "+0.000140221918 (Class 2: 0.000160477493, Class 3: 0.000119966343)"
+      },
+      "exact_margin": "+1.4527e-5 above [Gu2026] exact replay (+11.56% increase in added 4-point closed-group surplus)",
+      "competing_open_prs": 0,
+      "certificate": {
+        "path": "c12a_lb/c12a_lb_cert.json",
+        "bytes": 2666,
+        "sha256": "64c6c94d451a25014a61a24a063c970011787e1e41eef2ee341c94c1df10ab5b",
+        "zero_json_floats": true
+      },
+      "verifier_engine1_python": {
+        "path": "c12a_lb/verify_c12a_lb_independent.py",
+        "bytes": 60876,
+        "sha256": "1b504dc1212febbc69fda66643de33159f047ea52baf20b8271bc066b9d5b840",
+        "exit_python3": 0,
+        "exit_python3_O": 0,
+        "ast_asserts": 0,
+        "float_nodes": 0,
+        "calibrations_passed": "1/1 ([Gu2026] unstratified Eq. 16 reproduced at 0.665751343596 > 0.66575)",
+        "negative_controls_rejected": "10/10"
+      },
+      "verifier_engine2_julia": {
+        "path": "c12a_lb/verify_c12a_lb_engine2.jl",
+        "bytes": 35317,
+        "sha256": "4c5b1b47aa69559fc5bacb5574501f93975a38be699913c722d0d6e7c7ad7c6a",
+        "exit_julia": 0,
+        "jl_asserts": 0,
+        "negative_controls_rejected": "6/6"
+      }
+    },
+    {
+      "id": "WR-49",
+      "constant": "C_12a",
+      "side": "UB",
+      "name": "Beardwood-Halton-Hammersley TSP constant beta_2 upper bound < 0.8342192 via clipped convex parabola domain and short-overlap independence",
+      "epistemic_tier": "Tier 2 (Conditional on [Du2026-12a] g_* = 2085559/2500000 and [Gu2026] Sections 6.2-6.3 alternating 3-strip re-joining theorem; all new analytic & numerical steps 100% zero-float dual-certified in binary 2^80 Python & decimal 10^36 Julia)",
+      "upstream_dependencies": [
+        "[Du2026-12a] Window-6 strip-TSP bound g_* = 2085559/2500000 = 0.8342236 (W = 49/20, unrefereed computer-assisted MDP preprint, same dependency as [Gu2026]).",
+        "[Gu2026] Sections 6.2-6.3 alternating 3-strip re-joining theorem (independently replayed by [Kaw2026-12a])."
+      ],
+      "prior_live_teorth_record": {
+        "bound": "< 0.83422* (exact [Kaw2026-12a] replay <= 0.8342199225, saving 3.6775e-6)",
+        "reference": "[Gu2026]"
+      },
+      "new_certified_bound": {
+        "headline_rational": "< 8342192/10000000 (0.8342192)",
+        "tight_certified_decimal": "0.834219182548 (12/12 digits identical across binary 2^80 Python and decimal 10^36 Julia)",
+        "saving_per_unit_area": "0.000004417451 (p_lo = 0.004204062777, p_ub = 0.006800393724, K0_hi = 0.363499377756)"
+      },
+      "exact_margin": "-7.400e-7 below [Gu2026] exact replay (+20.12% increase in strip-rejoining saving per unit area)",
+      "competing_open_prs": 0,
+      "certificate": {
+        "path": "c12a_ub/c12a_ub_cert.json",
+        "bytes": 2092,
+        "sha256": "022fdbc47f087a1907c174a1b179fe092d76caf8b74acd4ef0621d663c4564a5",
+        "zero_json_floats": true
+      },
+      "verifier_engine1_python": {
+        "path": "c12a_ub/verify_c12a_ub_independent.py",
+        "bytes": 35173,
+        "sha256": "c584e712d0df73a2fc339e1cfc0e1cb60faab88f9636f891964724ebbf3ca7b2",
+        "exit_python3": 0,
+        "exit_python3_O": 0,
+        "ast_asserts": 0,
+        "float_nodes": 0,
+        "calibrations_passed": "1/1 ([Gu2026] [1,2]x[-1,1] reproduced at 0.834219843687 < 0.83422)",
+        "negative_controls_rejected": "10/10"
+      },
+      "verifier_engine2_julia": {
+        "path": "c12a_ub/verify_c12a_ub_engine2.jl",
+        "bytes": 19458,
+        "sha256": "f2253e6fb5fcda8fb200eacb15314a0c229c477608de704d1841460fa36ca6bb",
+        "exit_julia": 0,
+        "jl_asserts": 0,
+        "negative_controls_rejected": "6/6"
+      }
+    }
+  ],
+  "investigated_and_pivoted": [
+    {
+      "constant": "C_8a",
+      "reason": "Exact global epigraph LP + generalized eigenproblem proved Varlamov [V2026] (4.81406) is already within 1.1e-6 of the exact global optimum of his verify_band.py framework (kappa = 0.5000016 within 1.6e-6 of theoretical lower bound 1/2), and [OAI2026] already sits above [V2026] in constants/8a.md."
+    },
+    {
+      "constant": "C_90a",
+      "reason": "High-value Wave-19 candidate (0 competing open PRs; [Iqb2026j] at K=13200 already has margin 1.43e-4; references cached in refs/c90a_*). Deferred because pure-Python single-core replay takes ~28 minutes, and target #45-#48 was already exceeded with 5 fast dual-verified WRs #45-#49."
+    }
+  ]
+}

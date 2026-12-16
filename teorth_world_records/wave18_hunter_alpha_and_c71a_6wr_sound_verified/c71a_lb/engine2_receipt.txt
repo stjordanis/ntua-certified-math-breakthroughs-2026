@@ -1,0 +1,22 @@
+=== ENGINE 2: JULIA 256-BIT MPFR DIRECTED-ROUNDING VERIFIER (C_71a WR #50, workers=4) ===
+  [CALIBRATION PASS] [Num2026] & [Vat2026] 18-digit brackets reproduced in 256-bit MPFR.
+  [ENGINE 2 PASS] C = 32609255838407//5000000000000 across 160 256-bit MPFR sub-intervals:
+    Eq. (4) LHS j=16 = [0.031872219716, 0.031872219717] < 4/125
+    Eq. (4) LHS j=17 = [0.031872219716, 0.031872219717] < 4/125
+    max Phi(b)       = -0.000000693029 < 0
+    max lam(b)       = 0.999994776150 <= 1
+    min Delta(b)     = 0.000000487739 > 0
+    min Psi(Z)       = 0.000000392576 > 0
+
+=== ENGINE 2: RUNNING 9 FORGED NEGATIVE CONTROLS (INCL. PROBES P1/P2/P3) ===
+  [NEG-CTRL REJECTED] NC1_impossible_C               | [hi #0] Positive drift FAILED.
+  [NEG-CTRL REJECTED] NC2_above_peak_C               | [hi #0] Positive drift FAILED.
+  [NEG-CTRL REJECTED] NC3_broken_invariance          | [hi #95] Invariance FAILED.
+  [NEG-CTRL REJECTED] NC4_violated_Phi_le_0          | [lo #8] Phi(b) >= 0.
+  [NEG-CTRL REJECTED] NC5_violated_lambda_gt_1       | [hi #95] Invariance FAILED.
+  [NEG-CTRL REJECTED] NC6_forged_nonmonotone_core    | Core L non-monotone on (0, 1).
+  [NEG-CTRL REJECTED] NC7_P1_eq4_coeff_31868e_6      | Eq. (4) self-proof FAILED: lhs=[0.031872219716, 0.031872219717] >= ub=[0.031867999999, 0.031868000001].
+  [NEG-CTRL REJECTED] NC8_P2_n_sub_hi_zero           | Subdivision counts must be >= 1 (got n_sub_hi=0, n_sub_lo=64).
+  [NEG-CTRL REJECTED] NC9_P3_illegal_bit0_in_B       | Invalid inner_gate_B_signal_bits (must be non-empty sorted unique subset of {1..8}): [0, 1, 2, 3, 4, 5, 6].
+
+ENGINE 2 COMPLETE: ALL CHECKS + 9/9 NEGATIVE CONTROLS PASSED in 743s.

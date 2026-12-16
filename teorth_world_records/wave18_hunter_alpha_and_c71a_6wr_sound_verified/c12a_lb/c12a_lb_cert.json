@@ -1,0 +1,89 @@
+{
+  "schema_version": "c12a_lb_cert_v1",
+  "constant": "C_12a",
+  "side": "LB",
+  "description": "Beardwood-Halton-Hammersley Euclidean TSP constant beta_2 lower bound via zero-wrapping radial stratification of closed 4-point Poisson groups, per-stratum circular-segment excess perimeter, sharp 3-disk/4-disk closed-region area bounds, continuous C-containment threshold shift M_eff(r), and convexity-certified midpoint v-integration.",
+  "epistemic_tier": "Tier 2 (Conditional on [KC2026] B_5 >= 66562728386664149/10^17 and [Gu2026] Sections 1-2 & 3.1 exact closed 4-point Poisson-group surplus identity; all new analytic & numerical steps 100% zero-float dual-certified).",
+  "upstream_dependencies": [
+    {
+      "reference": "[KC2026]",
+      "claim": "liminf_{s->inf} s^{-2} E[B(X)] >= B_5 = 66562728386664149/10^17 for IEEE-754 double kappa=0.54, a=0.08",
+      "status": "Unrefereed preprint + Lean 4.36.0 (native_decide shard checks), same dependency as [Gu2026]"
+    },
+    {
+      "reference": "[Gu2026]",
+      "claim": "Sections 1-2 & 3.1 closed 4-point group surplus identity (1)-(8) and shape densities (7)-(8)",
+      "status": "Analytic proof independently replayed by [Kaw2026-12a]"
+    }
+  ],
+  "parameters": {
+    "kappa_lo": "53999/100000",
+    "kappa_hi": "54001/100000",
+    "a_lo": "7999/100000",
+    "a_hi": "8001/100000",
+    "B5_kc2026": "66562728386664149/100000000000000000"
+  },
+  "grid": {
+    "nr2": 24,
+    "nsub": 14,
+    "nr3": 14,
+    "N_sec2": 64,
+    "N_sec3": 48,
+    "M_series_K": 45,
+    "gamma_series_K": 68,
+    "gamma_table_xmax": 22,
+    "gamma_table_step_inv": 200,
+    "r_edges": [
+      "0",
+      "18/100",
+      "22/100",
+      "25/100",
+      "28/100",
+      "30/100",
+      "32/100",
+      "34/100",
+      "36/100",
+      "38/100",
+      "40/100",
+      "42/100",
+      "44/100",
+      "46/100",
+      "48/100",
+      "50/100",
+      "53/100",
+      "57/100",
+      "62/100"
+    ],
+    "v_edges": [
+      "0",
+      "1/10",
+      "2/10",
+      "32/100",
+      "46/100",
+      "62/100",
+      "8/10",
+      "1",
+      "122/100",
+      "148/100",
+      "178/100",
+      "212/100",
+      "252/100",
+      "3",
+      "358/100",
+      "428/100",
+      "512/100",
+      "614/100",
+      "74/10",
+      "9"
+    ]
+  },
+  "claimed_bounds": {
+    "prior_teorth_wr_gu2026": "66575/100000",
+    "class2_lb": "1604774/10000000000",
+    "class3_lb": "1199663/10000000000",
+    "added_lb": "1402219/10000000000",
+    "total_lb": "6657675057/10000000000",
+    "headline_lb": "665767/1000000",
+    "tight_rational_lb": "665767/1000000"
+  }
+}

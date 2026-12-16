@@ -1,0 +1,64 @@
+================================================================================
+WAVE-18F C_71a WORLD RECORD #50 — DUAL-ENGINE INDEPENDENT VERIFICATION RECEIPT
+================================================================================
+Date: 2026-12-16 (Post-Referee #12B 6-Defect Surgical Patch Pass 2 Ready)
+World Record Slot: WR #50
+Constant: C_71a — Fourier Entropy-Influence (FEI) constant lower bound (monotone and general Boolean functions)
+Epistemic Tier: Tier 2 (Certified Explicit Finite Monotone Boolean Construction)
+Open Problem Status: Full FEI conjecture (C_71 < infinity) remains strictly OPEN.
+Competing Open PRs on teorth/optimizationproblems: 0 (verified live via GitHub API)
+
+CERTIFIED THEOREM:
+  C_71 >= C_mon > 65218511676814 / 10^13 = 32609255838407 / 5000000000000 = 6.5218511676814
+  Beats live baseline [Kaw2026-71a] (6.521851167681) strictly by +4.0e-13.
+
+ENGINE 1 (Python stdlib zero-float 128/160-bit outward-rounded integer Taylor models):
+  - AST Audit: 0 floats, 0 ast.Assert; JSON certificate & manifest: 0 floats
+  - Calibration: [Num2026] & [Vat2026] 18-digit brackets PASS
+  - python (regular):    160/160 sub-intervals PASS, 13/13 negative controls REJECTED (486s)
+  - python -O (optimize):160/160 sub-intervals PASS, 13/13 negative controls REJECTED (447s)
+  - Regular vs -O outputs: BIT-IDENTICAL
+  - True Eq. (4) self-proof (1/sqrt(m)) j=16,17: [0.031872219716, 0.031872219717] < 4/125 = 0.032
+  - max Phi(b) on B:            [-0.000000693030, -0.000000693029] < 0
+  - max lambda(b) on B:         [0.999994776149, 0.999994776150] <= 1
+  - min Delta(b) on B:          [0.000000487739, 0.000000487740] > 0
+  - min Psi(Z(b)) on B:         [0.000000392576, 0.000000392577] > 0
+  - Seed G_0 (2^15 exhaustive): b_0 = 7/16384, I = 16457/16384, rho_lb = [-68.02668532, -68.02668531], N_rounds <= 139473427
+  - Referee #12B Probes P1/P2/P3: ALL 3 REJECTED (NC11, NC12, NC13)
+
+ENGINE 2 (Julia 256-bit GNU MPFR directed-rounding Taylor models, 0 @asserts, 0 float literals, 0 Float64):
+--------------------------------------------------------------------------------
+=== ENGINE 2: JULIA 256-BIT MPFR DIRECTED-ROUNDING VERIFIER (C_71a WR #50, workers=4) ===
+  [CALIBRATION PASS] [Num2026] & [Vat2026] 18-digit brackets reproduced in 256-bit MPFR.
+  [ENGINE 2 PASS] C = 32609255838407//5000000000000 across 160 256-bit MPFR sub-intervals:
+    Eq. (4) LHS j=16 = [0.031872219716, 0.031872219717] < 4/125
+    Eq. (4) LHS j=17 = [0.031872219716, 0.031872219717] < 4/125
+    max Phi(b)       = -0.000000693029 < 0
+    max lam(b)       = 0.999994776150 <= 1
+    min Delta(b)     = 0.000000487739 > 0
+    min Psi(Z)       = 0.000000392576 > 0
+
+=== ENGINE 2: RUNNING 9 FORGED NEGATIVE CONTROLS (INCL. PROBES P1/P2/P3) ===
+  [NEG-CTRL REJECTED] NC1_impossible_C               | [hi #0] Positive drift FAILED.
+  [NEG-CTRL REJECTED] NC2_above_peak_C               | [hi #0] Positive drift FAILED.
+  [NEG-CTRL REJECTED] NC3_broken_invariance          | [hi #95] Invariance FAILED.
+  [NEG-CTRL REJECTED] NC4_violated_Phi_le_0          | [lo #8] Phi(b) >= 0.
+  [NEG-CTRL REJECTED] NC5_violated_lambda_gt_1       | [hi #95] Invariance FAILED.
+  [NEG-CTRL REJECTED] NC6_forged_nonmonotone_core    | Core L non-monotone on (0, 1).
+  [NEG-CTRL REJECTED] NC7_P1_eq4_coeff_31868e_6      | Eq. (4) self-proof FAILED: lhs=[0.031872219716, 0.031872219717] >= ub=[0.031867999999, 0.031868000001].
+  [NEG-CTRL REJECTED] NC8_P2_n_sub_hi_zero           | Subdivision counts must be >= 1 (got n_sub_hi=0, n_sub_lo=64).
+  [NEG-CTRL REJECTED] NC9_P3_illegal_bit0_in_B       | Invalid inner_gate_B_signal_bits (must be non-empty sorted unique subset of {1..8}): [0, 1, 2, 3, 4, 5, 6].
+
+ENGINE 2 COMPLETE: ALL CHECKS + 9/9 NEGATIVE CONTROLS PASSED in 743s.
+--------------------------------------------------------------------------------
+
+SHA-256 ARTIFACT DIGESTS:
+  df37ffeb7f828447eee65bb687a87a986cdccf4fb9163fee3b36d27e1ff2c3ec  c71a_lb_cert.json (1697 bytes)
+  416a1bf0e9fcfda8f9f5f77fae00db06690a94dd6104bf7753375b663ce37e60  verify_c71a_lb_independent.py (53016 bytes)
+  2f813249c40e7b099dd39e9762ee4fb4426913baad88d7ba26d9b167560c9d80  verify_c71a_lb_engine2.jl (42479 bytes)
+  94279a90e681c44e94624ae57a6208aede58dee398914f06d39ee856605a00f1  engine1_receipt.json (3439 bytes)
+  7f49fa3cd3681b6bce2302ff0d769938f0e6716eaeeef4134305947b087ae16e  engine1_receipt_O.json (3438 bytes)
+  e19cffe9cc3e090583c3da64686a70ec7c306e90e3226663a412eef591e2c85b  engine2_receipt.txt (1657 bytes)
+  203b04e063f8e83f6de536f79f22ba85dee7dde95c1917e27c19f8f38db793cb  manifest.json (5579 bytes)
+
+STATUS: READY FOR REFEREE #12B PASS 2 SIGNOFF -> v1.4 GITHUB AUTO-PUSH.

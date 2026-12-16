@@ -1,0 +1,133 @@
+{
+  "referee": "Wave-18 Independent Hostile Soundness Referee #12B",
+  "audit_date": "2026-12-16",
+  "target_world_record": "WR #50 — C_71a LB (Fourier Entropy-Influence constant)",
+  "pass1_verdict": "REJECTED",
+  "pass2_verdict": "SOUND_VERIFIED",
+  "verdict": "SOUND_VERIFIED",
+  "theorem_and_certificate_soundness": "MATHEMATICALLY_SOUND_CERTIFIED",
+  "epistemic_tier": "Tier 2: Certified Finite Explicit Monotone Boolean Construction & Unconditional Exact Outward Interval Proof (Full FEI conjecture C_71 < infinity remains strictly OPEN)",
+  "unconditional_zero_unrefereed_dependencies": true,
+  "live_github_verification": {
+    "repo": "teorth/optimizationproblems",
+    "file": "constants/71a.md",
+    "latest_commit_sha": "fb254302ff633bbad32d810b59c800e4f8f54257",
+    "live_baseline_ref": "Kaw2026-71a",
+    "live_baseline_rational": "6521851167681/1000000000000",
+    "target_C_rational": "65218511676814/10000000000000",
+    "strict_improvement_rational": "4/10000000000000",
+    "strictly_beats_live_baseline": true,
+    "total_open_prs": 40,
+    "competing_open_prs_touching_71a": 0
+  },
+  "independent_ref12b_verification": {
+    "verifier_script": "outputs/wave18_20261216/soundness_referee_12b_c71a/verify_ref12b_c71a.py",
+    "shared_code_with_hunter": 0,
+    "arithmetic": "192-bit fixed-point outward intervals (224-bit guard) with isqrt-reduced logarithm (zero lookup tables, zero floats, zero ast.Assert)",
+    "status": "REF12B_INDEPENDENT_PASS",
+    "calibration_num2026_vat2026_18digit": true,
+    "eq2_bruteforce_2_13_max_error": 2.776e-17,
+    "subintervals_verified": 160,
+    "contiguous_coverage_verified": true,
+    "ad_derivative_cg_matches_dM_db_all_160": true,
+    "max_ad_deriv_diff_bound": "[0.000000582596, 0.000000582597]",
+    "eq4_true_1_over_sqrt_m_j16_j17": "[0.031872219716, 0.031872219717]",
+    "eq4_coeff_upper_bound": "4/125",
+    "eq4_true_bound_strictly_satisfied": true,
+    "max_phi_hi": "[-0.000000693030, -0.000000693029]",
+    "max_lam_hi": "[0.999994776149, 0.999994776150]",
+    "min_delta_lo": "[0.000000487739, 0.000000487740]",
+    "min_psiZ_lo": "[0.000000392576, 0.000000392577]",
+    "seed_G0_exhaustive_2_15_wht": {
+      "mean": "7/16384",
+      "influence_spectral_and_combinatorial": "16457/16384",
+      "parseval_exact_1": true,
+      "H_exact_interval": "[0.020955666742, 0.020955666743]",
+      "rho0_conservative": "[-68.02668532, -68.02668531]",
+      "rho0_exact": "[-18.97845047, -18.97845046]",
+      "certified_max_rounds_conservative": 139473427,
+      "certified_max_rounds_exact": 38911047
+    },
+    "elapsed_seconds": 836
+  },
+  "pass1_core_forgeries": {
+    "core_attacks_total": 12,
+    "core_attacks_both_rejected_regular": 12,
+    "core_attacks_both_rejected_dash_O": 12,
+    "bit_identical_regular_vs_dash_O": true
+  },
+  "pass2_reaudit": {
+    "c71a_lb_files_untouched": true,
+    "cert_sha256_unchanged": true,
+    "cert_sha256": "df37ffeb7f828447eee65bb687a87a986cdccf4fb9163fee3b36d27e1ff2c3ec",
+    "all_6_manifest_hashes_match": true,
+    "all_7_verification_receipt_hashes_match": true,
+    "all_6_pass1_defects_closed": true,
+    "defects_closure": {
+      "DEFECT-1_eq4_1_over_sqrt_m_both_engines": "CLOSED",
+      "DEFECT-2_subinterval_coverage_both_engines": "CLOSED",
+      "DEFECT-3_full_schema_validation_both_engines": "CLOSED",
+      "DEFECT-4_python_128_160_docstrings_and_h_memo_is_const": "CLOSED",
+      "DEFECT-5_zero_floats_zero_asserts_both_engines_and_jsons": "CLOSED",
+      "DEFECT-6_manifest_WR50_name_eq4_and_refreshed_hashes": "CLOSED"
+    },
+    "static_ast_and_source_audit": {
+      "cert_json_floats": 0,
+      "manifest_json_floats": 0,
+      "python_ast_asserts": 0,
+      "python_ast_float_literals": 0,
+      "python_ast_float_calls": 0,
+      "python_dangerous_calls": 0,
+      "python_hardcoded_paths": 0,
+      "python_224_mentions": 0,
+      "julia_at_asserts": 0,
+      "julia_float_literals": 0,
+      "julia_float_calls_anywhere": 0,
+      "julia_eval_or_run": 0,
+      "julia_hardcoded_paths": 0,
+      "engine1_reg_vs_dash_O_bit_identical": true,
+      "manifest_world_record_slot": "WR #50",
+      "manifest_has_name": true,
+      "manifest_eq4_lhs_16_17": "[0.031872219716, 0.031872219717]"
+    },
+    "independent_probes_7_of_7_rejected": {
+      "probes": [
+        "P1_eq4_coeff_31868e_6",
+        "P2_n_sub_hi_zero",
+        "P2b_n_sub_lo_zero",
+        "P3_illegal_bit0_in_B",
+        "P4_tampered_D_signal_bits_U",
+        "P5_tampered_basic_spine_jB_15",
+        "P6_tampered_A_Y_layer_2"
+      ],
+      "patched_python_regular_rejected": 7,
+      "patched_python_dash_O_rejected": 7,
+      "patched_julia_1_11_9_mpfr_rejected": 7,
+      "total_probes": 7
+    },
+    "cross_os_wsl_linux_replay_patched": {
+      "command": "python3 -O verify_c71a_lb_independent.py (on bit-identical pass2_staging copy; c71a_lb untouched)",
+      "os": "Linux 6.18.33.2-microsoft-standard-WSL2 x86_64",
+      "python_version": "3.12.3",
+      "exit_code": 0,
+      "elapsed_seconds": 365,
+      "peak_total_rss_mb": 212,
+      "wsl_ram_cap_2gb_respected": true,
+      "subintervals_verified": 160,
+      "eq4_lhs_16_17": "[0.031872219716, 0.031872219717]",
+      "negative_controls_rejected": "13/13",
+      "bit_identical_to_windows_dash_O": true
+    }
+  },
+  "artifacts_produced": {
+    "report_md": "outputs/wave18_20261216/soundness_referee_12b_c71a/HOSTILE_REFEREE_12B_REPORT.md",
+    "receipt_json": "outputs/wave18_20261216/soundness_referee_12b_c71a/referee12b_receipt.json",
+    "independent_verifier": "outputs/wave18_20261216/soundness_referee_12b_c71a/verify_ref12b_c71a.py",
+    "independent_verify_json": "outputs/wave18_20261216/soundness_referee_12b_c71a/ref12b_independent_verify.json",
+    "pass2_static_audit_json": "outputs/wave18_20261216/soundness_referee_12b_c71a/pass2_static_audit.json",
+    "pass2_py_probes_json": "outputs/wave18_20261216/soundness_referee_12b_c71a/pass2_py_probes.json",
+    "pass2_py_probes_O_json": "outputs/wave18_20261216/soundness_referee_12b_c71a/pass2_py_probes_O.json",
+    "pass2_julia_probes_txt": "outputs/wave18_20261216/soundness_referee_12b_c71a/pass2_julia_probes.txt",
+    "pass2_wsl_replay_log": "outputs/wave18_20261216/soundness_referee_12b_c71a/pass2_wsl_python3_O.log"
+  }
+}

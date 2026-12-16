@@ -1,4 +1,4 @@
-name: Verify Certified Archive Integrity (v1.3)
+name: Verify Certified Archive Integrity (v1.4)
 
 on:
   push:
@@ -12,7 +12,7 @@ permissions:
 
 jobs:
   verify-integrity:
-    name: SHA-256, Lean 4 (135 modules, 0 sorry), Python -O Verifiers & Zero-Leak Audit
+    name: SHA-256, Lean 4 (146 modules, 0 sorry), Python -O Verifiers & Zero-Leak Audit
     runs-on: ubuntu-latest
 
     steps:
@@ -27,7 +27,7 @@ jobs:
           sha256sum -c audits_and_manifests/SHA256SUMS.txt
           (cd miplib2017_zib_package && sha256sum -c SHA256SUMS.txt)
 
-      - name: Verify Lean 4 modules (135 files, 0 sorry/admit/native_decide)
+      - name: Verify Lean 4 modules (146 files, 0 sorry/admit/native_decide)
         run: |
           python3 - <<'PY'
           import pathlib, re, sys
@@ -55,8 +55,8 @@ jobs:
               return "".join(out)
 
           lean_files = sorted(pathlib.Path("lean4_modules").rglob("*.lean"))
-          if len(lean_files) != 135:
-              print(f"Expected 135 .lean files, found {len(lean_files)}")
+          if len(lean_files) != 146:
+              print(f"Expected 146 .lean files, found {len(lean_files)}")
               sys.exit(1)
           bad = []
           total_lines = 0
@@ -73,12 +73,12 @@ jobs:
           print(f"PASS: {len(lean_files)} Lean 4 modules ({total_lines:,} lines), 0 sorry/admit/native_decide.")
           PY
 
-      - name: Verify hardened v1.3 Python verifiers (0 asserts via AST, python3 -O compile)
+      - name: Verify hardened v1.4 Python verifiers (0 asserts via AST, python3 -O compile)
         run: |
           python3 -O - <<'PY'
           import ast, pathlib, py_compile, sys
 
-          hv_dir = pathlib.Path("teorth_world_records/00_hardened_verifiers_v1_3_python_O_ready")
+          hv_dir = pathlib.Path("teorth_world_records/00_hardened_verifiers_v1_4_python_O_ready")
           py_files = sorted(hv_dir.glob("*.py"))
           if not py_files:
               print("No Python files found in hardened verifiers directory!")
@@ -96,7 +96,7 @@ jobs:
           print(f"PASS: {len(py_files)} hardened Python verifiers checked via AST (0 asserts) & python3 -O py_compile.")
           PY
 
-      - name: Run zero-leak, .jl whitelist (12 files), file-size (<50 MiB), binary, and pdftotext audit
+      - name: Run zero-leak, .jl whitelist (18 files), file-size (<50 MiB), binary, and pdftotext audit
         run: |
           python3 - <<'PY'
           import pathlib, re, shutil, subprocess, sys
@@ -104,22 +104,28 @@ jobs:
           root = pathlib.Path(".").resolve()
           max_bytes = 50 * 1024 * 1024
           allowed_jl = {
-              "verify_82a_julia_mpfr.jl",
               "certify_93a_engine1_julia.jl",
               "certify_93a_julia_exact.jl",
               "certify_97a_engine1_julia.jl",
+              "verify_82a_julia_mpfr.jl",
               "verify_91a_engine2_julia_mpfr.jl",
-              "verify_c41b_ub_engine1.jl",
               "verify_c103a_lb_engine2.jl",
-              "verify_c97a_ub_engine2.jl",
-              "verify_c30a_ub_engine2.jl",
-              "verify_c30a_lb_engine2.jl",
+              "verify_c12a_lb_engine2.jl",
+              "verify_c12a_ub_engine2.jl",
               "verify_c15b_lb_engine2.jl",
+              "verify_c20c_ub_engine2.jl",
+              "verify_c30a_lb_engine2.jl",
+              "verify_c30a_ub_engine2.jl",
               "verify_c31a_ub_engine2.jl",
+              "verify_c41b_ub_engine1.jl",
+              "verify_c53a_ub_engine2.jl",
+              "verify_c71a_lb_engine2.jl",
+              "verify_c75a_ub_engine2.jl",
+              "verify_c97a_ub_engine2.jl",
           }
           text_exts = {
               ".md", ".txt", ".json", ".py", ".c", ".cpp", ".h", ".wl", ".jl",
-              ".lean", ".toml", ".sh", ".csv", ".yml", ".yaml", ".cff",
+              ".lean", ".toml", ".sh", ".csv", ".yml", ".yaml", ".cff", ".tex",
           }
           forbidden_names = (
               ".patch", "jordansolver_" + "math_fork", "jordansolver_" + "commercial",
@@ -147,11 +153,12 @@ jobs:
               re.compile(r"quarantine_" + r"third_party|cleanroom_" + r"archive|sota_" + r"sources", re.I),
           ]
           pii_common = [
-              re.compile(r"[A-Za-z0-9._%+-]+@gm" + r"ail\.com", re.I),
+              re.compile(r"@gm" + r"ail\.com", re.I),
               re.compile(r"st" + r"jor(?!(?:danis@mail\.ntua\.gr|danis/))", re.I),
               re.compile(r"ste" + r"liox", re.I),
               re.compile(r"old" + r"pc", re.I),
               re.compile(r"old" + r"imac", re.I),
+              re.compile(r"postgres" + r"julia", re.I),
               re.compile(r"\b192\.168\.\d+\.\d+\b"),
               re.compile(r"C:" + r"[/\\]Users", re.I),
               re.compile(r"/ho" + r"me/ste" + r"liox", re.I),
@@ -191,6 +198,9 @@ jobs:
                   violations.append((rel, "UNWHITELISTED_JL", f.name))
               if f.suffix.lower() in text_exts:
                   txt = f.read_text(encoding="utf-8", errors="replace")
+                  cm = re.search(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", txt)
+                  if cm:
+                      violations.append((rel, "ASCII_CONTROL_CHAR", repr(cm.group(0))))
                   for pat in solver_pats + pii_common + text_only_pii:
                       m = pat.search(txt)
                       if m:

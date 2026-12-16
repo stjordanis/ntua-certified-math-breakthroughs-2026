@@ -1,0 +1,106 @@
+{
+  "world_record_slot": "WR #50",
+  "constant": "C_71a",
+  "name": "Fourier Entropy-Influence (FEI) constant lower bound (monotone and general Boolean functions)",
+  "epistemic_tier": "Tier 2: Certified Finite Explicit Monotone Boolean Construction & Unconditional Exact Outward Interval Proof (Full FEI conjecture C_71 < infinity remains strictly OPEN)",
+  "live_teorth_competing_open_prs": 0,
+  "live_teorth_baseline": {
+    "reference": "Kaw2026-71a",
+    "value_rational": "6521851167681/1000000000000",
+    "value_decimal": "6.521851167681"
+  },
+  "certified_record": {
+    "theorem": "C_71 >= C_mon > 65218511676814 / 10^13 = 32609255838407 / 5000000000000 = 6.5218511676814",
+    "target_C_rational": "65218511676814/10000000000000",
+    "target_C_reduced": "32609255838407/5000000000000",
+    "strict_improvement_over_baseline": "+4/10^13 (+4.0e-13)",
+    "innovations": [
+      "7-level monotone merging tower depths = [7, 7, 7, 7, 8, 8, 7] (tightening lambda <= 0.999994776150 < 1)",
+      "Asymmetric 6-signal inner gate B(4U, 2V) on bits {1,2,3,4,5,6} of outer W_16 of R_17 (dominating symmetric 8-signal B(4U, 4V) by +1.8e-13 while reducing lambda)",
+      "Degree-3 concave polynomial Lyapunov potential Phi(b) = (395/100)*(b - b_mid) - 7000*(b - b_mid)^2 + 8120000*(b - b_mid)^3 - 110/10^6 < 0 on B = [40257/10^8, 46082/10^8]"
+    ]
+  },
+  "referee_12b_remediation": {
+    "defects_fixed": [
+      "DEFECT-1: Corrected Eq. (4) Cauchy-Schwarz bound from sqrt((1-m)/m) to true 1/sqrt(m) in both Python & Julia engines (lhs = [0.031872219716, 0.031872219717] < 4/125 = 0.032)",
+      "DEFECT-2: Hard-enforced n_sub_hi >= 1, n_sub_lo >= 1, b_min < b_mid < b_max, and explicit contiguous exact union coverage over [b_min, b_max] in both engines",
+      "DEFECT-3: Full strict schema validation of every c71a_lb_cert.json field including inner_gate_B_signal_bits subset of {1..8}, basic_spine_indices, D_signal_bits_U, D_inner_B_edges_V, A_Y_layer, A_Y_bits_U, seed_G0.n_vars, interval_precision_bits",
+      "DEFECT-4: Fixed Engine 1 docstrings (128-bit / 2^128 / 2^160) and included is_const=(fS[1]==ZERO_IV) in h_memo cache key",
+      "DEFECT-5: Removed all float literals (BigFloat(0.5) -> ldexp(BigFloat(1), -1)) and all Float64(...) formatting calls from Julia Engine 2",
+      "DEFECT-6: Updated world_record_slot to WR #50, added canonical name field, updated Eq. (4) lhs to [0.031872219716, 0.031872219717], refreshed all SHA-256 digests"
+    ],
+    "probes_verified_rejected": [
+      "P1: coeff_upper_bound = 31868/10^6 REJECTED by both Python (NC11) and Julia (NC7)",
+      "P2: n_sub_hi = 0 coverage gap REJECTED by both Python (NC12) and Julia (NC8)",
+      "P3: illegal marker bit 0 in inner_gate_B_signal_bits REJECTED at schema check by both Python (NC13) and Julia (NC9)"
+    ]
+  },
+  "verification_summary": {
+    "engine_1_python": {
+      "status": "PASS",
+      "mode": "python (regular) AND python -O (optimize), bit-identical certification & negative controls",
+      "ast_floats": 0,
+      "ast_asserts": 0,
+      "json_floats": 0,
+      "calibration": {
+        "num2026_bracket_ok": true,
+        "vat2026_bracket_ok": true
+      },
+      "subintervals_verified": 160,
+      "eq4_lhs_16": "[0.031872219716, 0.031872219717]",
+      "eq4_lhs_17": "[0.031872219716, 0.031872219717]",
+      "max_phi_hi": "[-0.000000693030, -0.000000693029]",
+      "max_lam_hi": "[0.999994776149, 0.999994776150]",
+      "min_delta_lo": "[0.000000487739, 0.000000487740]",
+      "min_psiZ_lo": "[0.000000392576, 0.000000392577]",
+      "seed_G0_rho0_lb": "[-68.02668532, -68.02668531]",
+      "certified_max_rounds": 139473427,
+      "negative_controls": "13/13 REJECTED (incl. Referee #12B Probes P1/P2/P3)",
+      "elapsed_seconds_regular": 486,
+      "elapsed_seconds_dash_O": 447
+    },
+    "engine_2_julia_mpfr": {
+      "status": "PASS",
+      "precision_bits": 256,
+      "rounding": "GNU MPFR explicit RoundDown/RoundUp directed rounding across 4 isolated OS processes",
+      "julia_assert_count": 0,
+      "julia_float_literals": 0,
+      "julia_float64_calls": 0,
+      "calibration": "[Num2026] & [Vat2026] 18-digit brackets PASS",
+      "subintervals_verified": 160,
+      "eq4_lhs_16": "[0.031872219716, 0.031872219717] < 4/125",
+      "eq4_lhs_17": "[0.031872219716, 0.031872219717] < 4/125",
+      "max_phi_hi": "-0.000000693029 < 0",
+      "max_lam_hi": "0.999994776150 <= 1",
+      "min_delta_lo": "+0.000000487739 > 0",
+      "min_psiZ_lo": "+0.000000392576 > 0",
+      "negative_controls": "9/9 REJECTED (incl. Referee #12B Probes P1/P2/P3)"
+    }
+  },
+  "artifacts": {
+    "c71a_lb_cert.json": {
+      "sha256": "df37ffeb7f828447eee65bb687a87a986cdccf4fb9163fee3b36d27e1ff2c3ec",
+      "bytes": 1697
+    },
+    "verify_c71a_lb_independent.py": {
+      "sha256": "416a1bf0e9fcfda8f9f5f77fae00db06690a94dd6104bf7753375b663ce37e60",
+      "bytes": 53016
+    },
+    "verify_c71a_lb_engine2.jl": {
+      "sha256": "2f813249c40e7b099dd39e9762ee4fb4426913baad88d7ba26d9b167560c9d80",
+      "bytes": 42479
+    },
+    "engine1_receipt.json": {
+      "sha256": "94279a90e681c44e94624ae57a6208aede58dee398914f06d39ee856605a00f1",
+      "bytes": 3439
+    },
+    "engine1_receipt_O.json": {
+      "sha256": "7f49fa3cd3681b6bce2302ff0d769938f0e6716eaeeef4134305947b087ae16e",
+      "bytes": 3438
+    },
+    "engine2_receipt.txt": {
+      "sha256": "e19cffe9cc3e090583c3da64686a70ec7c306e90e3226663a412eef591e2c85b",
+      "bytes": 1657
+    }
+  }
+}

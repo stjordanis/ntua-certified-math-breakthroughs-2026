@@ -1,0 +1,95 @@
+{
+  "engine": "Engine 1 (Python stdlib 128/160-bit outward-rounded integer 1st-order Taylor models)",
+  "optimize_mode_dash_O": false,
+  "ast_audit": {
+    "ast_assert_count": 0,
+    "ast_float_count": 0
+  },
+  "calibration": {
+    "num2026_bracket_ok": true,
+    "vat2026_bracket_ok": true
+  },
+  "certification": {
+    "status": "CERTIFIED_PASS",
+    "target_C": "32609255838407/5000000000000",
+    "subintervals_verified": 160,
+    "eq4_lhs_16": "[0.031872219716, 0.031872219717]",
+    "eq4_lhs_17": "[0.031872219716, 0.031872219717]",
+    "max_phi_hi": "[-0.000000693030, -0.000000693029]",
+    "max_lam_hi": "[0.999994776149, 0.999994776150]",
+    "min_delta_lo": "[0.000000487739, 0.000000487740]",
+    "min_psiZ_lo": "[0.000000392576, 0.000000392577]",
+    "rho0_lb": "[-68.02668532, -68.02668531]",
+    "certified_max_rounds": 139473427
+  },
+  "negative_controls_passed": 13,
+  "negative_controls_total": 13,
+  "negative_controls": [
+    {
+      "name": "NC1_impossible_C_6.521851167690",
+      "rejected": true,
+      "reason": "[hi #0] Drift FAILED: Delta=[-0.0000654954264585, -0.0000647552213334]"
+    },
+    {
+      "name": "NC2_above_peak_C_6.5218511676816",
+      "rejected": true,
+      "reason": "[hi #0] Drift FAILED: Delta=[-0.0000009838032932, -0.0000003094126497]"
+    },
+    {
+      "name": "NC3_broken_invariance_b_max_too_small",
+      "rejected": true,
+      "reason": "[hi #95] Invariance FAILED: M=[0.0004600236952667, 0.0004604515678213]"
+    },
+    {
+      "name": "NC4_violated_Phi_le_0_small_delta",
+      "rejected": true,
+      "reason": "[lo #8] Phi(b) >= 0: [-0.0000011080663333, 0.0000000025728518]"
+    },
+    {
+      "name": "NC5_violated_lambda_le_1_tower_8887",
+      "rejected": true,
+      "reason": "[hi #95] Invariance FAILED: M=[0.0004670539083059, 0.0004674883215228]"
+    },
+    {
+      "name": "NC6_forged_nonmonotone_core_L",
+      "rejected": true,
+      "reason": "Core L violates monotonicity on edge (0, 1)."
+    },
+    {
+      "name": "NC7_forged_seed_outside_interval",
+      "rejected": true,
+      "reason": "G_0 mean mismatch: got 7/16384, expected 1/16384."
+    },
+    {
+      "name": "NC8_broken_A1_slope_zero",
+      "rejected": true,
+      "reason": "[hi #0] Drift FAILED: Delta=[-0.0000658299876542, -0.0000652248921941]"
+    },
+    {
+      "name": "NC9_linear_Lyapunov_A2_A3_zero_insufficient",
+      "rejected": true,
+      "reason": "[lo #59] Phi(b) >= 0: [-0.0000007639843751, 0.0000003975625001]"
+    },
+    {
+      "name": "NC10_forged_eq4_coeff_too_small",
+      "rejected": true,
+      "reason": "Eq. (4) self-proof FAILED: lhs=[0.0318722197160645, 0.0318722197160646] >= ub=[0.0099999999999999, 0.0100000000000001]."
+    },
+    {
+      "name": "NC11_P1_forged_eq4_coeff_31868e_6",
+      "rejected": true,
+      "reason": "Eq. (4) self-proof FAILED: lhs=[0.0318722197160645, 0.0318722197160646] >= ub=[0.0318679999999999, 0.0318680000000001]."
+    },
+    {
+      "name": "NC12_P2_coverage_gap_n_sub_hi_zero",
+      "rejected": true,
+      "reason": "Subdivision counts must be integers >= 1 (got n_sub_hi=0, n_sub_lo=64)."
+    },
+    {
+      "name": "NC13_P3_illegal_bit0_in_inner_B",
+      "rejected": true,
+      "reason": "Invalid inner_gate_B_signal_bits (must be non-empty sorted unique subset of {1..8}): [0, 1, 2, 3, 4, 5, 6]."
+    }
+  ],
+  "elapsed_seconds": 486
+}
