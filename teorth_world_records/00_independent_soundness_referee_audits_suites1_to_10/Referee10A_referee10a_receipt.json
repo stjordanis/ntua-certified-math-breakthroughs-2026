@@ -1,0 +1,236 @@
+{
+  "wave": "wave18_20261216",
+  "referee": "Wave-18 Independent Hostile Soundness Referee #10A",
+  "zero_shared_code_attestation": {
+    "closer_c_scripts_read_or_imported": 0,
+    "independent_mps_parser_from_scratch": true,
+    "independent_cnf_reconstructor_from_scratch": true,
+    "independent_pure_python_lrat_checker_from_scratch": true,
+    "independent_neumaier_shcherbina_rational_checker_from_scratch": true,
+    "python_optimize_O_verified": true,
+    "assert_statements_in_referee_scripts": 0,
+    "sec_inv_violations_in_referee_scripts": 0,
+    "wsl_ram_cap_enforced_gb": 2.0,
+    "peak_rss_mb_measured": 965.6,
+    "workstation1_or_oracle_touched": false,
+    "clean_room_barrier_intact": true
+  },
+  "live_zib_and_llm4mip_provenance": {
+    "live_zib_solufile": "miplib2017-v38.solu",
+    "live_zib_solufile_sha256": "10d8707da8d8ed9935af8ed94cb90fe62e038cc28aa7c653309470b9e8703ea7",
+    "local_solufile_bit_exact_match": true,
+    "live_zib_open_testset": "open-v31.test",
+    "live_zib_open_testset_sha256": "f761006d3275617696819e60285b0532fad58d274031bb6d44a945cf42e7a00c",
+    "local_open_testset_bit_exact_match": true,
+    "live_zib_tag_open_contains_both": true,
+    "graph40_live_mps_gz_sha256": "3b5d4b0a62c884d446ecfb97049da2fab81cd949b55189871e9413af3a0bc649",
+    "graph40_local_vs_live_zib_match": true,
+    "ns1690781_live_mps_gz_sha256": "73491752fd5ef563322b8a26c4040b1925c80b56e8ef33f76c9c19e362b693e1",
+    "ns1690781_local_vs_live_zib_match": true,
+    "ns1690781_decomp_vs_llm4mip_sha256": "d11c31844cad9fa278433d7d1fd0efa1e986a066071e33760c33388476becd03",
+    "ns1690781_decomp_vs_llm4mip_match": true
+  },
+  "verdicts": {
+    "graph40-20-1rand": {
+      "verdict": "SOUND_VERIFIED",
+      "claimed_tier": "Tier 2 - Certified Finite Instance Exact Global Optimality (Global Closure #5)",
+      "opt_exact_integer": -15,
+      "standing": {
+        "open_v31": true,
+        "v38_solu_line": "=best=     graph40-20-1rand                         -15",
+        "anthropic_v38": false,
+        "llm4mip_conclusion": "open",
+        "llm4mip_final_dual": null,
+        "llm4mip_dual_validation_grade": "-15 published, graph identity not certified",
+        "bibliographic_note": "Minor editorial note (non-soundness): MIPLIB 2017 lists Michael Bastubbe as instance submitter, while the associated ACM JEA (2016) paper is authored by M. Bergner, M. E. Lubbecke, and J. T. Witt (DOI 10.1145/2851492). Closer C's prose refers to 'Bastubbe's paper'; recommend citing Bergner-Lubbecke-Witt (2016) with submitter Michael Bastubbe."
+      },
+      "raw_mps_audit": {
+        "raw_mps_gz_sha256": "3b5d4b0a62c884d446ecfb97049da2fab81cd949b55189871e9413af3a0bc649",
+        "raw_mps_decomp_sha256": "51e65fd80117bfa399b769e8a57d86e1e715386fdaa7164122f316cb4b5ca6ba",
+        "rows_audited": 99067,
+        "cols_audited": 31243,
+        "all_cols_binary": true,
+        "n_vertices": 40,
+        "n_unique_edges": 151,
+        "n_edge_slots": 157,
+        "n_reverse_parallel_pairs": 6,
+        "reverse_parallel_pairs": [[27, 11], [28, 12], [32, 21], [34, 30], [35, 31], [38, 34]],
+        "graph_connected": true,
+        "exact_mps_to_cnf_implication_proved": true
+      },
+      "primal_audit": {
+        "exact_obj": "-15",
+        "rows_checked": 99067,
+        "row_violations": 0,
+        "bound_violations": 0,
+        "integrality_violations": 0,
+        "active_cut_count": 15
+      },
+      "cnf_audit": {
+        "vars": 3626,
+        "clauses": 29571,
+        "reconstructed_raw_sha256": "16d853c6732ef50e0a2c7d942b9a01557efb8246d672d07e5a17564523db0937",
+        "archived_raw_sha256": "16d853c6732ef50e0a2c7d942b9a01557efb8246d672d07e5a17564523db0937",
+        "bit_exact_match": true,
+        "lex_4bit_exhaustive_256_pairs": "PASS",
+        "primal_15cuts_satisfies_k15_cnf_clauses": 26583
+      },
+      "triple_lrat_verification": {
+        "jordansolver_lrat_raw_sha256": "28a6b37ea4543896d28a7424e0350d2d525f87650b4fa0334acb78cb90d6969e",
+        "jordansolver_pure_python_rup": {
+          "status": "PURE_PYTHON_VERIFIED",
+          "additions": 3047,
+          "deletions": 0,
+          "final_clause_id": 32618,
+          "elapsed_s": 0.2326
+        },
+        "jordansolver_lrat_check_strict_build1": {
+          "checker_sha256": "011cd930164b1ef773578907de2e8fec77c6cfd5db45208221ce116976745ac1",
+          "verdict": "c VERIFIED",
+          "elapsed_s": 0.0337
+        },
+        "jordansolver_lrat_check_strict_build2": {
+          "checker_sha256": "cadc7d47a1cb99a93b15292d1f00fcc0e1af8dcd7d95254e3d262b4ba26cfc27",
+          "verdict": "c VERIFIED",
+          "elapsed_s": 0.0331
+        },
+        "cadical_lrat_raw_sha256": "9e7e981275452be2a35f146d5ea3b022748e8683bd8f8ea214c6fc1fa81fc707",
+        "cadical_pure_python_rup": {
+          "status": "PURE_PYTHON_VERIFIED",
+          "additions": 5061,
+          "deletions": 2400,
+          "final_clause_id": 34632,
+          "elapsed_s": 0.0578
+        },
+        "cadical_lrat_check_strict_build1": {
+          "checker_sha256": "011cd930164b1ef773578907de2e8fec77c6cfd5db45208221ce116976745ac1",
+          "verdict": "c VERIFIED",
+          "elapsed_s": 0.0353
+        },
+        "cadical_lrat_check_strict_build2": {
+          "checker_sha256": "cadc7d47a1cb99a93b15292d1f00fcc0e1af8dcd7d95254e3d262b4ba26cfc27",
+          "verdict": "c VERIFIED",
+          "elapsed_s": 0.0365
+        }
+      },
+      "negative_controls": {
+        "clean_passed": 2,
+        "clean_total": 2,
+        "forged_accepted_under_python_O": 0,
+        "forged_total_under_python_O": 12,
+        "all_passed": true
+      }
+    },
+    "ns1690781": {
+      "verdict": "SOUND_VERIFIED",
+      "claimed_tier": "Tier 2 Exact Rational Primal + Exact Rational 1,402/1,404-Box Refutation & Global Floor + Honest Non-VIPR SCIP Telemetry",
+      "standing": {
+        "open_v31": true,
+        "v38_solu_line": "=best=     ns1690781                                -929.7106224059996",
+        "anthropic_v38": false,
+        "llm4mip_conclusion": "open",
+        "llm4mip_bounds": [-932.7213054566289, -928.1888286539681],
+        "llm4mip_exact_dual": -935.3800281901563,
+        "contextual_note": "LLM4MIP (Oct 2026) previously introduced the 1,404-box reduction (exact dual -935.3800281901563 via assert-guarded replay.py). Wave-18 Closer C independently certified a zero-assert (python3 -O safe) 1,402-box rational proof tightening the exact floor to -935.3798517091583 (independently confirmed >= -935.3798517090489 at D_Y=1e12), repaired v38 sol6 to exact 0/11,181 rational feasibility, and honestly separated the non-VIPR SCIP Box (16,10,3) run from the Tier-2 exact rational theorem."
+      },
+      "primal_audit": {
+        "exact_obj_fraction": "-738552211289458219712349696281/794389343834921233334000000",
+        "exact_obj_float": -929.7106224059996,
+        "rows_checked": 11181,
+        "cols_checked": 5736,
+        "row_violations": 0,
+        "bound_violations": 0,
+        "integrality_violations": 0,
+        "max_violation": "0"
+      },
+      "structural_reduction_audit": {
+        "stopes_verified": 68,
+        "group_stope_counts": {"1192": 16, "1292": 24, "1392": 20, "1656": 8},
+        "direct_stope_gates_proved": 2720,
+        "group_opening_dominance_proved": true,
+        "yl1656t1_dominance_proved": true,
+        "coverage_cuts_40_proved_for_obj_lt_0": true,
+        "exhaustive_1404_box_partition_proved": true,
+        "r2801_t41_finite_ub_proved": true,
+        "exact_matrix_denom_D_A": 10000
+      },
+      "boxes_1404_full_exact_audit": {
+        "total_boxes_verified": 1404,
+        "pigeonhole_farkas_boxes": 249,
+        "neumaier_shcherbina_refuted_boxes": 1153,
+        "total_exact_refuted_boxes": 1402,
+        "sole_unrefuted_boxes": [[15, 10, 3], [16, 10, 3]],
+        "box_15_10_3_exact_lb_outward_13dp": "-935.3798517090489",
+        "box_16_10_3_exact_lb_outward_13dp": "-931.6025429744282",
+        "tightest_refuted_box": [17, 10, 3],
+        "tightest_refuted_exact_lb_outward_13dp": "-928.0156971774248",
+        "tightest_refuted_margin_above_primal": 1.694925,
+        "exact_global_floor_outward_13dp": "-935.3798517090489",
+        "claimed_global_floor": "-935.3798517091583",
+        "exact_floor_ge_claimed_floor": true,
+        "wrong_sign_duals_clamped_to_zero": 288,
+        "max_wrong_sign_dual_abs": 1.0265255312447152e-10,
+        "dual_scale_D_Y": 1000000000000,
+        "elapsed_s": 13.165
+      },
+      "scip_box16_honesty_audit": {
+        "zero_overclaim_verified": true,
+        "colab_log_matches_report": true,
+        "box_16_10_3_status": "infeasible (objective limit -929.710622306)",
+        "box_16_10_3_nodes": 6366,
+        "box_16_10_3_time_s": 246.08,
+        "vipr_certificate_present": false,
+        "explicitly_tagged_non_vipr_float_scip_in_report_and_manifest": true
+      },
+      "negative_controls": {
+        "clean_passed": 2,
+        "clean_total": 2,
+        "forged_accepted_under_python_O": 0,
+        "forged_total_under_python_O": 6,
+        "all_passed": true
+      }
+    }
+  },
+  "referee_artifacts": {
+    "verify_g40_referee10a.py": {
+      "size_bytes": 40539,
+      "sha256": "bb9dd3acebbf67490ca5e18c902eb9385ffc9fa4dba2faed0eaf89534ba28d9f",
+      "assert_count": 0,
+      "sec_inv_violations": 0
+    },
+    "canary_g40_referee10a.py": {
+      "size_bytes": 11919,
+      "sha256": "2fed1151b604679d19448badcac4896f3015e4df1ede4e16900db1ff2e84dbd6",
+      "assert_count": 0,
+      "sec_inv_violations": 0
+    },
+    "verify_ns169_referee10a.py": {
+      "size_bytes": 42516,
+      "sha256": "1bed17c86071a920be541e9ebdde02d5ce092cdc92cc6b526f94acf3e9a8b637",
+      "assert_count": 0,
+      "sec_inv_violations": 0
+    },
+    "canary_ns169_referee10a.py": {
+      "size_bytes": 6314,
+      "sha256": "8ded4dfbfe677ad6a68e606ab9d8d0c46bb65e541f991544595a8a7ee46ced4e",
+      "assert_count": 0,
+      "sec_inv_violations": 0
+    },
+    "g40_verify_result.json": {
+      "size_bytes": 3747,
+      "sha256": "92689dbb58e09e9ea8c3d59537d898f7a23a11b8a7b0235682b20a0a0e6ea1e2"
+    },
+    "g40_canary_referee10a.json": {
+      "size_bytes": 4543,
+      "sha256": "0eb8d06da9ad648029ae141a164bf01de12337ed26552612d5bbd66a2a494e4c"
+    },
+    "ns169_verify_result.json": {
+      "size_bytes": 3069,
+      "sha256": "ba9c75027f233966a1f344acc7c1ab3d0555349f01f7d78ceb38dc0810587aed"
+    },
+    "ns169_canary_referee10a.json": {
+      "size_bytes": 2578,
+      "sha256": "8e52bbba8f007d99118e79e54864468a3d74fd1100b8bae1860d244054d01f07"
+    }
+  }
+}

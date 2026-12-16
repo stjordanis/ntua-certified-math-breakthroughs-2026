@@ -1,0 +1,64 @@
+=== WAVE-18 BREAKER J — INDEPENDENT DUAL-ENGINE VERIFICATION RECEIPT ===
+Constant:          C_15b (Dual matrix multiplication exponent alpha) — LOWER BOUND
+Prior Live Record: > 0.46652562338232* (5831570292279/12500000000000, exact 34-step: 0.46652562338232663495...) [Du2026-15b] (verified live 2026-12-16)
+New Certified WR:  C_15b > 233262811691165649905762705511/500000000000000000000000000000 = 0.466525623382331299811525411022
+                   (strictly improves [Du2026-15b] claimed bound by +1.1299811525e-14 and exact 34-step script upper bound by +4.6648597077e-15)
+Tier:              Tier 2 (Certified Finite Completion-Script Bound under [OAI2026] Lemma 12.1 & Eqs. 12.6-12.9 over char 0)
+Certificate File:  c15b_lb_cert.json (1,701 bytes)
+Certificate SHA256: 6f833c111fdb8c0408df0bbe6baf121b2d72f7c364453bba55f9fd743d9a8dd6
+Method:            95-step completion script (all moves strictly 2 <= |k| <= 6, base factors b = 370064301985047250503374330658816000),
+                   exhaustive ternary coarse-word algebra check (3,267 words across m in {2..6}),
+                   dual recurrence consistency (reduced Eq. 12.9 vs unreduced Lemma 12.1 3-entropy, max overlap <= 2^{-1015}),
+                   certified in both 1024-bit pure-Python integer-dyadic IV and 1024-bit Julia MPFR hardware directed rounding.
+
+------------------------------------------------------------------------
+ENGINE 1A: python3 verify_c15b_lb_independent.py (Pure Python 3 Stdlib, 1024-bit Dyadic IV, 0 floats, 0 asserts)
+Exit Status: 0 (PASS)
+------------------------------------------------------------------------
+=== C_15b LB Independent Zero-Float Verifier (Engine 1: Pure Python 3 Stdlib, 1024-bit Dyadic IV) ===
+Certificate: c15b_lb_cert.json (1,701 bytes, SHA-256: 6f833c111fdb8c0408df0bbe6baf121b2d72f7c364453bba55f9fd743d9a8dd6)
+Python optimize flag (-O): 0
+[PASS] Calibrations: [OAI2026] 7-step=0.4661015548984718..., [Var2026] 15-step=0.4665250614234314...
+[PASS] Exhaustive coarse-word algebra verified: 3,267 ternary words across m in {2..6}
+[PASS] Script length: 95 steps, base factors b = 370064301985047250503374330658816000
+[PASS] Reduced vs unreduced recurrence max overlap width <= 2^(-1015)
+[PASS] Live [Du2026-15b] 34-step exact enclosure: [0.4665256233823266349518177145038186, 0.4665256233823266349518177145038187]
+[PASS] New 95-step exact enclosure:               [0.4665256233823312998115254110233462, 0.4665256233823312998115254110233463]
+[PASS] CERTIFIED BOUND: C_15b > 233262811691165649905762705511/500000000000000000000000000000 = 0.466525623382331299811525411022
+[PASS] Strictly beats live [Du2026-15b] claimed (5831570292279/12500000000000) AND exact 34-step upper bound!
+[PASS] Hostile negative controls rejected: 8/8
+=== ALL CHECKS PASSED (EXIT 0) in 9.53s ===
+
+------------------------------------------------------------------------
+ENGINE 1B: python3 -O verify_c15b_lb_independent.py (Bytecode-Optimized / Zero-Assert Check)
+Exit Status: 0 (PASS)
+------------------------------------------------------------------------
+=== C_15b LB Independent Zero-Float Verifier (Engine 1: Pure Python 3 Stdlib, 1024-bit Dyadic IV) ===
+Certificate: c15b_lb_cert.json (1,701 bytes, SHA-256: 6f833c111fdb8c0408df0bbe6baf121b2d72f7c364453bba55f9fd743d9a8dd6)
+Python optimize flag (-O): 1
+[PASS] Calibrations: [OAI2026] 7-step=0.4661015548984718..., [Var2026] 15-step=0.4665250614234314...
+[PASS] Exhaustive coarse-word algebra verified: 3,267 ternary words across m in {2..6}
+[PASS] Script length: 95 steps, base factors b = 370064301985047250503374330658816000
+[PASS] Reduced vs unreduced recurrence max overlap width <= 2^(-1015)
+[PASS] Live [Du2026-15b] 34-step exact enclosure: [0.4665256233823266349518177145038186, 0.4665256233823266349518177145038187]
+[PASS] New 95-step exact enclosure:               [0.4665256233823312998115254110233462, 0.4665256233823312998115254110233463]
+[PASS] CERTIFIED BOUND: C_15b > 233262811691165649905762705511/500000000000000000000000000000 = 0.466525623382331299811525411022
+[PASS] Strictly beats live [Du2026-15b] claimed (5831570292279/12500000000000) AND exact 34-step upper bound!
+[PASS] Hostile negative controls rejected: 8/8
+=== ALL CHECKS PASSED (EXIT 0) in 8.69s ===
+
+------------------------------------------------------------------------
+ENGINE 2: julia verify_c15b_lb_engine2.jl (Julia 1.12 1024-bit MPFR Hardware Directed Rounding, 0 floats, 0 asserts)
+Exit Status: 0 (PASS)
+------------------------------------------------------------------------
+=== C_15b LB Disjoint Zero-Float Verifier (Engine 2: Julia 1024-bit MPFR Directed Rounding) ===
+Certificate: c15b_lb_cert.json (1701 bytes, SHA-256: 6f833c111fdb8c0408df0bbe6baf121b2d72f7c364453bba55f9fd743d9a8dd6)
+[PASS] Calibrations: [OAI2026] 7-step=0.4661015548984718..., [Var2026] 15-step=0.4665250614234314...
+[PASS] Coarse-word algebra verified: 3267 ternary words across m in {2..6}
+[PASS] Script length: 95 steps, base factors b = 370064301985047250503374330658816000
+[PASS] Live [Du2026-15b] 34-step exact enclosure: [0.4665256233823266349518177145038186, 0.4665256233823266349518177145038186]
+[PASS] New 95-step exact enclosure:               [0.4665256233823312998115254110233462, 0.4665256233823312998115254110233462]
+[PASS] CERTIFIED BOUND: C_15b > 233262811691165649905762705511//500000000000000000000000000000 = 0.466525623382331299811525411022
+[PASS] Strictly beats live [Du2026-15b] claimed (5831570292279//12500000000000) AND exact 34-step upper bound!
+[PASS] Hostile negative controls rejected: 4/4
+=== ALL CHECKS PASSED (EXIT 0) in 351 ms ===

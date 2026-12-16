@@ -1,0 +1,62 @@
+================================================================================
+WAVE-18 BREAKER J — INDEPENDENT DUAL VERIFICATION RECEIPT (WR #2: C_97a UB)
+================================================================================
+Constant:       C_97a = 1 / C^+(4) (Reciprocal Fourier extremal constant at A = 4)
+Prior Live WR:  < 0.85105111965443898551934756*  ([Abd2026c], D=290, c=9/5,
+                  J = 1.175017548189161957726835168605220839)
+New Certified:  C_97a < 0.851051119654438985519329  (851051119654438985519329 / 10^24)
+                C^+(4) > 1.175017548189161957726861 (1175017548189161957726861 / 10^24)
+Exact Margin:   1.856e-23 below prior live WR (exact midpoint gap 1.91055e-23;
+                +2.6375e-23 on C^+(4) above [Abd2026c])
+Construction:   Explicit even Schwartz test function G(x) = p(x^2) * exp(-9/5 * x^2),
+                deg(p) = 294, p(0) = 1, 147 simple positive roots of p(u) and
+                147 simple roots of Q(sigma) on sigma > pi^2/c.
+Certificate:    c97a_ub_D294_cert.json (279,109 bytes, zero floats)
+SHA-256:        c8b65103517312c0b788f3b211eb8f98b1ac1049f9494104aa4f7e6a7740b349
+Discovery:      1024-bit BigFloat closed-form KKT Newton climber (D=157 -> D=294),
+                rationalized in well-conditioned even Hermite basis (den=10^42).
+
+--------------------------------------------------------------------------------
+RUN 1: ENGINE 1 (python3 verify_c97a_ub_independent.py) — PURE PYTHON 3 STDLIB
+       Zero floats, zero asserts, zero third-party packages, 3600-bit fixed-point
+--------------------------------------------------------------------------------
+EXIT CODE: 0 (total dt = 223.03s)
+  [PASS] Calibration 1 (Gaussian p=1, c=1): ||G||_1 == sqrt(pi) = 1.77245385090551602729..., int (Ghat)_+ == erfc(pi)
+  [PASS] Calibration 2 (p=1-2u, c=1, 1 root u=1/2): ||G||_1 == 2*sqrt(2)*e^(-1/2) = 1.71552776992141359296...
+  [1/4] Exact Q(sigma) & ODEs verified (D=294, beta_Q=1, dt=1.74s)
+  [2/4] Exact integer VCA + shifted-Taylor certified: p=147 roots (147 calls, Y=318), Q=147 roots (147 calls, Y=571), dt=20.12s
+  [3/4] 3600-bit outward intervals computed (dt=85.76s):
+        ||G||_1        in [0.78126305851343259589994702961856, 0.78126305851343259589994702961857]
+        int (Ghat)_+   in [0.02050054912369516411357322364686, 0.02050054912369516411357322364687]
+        J = C^+(4)     in [1.175017548189161957726861543655654415476094, 1.175017548189161957726861543655654415476095]
+        C_97a = 1/J    in [0.851051119654438985519328454488894659479463, 0.851051119654438985519328454488894659479464]
+        J width        approx 2^-541 (~1.3e-163)
+  [4/4] CERTIFIED: C^+(4) > 1.175017548189161957726861 AND C_97a < 0.851051119654438985519329 < 0.85105111965443898551934756 [Abd2026c]!
+  Negative Controls: 7/7 REJECTED with ValueError (NC1..NC7).
+
+--------------------------------------------------------------------------------
+RUN 2: ENGINE 1 (python3 -O verify_c97a_ub_independent.py) — OPTIMIZED ZERO-ASSERT
+--------------------------------------------------------------------------------
+EXIT CODE: 0 (total dt = 204.52s)
+  Bit-for-bit identical intervals across all 42+ decimal digits:
+        J = C^+(4)     in [1.175017548189161957726861543655654415476094, 1.175017548189161957726861543655654415476095]
+        C_97a = 1/J    in [0.851051119654438985519328454488894659479463, 0.851051119654438985519328454488894659479464]
+  Calibrations: 2/2 PASS; Negative Controls: 7/7 REJECTED.
+
+--------------------------------------------------------------------------------
+RUN 3: ENGINE 2 (/usr/local/bin/julia verify_c97a_ub_engine2.jl) — JULIA 1.12 MPFR
+       Disjoint implementation, hardware directed rounding (RoundDown/RoundUp, 3600-bit)
+--------------------------------------------------------------------------------
+EXIT CODE: 0 (total dt = 86.24s)
+  [PASS] Calibration 1 (Gaussian p=1, c=1): ||G||_1 == sqrt(pi)
+  [1/3] Exact Q(sigma), ODEs (beta_Q=1//1), and integer VCA certified: p=147 (147 calls), Q=147 (147 calls) [dt=18.84s]
+  [2/3] 3600-bit MPFR outward intervals:
+        ||G||_1      in [0.7812630585134325958999470296185662, 0.7812630585134325958999470296185662]
+        int (Ghat)_+ in [0.0205005491236951641135732236468683, 0.0205005491236951641135732236468683]
+        J = C^+(4)   in [1.17501754818916195772686154365565441547609464, 1.17501754818916195772686154365565441547609464]
+        C_97a = 1/J  in [0.85105111965443898551932845448889465947946373, 0.85105111965443898551932845448889465947946373]
+  [3/3] CERTIFIED: C^+(4) > 1.175017548189161957726861 AND C_97a < 0.851051119654438985519329 < 0.85105111965443898551934756!
+  Negative Controls: 4/4 REJECTED (NC1..NC4).
+================================================================================
+STATUS: TIER-2 DUAL-CERTIFIED PASS (0 ERRORS)
+================================================================================

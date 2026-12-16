@@ -1,0 +1,95 @@
+{
+  "constant": "103a",
+  "direction": "lower_bound",
+  "title": "186-position (H=185) double-scalar-vanishing design for Heilbronn triangle exponent C_103a >= 1/5558",
+  "prior_live_record": {
+    "reference": "[Gup26H] (Manan Gupta, 15 Dec 2026)",
+    "H": 187,
+    "positions": 188,
+    "supremum_bound": "1/5618",
+    "admissible_saving": "1/5619"
+  },
+  "new_certified_record": {
+    "H": 185,
+    "positions": 186,
+    "alpha_0": 11115,
+    "supremum_bound": "1/5558",
+    "admissible_saving": "1/5559",
+    "admissible_gamma": "11115/11117",
+    "determinant_constant": 1728,
+    "determinant_constant_factorization": "2^6 * 3^3 = 12^3 (unit mod every prime r >= 5)"
+  },
+  "strides": {
+    "coord_stride": 36,
+    "digit1_stride": 1,
+    "digit2_stride": 6
+  },
+  "target_levels": {
+    "coord_target": 4,
+    "digit1_target": 5,
+    "digit2_target": 5
+  },
+  "rows": [
+    {
+      "row_index": 1,
+      "kind": "coord",
+      "shift": 0,
+      "top_exp": 2,
+      "top_weight": 1,
+      "control_term": false,
+      "expected_max_degree": 99,
+      "scalar_vanishing_note": "At (b1, e1) = (4, 4), Q1[4] = [0, 0, 4] gives Z1 = 16*x^(2+2r+2r^2) = 16*N(x)^2 in F_r, so c1(Z1) = c2(Z1) = 0 identically; max nonzero degree drops from 100 to 99 at (i=2, b1=3, e1=4).",
+      "options": [
+        {"exp": 2, "pos": 0, "weight": 1},
+        {"exp": 0, "pos": 1, "weight": 2},
+        {"exp": 0, "pos": 2, "weight": 4},
+        {"exp": 1, "pos": 2, "weight": -4},
+        {"exp": 1, "pos": 3, "weight": -4},
+        {"exp": 2, "pos": 3, "weight": 4},
+        {"exp": 2, "pos": 4, "weight": 4}
+      ]
+    },
+    {
+      "row_index": 2,
+      "kind": "trace",
+      "shift": 6,
+      "top_exp": 1,
+      "top_weight": 1,
+      "control_term": true,
+      "expected_max_degree": 178,
+      "options": [
+        {"exp": 1, "pos": 0, "weight": 4},
+        {"exp": 2, "pos": 0, "weight": -1},
+        {"exp": 0, "pos": 1, "weight": -2},
+        {"exp": 1, "pos": 1, "weight": -4},
+        {"exp": 2, "pos": 1, "weight": 4},
+        {"exp": 0, "pos": 2, "weight": 4},
+        {"exp": 1, "pos": 2, "weight": 4},
+        {"exp": 2, "pos": 2, "weight": -4},
+        {"exp": 0, "pos": 3, "weight": -8},
+        {"exp": 1, "pos": 3, "weight": -4},
+        {"exp": 2, "pos": 3, "weight": 4},
+        {"exp": 0, "pos": 4, "weight": 16},
+        {"exp": 2, "pos": 4, "weight": -12}
+      ]
+    },
+    {
+      "row_index": 3,
+      "kind": "coord",
+      "shift": 0,
+      "top_exp": 0,
+      "top_weight": -1,
+      "control_term": false,
+      "expected_max_degree": 85,
+      "scalar_vanishing_note": "At (b3, e3) = (2, 2), Q3[2] = [-2, 0, 0] gives Z3 = 4*z^(0+0r+0r^2) = 4 in F_r, so c1(Z3) = c2(Z3) = 0 identically; max nonzero degree drops from 86 to 85 at (i=2, b3=1, e3=2).",
+      "options": [
+        {"exp": 1, "pos": 0, "weight": 1},
+        {"exp": 2, "pos": 0, "weight": -1},
+        {"exp": 0, "pos": 1, "weight": -2},
+        {"exp": 1, "pos": 1, "weight": 2},
+        {"exp": 2, "pos": 1, "weight": 1},
+        {"exp": 0, "pos": 2, "weight": -2}
+      ]
+    }
+  ]
+}

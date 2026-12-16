@@ -1,0 +1,105 @@
+=== C_30a LB DUAL-ENGINE VERIFICATION RECEIPT ===
+UTC Timestamp: 2026-12-16T14:14:42.883773+00:00
+2449eb75d01c618d21c622268a975223122071609c1e40e54b5f35992ee7fc9a  c30a_lb_cert.json (229811 bytes)
+abff191a667ef583c92a8f4d815fee43fa5f712a782a619673e22186067f030f  verify_c30a_lb_independent.py (43013 bytes)
+8c9e5bc1916c47cad85fc438eb889975e1c2092ad4b8af09a51e96d7d0034e5a  verify_c30a_lb_engine2.jl (26381 bytes)
+
+--- [RUN 1] python3 verify_c30a_lb_independent.py ---
+========================================================================
+C_30a LB INDEPENDENT ZERO-FLOAT VERIFIER (Pure Python 3 Stdlib, 256-bit)
+========================================================================
+Certificate: c30a_lb_cert.json (229,811 bytes)
+SHA-256:     2449eb75d01c618d21c622268a975223122071609c1e40e54b5f35992ee7fc9a
+
+[A] Verifying primary World-Record certificate...
+  [1/5] Pure-rational leaf-insertion & Harris checks: PASS (q=60061/500000, v=26802123/10000000, z=2500/26817)
+  [2/5] Exhaustive exact forests |L|<=9 (6918 forests, Catalan=[1, 1, 2, 5, 14, 42, 132, 429, 1430, 4862]): PASS
+  [3/5] All 1360 moment-LP duals (all j>=0 to inf) + exact rational DP m=0..135: PASS
+  [4/5] 1-line homogeneous geometric tail contraction (rho_tail=97107/100000, all m>135 to inf): PASS
+  [5/5] 12-exponential signed density contradiction (all m>=0 to inf, M_tail=600): PASS
+        Tail domination @ m=600: [0.0004916837, 0.0004916838] > 0
+        FINAL CONTRADICTION MARGIN:        [0.0000072222, 0.0000072223] > 0
+
+[B] Running positive calibrations...
+  Calib 1 (Brute-force Av(1324) domino interleavings vs R_t W_T, 115 (T,U) pairs): EXACT MATCH  [PASS]
+  Calib 2 ([Gu2026] Thm 1.2, p=309/1000): d(lam) in [0.65613066, 0.65613067] < 33/50  [PASS]
+
+[C] Running 8 hostile negative controls...
+  Control 1/8 (Lowered gamma0 (-1/100000) violates final contradiction margin): REJECTED (Final contradiction margin NOT strictly positive: [-0.0000027778, -0)  [PASS]
+  Control 2/8 (Violated Harris bound (v increased by +0.01)): REJECTED (Harris condition q_hat < v^{-2} < 1/2 FAILED)  [PASS]
+  Control 3/8 (Violated leaf-insertion bound (q increased to 1/8)): REJECTED (theta * z != t0)  [PASS]
+  Control 4/8 (Tampered B_cert[5][idx_r] below exact forest max): REJECTED (Exact forest bound FAILED at |L|=5, k=2)  [PASS]
+  Control 5/8 (Tampered moment-LP multiplier lam[10][0] zeroed): REJECTED (Step LP j-inequality FAILED at m=10, k=0, j=0)  [PASS]
+  Control 6/8 (Tampered rho_tail lowered below spectral radius (9/10)): REJECTED (Tail spectral inequality (T w)_0 <= rho_tail * w_0 FAILED)  [PASS]
+  Control 7/8 (Tampered top exponential coeff c[-1] negated (-1/1000)): REJECTED (Require top lambda > rho_tail and top coefficient c[-1] > 0)  [PASS]
+  Control 8/8 (JSON float literal rejected by strict zero-float loader): REJECTED (JSON float literal rejected by zero-float verifier: '1.25')  [PASS]
+
+[D] FINAL VERDICT
+  ALL CHECKS PASSED (0 floats, 0 asserts, 2/2 calibrations, 8/8 hostile controls, 5.05s)
+  CERTIFIED WORLD RECORD: C_30a >= 26817/2500 ([10.726799, 10.726801])
+  (strictly beats live [Kaw2026-30a] 21451/2000 by exact +13/10000)
+EXIT_STATUS=0
+
+--- [RUN 2] python3 -O verify_c30a_lb_independent.py ---
+========================================================================
+C_30a LB INDEPENDENT ZERO-FLOAT VERIFIER (Pure Python 3 Stdlib, 256-bit)
+========================================================================
+Certificate: c30a_lb_cert.json (229,811 bytes)
+SHA-256:     2449eb75d01c618d21c622268a975223122071609c1e40e54b5f35992ee7fc9a
+
+[A] Verifying primary World-Record certificate...
+  [1/5] Pure-rational leaf-insertion & Harris checks: PASS (q=60061/500000, v=26802123/10000000, z=2500/26817)
+  [2/5] Exhaustive exact forests |L|<=9 (6918 forests, Catalan=[1, 1, 2, 5, 14, 42, 132, 429, 1430, 4862]): PASS
+  [3/5] All 1360 moment-LP duals (all j>=0 to inf) + exact rational DP m=0..135: PASS
+  [4/5] 1-line homogeneous geometric tail contraction (rho_tail=97107/100000, all m>135 to inf): PASS
+  [5/5] 12-exponential signed density contradiction (all m>=0 to inf, M_tail=600): PASS
+        Tail domination @ m=600: [0.0004916837, 0.0004916838] > 0
+        FINAL CONTRADICTION MARGIN:        [0.0000072222, 0.0000072223] > 0
+
+[B] Running positive calibrations...
+  Calib 1 (Brute-force Av(1324) domino interleavings vs R_t W_T, 115 (T,U) pairs): EXACT MATCH  [PASS]
+  Calib 2 ([Gu2026] Thm 1.2, p=309/1000): d(lam) in [0.65613066, 0.65613067] < 33/50  [PASS]
+
+[C] Running 8 hostile negative controls...
+  Control 1/8 (Lowered gamma0 (-1/100000) violates final contradiction margin): REJECTED (Final contradiction margin NOT strictly positive: [-0.0000027778, -0)  [PASS]
+  Control 2/8 (Violated Harris bound (v increased by +0.01)): REJECTED (Harris condition q_hat < v^{-2} < 1/2 FAILED)  [PASS]
+  Control 3/8 (Violated leaf-insertion bound (q increased to 1/8)): REJECTED (theta * z != t0)  [PASS]
+  Control 4/8 (Tampered B_cert[5][idx_r] below exact forest max): REJECTED (Exact forest bound FAILED at |L|=5, k=2)  [PASS]
+  Control 5/8 (Tampered moment-LP multiplier lam[10][0] zeroed): REJECTED (Step LP j-inequality FAILED at m=10, k=0, j=0)  [PASS]
+  Control 6/8 (Tampered rho_tail lowered below spectral radius (9/10)): REJECTED (Tail spectral inequality (T w)_0 <= rho_tail * w_0 FAILED)  [PASS]
+  Control 7/8 (Tampered top exponential coeff c[-1] negated (-1/1000)): REJECTED (Require top lambda > rho_tail and top coefficient c[-1] > 0)  [PASS]
+  Control 8/8 (JSON float literal rejected by strict zero-float loader): REJECTED (JSON float literal rejected by zero-float verifier: '1.25')  [PASS]
+
+[D] FINAL VERDICT
+  ALL CHECKS PASSED (0 floats, 0 asserts, 2/2 calibrations, 8/8 hostile controls, 5.21s)
+  CERTIFIED WORLD RECORD: C_30a >= 26817/2500 ([10.726799, 10.726801])
+  (strictly beats live [Kaw2026-30a] 21451/2000 by exact +13/10000)
+EXIT_STATUS=0
+
+--- [RUN 3] julia --heap-size-hint=1G verify_c30a_lb_engine2.jl ---
+========================================================================
+C_30a LB DISJOINT ENGINE 2 VERIFIER (Julia Rational{BigInt} + 512b MPFR)
+========================================================================
+Certificate: c30a_lb_cert.json (229811 bytes)
+SHA-256:     2449eb75d01c618d21c622268a975223122071609c1e40e54b5f35992ee7fc9a
+
+[1/3] Verifying primary WR certificate (C_30a >= 26817/2500 = 10.7268)...
+  [1/5] Pure-rational leaf-insertion & Harris checks: PASS
+  [2/5] Exhaustive 512-bit MPFR forests |L|<=9 (6918 forests): PASS
+  [3/5] All 1360 moment-LP duals (all j>=0 to inf) + exact rational DP: PASS
+  [4/5] 1-line homogeneous geometric tail contraction (all m>135 to inf): PASS
+  [5/5] 12-exponential signed density contradiction (all m>=0 to inf): PASS
+        Tail domination @ m=600: [0.000491683755, 0.000491683755] > 0
+        FINAL CONTRADICTION MARGIN:        [7.222227144560, 7.222227144560] > 0
+
+[2/3] Positive calibration ([Gu2026] Thm 1.2, p=309/1000)...
+  Calib [Gu2026]: d(lam) in [0.6561306647, 0.6561306647] < 33/50  [PASS]
+
+[3/3] Hostile negative controls (4/4 must fail)...
+  Control 1/4 (Lowered gamma0 violates final contradiction): REJECTED (Final contradiction margin <= 0)  [PASS]
+  Control 2/4 (Violated Harris bound (v=269/100)): REJECTED (Harris check failed)  [PASS]
+  Control 3/4 (Tampered B_cert[5][r] below exact forest max): REJECTED (Exact forest bound FAILED at |L|=5, k=3)  [PASS]
+  Control 4/4 (Tampered rho_tail=9/10 violates spectral contraction): REJECTED (Tail spectral inequality failed at k=1)  [PASS]
+
+ENGINE 2 VERDICT: PASS (14532.6 ms, 0 @assert, 512-bit MPFR directed rounding)
+EXIT_STATUS=0

@@ -1,0 +1,36 @@
+{
+  "constant": "C_31a",
+  "side": "UB",
+  "title": "Binary Chvatal-Sankoff constant upper bound via J=10 run-shortening redistribution on Tomar h=13 Lueker automaton",
+  "tier": "Tier 2 (Exact Rational / Outward Interval Bound conditional on published Tomar [Tom2026] h=13 Lueker automaton certificate)",
+  "upstream_dependency": {
+    "reference": "[Tom2026] T. S. Tomar, Certified upper bounds for the Chvatal-Sankoff constant, Zenodo doi:10.5281/zenodo.24414179 (v6, Nov 2026), Hexagon 2611.00467v2; exact h=13 automaton M_13 integer certificate A_z v <= lambda v",
+    "method_reference": "[Gu2026] A. Gu, A strict upper bound for the binary Chvatal-Sankoff constant (14 Dec 2026), Sections 1-6; extended from J=6 (p' >= 19) to maximal valid integer depth J=10 (p' >= 15 >= h=13)"
+  },
+  "prior_live_teorth_record": {
+    "reference": "[Gu2026] (replayed [Kaw2026-31a], 15 Dec 2026)",
+    "claimed_ub_num": "82196291938286845",
+    "claimed_ub_den": "100000000000000000",
+    "J_prior": 6
+  },
+  "parameters": {
+    "h": 13,
+    "b": 25,
+    "k": 26,
+    "J": 10,
+    "p_min": 15,
+    "z_num": "223",
+    "z_den": "625",
+    "lambda_num": "8116075413730513074",
+    "lambda_den": "18446744073709551616"
+  },
+  "certified_bound": {
+    "ub_num": "821962919381692",
+    "ub_den": "1000000000000000",
+    "tight_ub_num": "82196291938169199",
+    "tight_ub_den": "100000000000000000",
+    "improvement_over_gu2026_gt_num": "1176",
+    "improvement_over_gu2026_gt_den": "1000000000000000",
+    "note": "All numbers stored strictly as exact integers or decimal integer strings; zero JSON floats."
+  }
+}

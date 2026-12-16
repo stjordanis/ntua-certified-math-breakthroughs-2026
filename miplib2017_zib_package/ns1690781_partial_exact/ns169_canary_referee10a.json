@@ -1,0 +1,90 @@
+{
+  "suite": "ns1690781_referee10a_canary",
+  "clean_passed": 2,
+  "clean_total": 2,
+  "forged_accepted": 0,
+  "forged_total": 6,
+  "all_passed": true,
+  "cases": [
+    {
+      "case": "CLEAN_std",
+      "mode": "std",
+      "expected": "ACCEPT",
+      "actual": "ACCEPT",
+      "returncode": 0,
+      "elapsed_s": 17.813,
+      "passed": true,
+      "detail": "SOUND_VERIFIED"
+    },
+    {
+      "case": "CLEAN_opt_O",
+      "mode": "-O",
+      "expected": "ACCEPT",
+      "actual": "ACCEPT",
+      "returncode": 0,
+      "elapsed_s": 15.224,
+      "passed": true,
+      "detail": "SOUND_VERIFIED"
+    },
+    {
+      "case": "N01_primal_1e9_row_violation",
+      "mode": "-O",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "returncode": 1,
+      "elapsed_s": 3.031,
+      "passed": true,
+      "detail": "{\"verdict\": \"REJECTED\", \"error\": \"Primal row violations: 42, max_viol=1/1000000000\"}"
+    },
+    {
+      "case": "N02_primal_fractional_binary",
+      "mode": "-O",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "returncode": 1,
+      "elapsed_s": 2.611,
+      "passed": true,
+      "detail": "{\"verdict\": \"REJECTED\", \"error\": \"Primal int/bound violations: int=1, bnd=0\"}"
+    },
+    {
+      "case": "N03_primal_fake_objective_neg930",
+      "mode": "-O",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "returncode": 1,
+      "elapsed_s": 3.013,
+      "passed": true,
+      "detail": "{\"verdict\": \"REJECTED\", \"error\": \"Computed exact obj -738552211289458219712349696281/794389343834921233334000000 != claimed -930\"}"
+    },
+    {
+      "case": "N04_duals_missing_box_1403",
+      "mode": "-O",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "returncode": 1,
+      "elapsed_s": 6.711,
+      "passed": true,
+      "detail": "{\"verdict\": \"REJECTED\", \"error\": \"Expected 1404 box records, got list len=1403\"}"
+    },
+    {
+      "case": "N05_fake_pigeonhole_infeasible_box17",
+      "mode": "-O",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "returncode": 1,
+      "elapsed_s": 7.126,
+      "passed": true,
+      "detail": "{\"verdict\": \"REJECTED\", \"error\": \"Box (17, 10, 3) marked Infeasible has NO Pigeonhole Farkas witness!\"}"
+    },
+    {
+      "case": "N06_zeroed_duals_tightest_box17",
+      "mode": "-O",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "returncode": 1,
+      "elapsed_s": 13.747,
+      "passed": true,
+      "detail": "{\"verdict\": \"REJECTED\", \"error\": \"Expected 1153 Neumaier-Shcherbina refuted boxes, got 1152\"}"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "instance": "graph40-20-1rand",
+  "opt_exact_integer": -15,
+  "refuted_target_cuts": 16,
+  "raw_mps_gz_size_bytes": 3013954,
+  "raw_mps_gz_sha256": "3b5d4b0a62c884d446ecfb97049da2fab81cd949b55189871e9413af3a0bc649",
+  "raw_mps_decomp_size_bytes": 35014192,
+  "raw_mps_decomp_sha256": "51e65fd80117bfa399b769e8a57d86e1e715386fdaa7164122f316cb4b5ca6ba",
+  "graph_vertices": 40,
+  "graph_unique_edges": 151,
+  "graph_raw_edge_slots": 157,
+  "vertex_order": [
+    0,
+    39,
+    18,
+    26,
+    32,
+    37,
+    20,
+    29,
+    16,
+    9,
+    19,
+    25,
+    10,
+    4,
+    23,
+    1,
+    34,
+    15,
+    5,
+    31,
+    13,
+    30,
+    35,
+    12,
+    14,
+    11,
+    33,
+    7,
+    27,
+    24,
+    36,
+    28,
+    6,
+    2,
+    3,
+    8,
+    17,
+    22,
+    21,
+    38
+  ],
+  "primal_sol_gz": "graph40-20-1rand_exact_neg15.sol.gz",
+  "primal_sol_gz_sha256": "ecc0b4238a47afea7f035f67cd16daff3692d59bc4abb7a15cca89df53ce8599",
+  "primal_15_cuts_sets": [
+    [
+      18
+    ],
+    [
+      26
+    ],
+    [
+      16
+    ],
+    [
+      4
+    ],
+    [
+      1
+    ],
+    [
+      8,
+      15
+    ],
+    [
+      5
+    ],
+    [
+      30
+    ],
+    [
+      14
+    ],
+    [
+      7
+    ],
+    [
+      36
+    ],
+    [
+      6
+    ],
+    [
+      3
+    ],
+    [
+      21
+    ],
+    [
+      38
+    ]
+  ],
+  "dual_cnf_gz": "graph40-20-1rand_k16.cnf.gz",
+  "dual_cnf_gz_sha256": "a33fe8f77c3c4ce94fc0976074694fe3823a917ce56f12c2fc66b410d66bf989",
+  "dual_cnf_raw_sha256": "16d853c6732ef50e0a2c7d942b9a01557efb8246d672d07e5a17564523db0937",
+  "dual_cnf_vars": 3626,
+  "dual_cnf_clauses": 29571,
+  "dual_lrat_gz": "graph40-20-1rand_k16.lrat.gz",
+  "dual_lrat_gz_sha256": "25bdcda9411664a65973e65b9440c28691e34de4768843e259ab5596349e92b8",
+  "dual_lrat_raw_sha256": "9e7e981275452be2a35f146d5ea3b022748e8683bd8f8ea214c6fc1fa81fc707",
+  "cadical_solve_seconds": 0.2226,
+  "cadical_conflicts": 1209,
+  "lrat_check_seconds": 0.1219,
+  "jordansolver_lrat_gz": "graph40-20-1rand_k16_jordansolver.lrat.gz",
+  "jordansolver_lrat_gz_sha256": "198380a3fa17c10891716611d25290d42230caf2a1d9e8196a5a730416d24e17",
+  "jordansolver_lrat_raw_sha256": "28a6b37ea4543896d28a7424e0350d2d525f87650b4fa0334acb78cb90d6969e",
+  "jordansolver_engine": "certsat-1 (2026-12-01)",
+  "jordansolver_solve_seconds": 0.724,
+  "jordansolver_conflicts": 1088,
+  "jordansolver_lrat_check_seconds": 0.088
+}

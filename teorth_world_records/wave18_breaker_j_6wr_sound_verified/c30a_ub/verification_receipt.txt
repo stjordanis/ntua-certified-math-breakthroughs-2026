@@ -1,0 +1,64 @@
+=== WAVE-18 BREAKER J — INDEPENDENT DUAL-ENGINE VERIFICATION RECEIPT ===
+Constant:          C_30a (Stanley-Wilf limit for Av(1324)) — UPPER BOUND
+Prior Live Record: < 12.9314* (64657/5000) [Kaw2026-30a] (verified live 2026-12-16)
+New Certified WR:  C_30 < 40384/3125 = 12.922880 (strictly improves live record by 213/25000 = 0.008520)
+Tier:              Tier 2 (Certified Finite Structural Certificate, 100% pure integer arithmetic, zero floats)
+Certificate File:  c30a_ub_cert.json (482,844 bytes)
+Certificate SHA256: f732e4074160ae61390ffb7bebeac9f9b6f26096a85c22e0d57811343d4944cc
+Method:            7th-moment Holder reduction S_n <= D_n^{12/13} T_n^{2/13} at (x,y)=(79/100, 89/100),
+                   exact positive-series domino cubic M=29611041/5000000 (r0=52749/125000),
+                   6-step universal Block-Minkowski recurrence (126 prefix keys, 2,064,384 zero-division prefix
+                   inequalities, 32,768 zero-division inner 7th-power inequalities), and zero-base-exception
+                   16,384-state (L=14) Collatz-Wielandt finite-state automaton (K=468681/200000, min g=8932077/6250000 > 1).
+
+------------------------------------------------------------------------
+ENGINE 1A: python3 verify_c30a_ub_independent.py (Pure Python 3 Stdlib, Jacobi, 0 floats, 0 asserts)
+Exit Status: 0 (PASS)
+------------------------------------------------------------------------
+=== C_30a UB Independent Zero-Float Verifier (Engine 1: Pure Python 3 Stdlib) ===
+Certificate: c30a_ub_cert.json (482,844 bytes, SHA-256: f732e4074160ae61390ffb7bebeac9f9b6f26096a85c22e0d57811343d4944cc)
+Python optimize flag (-O): 0
+[PASS] Calibrations: s(u,v) recursion=3,969 pairs, Av_1..6(1324)=EXACT_MATCH, Gu2026 m0=354852037/59625000
+[PASS] Exact parameters: p=7, B=6, L=14 (N=16,384 states)
+[PASS] Exact domino bound: M = 29611041/5000000
+[PASS] Exact shuffle bound: K = 468681/200000, min(g) = 8932077/6250000 > 1
+[PASS] Prefix inequalities verified (zero-div): 2,064,384
+[PASS] Inner Block-Minkowski verified (zero-div): 32,768 (min slack A=899 ppm, B=903 ppm)
+[PASS] Outer Collatz-Wielandt verified (zero-div): 16,384 (min slack=122 ppm)
+[PASS] CERTIFIED BOUND: C_30 < 40384/3125 (beats live [Kaw2026-30a] 64657/5000 by exact margin 213/25000)
+[PASS] Hostile negative controls rejected: 8/8
+=== ALL CHECKS PASSED (EXIT 0) in 88.11s ===
+
+------------------------------------------------------------------------
+ENGINE 1B: python3 -O verify_c30a_ub_independent.py (Bytecode-Optimized / Zero-Assert Check)
+Exit Status: 0 (PASS)
+------------------------------------------------------------------------
+=== C_30a UB Independent Zero-Float Verifier (Engine 1: Pure Python 3 Stdlib) ===
+Certificate: c30a_ub_cert.json (482,844 bytes, SHA-256: f732e4074160ae61390ffb7bebeac9f9b6f26096a85c22e0d57811343d4944cc)
+Python optimize flag (-O): 1
+[PASS] Calibrations: s(u,v) recursion=3,969 pairs, Av_1..6(1324)=EXACT_MATCH, Gu2026 m0=354852037/59625000
+[PASS] Exact parameters: p=7, B=6, L=14 (N=16,384 states)
+[PASS] Exact domino bound: M = 29611041/5000000
+[PASS] Exact shuffle bound: K = 468681/200000, min(g) = 8932077/6250000 > 1
+[PASS] Prefix inequalities verified (zero-div): 2,064,384
+[PASS] Inner Block-Minkowski verified (zero-div): 32,768 (min slack A=899 ppm, B=903 ppm)
+[PASS] Outer Collatz-Wielandt verified (zero-div): 16,384 (min slack=122 ppm)
+[PASS] CERTIFIED BOUND: C_30 < 40384/3125 (beats live [Kaw2026-30a] 64657/5000 by exact margin 213/25000)
+[PASS] Hostile negative controls rejected: 8/8
+=== ALL CHECKS PASSED (EXIT 0) in 92.25s ===
+
+------------------------------------------------------------------------
+ENGINE 2: julia verify_c30a_ub_engine2.jl (Julia 1.12 BigInt/Int128, Gauss-Seidel, 0 floats, 0 asserts)
+Exit Status: 0 (PASS)
+------------------------------------------------------------------------
+=== C_30a UB Disjoint Zero-Float Verifier (Engine 2: Julia BigInt / Gauss-Seidel) ===
+Certificate: c30a_ub_cert.json (482844 bytes, SHA-256: f732e4074160ae61390ffb7bebeac9f9b6f26096a85c22e0d57811343d4944cc)
+[PASS] Calibration: s(u,v) DP vs recursion matched across 3969 word pairs
+[PASS] Exact parameters: p=7, B=6, L=14 (N=16384 states)
+[PASS] Exact domino bound: M = 29611041//5000000, shuffle K = 468681//200000, min(g) = 8932077//6250000 > 1
+[PASS] Prefix inequalities verified (zero-div): 2064384
+[PASS] Inner Block-Minkowski verified (zero-div): 32768 (min slack A=899 ppm, B=903 ppm)
+[PASS] Outer Collatz-Wielandt verified (zero-div): 16384 (min slack=122 ppm)
+[PASS] CERTIFIED BOUND: C_30 < 40384//3125 (beats live [Kaw2026-30a] 64657//5000 by exact margin 213//25000)
+[PASS] Hostile negative controls rejected: 4/4
+=== ALL CHECKS PASSED (EXIT 0) in 15086 ms ===

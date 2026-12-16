@@ -1,0 +1,143 @@
+=== C_31a UB DUAL-ENGINE VERIFICATION RECEIPT ===
+UTC Timestamp: 2026-12-16T13:57:40.024985+00:00
+36acf66f22b8632a584e0c0bfc9586b2e69a5e4a0dd0f0a559959c73528338dd  c31a_ub_cert.json (1602 bytes)
+885264b54c09a7326b7d7be63d326a6d10695c715b64bde70a15563bc4ec8fd0  verify_c31a_ub_independent.py (30249 bytes)
+0a32f7688d683a20a5708711aca3e5b67f25cd70cbb4ef27e55897a7d90fa0b6  verify_c31a_ub_engine2.jl (12427 bytes)
+
+--- [RUN 1] python3 verify_c31a_ub_independent.py ---
+========================================================================
+C_31a UB INDEPENDENT ZERO-FLOAT VERIFIER (Pure Python 3 Stdlib)
+========================================================================
+Certificate: c31a_ub_cert.json (1602 bytes)
+SHA-256:     36acf66f22b8632a584e0c0bfc9586b2e69a5e4a0dd0f0a559959c73528338dd
+
+[1/4] Verifying primary WR certificate (h=13, b=25, k=26, J=10, p_min=15 >= h)...
+  Direct [Tom2026] bound: [0.82196291940285596082, 0.82196291940285596083]
+  g_0 = 0.9962587459 < 1
+  g_1 = 0.9734556792 < 1
+  g_2 = 0.9873023718 < 1
+  g_3 = 1.0261448109 > 1  (single sign change + theta > 0 verified)
+  Z(0) in [-0.0103189361, -0.0103189361] < 0
+  Z(1) in [-0.0184352076, -0.0184352076] < 0
+  Z(2) in [0.0227273352, 0.0227273352] > 0
+  Eq. (12) margins across ALL m = 0..11 (m >= 12 trivially >= 0):
+    m= 0: B0=0.01964686  C0=0.01445219  B0-C0=0.00519467 > 0
+    m= 1: B0=0.06661141  C0=0.04050502  B0-C0=0.02610638 > 0
+    m= 2: B0=0.18905133  C0=0.09634400  B0-C0=0.09270733 > 0
+    m= 3: B0=0.36972398  C0=0.15722652  B0-C0=0.21249746 > 0
+    m= 4: B0=0.60116219  C0=0.25585803  B0-C0=0.34530415 > 0
+    m= 5: B0=0.88065697  C0=0.41432492  B0-C0=0.46633204 > 0
+    m= 6: B0=1.20817701  C0=0.66518771  B0-C0=0.54298929 > 0
+    m= 7: B0=1.58540820  C0=1.05163303  B0-C0=0.53377516 > 0
+    m= 8: B0=2.01528178  C0=1.61594339  B0-C0=0.39933839 > 0
+    m= 9: B0=2.50173893  C0=2.34759323  B0-C0=0.15414569 > 0
+    m=10: B0=3.04962027  C0=3.00568573  B0-C0=0.04393453 > 0
+    m=11: B0=3.66462723  C0=2.56871923  B0-C0=1.09590799 > 0
+  Delta_10 in [0.001166116608375603701377505171,
+               0.001166116608375603701377505172]
+  C_31a UB in [0.821962919381691989724895884586,
+               0.821962919381691989724895884587]
+  STRICT BEAT vs live [Gu2026] (0.82196291938286845): margin > 0.000000000001176460  [PASS]
+
+[2/4] Running positive calibrations...
+  Calib 1 ([Gu2026] J=6): Delta in [0.0011012949182504588927662679, 0.0011012949182504588927662680]
+                          UB    in [0.8219629193828684452925471880, 0.8219629193828684452925471881] < 0.82196291938286845  [PASS]
+  Calib 2 (Live M_3 DP automaton, b=5, shortening down to p'=h=3): 80/80 accepted  [PASS]
+  Calib 2 (Live M_4 DP automaton, b=7, shortening down to p'=h=4): 120/120 accepted  [PASS]
+
+[3/4] Running 8 hostile negative controls...
+  Control 1/8 (J=11 violates Eq. (12) at m=9..11): REJECTED (Eq. (12) FAILED at m=9: B0=2.504605718036, C0=2.651682248003, margin=-0.147)  [PASS]
+  Control 2/8 (J=12 violates Eq. (12) at m=9..12): REJECTED (Eq. (12) FAILED at m=9: B0=2.506281424656, C0=2.831855202200, margin=-0.325)  [PASS]
+  Control 3/8 (J=13 violates Lemma 2 p_min = 12 < h = 13): REJECTED (Lemma 2 requires p_min = b - J >= h (so 0 <= J <= h - 1 = 12), got J=13)  [PASS]
+  Control 4/8 (J=4 violates single sign change (g_0 > 1)): REJECTED (Single sign change condition f_0,f_1,f_2 < 0 < f_3 violated: g0=1.006114497)  [PASS]
+  Control 5/8 (k=25 violates k = b + 1): REJECTED (Section 4 redistribution requires k = b + 1 = 26, got 25)  [PASS]
+  Control 6/8 (b=24 violates Lemma 2 b = 2h - 1): REJECTED (Lemma 2 requires b = 2h - 1 = 25, got 24)  [PASS]
+  Control 7/8 (Overclaimed UB (tight_ub - 10^-17) fails rigorous enclosure): REJECTED (Overclaimed UB rejected)  [PASS]
+  Control 8/8 (JSON float literal rejected by strict zero-float loader): REJECTED (JSON float literal rejected by zero-float verifier: '0.5')  [PASS]
+
+[4/4] FINAL VERDICT
+  ALL CHECKS PASSED (0 floats, 0 asserts, 2/2 calibrations, 8/8 hostile controls, 9.43s)
+  CERTIFIED WORLD RECORD: C_31a < 82196291938169199/100000000000000000 = 0.82196291938169199
+  (beats live [Gu2026] 0.82196291938286845 by > 0.000000000001176460)
+EXIT_STATUS=0
+
+--- [RUN 2] python3 -O verify_c31a_ub_independent.py ---
+========================================================================
+C_31a UB INDEPENDENT ZERO-FLOAT VERIFIER (Pure Python 3 Stdlib)
+========================================================================
+Certificate: c31a_ub_cert.json (1602 bytes)
+SHA-256:     36acf66f22b8632a584e0c0bfc9586b2e69a5e4a0dd0f0a559959c73528338dd
+
+[1/4] Verifying primary WR certificate (h=13, b=25, k=26, J=10, p_min=15 >= h)...
+  Direct [Tom2026] bound: [0.82196291940285596082, 0.82196291940285596083]
+  g_0 = 0.9962587459 < 1
+  g_1 = 0.9734556792 < 1
+  g_2 = 0.9873023718 < 1
+  g_3 = 1.0261448109 > 1  (single sign change + theta > 0 verified)
+  Z(0) in [-0.0103189361, -0.0103189361] < 0
+  Z(1) in [-0.0184352076, -0.0184352076] < 0
+  Z(2) in [0.0227273352, 0.0227273352] > 0
+  Eq. (12) margins across ALL m = 0..11 (m >= 12 trivially >= 0):
+    m= 0: B0=0.01964686  C0=0.01445219  B0-C0=0.00519467 > 0
+    m= 1: B0=0.06661141  C0=0.04050502  B0-C0=0.02610638 > 0
+    m= 2: B0=0.18905133  C0=0.09634400  B0-C0=0.09270733 > 0
+    m= 3: B0=0.36972398  C0=0.15722652  B0-C0=0.21249746 > 0
+    m= 4: B0=0.60116219  C0=0.25585803  B0-C0=0.34530415 > 0
+    m= 5: B0=0.88065697  C0=0.41432492  B0-C0=0.46633204 > 0
+    m= 6: B0=1.20817701  C0=0.66518771  B0-C0=0.54298929 > 0
+    m= 7: B0=1.58540820  C0=1.05163303  B0-C0=0.53377516 > 0
+    m= 8: B0=2.01528178  C0=1.61594339  B0-C0=0.39933839 > 0
+    m= 9: B0=2.50173893  C0=2.34759323  B0-C0=0.15414569 > 0
+    m=10: B0=3.04962027  C0=3.00568573  B0-C0=0.04393453 > 0
+    m=11: B0=3.66462723  C0=2.56871923  B0-C0=1.09590799 > 0
+  Delta_10 in [0.001166116608375603701377505171,
+               0.001166116608375603701377505172]
+  C_31a UB in [0.821962919381691989724895884586,
+               0.821962919381691989724895884587]
+  STRICT BEAT vs live [Gu2026] (0.82196291938286845): margin > 0.000000000001176460  [PASS]
+
+[2/4] Running positive calibrations...
+  Calib 1 ([Gu2026] J=6): Delta in [0.0011012949182504588927662679, 0.0011012949182504588927662680]
+                          UB    in [0.8219629193828684452925471880, 0.8219629193828684452925471881] < 0.82196291938286845  [PASS]
+  Calib 2 (Live M_3 DP automaton, b=5, shortening down to p'=h=3): 80/80 accepted  [PASS]
+  Calib 2 (Live M_4 DP automaton, b=7, shortening down to p'=h=4): 120/120 accepted  [PASS]
+
+[3/4] Running 8 hostile negative controls...
+  Control 1/8 (J=11 violates Eq. (12) at m=9..11): REJECTED (Eq. (12) FAILED at m=9: B0=2.504605718036, C0=2.651682248003, margin=-0.147)  [PASS]
+  Control 2/8 (J=12 violates Eq. (12) at m=9..12): REJECTED (Eq. (12) FAILED at m=9: B0=2.506281424656, C0=2.831855202200, margin=-0.325)  [PASS]
+  Control 3/8 (J=13 violates Lemma 2 p_min = 12 < h = 13): REJECTED (Lemma 2 requires p_min = b - J >= h (so 0 <= J <= h - 1 = 12), got J=13)  [PASS]
+  Control 4/8 (J=4 violates single sign change (g_0 > 1)): REJECTED (Single sign change condition f_0,f_1,f_2 < 0 < f_3 violated: g0=1.006114497)  [PASS]
+  Control 5/8 (k=25 violates k = b + 1): REJECTED (Section 4 redistribution requires k = b + 1 = 26, got 25)  [PASS]
+  Control 6/8 (b=24 violates Lemma 2 b = 2h - 1): REJECTED (Lemma 2 requires b = 2h - 1 = 25, got 24)  [PASS]
+  Control 7/8 (Overclaimed UB (tight_ub - 10^-17) fails rigorous enclosure): REJECTED (Overclaimed UB rejected)  [PASS]
+  Control 8/8 (JSON float literal rejected by strict zero-float loader): REJECTED (JSON float literal rejected by zero-float verifier: '0.5')  [PASS]
+
+[4/4] FINAL VERDICT
+  ALL CHECKS PASSED (0 floats, 0 asserts, 2/2 calibrations, 8/8 hostile controls, 9.76s)
+  CERTIFIED WORLD RECORD: C_31a < 82196291938169199/100000000000000000 = 0.82196291938169199
+  (beats live [Gu2026] 0.82196291938286845 by > 0.000000000001176460)
+EXIT_STATUS=0
+
+--- [RUN 3] julia --heap-size-hint=1G verify_c31a_ub_engine2.jl ---
+========================================================================
+C_31a UB DISJOINT ENGINE 2 VERIFIER (Julia Rational{BigInt} + 512b MPFR)
+========================================================================
+Certificate: c31a_ub_cert.json (1602 bytes)
+SHA-256:     36acf66f22b8632a584e0c0bfc9586b2e69a5e4a0dd0f0a559959c73528338dd
+
+[1/3] Verifying primary WR certificate (J=10, orthogonal direct KL sum)...
+  Delta_10 in [0.00116611660837560370137750517152, 0.00116611660837560370137750517152]
+  C_31a UB in [0.82196291938169198972489588458649, 0.82196291938169198972489588458649]
+  STRICT BEAT vs live [Gu2026]: PASS
+
+[2/3] Positive calibration ([Gu2026] J=6)...
+  Calib J=6: UB in [0.821962919382868445292547188077, 0.821962919382868445292547188077]  [PASS]
+
+[3/3] Hostile negative controls (4/4 must fail)...
+  Control 1/4 (J=11 violates Eq. (12)): REJECTED (Eq. (12) FAILED at m=9)  [PASS]
+  Control 2/4 (J=13 violates p_min >= h): REJECTED (Require 0 <= J <= h - 1 (p_min >= h), got J=13)  [PASS]
+  Control 3/4 (J=4 violates g_0 < 1): REJECTED (Single sign change f_0,f_1,f_2 < 0 < f_3 failed)  [PASS]
+  Control 4/4 (Overclaimed UB rejected): REJECTED (Overclaimed UB rejected)  [PASS]
+
+ENGINE 2 VERDICT: PASS (1359.4 ms, 0 @assert, 512-bit MPFR directed rounding)
+EXIT_STATUS=0

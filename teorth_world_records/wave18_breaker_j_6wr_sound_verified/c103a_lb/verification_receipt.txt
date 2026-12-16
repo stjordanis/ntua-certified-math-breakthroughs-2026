@@ -1,0 +1,64 @@
+=== C_103a LB DUAL-ENGINE VERIFICATION RECEIPT ===
+UTC Timestamp: 2026-12-16T14:16:12.127656+00:00
+4f6d32693da9ccf46dacb8a4378bc58f9962229171ac71b743d01e60588a1d84  design_186pos_H185.json (3068 bytes)
+7a3b0fa00a91a82f912e741f33b719dd6be1f1c4f38278d06c46eefc5c410ba3  verify_c103a_lb_independent.py (37130 bytes)
+8ffcd39a17cb908092c142d8b4138de7d32b653bb0a517adc625148d6ab5efb2  verify_c103a_lb_engine2.jl (19452 bytes)
+
+--- [RUN 1] python3 verify_c103a_lb_independent.py ---
+=== 1. VERIFYING NEW WORLD RECORD DESIGN (C_103a LB: H=185, 186 positions) ===
+  [PASS] H=185 (186 pos) | max_degs={1: 99, 2: 178, 3: 85} | C=1728 (12^3)
+  [PASS] Exhaustive F_125^3: 1,953,125 / 1,953,125 triples exact match (0 mismatches)
+  [PASS] Extra cubic fields (F_125 b, F_343 a/b, F_1331, F_2197): 850 samples exact match
+  [PASS] alpha_0=11115 | C_103 >= 1/5558 (beats live [Gup26H] 1/5618 by +15/7806211 = +60 denom units!)
+  [PASS] Admissible saving = 1/5559 at gamma = 11115/11117
+
+=== 2. POSITIVE CALIBRATIONS ([Roe26H] H=218 & [Gup26H] H=187) ===
+  [PASS CALIB] [Roe26H] H=218 -> 1/6548 (C=18)
+  [PASS CALIB] [Gup26H] H=187 -> 1/5618 (C=18)
+
+=== 3. HOSTILE NEGATIVE CONTROLS (8/8 MUST FAIL) ===
+  [PASS NEGATIVE CONTROL] NC1_H184_shift5_breaks_F3 -> REJECTED (NC1_H184_shift5_breaks_F3: F3 violated: deg(R1)+deg(R3) = 99+85 >= H=184)
+  [PASS NEGATIVE CONTROL] NC2_break_Row1_scalar_vanish_F3 -> REJECTED (NC2_break_Row1_scalar_vanish_F3: F3 violated: deg(R1)+deg(R3) = 100+85 >= H=185)
+  [PASS NEGATIVE CONTROL] NC3_break_Row3_scalar_vanish_F3 -> REJECTED (NC3_break_Row3_scalar_vanish_F3: F3 violated: deg(R1)+deg(R3) = 99+86 >= H=185)
+  [PASS NEGATIVE CONTROL] NC4_stride_collision_breaks_F4 -> REJECTED (NC4_stride_collision_breaks_F4: F4 unique decoding FAILED! Solutions hitting H=180: [(4, 0, 6), (4, 5, 5), (4, 10, 4)] != [(4, 5, 5)])
+  [PASS NEGATIVE CONTROL] NC5_pivot_divisible_by_5_breaks_F2 -> REJECTED (NC5_pivot_divisible_by_5_breaks_F2: F2 violated: Row 1 pivot coeff 25 not a unit for all r >= 5)
+  [PASS NEGATIVE CONTROL] NC6_perturbed_weight_breaks_F5 -> REJECTED (NC6_perturbed_weight_breaks_F5: F5 1D tensor mismatch at (1, 1, 0): 8 != 0)
+  [PASS NEGATIVE CONTROL] NC7_row2_shift0_breaks_F2 -> REJECTED (NC7_row2_shift0_breaks_F2: F2 violated: Row 2 has ordinary constant term (min_deg=0))
+  [PASS NEGATIVE CONTROL] NC8_forged_constant_1729 -> REJECTED (NC8_forged_constant_1729: determinant constant 1729 has prime factor >= 5 (rem=1729))
+
+ALL CHECKS PASSED: C_103a >= 1/5558 (H=185, 186 positions) CERTIFIED ZERO-FLOAT TIER-2!
+EXIT_STATUS=0
+
+--- [RUN 2] python3 -O verify_c103a_lb_independent.py ---
+=== 1. VERIFYING NEW WORLD RECORD DESIGN (C_103a LB: H=185, 186 positions) ===
+  [PASS] H=185 (186 pos) | max_degs={1: 99, 2: 178, 3: 85} | C=1728 (12^3)
+  [PASS] Exhaustive F_125^3: 1,953,125 / 1,953,125 triples exact match (0 mismatches)
+  [PASS] Extra cubic fields (F_125 b, F_343 a/b, F_1331, F_2197): 850 samples exact match
+  [PASS] alpha_0=11115 | C_103 >= 1/5558 (beats live [Gup26H] 1/5618 by +15/7806211 = +60 denom units!)
+  [PASS] Admissible saving = 1/5559 at gamma = 11115/11117
+
+=== 2. POSITIVE CALIBRATIONS ([Roe26H] H=218 & [Gup26H] H=187) ===
+  [PASS CALIB] [Roe26H] H=218 -> 1/6548 (C=18)
+  [PASS CALIB] [Gup26H] H=187 -> 1/5618 (C=18)
+
+=== 3. HOSTILE NEGATIVE CONTROLS (8/8 MUST FAIL) ===
+  [PASS NEGATIVE CONTROL] NC1_H184_shift5_breaks_F3 -> REJECTED (NC1_H184_shift5_breaks_F3: F3 violated: deg(R1)+deg(R3) = 99+85 >= H=184)
+  [PASS NEGATIVE CONTROL] NC2_break_Row1_scalar_vanish_F3 -> REJECTED (NC2_break_Row1_scalar_vanish_F3: F3 violated: deg(R1)+deg(R3) = 100+85 >= H=185)
+  [PASS NEGATIVE CONTROL] NC3_break_Row3_scalar_vanish_F3 -> REJECTED (NC3_break_Row3_scalar_vanish_F3: F3 violated: deg(R1)+deg(R3) = 99+86 >= H=185)
+  [PASS NEGATIVE CONTROL] NC4_stride_collision_breaks_F4 -> REJECTED (NC4_stride_collision_breaks_F4: F4 unique decoding FAILED! Solutions hitting H=180: [(4, 0, 6), (4, 5, 5), (4, 10, 4)] != [(4, 5, 5)])
+  [PASS NEGATIVE CONTROL] NC5_pivot_divisible_by_5_breaks_F2 -> REJECTED (NC5_pivot_divisible_by_5_breaks_F2: F2 violated: Row 1 pivot coeff 25 not a unit for all r >= 5)
+  [PASS NEGATIVE CONTROL] NC6_perturbed_weight_breaks_F5 -> REJECTED (NC6_perturbed_weight_breaks_F5: F5 1D tensor mismatch at (1, 1, 0): 8 != 0)
+  [PASS NEGATIVE CONTROL] NC7_row2_shift0_breaks_F2 -> REJECTED (NC7_row2_shift0_breaks_F2: F2 violated: Row 2 has ordinary constant term (min_deg=0))
+  [PASS NEGATIVE CONTROL] NC8_forged_constant_1729 -> REJECTED (NC8_forged_constant_1729: determinant constant 1729 has prime factor >= 5 (rem=1729))
+
+ALL CHECKS PASSED: C_103a >= 1/5558 (H=185, 186 positions) CERTIFIED ZERO-FLOAT TIER-2!
+EXIT_STATUS=0
+
+--- [RUN 3] julia --heap-size-hint=1G verify_c103a_lb_engine2.jl ---
+[ENGINE 2 JULIA BigInt PASS] H=185 max_degs=[99, 178, 85] C=1728 alpha0=11115 C_103 >= 1//5558 (beats 1/5618!)
+[ENGINE 2 JULIA BigInt PASS] Exhausted ALL 1,953,125 ordered triples in F_{125}^3 + 300 triples in F_{343}, F_{1331}, F_{2197} (0 mismatches)
+  [PASS NEGATIVE CONTROL] NC1_H184_F3 -> REJECTED
+  [PASS NEGATIVE CONTROL] NC2_scalar_vanish_broken -> REJECTED
+  [PASS NEGATIVE CONTROL] NC3_perturbed_F5 -> REJECTED
+ENGINE 2 JULIA EXACT VERIFICATION COMPLETE: ALL CHECKS PASSED!
+EXIT_STATUS=0

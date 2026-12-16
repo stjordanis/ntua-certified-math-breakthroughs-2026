@@ -1,0 +1,150 @@
+{
+  "suite": "graph40-20-1rand_referee10a_canary",
+  "clean_passed": 2,
+  "clean_total": 2,
+  "forged_accepted": 0,
+  "forged_total": 12,
+  "all_passed": true,
+  "cases": [
+    {
+      "case": "CLEAN_std",
+      "mode": "std",
+      "expected": "ACCEPT",
+      "actual": "ACCEPT",
+      "returncode": 0,
+      "elapsed_s": 6.682,
+      "passed": true,
+      "detail": "SOUND_VERIFIED"
+    },
+    {
+      "case": "CLEAN_opt_O",
+      "mode": "-O",
+      "expected": "ACCEPT",
+      "actual": "ACCEPT",
+      "returncode": 0,
+      "elapsed_s": 12.808,
+      "passed": true,
+      "detail": "SOUND_VERIFIED"
+    },
+    {
+      "case": "F01_hash_mismatch_only",
+      "mode": "-O",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "returncode": 1,
+      "elapsed_s": 0.567,
+      "passed": true,
+      "detail": "{\"verdict\": \"REJECTED\", \"error\": \"SHA-256 mismatch for primal_sol_gz_sha256: got 7279eef898bd9690c21d9a2c002112ca443c20914530280a60798f2815b3b862, cert has ecc0b4238a47afea7f035f67cd16daff3692d59bc4abb7a15cca89df53ce8599\"}"
+    },
+    {
+      "case": "F02_primal_row_violation",
+      "mode": "-O",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "returncode": 1,
+      "elapsed_s": 5.951,
+      "passed": true,
+      "detail": "{\"verdict\": \"REJECTED\", \"error\": \"Primal row failure: 6 violations, max_viol=1\"}"
+    },
+    {
+      "case": "F03_primal_fractional_binary",
+      "mode": "-O",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "returncode": 1,
+      "elapsed_s": 4.999,
+      "passed": true,
+      "detail": "{\"verdict\": \"REJECTED\", \"error\": \"Primal bound/int failure: int_viols=1, bnd_viols=0\"}"
+    },
+    {
+      "case": "F04_primal_unknown_var",
+      "mode": "-O",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "returncode": 1,
+      "elapsed_s": 4.831,
+      "passed": true,
+      "detail": "{\"verdict\": \"REJECTED\", \"error\": \"Unknown variable 'ghost_col' in solution at line 190\"}"
+    },
+    {
+      "case": "F05_primal_wrong_obj_neg14",
+      "mode": "-O",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "returncode": 1,
+      "elapsed_s": 5.992,
+      "passed": true,
+      "detail": "{\"verdict\": \"REJECTED\", \"error\": \"Exact primal objective mismatch: got -14, expected -15\"}"
+    },
+    {
+      "case": "F06_mps_mutated_coeff_with_rehash",
+      "mode": "-O",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "returncode": 1,
+      "elapsed_s": 3.524,
+      "passed": true,
+      "detail": "{\"verdict\": \"REJECTED\", \"error\": \"Unexpected obj coeff on x#0: -2\"}"
+    },
+    {
+      "case": "F07_cnf_stray_unit_clause",
+      "mode": "-O",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "returncode": 1,
+      "elapsed_s": 5.427,
+      "passed": true,
+      "detail": "{\"verdict\": \"REJECTED\", \"error\": \"Reconstructed CNF dims (3626, 29571) != cert (3626, 29572)\"}"
+    },
+    {
+      "case": "F08_invalid_vertex_order_anchor",
+      "mode": "-O",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "returncode": 1,
+      "elapsed_s": 5.355,
+      "passed": true,
+      "detail": "{\"verdict\": \"REJECTED\", \"error\": \"vertex_order[0] must be anchored at 0, got 39\"}"
+    },
+    {
+      "case": "F09_js_lrat_truncated_no_empty",
+      "mode": "-O",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "returncode": 1,
+      "elapsed_s": 5.973,
+      "passed": true,
+      "detail": "{\"verdict\": \"REJECTED\", \"error\": \"LRAT proof js.lrat.gz never derived the empty clause!\"}"
+    },
+    {
+      "case": "F10_js_lrat_corrupt_hint_id",
+      "mode": "-O",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "returncode": 1,
+      "elapsed_s": 6.191,
+      "passed": true,
+      "detail": "{\"verdict\": \"REJECTED\", \"error\": \"LRAT line 3047 (cid=32618) did NOT reach conflict!\"}"
+    },
+    {
+      "case": "F11_cad_lrat_truncated_no_empty",
+      "mode": "-O",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "returncode": 1,
+      "elapsed_s": 5.875,
+      "passed": true,
+      "detail": "{\"verdict\": \"REJECTED\", \"error\": \"LRAT proof cad.lrat.gz never derived the empty clause!\"}"
+    },
+    {
+      "case": "F12_cad_lrat_flipped_lemma_lit",
+      "mode": "-O",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "returncode": 1,
+      "elapsed_s": 5.853,
+      "passed": true,
+      "detail": "{\"verdict\": \"REJECTED\", \"error\": \"LRAT line 1 hint 33 is already satisfied (non-unit)\"}"
+    }
+  ]
+}

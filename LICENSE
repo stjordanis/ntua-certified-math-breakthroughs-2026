@@ -1,4 +1,4 @@
-Dual License — NTUA Certified Mathematical Breakthroughs Archive (v1.2)
+Dual License — NTUA Certified Mathematical Breakthroughs Archive (v1.3)
 Copyright (c) 2026 Stylianos Iordanis (National Technical University of Athens, NTUA)
 
 ================================================================================
@@ -7,9 +7,9 @@ Copyright (c) 2026 Stylianos Iordanis (National Technical University of Athens, 
 
 All academic manuscripts (`papers/*.pdf`), documentation (`*.md`), audit reports,
 JSON receipts, and mathematical witnesses/certificates (`*.json`, `*.json.gz`,
-`*.sol.gz`, `*.bin`, `*.bin.gz`) are licensed under CC-BY-4.0.
+`*.sol.gz`, `*.cnf.gz`, `*.lrat.gz`, `*.bin`, `*.bin.gz`) are licensed under CC-BY-4.0.
 
-Attribution: Stylianos Iordanis (NTUA, ORCID 0000-0002-1217-5591, DOI https://doi.org/10.5281/zenodo.25275957).
+Attribution: Stylianos Iordanis (NTUA, ORCID 0000-0002-1217-5591, DOI https://doi.org/10.5281/zenodo.25161966).
 Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
 
 ================================================================================

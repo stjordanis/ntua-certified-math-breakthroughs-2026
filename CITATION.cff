@@ -1,20 +1,23 @@
 cff-version: 1.2.0
-title: "Certified Mathematical Breakthroughs Archive (v1.2): Four MIPLIB 2017 Closures, 38 teorth/optimizationproblems World Records, 125 Lean 4.33.1 Modules, Upgraded Refereed Papers & DAIDALOS v2.2"
-message: "If you use these proofs, certificates, Lean 4 modules, verification scripts, or manuscripts, please cite the Zenodo archive below."
+title: "Certified Mathematical Breakthroughs Archive (v1.3): Five MIPLIB 2017 Closures (graph40-20-1rand = -15), 44 teorth/optimizationproblems World Records Across 34 Constants, 135 Lean 4.33.1 Modules & Upgraded Refereed Papers"
+message: "If you use these proofs, certificates, Lean 4 modules, verification scripts, or manuscripts, please cite the archive below."
 type: dataset
 authors:
   - family-names: Iordanis
     given-names: Stylianos
     affiliation: "National Technical University of Athens (NTUA)"
     orcid: "https://orcid.org/0000-0002-1217-5591"
-version: "1.2"
+version: "1.3"
 date-released: "2026-12-16"
-doi: "10.5281/zenodo.25275957"
-url: "https://doi.org/10.5281/zenodo.25275957"
+doi: "10.5281/zenodo.25161966"
+url: "https://doi.org/10.5281/zenodo.25161966"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.25161966"
     description: "Zenodo Concept DOI representing all versions of this archive"
+  - type: doi
+    value: "10.5281/zenodo.25275957"
+    description: "Prior Zenodo archival deposit version 1.2"
   - type: doi
     value: "10.5281/zenodo.25199634"
     description: "Prior Zenodo archival deposit version 1.1"
@@ -28,22 +31,24 @@ keywords:
   - MIPLIB 2017
   - mixed-integer programming
   - exact certificates
+  - LRAT
   - teorth/optimizationproblems
   - Lean 4
   - formal verification
-  - Ramsey multiplicity
-  - moving sofa constant
-  - Romanoff constant
-  - sunflower-free sets
+  - Heilbronn triangle problem
+  - Stanley-Wilf limit
+  - matrix multiplication
+  - Ramsey numbers
   - strongly regular graphs
 abstract: >-
   Self-contained, cryptographically checksummed archive of independently verified
   mathematical breakthroughs produced at the National Technical University of Athens
-  (NTUA): four uncontested MIPLIB 2017 open-v31 global optimality closures
-  (genus-sym-g62-2 = -38, xmas10 = -497, xmas10-2 = -497, neos-3695882-vesdre = 518.5),
-  38/38 SOUND_VERIFIED teorth/optimizationproblems world records across 30 constants
-  plus C_1a >= 1403/1000 = 1.403 audited across 9 independent hostile soundness referee
-  suites (0 retracted), 125 zero-sorry zero-native_decide Lean 4.33.1 / Mathlib v4.33.1
-  modules, srg(85,42,20,21) strict-LRAT closure manifests, 10 refereed academic papers
-  plus DAIDALOS CERTCOMB-v2.2, and full canonical re-certification errata. Zero
-  proprietary solver source code is required or included.
+  (NTUA): five uncontested MIPLIB 2017 open-v31 global optimality closures
+  (genus-sym-g62-2 = -38, xmas10 = -497, xmas10-2 = -497, neos-3695882-vesdre = 518.5,
+  graph40-20-1rand = -15) plus ns1690781 exact primal repair, 44/44 SOUND_VERIFIED
+  teorth/optimizationproblems world records across 34 constants plus C_1a >= 1403/1000
+  audited across 10 independent hostile soundness referee suites (12 passes, 0 retracted),
+  135 zero-sorry zero-native_decide Lean 4.33.1 / Mathlib v4.33.1 modules (98,732 lines),
+  srg(85,42,20,21) strict-LRAT closure manifests, and 10 refereed academic papers
+  (incl. Paper 8 v1.2, Paper 9 v1.4, Paper 10 v1.3) plus DAIDALOS CERTCOMB-v2.2.
+  Zero proprietary solver source code is required or included.

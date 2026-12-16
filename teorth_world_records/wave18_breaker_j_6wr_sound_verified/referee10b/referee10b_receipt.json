@@ -1,0 +1,770 @@
+{
+  "referee": "Wave-18 Independent Hostile Soundness Referee #10B",
+  "target_bundle": "outputs/wave18_20261216/teorth_breaker_j",
+  "date_utc": "2026-12-16",
+  "zero_shared_code_with_breaker_j": true,
+  "live_teorth_check": {
+    "repo": "teorth/optimizationproblems",
+    "branch": "main",
+    "head_commit_sha": "ae29142fee4c",
+    "head_commit_date_utc": "2026-12-16T09:07:28Z",
+    "open_prs_scanned": 22,
+    "competing_open_prs_on_target_constants": 0,
+    "baselines": {
+      "C_103a_LB": {
+        "live_bound": "1/5618*",
+        "ref": "[Gup26H]",
+        "claimed": ">= 1/5558",
+        "strictly_improved": true
+      },
+      "C_97a_UB": {
+        "live_bound": "< 0.85105111965443898551934756*",
+        "ref": "[Abd2026c]",
+        "claimed": "< 851051119654438985519329/10^24",
+        "strictly_improved": true
+      },
+      "C_30a_UB": {
+        "live_bound": "< 64657/5000 (12.9314)*",
+        "ref": "[Kaw2026-30a]",
+        "claimed": "< 40384/3125 (12.922880)",
+        "strictly_improved": true
+      },
+      "C_30a_LB": {
+        "live_bound": ">= 21451/2000 (10.7255)*",
+        "ref": "[Kaw2026-30a]",
+        "claimed": ">= 26817/2500 (10.726800)",
+        "strictly_improved": true
+      },
+      "C_15b_LB": {
+        "live_bound": "> 5831570292279/12500000000000 (0.46652562338232)*",
+        "ref": "[Du2026-15b]",
+        "claimed": "> 233262811691165649905762705511/5e29",
+        "strictly_improved": true
+      },
+      "C_31a_UB": {
+        "live_bound": "< 0.82196291938286845*",
+        "ref": "[Gu2026]",
+        "claimed": "< 82196291938169199/10^17",
+        "strictly_improved": true
+      }
+    }
+  },
+  "verdicts": {
+    "C_103a_LB": {
+      "verdict": "SOUND_VERIFIED",
+      "epistemic_tier": "Tier 2 (Exact Finite-Field Algebraic Design F1-F5 + Scale Arithmetic; upstream [Gir26H]/[Roe26H]/[Pet26I] lattice transfer layer external to finite JSON check)",
+      "conditional": false,
+      "advisories": [
+        "manifest.json 'name' field mislabels C_103a as '3-uniform hypergraph Turan density' (true constant: Heilbronn triangle saving exponent); fix before public release",
+        "Row 3 scalar_vanishing_note comment omits top_weight=-1 (says 4 instead of -4 in F_r; harmless mathematically)",
+        "Carries * marker on teorth/optimizationproblems pending Lean re-instantiation at H=185 (same scope as [Gup26H]/[Kaw2026-103a])"
+      ]
+    },
+    "C_97a_UB": {
+      "verdict": "SOUND_VERIFIED",
+      "epistemic_tier": "Tier 2 (100% Unconditional Exact Rational Transform/ODE + Unit-Slab VCA 147/147 + 4000-bit Outward Dyadic Interval Proof)",
+      "conditional": false,
+      "advisories": [
+        "manifest.json 'name' field mislabels C_97a as 'Asymptotic minimal spectral / Turan-type analytic constant' (true constant: Reciprocal Fourier extremal constant at A=4); fix before public release"
+      ]
+    },
+    "C_30a_UB": {
+      "verdict": "SOUND_VERIFIED",
+      "epistemic_tier": "Tier 2 (100% Unconditional Zero-Division Exact Integer Block-Minkowski / Collatz-Wielandt Proof at p=7, B=6, L=14)",
+      "conditional": false,
+      "advisories": []
+    },
+    "C_30a_LB": {
+      "verdict": "SOUND_VERIFIED",
+      "epistemic_tier": "Tier 2 (100% Unconditional Exact 6,918-Forest + 1,360-Dual Moment-LP + Self-Consistent Tail Contraction + 12-Exp Signed Log-Series Proof)",
+      "conditional": false,
+      "advisories": []
+    },
+    "C_15b_LB": {
+      "verdict": "SOUND_VERIFIED",
+      "epistemic_tier": "Tier 2 (Conditional on [OAI2026] Section 12.1, Lemma 12.1 & Eqs. 12.6-12.9 over characteristic zero; honestly disclosed)",
+      "conditional": true,
+      "conditional_disclosure_honest": true,
+      "advisories": [
+        "manifest.json 'name' field mislabels C_15b as 'Deletion channel capacity lower bound at d=1/2' (true constant: Dual matrix multiplication exponent alpha); fix before public release"
+      ]
+    },
+    "C_31a_UB": {
+      "verdict": "SOUND_VERIFIED",
+      "epistemic_tier": "Tier 2 (Conditional on [Tom2026] h=13 Lueker automaton M_13 certificate & [Gu2026] Sections 1-5 covering/max-flow theorem; honestly disclosed)",
+      "conditional": true,
+      "conditional_disclosure_honest": true,
+      "advisories": []
+    }
+  },
+  "overall_summary": {
+    "total_wrs_audited": 6,
+    "sound_verified": 6,
+    "rejected": 0,
+    "forged_negative_controls_total": 42,
+    "forged_rejected_python3": 42,
+    "forged_accepted_python3": 0,
+    "forged_rejected_python3_O": 42,
+    "forged_accepted_python3_O": 0,
+    "breaker_j_ast_violations": 0,
+    "breaker_j_sha256_mismatches": 0,
+    "breaker_j_json_float_failures": 0,
+    "manifest_metadata_misnomers": 3
+  },
+  "execution_evidence": {
+    "windows_python3_normal": {
+      "version": "3.12.1",
+      "elapsed_sec": 348,
+      "exit_code": 0
+    },
+    "windows_python3_O": {
+      "version": "3.12.1",
+      "elapsed_sec": 348,
+      "exit_code": 0
+    },
+    "wsl_linux_python3_O_cross_os": {
+      "version": "3.12.3",
+      "all_6_wrs_exit_code": 0,
+      "peak_rss_mb_all_5_fast_wrs": 121.8,
+      "peak_rss_mb_c97a_ub": 19.8,
+      "ram_cap_mb": 2048,
+      "within_ram_cap": true
+    }
+  },
+  "referee_verifier_sha256": {
+    "ref10b_iv.py": "b804f31fefcc57112053201cea0d2b0e117dd12e3747864796dab3f516245da0",
+    "ref10b_run_all_and_forgeries.py": "7d7990958d2ab61783b84f33104dd6a38fd48b8e9a624d11867871349dfc8e21",
+    "ref10b_verify_c103a_lb.py": "3ce1fc9e04542921ad169c3d687da5d63caa227e12fb8bc5c36f810af7164b3d",
+    "ref10b_verify_c15b_lb.py": "ef03d34e7592573e4f1f9bc90b154455c616b2565997ec691f9ad346966b1977",
+    "ref10b_verify_c30a_lb.py": "6b9c78abbc50773981f92cd213b7417cb285ae9a31a0f147f77ce97abdd6a80c",
+    "ref10b_verify_c30a_ub.py": "6abe010183905d6de54f8db192601c8d1bdeceb5ff91801d760bc934889fb15f",
+    "ref10b_verify_c31a_ub.py": "8779086946485555f99363464276a9dfdf0c688a78948b990251dba8f0229f7d",
+    "ref10b_verify_c97a_ub.py": "9e618011de95c943720bcc683670a1921813ce8a38b32b3e263562217f703249"
+  },
+  "world_record_verifications": {
+    "C_103a_LB": {
+      "wr": "C_103a_LB",
+      "status": "PASS",
+      "H": 185,
+      "positions": 186,
+      "alpha_0": 11115,
+      "supremum_bound": "1/5558",
+      "admissible_saving": "1/5559",
+      "row_degrees": [
+        99,
+        178,
+        85
+      ],
+      "selected_triples_at_H": 1521,
+      "symbolic_c_alt": 576,
+      "determinant_constant": 1728,
+      "f125_cubics_tested": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ]
+      ],
+      "f125_rank_pairs_checked": 30752,
+      "f125_exhaustive_triples_checked": 3906250,
+      "multifield_triples_checked": {
+        "F_343": 600,
+        "F_1331": 400,
+        "F_2197": 300
+      },
+      "elapsed_sec": 34
+    },
+    "C_97a_UB": {
+      "wr": "C_97a_UB",
+      "status": "PASS",
+      "degree_D": 294,
+      "c": "9/5",
+      "vca_roots_p": 147,
+      "vca_roots_Q": 147,
+      "claimed_ub": "851051119654438985519329/1000000000000000000000000",
+      "norm_G_30d": [
+        "0.781263058513432595899947029618",
+        "0.781263058513432595899947029619"
+      ],
+      "I_plus_30d": [
+        "0.020500549123695164113573223646",
+        "0.020500549123695164113573223647"
+      ],
+      "J_40d": [
+        "1.1750175481891619577268615436556544154760",
+        "1.1750175481891619577268615436556544154761"
+      ],
+      "C97_ub_40d": [
+        "0.8510511196544389855193284544888946594794",
+        "0.8510511196544389855193284544888946594795"
+      ],
+      "elapsed_sec": 95
+    },
+    "C_30a_UB": {
+      "wr": "C_30a_UB",
+      "status": "PASS",
+      "p": 7,
+      "B": 6,
+      "L": 14,
+      "N": 16384,
+      "target_bound": "40384/3125",
+      "shuffle_calibrations_passed": 882,
+      "prefix_directed_transitions_verified": 4128768,
+      "inner_inequalities_verified": 32768,
+      "outer_inequalities_verified": 16384,
+      "min_slack_A_ppm": 899,
+      "min_slack_B_ppm": 903,
+      "min_slack_outer_ppm": 122,
+      "elapsed_sec": 21
+    },
+    "C_30a_LB": {
+      "wr": "C_30a_LB",
+      "status": "PASS",
+      "claimed_lb": "26817/2500",
+      "forest_counts_by_size": [
+        1,
+        1,
+        2,
+        5,
+        14,
+        42,
+        132,
+        429,
+        1430,
+        4862
+      ],
+      "total_exact_forests": 6918,
+      "forest_exact_fraction_fallbacks": 0,
+      "moment_lp_duals_verified": 1360,
+      "dual_exact_fraction_fallbacks": 0,
+      "rho_tail": "97107/100000",
+      "M_tail_check": 600,
+      "min_pointwise_log_gap_15d": [
+        "0.000000005385247",
+        "0.000000005385248"
+      ],
+      "tail_exp_domination_margin_12d": [
+        "0.000491683962",
+        "0.000491683963"
+      ],
+      "tail_log_margin_15d": [
+        "0.000000010827451",
+        "0.000000010827452"
+      ],
+      "final_contradiction_margin_15d": [
+        "0.000007222227144",
+        "0.000007222227145"
+      ],
+      "elapsed_sec": 5
+    },
+    "C_15b_LB": {
+      "wr": "C_15b_LB",
+      "status": "PASS",
+      "conditional_on": "[OAI2026] Section 12.1, Lemma 12.1 & Eqs. (12.6)-(12.9) (characteristic zero)",
+      "script_length": 95,
+      "base_factors_b": 370064301985047250503374330658816000,
+      "target_bound": "233262811691165649905762705511/500000000000000000000000000000",
+      "alpha_red_35d": [
+        "0.46652562338233129981152541102334622",
+        "0.46652562338233129981152541102334623"
+      ],
+      "alpha_unred_35d": [
+        "0.46652562338233129981152541102334622",
+        "0.46652562338233129981152541102334623"
+      ],
+      "oai7_15d": [
+        "0.466101554898471",
+        "0.466101554898472"
+      ],
+      "var15_15d": [
+        "0.466525061423431",
+        "0.466525061423432"
+      ],
+      "du34_24d": [
+        "0.466525623382326634951817",
+        "0.466525623382326634951818"
+      ],
+      "coarse_word_audit": {
+        "counts_by_m": {
+          "2": 7,
+          "3": 15,
+          "4": 31,
+          "5": 63,
+          "6": 127
+        },
+        "total_center_word_checks": 3267
+      },
+      "elapsed_sec": 1
+    },
+    "C_31a_UB": {
+      "wr": "C_31a_UB",
+      "status": "PASS",
+      "conditional_on": "[Tom2026] h=13 Lueker automaton M_13 certificate & [Gu2026] Sections 1-5",
+      "J": 10,
+      "p_min": 15,
+      "tight_ub": "82196291938169199/100000000000000000",
+      "delta_A_30d": [
+        "0.001166116608375603701377505171",
+        "0.001166116608375603701377505172"
+      ],
+      "delta_B_30d": [
+        "0.001166116608375603701377505171",
+        "0.001166116608375603701377505172"
+      ],
+      "ub_A_30d": [
+        "0.821962919381691989724895884586",
+        "0.821962919381691989724895884587"
+      ],
+      "ub_B_30d": [
+        "0.821962919381691989724895884586",
+        "0.821962919381691989724895884587"
+      ],
+      "gu2026_J6_ub_24d": [
+        "0.821962919382868445292547",
+        "0.821962919382868445292548"
+      ],
+      "j11_max_depth_rejected": true,
+      "dp_calibration": {
+        "m3_m4_shortening_tests_passed": 200
+      },
+      "elapsed_sec": 13
+    }
+  },
+  "ast_and_manifest_audit": {
+    "sha_mismatches": [],
+    "json_float_failures": [],
+    "breaker_j_py_ast_audits": [
+      {
+        "file": "verify_c103a_lb_independent.py",
+        "sha256": "7a3b0fa00a91a82f912e741f33b719dd6be1f1c4f38278d06c46eefc5c410ba3",
+        "asserts": [],
+        "float_literals": [],
+        "forbidden_calls": [],
+        "pickle_loads": [],
+        "shell_true": [],
+        "non_stdlib_imports": [],
+        "hardcoded_paths": [],
+        "total_violations": 0,
+        "clean": true
+      },
+      {
+        "file": "verify_c97a_ub_independent.py",
+        "sha256": "e909b3ed868f305e029164e8daa89debde8c712ad9280bd2f6c259ede9f83760",
+        "asserts": [],
+        "float_literals": [],
+        "forbidden_calls": [],
+        "pickle_loads": [],
+        "shell_true": [],
+        "non_stdlib_imports": [],
+        "hardcoded_paths": [],
+        "total_violations": 0,
+        "clean": true
+      },
+      {
+        "file": "verify_c30a_ub_independent.py",
+        "sha256": "c1924e1bbeeb099cf3eb597c24a2099bfa3168cf622fa796cb45e0ae16e6bdbc",
+        "asserts": [],
+        "float_literals": [],
+        "forbidden_calls": [],
+        "pickle_loads": [],
+        "shell_true": [],
+        "non_stdlib_imports": [],
+        "hardcoded_paths": [],
+        "total_violations": 0,
+        "clean": true
+      },
+      {
+        "file": "verify_c30a_lb_independent.py",
+        "sha256": "abff191a667ef583c92a8f4d815fee43fa5f712a782a619673e22186067f030f",
+        "asserts": [],
+        "float_literals": [],
+        "forbidden_calls": [],
+        "pickle_loads": [],
+        "shell_true": [],
+        "non_stdlib_imports": [],
+        "hardcoded_paths": [],
+        "total_violations": 0,
+        "clean": true
+      },
+      {
+        "file": "verify_c15b_lb_independent.py",
+        "sha256": "291b1b32d9cb9994e1eb90e4864f15c2817139120251c39ef409ac662596082b",
+        "asserts": [],
+        "float_literals": [],
+        "forbidden_calls": [],
+        "pickle_loads": [],
+        "shell_true": [],
+        "non_stdlib_imports": [],
+        "hardcoded_paths": [],
+        "total_violations": 0,
+        "clean": true
+      },
+      {
+        "file": "verify_c31a_ub_independent.py",
+        "sha256": "885264b54c09a7326b7d7be63d326a6d10695c715b64bde70a15563bc4ec8fd0",
+        "asserts": [],
+        "float_literals": [],
+        "forbidden_calls": [],
+        "pickle_loads": [],
+        "shell_true": [],
+        "non_stdlib_imports": [],
+        "hardcoded_paths": [],
+        "total_violations": 0,
+        "clean": true
+      }
+    ],
+    "breaker_j_total_ast_violations": 0,
+    "referee_self_ast_audits": [
+      {
+        "file": "ref10b_iv.py",
+        "sha256": "b804f31fefcc57112053201cea0d2b0e117dd12e3747864796dab3f516245da0",
+        "asserts": [],
+        "float_literals": [],
+        "forbidden_calls": [],
+        "pickle_loads": [],
+        "shell_true": [],
+        "non_stdlib_imports": [],
+        "hardcoded_paths": [],
+        "total_violations": 0,
+        "clean": true
+      },
+      {
+        "file": "ref10b_verify_c103a_lb.py",
+        "sha256": "3ce1fc9e04542921ad169c3d687da5d63caa227e12fb8bc5c36f810af7164b3d",
+        "asserts": [],
+        "float_literals": [],
+        "forbidden_calls": [],
+        "pickle_loads": [],
+        "shell_true": [],
+        "non_stdlib_imports": [],
+        "hardcoded_paths": [],
+        "total_violations": 0,
+        "clean": true
+      },
+      {
+        "file": "ref10b_verify_c15b_lb.py",
+        "sha256": "ef03d34e7592573e4f1f9bc90b154455c616b2565997ec691f9ad346966b1977",
+        "asserts": [],
+        "float_literals": [],
+        "forbidden_calls": [],
+        "pickle_loads": [],
+        "shell_true": [],
+        "non_stdlib_imports": [],
+        "hardcoded_paths": [],
+        "total_violations": 0,
+        "clean": true
+      },
+      {
+        "file": "ref10b_verify_c30a_lb.py",
+        "sha256": "6b9c78abbc50773981f92cd213b7417cb285ae9a31a0f147f77ce97abdd6a80c",
+        "asserts": [],
+        "float_literals": [],
+        "forbidden_calls": [],
+        "pickle_loads": [],
+        "shell_true": [],
+        "non_stdlib_imports": [],
+        "hardcoded_paths": [],
+        "total_violations": 0,
+        "clean": true
+      },
+      {
+        "file": "ref10b_verify_c30a_ub.py",
+        "sha256": "6abe010183905d6de54f8db192601c8d1bdeceb5ff91801d760bc934889fb15f",
+        "asserts": [],
+        "float_literals": [],
+        "forbidden_calls": [],
+        "pickle_loads": [],
+        "shell_true": [],
+        "non_stdlib_imports": [],
+        "hardcoded_paths": [],
+        "total_violations": 0,
+        "clean": true
+      },
+      {
+        "file": "ref10b_verify_c31a_ub.py",
+        "sha256": "8779086946485555f99363464276a9dfdf0c688a78948b990251dba8f0229f7d",
+        "asserts": [],
+        "float_literals": [],
+        "forbidden_calls": [],
+        "pickle_loads": [],
+        "shell_true": [],
+        "non_stdlib_imports": [],
+        "hardcoded_paths": [],
+        "total_violations": 0,
+        "clean": true
+      },
+      {
+        "file": "ref10b_verify_c97a_ub.py",
+        "sha256": "9e618011de95c943720bcc683670a1921813ce8a38b32b3e263562217f703249",
+        "asserts": [],
+        "float_literals": [],
+        "forbidden_calls": [],
+        "pickle_loads": [],
+        "shell_true": [],
+        "non_stdlib_imports": [],
+        "hardcoded_paths": [],
+        "total_violations": 0,
+        "clean": true
+      }
+    ],
+    "referee_total_ast_violations": 0,
+    "manifest_metadata_defects": [
+      {
+        "id": "WR-1",
+        "constant": "C_103a",
+        "manifest_name": "3-uniform hypergraph Turan density lower bound (3-wise independent algebraic design)",
+        "expected_keyword": "Heilbronn",
+        "severity": "METADATA_MISNOMER_NON_MATH"
+      },
+      {
+        "id": "WR-2",
+        "constant": "C_97a",
+        "manifest_name": "Asymptotic minimal spectral / Turan-type analytic constant upper bound (D=294, c=9/5)",
+        "expected_keyword": "Fourier",
+        "severity": "METADATA_MISNOMER_NON_MATH"
+      },
+      {
+        "id": "WR-5",
+        "constant": "C_15b",
+        "manifest_name": "Deletion channel capacity lower bound at d=1/2 (95-step completion script, 2 <= |k| <= 6)",
+        "expected_keyword": "matrix multiplication",
+        "severity": "METADATA_MISNOMER_NON_MATH"
+      }
+    ]
+  },
+  "forged_negative_controls": {
+    "total_forgeries": 42,
+    "forgeries_rejected": 42,
+    "forgeries_accepted": 0,
+    "by_wr": {
+      "C_103a_LB": [
+        {
+          "name": "F103_1_json_float",
+          "rejected": true,
+          "reason": "JSON float literal forbidden: '6.0'"
+        },
+        {
+          "name": "F103_2_shift5_F3_break",
+          "rejected": true,
+          "reason": "F3 crude violation: deg(R1)+deg(R3) = 99+85 >= 184"
+        },
+        {
+          "name": "F103_3_stride5_F4_break",
+          "rejected": true,
+          "reason": "F4 unique decoding violation: (mu1=0,s=0,mu3=0,A=0,D=7) sums to H=185"
+        },
+        {
+          "name": "F103_4_scalar_vanish_break",
+          "rejected": true,
+          "reason": "F3 crude violation: deg(R1)+deg(R3) = 100+85 >= 185"
+        },
+        {
+          "name": "F103_5_pivot_F2a_break",
+          "rejected": true,
+          "reason": "F2a violation: Row 1 constant term is {(2, 2, 2): 4}, expected {(2,2,2): 1}"
+        },
+        {
+          "name": "F103_6_det_const_tamper",
+          "rejected": true,
+          "reason": "F5 3*c_alt=1728 != determinant_constant=1730"
+        },
+        {
+          "name": "F103_7_overclaim_supremum",
+          "rejected": true,
+          "reason": "supremum_bound mismatch: 1/5557 != 1/5558"
+        }
+      ],
+      "C_97a_UB": [
+        {
+          "name": "F97_1_json_float",
+          "rejected": true,
+          "reason": "JSON float literal forbidden: '318.0'"
+        },
+        {
+          "name": "F97_2_overclaim_ub",
+          "rejected": true,
+          "reason": "Certified C_97a upper bound >= claimed_upper_bound_rational"
+        },
+        {
+          "name": "F97_3_perturbed_poly_p1",
+          "rejected": true,
+          "reason": "Bracket sign check (+ -> -) FAILED"
+        },
+        {
+          "name": "F97_4_bad_u_bracket",
+          "rejected": true,
+          "reason": "Bracket sign check (+ -> -) FAILED"
+        },
+        {
+          "name": "F97_5_bad_sigma_bracket",
+          "rejected": true,
+          "reason": "Bracket sign check (+ -> -) FAILED"
+        },
+        {
+          "name": "F97_6_truncated_Y_tail_p",
+          "rejected": true,
+          "reason": "Last u_bracket >= Y_tail_p"
+        },
+        {
+          "name": "F97_7_S0_above_sigma1",
+          "rejected": true,
+          "reason": "sigma_1 = pi^2/c not strictly > S0"
+        }
+      ],
+      "C_30a_UB": [
+        {
+          "name": "F30UB_1_json_float",
+          "rejected": true,
+          "reason": "JSON float literal forbidden: '7.0'"
+        },
+        {
+          "name": "F30UB_2_overclaim_target",
+          "rejected": true,
+          "reason": "Holder inequality M^{2(p-1)} K^{2p} < target^{2p-1} FAILED"
+        },
+        {
+          "name": "F30UB_3_lowered_K",
+          "rejected": true,
+          "reason": "Outer Collatz-Wielandt inequality FAILED at state 0"
+        },
+        {
+          "name": "F30UB_4_domino_M_below_m0",
+          "rejected": true,
+          "reason": "Weighted domino bound m0 > M"
+        },
+        {
+          "name": "F30UB_5_outer_U0_tamper",
+          "rejected": true,
+          "reason": "Outer Collatz-Wielandt inequality FAILED at state 0"
+        },
+        {
+          "name": "F30UB_6_contraction_G1_eq_Dg",
+          "rejected": true,
+          "reason": "Contraction/positivity violation at state 1: G[s]=100000000 <= D_g=100000000"
+        },
+        {
+          "name": "F30UB_7_inner_Bvec0_tamper",
+          "rejected": true,
+          "reason": "Inner 7th-power inequality j=1 (B) FAILED at state 0"
+        }
+      ],
+      "C_30a_LB": [
+        {
+          "name": "F30LB_1_json_float",
+          "rejected": true,
+          "reason": "JSON float literal forbidden: '9.0'"
+        },
+        {
+          "name": "F30LB_2_overclaim_lb",
+          "rejected": true,
+          "reason": "Phi(z) > mu1 FAILED"
+        },
+        {
+          "name": "F30LB_3_forest_bound_too_low",
+          "rejected": true,
+          "reason": "Exact forest violation at |L|=9, idx=0, k=2: Y_k > B_cert"
+        },
+        {
+          "name": "F30LB_4_negative_dual_lam",
+          "rejected": true,
+          "reason": "Negative dual multiplier lam[1] at (10,0)"
+        },
+        {
+          "name": "F30LB_5_rho_tail_too_small",
+          "rejected": true,
+          "reason": "Tail contraction Case A FAILED at k=1"
+        },
+        {
+          "name": "F30LB_6_negated_c_last_tail_break",
+          "rejected": true,
+          "reason": "Signed log-series pointwise bound FAILED at m=0"
+        },
+        {
+          "name": "F30LB_7_inflated_gamma0",
+          "rejected": true,
+          "reason": "Signed log-series pointwise bound FAILED at m=0"
+        }
+      ],
+      "C_15b_LB": [
+        {
+          "name": "F15_1_json_float",
+          "rejected": true,
+          "reason": "JSON float literal forbidden: '95.0'"
+        },
+        {
+          "name": "F15_2_overclaim_target",
+          "rejected": true,
+          "reason": "Reduced alpha lower bound <= target_bound"
+        },
+        {
+          "name": "F15_3_illegal_step_1",
+          "rejected": true,
+          "reason": "script entry 1 outside 2 <= |k| <= 6"
+        },
+        {
+          "name": "F15_4_illegal_step_7",
+          "rejected": true,
+          "reason": "script entry 7 outside 2 <= |k| <= 6"
+        },
+        {
+          "name": "F15_5_bad_base_factors_b",
+          "rejected": true,
+          "reason": "base_factors_b 370064301985047250503374330658816001 != product 370064301985047250503374330658816000"
+        },
+        {
+          "name": "F15_6_flipped_step0_sign",
+          "rejected": true,
+          "reason": "Division by interval containing 0"
+        },
+        {
+          "name": "F15_7_truncated_60_steps",
+          "rejected": true,
+          "reason": "Reduced alpha lower bound <= target_bound"
+        }
+      ],
+      "C_31a_UB": [
+        {
+          "name": "F31_1_json_float",
+          "rejected": true,
+          "reason": "JSON float literal forbidden: '10.0'"
+        },
+        {
+          "name": "F31_2_J11_eq12_violation",
+          "rejected": true,
+          "reason": "Eq. (12) FAILED at J=11, m=9"
+        },
+        {
+          "name": "F31_3_J13_pmin_below_h",
+          "rejected": true,
+          "reason": "p_min=12 inconsistent with b-J=12 >= h=13"
+        },
+        {
+          "name": "F31_4_overclaim_tight_ub",
+          "rejected": true,
+          "reason": "Certified gamma_2 UB does not strictly satisfy < 41098145969084599/50000000000000000"
+        },
+        {
+          "name": "F31_5_tampered_tom2026_lambda",
+          "rejected": true,
+          "reason": "lambda does not match [Tom2026]"
+        },
+        {
+          "name": "F31_6_tampered_tom2026_z",
+          "rejected": true,
+          "reason": "z=222/625 does not match [Tom2026] 223/625"
+        },
+        {
+          "name": "F31_7_inconsistent_k",
+          "rejected": true,
+          "reason": "k=25 != b+1=26"
+        }
+      ]
+    },
+    "elapsed_sec": 177
+  }
+}
