@@ -27,7 +27,10 @@ import hashlib
 import json
 import math
 import re
-import resource
+try:
+    import resource
+except ImportError:
+    resource = None
 import sys
 import time
 from collections import defaultdict
@@ -897,12 +900,11 @@ def verify_all_1404_boxes_exact(mps: dict, struct: dict, duals_gz: Path, exact_p
 
 def main() -> int:
     t_start = time.perf_counter()
-    base = Path(__file__).resolve().parent.parent.parent
-    closer_c = Path(__file__).resolve().parent.parent / "miplib_closer_c"
+    here = Path(__file__).resolve().parent
     ap = argparse.ArgumentParser(description="Independent Hostile Verifier #10A for ns1690781")
-    ap.add_argument("--mps", type=Path, default=base / "wave13_20261213/miplib_open_closer/instances/ns1690781.mps.gz")
-    ap.add_argument("--primal", type=Path, default=closer_c / "certificates/ns1690781_exact_primal_sol6_repaired.json")
-    ap.add_argument("--duals", type=Path, default=closer_c / "certificates/ns169_1404_lp_duals.json.gz")
+    ap.add_argument("--mps", type=Path, default=Path("ns1690781.mps.gz"))
+    ap.add_argument("--primal", type=Path, default=here / "ns1690781_exact_primal_sol6_repaired.json")
+    ap.add_argument("--duals", type=Path, default=Path("ns169_1404_lp_duals.json.gz"))
     ap.add_argument("--out", type=Path, default=None)
     args = ap.parse_args()
 
@@ -922,7 +924,7 @@ def main() -> int:
         struct = audit_structural_reduction_from_raw_mps(mps)
         boxes_audit = verify_all_1404_boxes_exact(mps, struct, args.duals, exact_primal_obj)
 
-        peak_rss_mb = round(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1024.0, 1)
+        peak_rss_mb = round(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1024.0, 1) if resource is not None else None
         res = {
             "instance": "ns1690781",
             "verdict": "SOUND_VERIFIED",

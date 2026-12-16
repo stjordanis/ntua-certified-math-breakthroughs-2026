@@ -8,6 +8,7 @@ SHA-256 hashes in the forged cert JSON so that each control MUST be caught by
 the mathematical/structural/LRAT check rather than merely by a hash mismatch
 (except F01 which explicitly tests hash-tamper detection).
 """
+import argparse
 import gzip
 import hashlib
 import json
@@ -19,8 +20,7 @@ import time
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-CLOSER_C = HERE.parent / "miplib_closer_c"
-VERIFIER = HERE / "verify_g40_referee10a.py"
+VERIFIER = HERE / "referee10a_verify_g40.py"
 
 
 def sha256_bytes(b: bytes) -> str:
@@ -37,9 +37,9 @@ def write_gz_and_hashes(p: Path, raw_bytes: bytes) -> tuple[str, str]:
     return sha256_file(p), sha256_bytes(raw_bytes)
 
 
-def run_verifier(python_flags: list[str], args_map: dict[str, Path]) -> tuple[int, str, float]:
+def run_verifier(python_flags: list[str], args_map: dict[str, Path], verifier: Path = VERIFIER) -> tuple[int, str, float]:
     cmd = [sys.executable] + python_flags + [
-        str(VERIFIER),
+        str(verifier),
         "--mps", str(args_map["mps"]),
         "--sol", str(args_map["sol"]),
         "--cnf", str(args_map["cnf"]),
@@ -55,13 +55,23 @@ def run_verifier(python_flags: list[str], args_map: dict[str, Path]) -> tuple[in
 
 
 def main() -> int:
+    ap = argparse.ArgumentParser(description="Referee #10A Forged-Certificate Canary Suite for graph40-20-1rand")
+    ap.add_argument("--mps", type=Path, default=Path("graph40-20-1rand.mps.gz"))
+    ap.add_argument("--sol", type=Path, default=HERE / "graph40-20-1rand_exact_neg15.sol.gz")
+    ap.add_argument("--cnf", type=Path, default=HERE / "graph40-20-1rand_k16.cnf.gz")
+    ap.add_argument("--lrat-js", type=Path, default=HERE / "graph40-20-1rand_k16_jordansolver.lrat.gz")
+    ap.add_argument("--lrat-cad", type=Path, default=HERE / "graph40-20-1rand_k16.lrat.gz")
+    ap.add_argument("--cert", type=Path, default=HERE / "graph40-20-1rand_opt_neg15_cert.json")
+    ap.add_argument("--verifier", type=Path, default=VERIFIER)
+    ap.add_argument("--out", type=Path, default=None)
+    args = ap.parse_args()
     orig = {
-        "mps": CLOSER_C / "instances/graph40-20-1rand.mps.gz",
-        "sol": CLOSER_C / "certificates/graph40-20-1rand_exact_neg15.sol.gz",
-        "cnf": CLOSER_C / "certificates/graph40-20-1rand_k16.cnf.gz",
-        "lrat_js": CLOSER_C / "certificates/graph40-20-1rand_k16_jordansolver.lrat.gz",
-        "lrat_cad": CLOSER_C / "certificates/graph40-20-1rand_k16.lrat.gz",
-        "cert": CLOSER_C / "certificates/graph40-20-1rand_opt_neg15_cert.json",
+        "mps": args.mps,
+        "sol": args.sol,
+        "cnf": args.cnf,
+        "lrat_js": args.lrat_js,
+        "lrat_cad": args.lrat_cad,
+        "cert": args.cert,
     }
     base_cert = json.loads(orig["cert"].read_text(encoding="utf-8"))
     base_sol_raw = gzip.open(orig["sol"], "rb").read()
@@ -73,7 +83,7 @@ def main() -> int:
 
     # Clean runs: standard python3 AND python3 -O
     for label, flags in (("CLEAN_std", []), ("CLEAN_opt_O", ["-O"])):
-        rc, msg, dt = run_verifier(flags, orig)
+        rc, msg, dt = run_verifier(flags, orig, args.verifier)
         results.append({
             "case": label,
             "mode": " ".join(flags) or "std",
@@ -229,7 +239,7 @@ def main() -> int:
         forgeries.append(("F12_cad_lrat_flipped_lemma_lit", m))
 
         for name, amap in forgeries:
-            rc, msg, dt = run_verifier(["-O"], amap)
+            rc, msg, dt = run_verifier(["-O"], amap, args.verifier)
             results.append({
                 "case": name,
                 "mode": "-O",
@@ -254,8 +264,8 @@ def main() -> int:
         "all_passed": (clean_ok == clean_tot and forged_acc == 0),
         "cases": results,
     }
-    out_path = HERE / "g40_canary_referee10a.json"
-    out_path.write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
+    if args.out is not None:
+        args.out.write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(summary, indent=2))
     return 0 if summary["all_passed"] else 1
 

@@ -1,18 +1,18 @@
 {
-  "audit_utc": "2026-12-16T17:01:19.330586+00:00",
+  "audit_utc": "2026-12-16T17:38:59.912949+00:00",
   "status": "CLEAN_ZERO_LEAK",
   "violations_count": 0,
   "violations": [],
-  "total_files": 693,
-  "total_bytes": 123518591,
-  "total_mib": 117.797,
+  "total_files": 694,
+  "total_bytes": 123558213,
+  "total_mib": 117.834,
   "largest_file": {
     "path": "teorth_world_records/wave15_c1a_1403_wr_sound_verified/c1a_1403_super_certs.json.gz",
     "bytes": 22672273
   },
   "largest_file_mib": 21.622,
   "all_files_under_50_mib": true,
-  "text_files_scanned": 661,
+  "text_files_scanned": 662,
   "jl_whitelisted_verifiers_checked": 12,
   "json_files_validated": 254,
   "pdfs_scanned_via_pdftotext": 11,

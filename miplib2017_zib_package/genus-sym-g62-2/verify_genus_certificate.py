@@ -367,6 +367,8 @@ def verify_certificate_bundle(mps_path: Path, cert_bundle_path: Path):
 
     cert_bytes = cert_bundle_path.read_bytes()
     cert_sha = hashlib.sha256(cert_bytes).hexdigest()
+    if cert_bytes[:2] == b"\x1f\x8b":
+        cert_bytes = gzip.decompress(cert_bytes)
     bundle = json.loads(cert_bytes.decode("utf-8"))
 
     L = bundle["L"]

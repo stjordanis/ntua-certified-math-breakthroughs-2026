@@ -6,6 +6,7 @@ for `verify_ns169_referee10a.py`.
 Zero `assert` statements. Tests clean acceptance under python3 and python3 -O,
 plus 6 distinct mathematical/certificate forgeries under python3 -O.
 """
+import argparse
 import gzip
 import json
 import subprocess
@@ -15,14 +16,12 @@ import time
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-BASE = HERE.parent.parent
-CLOSER_C = HERE.parent / "miplib_closer_c"
-VERIFIER = HERE / "verify_ns169_referee10a.py"
+VERIFIER = HERE / "referee10a_verify_ns169.py"
 
 
-def run_verifier(python_flags: list[str], mps: Path, primal: Path, duals: Path) -> tuple[int, str, float]:
+def run_verifier(python_flags: list[str], mps: Path, primal: Path, duals: Path, verifier: Path = VERIFIER) -> tuple[int, str, float]:
     cmd = [sys.executable] + python_flags + [
-        str(VERIFIER),
+        str(verifier),
         "--mps", str(mps),
         "--primal", str(primal),
         "--duals", str(duals),
@@ -35,16 +34,23 @@ def run_verifier(python_flags: list[str], mps: Path, primal: Path, duals: Path) 
 
 
 def main() -> int:
-    orig_mps = BASE / "wave13_20261213/miplib_open_closer/instances/ns1690781.mps.gz"
-    orig_primal = CLOSER_C / "certificates/ns1690781_exact_primal_sol6_repaired.json"
-    orig_duals = CLOSER_C / "certificates/ns169_1404_lp_duals.json.gz"
+    ap = argparse.ArgumentParser(description="Referee #10A Forged-Certificate Canary Suite for ns1690781")
+    ap.add_argument("--mps", type=Path, default=Path("ns1690781.mps.gz"))
+    ap.add_argument("--primal", type=Path, default=HERE / "ns1690781_exact_primal_sol6_repaired.json")
+    ap.add_argument("--duals", type=Path, default=Path("ns169_1404_lp_duals.json.gz"))
+    ap.add_argument("--verifier", type=Path, default=VERIFIER)
+    ap.add_argument("--out", type=Path, default=None)
+    args = ap.parse_args()
+    orig_mps = args.mps
+    orig_primal = args.primal
+    orig_duals = args.duals
 
     base_primal = json.loads(orig_primal.read_text(encoding="utf-8"))
     results = []
 
     # Clean runs: standard python3 and python3 -O
     for label, flags in (("CLEAN_std", []), ("CLEAN_opt_O", ["-O"])):
-        rc, msg, dt = run_verifier(flags, orig_mps, orig_primal, orig_duals)
+        rc, msg, dt = run_verifier(flags, orig_mps, orig_primal, orig_duals, args.verifier)
         results.append({
             "case": label,
             "mode": " ".join(flags) or "std",
@@ -115,7 +121,7 @@ def main() -> int:
         del base_duals, orig_nz
 
         for name, mps_p, prim_p, dual_p in forgeries:
-            rc, msg, dt = run_verifier(["-O"], mps_p, prim_p, dual_p)
+            rc, msg, dt = run_verifier(["-O"], mps_p, prim_p, dual_p, args.verifier)
             results.append({
                 "case": name,
                 "mode": "-O",
@@ -140,8 +146,8 @@ def main() -> int:
         "all_passed": (clean_ok == clean_tot and forged_acc == 0),
         "cases": results,
     }
-    out_path = HERE / "ns169_canary_referee10a.json"
-    out_path.write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
+    if args.out is not None:
+        args.out.write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(summary, indent=2))
     return 0 if summary["all_passed"] else 1
 

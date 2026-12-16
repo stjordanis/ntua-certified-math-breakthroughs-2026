@@ -1,6 +1,7 @@
 """Mission 1 Hostile Forged Negative Controls (13 attacks) for xmas10 & xmas10-2
 under python3 -O (ZERO asserts). Uses temporary files only; immutable inputs untouched!
 """
+import argparse
 import copy
 import gzip
 import json
@@ -10,14 +11,11 @@ import sys
 import tempfile
 
 SCRIPT_DIR = Path(__file__).resolve().parent
-ROOT = SCRIPT_DIR.parents[3]
-OUT_DIR = SCRIPT_DIR.parent
-
-MPS_XMAS10 = ROOT / "outputs/wave13_20261213/miplib_open_closer/instances/xmas10.mps.gz"
-SOL_XMAS10 = ROOT / "outputs/wave13_20261213/miplib_open_closer/certificates/xmas10_sol2_497.sol.gz"
-CERT_PATH = ROOT / "outputs/wave15_20261214/xmas10_and_c1a_closer/certificates/xmas10_and_xmas10_2_opt497_bb_cert.json"
-VERIFIER = SCRIPT_DIR / "verify_xmas10_cleanroom_referee8.py"
-DP_BIN = "/tmp/referee8_xmas10_dp"
+MPS_XMAS10 = Path("xmas10.mps.gz")
+SOL_XMAS10 = SCRIPT_DIR / "xmas10_sol2_497.sol.gz"
+CERT_PATH = SCRIPT_DIR / "xmas10_and_xmas10_2_opt497_bb_cert.json"
+VERIFIER = SCRIPT_DIR / "referee8_verify_xmas10_cleanroom.py"
+DP_BIN = "./referee8_dp"
 
 
 def must(cond: bool, msg: str) -> None:
@@ -33,7 +31,7 @@ def run_verifier_opt(mps: Path, sol: Path, cert: Path, extra_code: str = "") -> 
         code = (
             "import sys; from pathlib import Path; "
             f"sys.path.insert(0, {str(SCRIPT_DIR)!r}); "
-            "import verify_xmas10_cleanroom_referee8 as v; "
+            "import referee8_verify_xmas10_cleanroom as v; "
             f"v.verify_instance(Path({str(mps)!r}), Path({str(sol)!r}), Path({str(cert)!r}), "
             f"{DP_BIN!r}, '--sat-sentinel', 1, [6], True)"
         )
@@ -45,6 +43,15 @@ def run_verifier_opt(mps: Path, sol: Path, cert: Path, extra_code: str = "") -> 
 
 
 def main() -> None:
+    global MPS_XMAS10, SOL_XMAS10, CERT_PATH, DP_BIN
+    ap = argparse.ArgumentParser(description="Referee #8 Forged Negative Controls for xmas10")
+    ap.add_argument("--mps", type=Path, default=MPS_XMAS10)
+    ap.add_argument("--sol", type=Path, default=SOL_XMAS10)
+    ap.add_argument("--cert", type=Path, default=CERT_PATH)
+    ap.add_argument("--dp-bin", default=DP_BIN)
+    ap.add_argument("--out", type=Path, default=None)
+    args = ap.parse_args()
+    MPS_XMAS10, SOL_XMAS10, CERT_PATH, DP_BIN = args.mps, args.sol, args.cert, args.dp_bin
     cert_orig = json.loads(CERT_PATH.read_text(encoding="utf-8"))
     mps_text = gzip.decompress(MPS_XMAS10.read_bytes()).decode("ascii")
     sol_text = gzip.decompress(SOL_XMAS10.read_bytes()).decode("ascii")
@@ -176,7 +183,7 @@ def main() -> None:
         code12 = (
             "import sys; from pathlib import Path; "
             f"sys.path.insert(0, {str(SCRIPT_DIR)!r}); "
-            "import verify_xmas10_cleanroom_referee8 as v; "
+            "import referee8_verify_xmas10_cleanroom as v; "
             f"v.verify_instance(Path({str(MPS_XMAS10)!r}), Path({str(SOL_XMAS10)!r}), Path({str(p12)!r}), "
             f"{DP_BIN!r}, '--sat-sentinel', 1, [6], False)"
         )
@@ -204,8 +211,8 @@ def main() -> None:
         "attacks": results,
         "status": "ALL_FORGED_ATTACKS_REJECTED_UNDER_OPT",
     }
-    out_file = OUT_DIR / "logs" / "xmas10_referee8_canaries_opt.json"
-    out_file.write_text(json.dumps(out, indent=2), encoding="utf-8")
+    if args.out is not None:
+        args.out.write_text(json.dumps(out, indent=2), encoding="utf-8")
     print(f"\nXMAS10_CANARIES_DONE: {out['rejected_count']}/{out['total_attacks']} REJECTED (0 accepted under python3 -O)")
 
 

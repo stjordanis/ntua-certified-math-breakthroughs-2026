@@ -377,17 +377,16 @@ def verify_all(
 
 
 def main() -> None:
-    repo_root = Path(__file__).resolve().parents[3]
-    default_mps = repo_root / "outputs" / "wave13_20261213" / "miplib_open_closer" / "instances" / "neos-3695882-vesdre.mps.gz"
-    default_closer = repo_root / "outputs" / "wave17_20261214" / "miplib_closer_b" / "certificates"
-    default_sol = default_closer / "neos-3695882-vesdre_exact_518_5.sol.gz"
-    default_cert = default_closer / "neos-3695882-vesdre_opt518_5_bcp_cert.json.gz"
+    here = Path(__file__).resolve().parent
+    default_mps = Path("neos-3695882-vesdre.mps.gz")
+    default_sol = here / "neos-3695882-vesdre_exact_518_5.sol.gz"
+    default_cert = here / "neos-3695882-vesdre_opt518_5_bcp_cert.json.gz"
 
     ap = argparse.ArgumentParser(description="Referee #9A Clean-Room Verifier for neos-3695882-vesdre")
     ap.add_argument("--mps", type=Path, default=default_mps)
     ap.add_argument("--sol", type=Path, default=default_sol)
     ap.add_argument("--cert", type=Path, default=default_cert)
-    ap.add_argument("--dp-bin", type=Path, default=Path("/tmp/referee9a_exact_dp"))
+    ap.add_argument("--dp-bin", type=Path, default=Path("./referee9a_dp"))
     ap.add_argument("--mode", choices=["ng-prev", "pure-ng"], default="ng-prev")
     ap.add_argument("--threads", type=int, default=6)
     ap.add_argument("--no-bwd", action="store_true")

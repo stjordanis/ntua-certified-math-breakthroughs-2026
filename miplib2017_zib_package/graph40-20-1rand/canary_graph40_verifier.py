@@ -2,6 +2,7 @@
 """Adversarial forgery canary suite for verify_graph40_closure.py (python3 and python3 -O).
 ZERO assert statements!
 """
+import argparse
 import copy
 import gzip
 import hashlib
@@ -12,27 +13,33 @@ import sys
 import tempfile
 from pathlib import Path
 
-BASE_DIR = Path(__file__).resolve().parent.parent
-MPS = BASE_DIR / "instances" / "graph40-20-1rand.mps.gz"
-CERT_DIR = BASE_DIR / "certificates"
-CERT = CERT_DIR / "graph40-20-1rand_opt_neg15_cert.json"
-VERIFIER = Path(__file__).resolve().parent / "verify_graph40_closure.py"
+HERE = Path(__file__).resolve().parent
+MPS = Path("graph40-20-1rand.mps.gz")
+CERT_DIR = HERE
+CERT = HERE / "graph40-20-1rand_opt_neg15_cert.json"
+VERIFIER = HERE / "verify_graph40_closure.py"
 
 
 def sha256_bytes(b: bytes) -> str:
     return hashlib.sha256(b).hexdigest()
 
 
-def run_ver(cert_path: Path, cert_dir: Path, opt_O: bool):
-    cmd = [sys.executable] + (["-O"] if opt_O else []) + [str(VERIFIER), "--mps", str(MPS), "--cert", str(cert_path), "--cert-dir", str(cert_dir)]
+def run_ver(mps_path: Path, cert_path: Path, cert_dir: Path, opt_O: bool, verifier: Path = VERIFIER):
+    cmd = [sys.executable] + (["-O"] if opt_O else []) + [str(verifier), "--mps", str(mps_path), "--cert", str(cert_path), "--cert-dir", str(cert_dir)]
     p = subprocess.run(cmd, capture_output=True, text=True)
     return p.returncode, (p.stdout + p.stderr).strip().splitlines()[-1] if (p.stdout + p.stderr).strip() else ""
 
 
-def make_mutated_bundle(td: Path, mut_id: str):
-    shutil.copytree(CERT_DIR, td / "certs")
+def make_mutated_bundle(td: Path, mut_id: str, cert_src: Path = CERT, cert_dir_src: Path = CERT_DIR):
     cdir = td / "certs"
-    cpath = cdir / CERT.name
+    cdir.mkdir(parents=True, exist_ok=True)
+    cpath = cdir / cert_src.name
+    shutil.copy2(cert_src, cpath)
+    cert_meta = json.loads(cpath.read_text(encoding="utf-8"))
+    for key in ("primal_sol_gz", "dual_cnf_gz", "dual_lrat_gz", "jordansolver_lrat_gz"):
+        fname = cert_meta.get(key)
+        if fname:
+            shutil.copy2(cert_dir_src / fname, cdir / fname)
     cert = json.loads(cpath.read_text(encoding="utf-8"))
 
     if mut_id == "CLEAN":
@@ -102,6 +109,13 @@ def make_mutated_bundle(td: Path, mut_id: str):
 
 
 def main():
+    ap = argparse.ArgumentParser(description="Forged-certificate canary suite for verify_graph40_closure.py")
+    ap.add_argument("--mps", type=Path, default=MPS)
+    ap.add_argument("--cert-dir", type=Path, default=CERT_DIR)
+    ap.add_argument("--cert", type=Path, default=CERT)
+    ap.add_argument("--verifier", type=Path, default=VERIFIER)
+    ap.add_argument("--out", type=Path, default=None)
+    args = ap.parse_args()
     muts = [
         "CLEAN",
         "M1_truncate_lrat",
@@ -122,8 +136,8 @@ def main():
     for m in muts:
         for opt_O in (False, True):
             with tempfile.TemporaryDirectory() as td:
-                cpath, cdir = make_mutated_bundle(Path(td), m)
-                rc, msg = run_ver(cpath, cdir, opt_O)
+                cpath, cdir = make_mutated_bundle(Path(td), m, args.cert, args.cert_dir)
+                rc, msg = run_ver(args.mps, cpath, cdir, opt_O, args.verifier)
             mode = "python3 -O" if opt_O else "python3"
             if m == "CLEAN":
                 if rc == 0:
@@ -144,8 +158,8 @@ def main():
         "all_passed": (clean_passed == 2 and forged_accepted == 0),
         "runs": results,
     }
-    out_p = BASE_DIR / "graph40_canary_receipt.json"
-    out_p.write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
+    if args.out is not None:
+        args.out.write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
     print(f"\nCANARY SCORE: clean={clean_passed}/2, forged_accepted={forged_accepted}/{forged_total}, all_passed={summary['all_passed']}")
     if not summary["all_passed"]:
         sys.exit(1)

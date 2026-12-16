@@ -362,33 +362,39 @@ def verify_instance(
 
 def main() -> None:
     import argparse
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--instance", choices=["xmas10", "xmas10-2"], required=True)
-    ap.add_argument("--dp-bin", default="/tmp/referee8_xmas10_dp")
+    ap = argparse.ArgumentParser(description="Referee #8 Clean-Room Verifier for xmas10 & xmas10-2")
+    ap.add_argument("--instance", choices=["xmas10", "xmas10-2"], default="")
+    ap.add_argument("--mps", default="", help="Path to raw xmas10.mps.gz or xmas10-2.mps.gz")
+    ap.add_argument("--sol", default="", help="Path to exact primal .sol.gz")
+    ap.add_argument("--dp-bin", default="./referee8_dp")
     ap.add_argument("--dp-flag", choices=["--exact-full-comp", "--sat-sentinel"], default="--exact-full-comp")
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--leaves", default="", help="Optional comma-separated leaf indices for pilot test")
-    ap.add_argument("--cert", default="")
+    ap.add_argument("--cert", default=str(SCRIPT_DIR / "xmas10_and_xmas10_2_opt497_bb_cert.json"))
     ap.add_argument("--out-json", default="")
     args = ap.parse_args()
 
-    # Path portability across Windows and WSL
-    base = SCRIPT_DIR.parents[3]
-    if args.instance == "xmas10":
-        mps_path = base / "outputs/wave13_20261213/miplib_open_closer/instances/xmas10.mps.gz"
-        sol_path = base / "outputs/wave13_20261213/miplib_open_closer/certificates/xmas10_sol2_497.sol.gz"
+    if args.mps and args.sol:
+        mps_path = Path(args.mps)
+        sol_path = Path(args.sol)
+        inst_label = args.instance or mps_path.name.replace(".mps.gz", "")
+    elif args.instance == "xmas10":
+        mps_path = Path(args.mps) if args.mps else Path("xmas10.mps.gz")
+        sol_path = Path(args.sol) if args.sol else (SCRIPT_DIR / "xmas10_sol2_497.sol.gz")
+        inst_label = "xmas10"
+    elif args.instance == "xmas10-2":
+        mps_path = Path(args.mps) if args.mps else Path("xmas10-2.mps.gz")
+        sol_path = Path(args.sol) if args.sol else (SCRIPT_DIR / "xmas10-2_exact_497.sol.gz")
+        inst_label = "xmas10-2"
     else:
-        mps_path = base / "outputs/wave13_20261213/miplib_open_closer/instances/xmas10-2.mps.gz"
-        sol_path = base / "outputs/wave13_20261213/miplib_open_closer/certificates/xmas10-2_exact_497.sol.gz"
-    cert_path = Path(args.cert) if args.cert else (
-        base / "outputs/wave15_20261214/xmas10_and_c1a_closer/certificates/xmas10_and_xmas10_2_opt497_bb_cert.json"
-    )
+        raise SystemExit("Provide either --mps and --sol, or --instance {xmas10,xmas10-2}")
+    cert_path = Path(args.cert)
     leaf_idxs = [int(x) for x in args.leaves.split(",") if x.strip()] if args.leaves else None
 
     res = verify_instance(mps_path, sol_path, cert_path, args.dp_bin, args.dp_flag, args.workers, leaf_idxs)
     if args.out_json:
         Path(args.out_json).write_text(json.dumps(res, indent=2), encoding="utf-8")
-    print(f"FINAL_STATUS={res['status']} instance={args.instance} opt_flag={sys.flags.optimize} "
+    print(f"FINAL_STATUS={res['status']} instance={inst_label} opt_flag={sys.flags.optimize} "
           f"worst={res['worst_leaf_rational']} ({res['worst_leaf_name']}) elapsed={res['elapsed_sec']}s")
 
 

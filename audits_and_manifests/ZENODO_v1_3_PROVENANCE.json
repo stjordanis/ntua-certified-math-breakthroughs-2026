@@ -8,34 +8,34 @@
   "zenodo_v1_2_doi": "10.5281/zenodo.25275957",
   "zenodo_v1_1_doi": "10.5281/zenodo.25199634",
   "zenodo_concept_doi": "10.5281/zenodo.25161966",
-  "generated_utc": "2026-12-16T17:00:08.533170+00:00",
+  "generated_utc": "2026-12-16T17:37:59.779020+00:00",
   "source_archives_verified": {
     "giga_dump": {
       "file": "iordanis_ntua_2026_12_16_math_breakthroughs_giga_dump_v1_3.zip",
-      "bytes": 141463510,
-      "md5": "49c559a6cda5eb6b2382cbbddc623226",
-      "sha256": "411f87915a71cc513bc51a563db6453b832be4893e62e714b0f124934c7fa8bc"
+      "bytes": 141478391,
+      "md5": "7638856057498740a013d3085107a5ae",
+      "sha256": "cdbeaae8c1637068ccbb5cf9111064081e3876847064b158ae1cc292223d9612"
     },
     "zib_package": {
       "file": "zib_miplib2017_submission_v1_3_2026_12_16.zip",
-      "bytes": 2959788,
-      "md5": "d6c90dce071389c9c64934004b49371a",
-      "sha256": "86be00ad4bf130b91c501d16e211401e8d431ef6cbac8d4bba46f91e0e60cd0f"
+      "bytes": 2971114,
+      "md5": "a4a48e53cfb5d839131b278a254dbd5a",
+      "sha256": "4552986946c57efd65358385830393c9cdba9fba74606bd48a56afb763749761"
     },
-    "miplib_cross_archive_parity": "BIT_EXACT_MATCH_66_FILES"
+    "miplib_cross_archive_parity": "BIT_EXACT_MATCH_67_FILES"
   },
   "zenodo_v1_3_original_audit_status": "CLEAN_ZERO_LEAK",
   "extraction_summary": {
     "directory_file_counts": {
       "papers": 24,
-      "miplib2017_zib_package": 68,
+      "miplib2017_zib_package": 69,
       "teorth_world_records": 437,
       "lean4_modules": 138,
       "srg85_receipts": 6,
       "audits_and_manifests": 10,
       "README_VERIFY.md": 1
     },
-    "byte_identical_from_zenodo_v1_3": 664,
+    "byte_identical_from_zenodo_v1_3": 665,
     "metadata_reports_scrubbed_for_github_count": 11,
     "metadata_reports_scrubbed_for_github": [
       "miplib2017_zib_package/audits/referee8_receipt.json",
@@ -61,7 +61,7 @@
     ]
   },
   "miplib2017_zib_package_sha256sums": {
-    "entries": 67,
-    "sha256": "b9d78d2a2411d5b4c579745cdf63f051c457d35eaeae0e60cde7481d365884eb"
+    "entries": 68,
+    "sha256": "7128d63ecf509df36b8442c70217e370baeb707ea56939a121d12dfbc8c9ce9e"
   }
 }
