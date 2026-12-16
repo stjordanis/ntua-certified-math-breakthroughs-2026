@@ -1,6 +1,4 @@
-# Enforce consistent LF line endings so SHA256SUMS.txt matches across Windows, macOS, and Linux
 * text=auto eol=lf
-
 *.md text eol=lf
 *.txt text eol=lf
 *.json text eol=lf
@@ -16,8 +14,6 @@
 *.yaml text eol=lf
 *.cff text eol=lf
 *.sh text eol=lf
-
-# Binary & compressed archival formats (never alter bytes)
 *.pdf binary
 *.gz binary
 *.bin binary

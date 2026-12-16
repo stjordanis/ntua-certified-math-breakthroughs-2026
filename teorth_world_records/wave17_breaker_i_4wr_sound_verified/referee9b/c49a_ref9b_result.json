@@ -1,0 +1,72 @@
+{
+  "constant": "C_49a",
+  "direction": "LB",
+  "verdict": "SOUND_VERIFIED",
+  "claimed_lb": "> 1567869736947799/1000000000000000",
+  "verification": {
+    "n_added_boxes": 285,
+    "n_total_components": 289,
+    "component_pairs_checked": 83232,
+    "component_triples_checked": 3981264,
+    "unique_L_labels": 199,
+    "unique_R_labels": 195,
+    "recomputed_ports": [
+      4398825976,
+      7212039632,
+      7211847000,
+      11504644724
+    ],
+    "recomputed_total_sets": 30327357332,
+    "added_sets": 2353292,
+    "q_claimed": "1567869736947799/1000000000000000",
+    "perron_rho_gt_q52": true,
+    "finite_chain_k_2pow50_plus_1_gt_q_N": true,
+    "single_block_54pt_exceeds_q54": false,
+    "til2026_pc_passed": true
+  },
+  "negative_controls_total": 8,
+  "negative_controls_rejected": 8,
+  "negative_controls": [
+    {
+      "name": "NC1_inflated_target_q",
+      "rejected": true,
+      "reason": "Perron root rho(M) <= q^52 for q = 1567869736949799/1000000000000000"
+    },
+    {
+      "name": "NC2_duplicate_box",
+      "rejected": true,
+      "reason": "Sperner/disjointness violation between component 4 and component 289"
+    },
+    {
+      "name": "NC3_corrupted_P7_sperner",
+      "rejected": true,
+      "reason": "Family P7 violates Sperner: 318 vs 319"
+    },
+    {
+      "name": "NC4_injected_Ord_overlap_box",
+      "rejected": true,
+      "reason": "Sperner/disjointness violation between component 0 and component 289"
+    },
+    {
+      "name": "NC5_strict_sperner_superset_box",
+      "rejected": true,
+      "reason": "Sperner/disjointness violation between component 4 and component 289"
+    },
+    {
+      "name": "NC6_injected_3SF_triple_boxes",
+      "rejected": true,
+      "reason": "Case-III 3-sunflower across distinct components (0, 2, 290)"
+    },
+    {
+      "name": "NC7_corrupted_port_count",
+      "rejected": true,
+      "reason": "Declared ports [4398825977, 7212039632, 7211847000, 11504644724] != recomputed [4398825976, 7212039632, 7211847000, 11504644724]"
+    },
+    {
+      "name": "NC8_core_mask_domain_violation",
+      "rejected": true,
+      "reason": "Box[0] core mask out of [0, 127]: (128, 0)"
+    }
+  ],
+  "elapsed_s": 11.4
+}

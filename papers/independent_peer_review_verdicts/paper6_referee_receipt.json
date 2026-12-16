@@ -237,8 +237,8 @@
       "round1_tex_lines": [469, 852],
       "round2_verified_lines": [470, 853],
       "round2_status": "VERIFIED_RESOLVED",
-      "summary": "Theorem 4.1 and Table 7 omitted per-host Wave-9 checker provenance (secondary-workstation 1de112d1 vs local-8core-workstation 5c35ba48) and §6.3 cross-reference.",
-      "resolution_verified": "Both Theorem 4.1 (L470) and Table 7 caption (L853) explicitly document secondary-workstation #4-8,#12 (6 proofs via 1de112d1) vs local-8core-workstation #1-3,#9-11,#13-15 (9 proofs via 5c35ba48, short headers unaffected by N4_long_comment, cross-referencing §\\ref{subsec:canary-catch})."
+      "summary": "Theorem 4.1 and Table 7 omitted per-host Wave-9 checker provenance (workstation2 1de112d1 vs workstation1 5c35ba48) and §6.3 cross-reference.",
+      "resolution_verified": "Both Theorem 4.1 (L470) and Table 7 caption (L853) explicitly document workstation2 #4-8,#12 (6 proofs via 1de112d1) vs workstation1 #1-3,#9-11,#13-15 (9 proofs via 5c35ba48, short headers unaffected by N4_long_comment, cross-referencing §\\ref{subsec:canary-catch})."
     },
     {
       "id": "NIT-1",

@@ -4,7 +4,7 @@
 - **Role:** Wave-16 Hostile Soundness Referee #8 (`AGENTS.md` `SEC-INV-01..03`, `MATH-INV-01..04`, `solver-independent-validation`)
 - **Exclusive Output Root:** `outputs/wave16_20261214/soundness_referee_wave15_closures/`
 - **Machine-Readable Receipt:** [referee8_receipt.json](outputs/wave16_20261214/soundness_referee_wave15_closures/referee8_receipt.json)
-- **Strict Isolation Honored:** Zero shared code with `outputs/wave15_20261214/xmas10_and_c1a_closer/scripts/`; zero edits to Memgraph, git commits, `papers/`, `proposals/`, `outputs/proprietary-solver-engine/`, `outputs/wave15_20261214/`, or `outputs/wave13_20261213/`; zero compiled ELF binaries left on disk; zero `assert` statements across all `19` Python files in this audit tree.
+- **Strict Isolation Honored:** Zero shared code with `outputs/wave15_20261214/xmas10_and_c1a_closer/scripts/`; zero edits to Memgraph, git commits, `papers/`, `[CONFIDENTIAL_PROPOSALS_EXCLUDED]/`, `outputs/proprietary-solver-engine/`, `outputs/wave15_20261214/`, or `outputs/wave13_20261213/`; zero compiled ELF binaries left on disk; zero `assert` statements across all `19` Python files in this audit tree.
 
 ---
 

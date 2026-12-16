@@ -81,7 +81,7 @@
           "exact_obj": -497
         },
         "dual_bb_zero_trust_verified": {
-          "host": "secondary-workstation ([REDACTED_LAN_IP])",
+          "host": "workstation2 ([REDACTED_LAN_IP])",
           "python_mode": "python3 -O",
           "verifier": "scripts/verify_xmas10_bb_w15.py",
           "replay_source": "scripts/xmas10_half16_replay_hardened_v1_1.cpp",
@@ -187,7 +187,7 @@
         },
         "adversarial_forgery_canaries": {
           "script": "scripts/canary_c1a_w15.py",
-          "host": "secondary-workstation",
+          "host": "workstation2",
           "clean_runs_passed": "2/2 (std, -O)",
           "forged_runs_accepted": 0,
           "total_forged_runs": 12

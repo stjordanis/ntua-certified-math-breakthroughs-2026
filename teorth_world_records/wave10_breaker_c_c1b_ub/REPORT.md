@@ -1,9 +1,9 @@
 # Wave-10A Subagent 22 — Colab GPU Fleet Breaker C Report
 
 - **Date:** 2026-12-12
-- **Assigned Dedicated GPUs:** Colab `colab-gpu-worker` (Tesla T4, `w10_c1b_ub`) & Colab `colab-gpu-worker` (Tesla T4, `w10_kiss_tammes`)
-- **Zero-Interference Guarantee:** Exclusively used `colab-gpu-worker` and `colab-gpu-worker`; no other Colab accounts, Memgraph, `formal_math/`, `papers/`, or `proprietary-solver-workspace` touched.
-- **Session Teardown Verified:** Both `colab-gpu-worker` and `colab-gpu-worker` stopped and confirmed `No active sessions found on server.`
+- **Assigned Dedicated GPUs:** Colab `researcher` (Tesla T4, `w10_c1b_ub`) & Colab `colab-gpu-worker` (Tesla T4, `w10_kiss_tammes`)
+- **Zero-Interference Guarantee:** Exclusively used `researcher` and `colab-gpu-worker`; no other Colab accounts, Memgraph, `formal_math/`, `papers/`, or `proprietary-solver-workspace` touched.
+- **Session Teardown Verified:** Both `researcher` and `colab-gpu-worker` stopped and confirmed `No active sessions found on server.`
 - **Master Receipt:** [breaker_c_receipt.json](outputs/wave10_20261212/colab_gpu_breaker_c/breaker_c_receipt.json)
 
 ---
@@ -22,7 +22,7 @@
 
 ---
 
-## Track 1 (GPU 1: `colab-gpu-worker`): Erdős #36 ($C_{1b}$) Upper Bound World-Record Attack
+## Track 1 (GPU 1: `researcher`): Erdős #36 ($C_{1b}$) Upper Bound World-Record Attack
 
 ### 1.1 Provenance & Clean-Room Protocol
 - Live Dec 12, 2026 SOTA `[Qua2026]` (`0.380854896856520233*`, exact `98531018124013948604279905 / 258710125397530643387121664`) in [1b.md](corpora/open_problems_and_ai_2026/teorth_optimizationproblems/constants/1b.md) uses an $N = 6,848$ equal-cell step function with $D = 2^{40}$ published under the **MIT License** (`quantaegis-research/erdos-minimum-overlap` commit `97bf27abfaec021f64261efa9eeb62ecc5b39d09`, `construction.json` SHA-256 `5ebda505e14a5b4f1fa4601e7194c3c5dd2a340288978389ad2b713e413178ce`).

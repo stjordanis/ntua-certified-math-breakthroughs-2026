@@ -2,11 +2,11 @@
   "subagent": "Wave-10A Subagent 22: Colab GPU Fleet Breaker C",
   "date": "2026-12-12",
   "assigned_compute": {
-    "gpu_1": "Colab colab-gpu-worker (Tesla T4, session w10_c1b_ub)",
+    "gpu_1": "Colab researcher (Tesla T4, session w10_c1b_ub)",
     "gpu_2": "Colab colab-gpu-worker (Tesla T4, session w10_kiss_tammes)",
     "other_accounts_touched": [],
     "teardown_verified": {
-      "colab-gpu-worker": "No active sessions found on server.",
+      "researcher": "No active sessions found on server.",
       "colab-gpu-worker": "No active sessions found on server."
     }
   },

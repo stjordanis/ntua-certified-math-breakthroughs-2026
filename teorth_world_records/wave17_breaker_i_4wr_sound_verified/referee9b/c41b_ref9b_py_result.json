@@ -1,0 +1,140 @@
+{
+  "constant": "C_41b",
+  "direction": "UB",
+  "engine": "Ref9B Pure Python Exact Fraction",
+  "claimed_ub": "17263/10000",
+  "elementary_and_root": {
+    "R0_x": [
+      "-13/4",
+      "17/9"
+    ],
+    "uy0_req": [
+      "-1",
+      "8/9"
+    ],
+    "ranges": {
+      "L1": {
+        "ux_req": [
+          "-676/185",
+          "1768/1665"
+        ],
+        "uy_req": [
+          "-2729/740",
+          "208/185"
+        ]
+      },
+      "L2": {
+        "ux_req": [
+          "-17/4",
+          "289/185"
+        ],
+        "uy_req": [
+          "-338/185",
+          "17/9"
+        ]
+      },
+      "L3": {
+        "ux_req": [
+          "-676/185",
+          "1768/1665"
+        ],
+        "uy_req": [
+          "-1989/740",
+          "393/185"
+        ]
+      }
+    }
+  },
+  "case2_strip_lemma": {
+    "total_leaves": 390,
+    "target": "17/10",
+    "cases": {
+      "T_minus": {
+        "leaves": 244,
+        "max_ub_frac": "49306553347/29006315520",
+        "volume_exact_match": true
+      },
+      "T_plus": {
+        "leaves": 146,
+        "max_ub_frac": "135576541218841/79756721487872",
+        "volume_exact_match": true
+      }
+    }
+  },
+  "case3_tree_and_sample": {
+    "total_leaves": 3326641,
+    "counts": {
+      "junction_0x83": 21867,
+      "sap_0x80": 51314,
+      "enlargement_0x81": 290391,
+      "bm_0x82": 2963069
+    },
+    "max_depth": 67,
+    "volume_partition_exact_1": true,
+    "exact_fraction_sampled_leaves": 1098,
+    "sampled_by_type": {
+      "0x80": 44,
+      "0x81": 115,
+      "0x82": 909,
+      "0x83": 30
+    },
+    "max_sampled_ub_num_den": "1772842264545475839256394187877054689866879139185119129763451888263643/1026963275904971184222414347801567610399794349486210259765654399221760"
+  },
+  "positive_control": {
+    "witness_z": [
+      "-63/256",
+      "-789/2048",
+      "-4025/8192",
+      "-4431/4096",
+      "97/256",
+      "-4603/4096",
+      "2089/4096"
+    ],
+    "exact_area": "10246447094943239/5976560809017344"
+  },
+  "negative_controls_total": 8,
+  "negative_controls_rejected": 8,
+  "negative_controls": [
+    {
+      "name": "NC1_case2_too_tight_target",
+      "rejected": true,
+      "reason": "Case 2 T_minus leaf FAILED bound: 964355669831/599728234560 > 8/5"
+    },
+    {
+      "name": "NC2_case2_incomplete_root_box",
+      "rejected": true,
+      "reason": "Case 2 T_minus root box does not cover trapezoid domain"
+    },
+    {
+      "name": "NC3_case2_truncated_tree",
+      "rejected": true,
+      "reason": "Case 2 T_plus truncated tree stream"
+    },
+    {
+      "name": "NC4_case3_truncated_7d_tree",
+      "rejected": true,
+      "reason": "Truncated 7D binary tree stream"
+    },
+    {
+      "name": "NC5_case3_trailing_garbage_byte",
+      "rejected": true,
+      "reason": "Trailing bytes in 7D tree stream: consumed 12579419/12579420"
+    },
+    {
+      "name": "NC6_case3_too_tight_target_1p65",
+      "rejected": true,
+      "reason": "0x81 enlargement leaf FAILED: 1367355074167/820755726336 > 33/20"
+    },
+    {
+      "name": "NC7_forged_root_junction_leaf",
+      "rejected": true,
+      "reason": "0x83 junction leaf FAILED strict disjointness check"
+    },
+    {
+      "name": "NC8_forged_root_sap_leaf",
+      "rejected": true,
+      "reason": "0x80 SAP leaf FAILED: all 4 corners have both arms active"
+    }
+  ],
+  "elapsed_s": 155.59
+}

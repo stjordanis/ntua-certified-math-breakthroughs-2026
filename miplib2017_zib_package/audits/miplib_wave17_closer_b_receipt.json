@@ -1,0 +1,358 @@
+{
+  "wave": "wave17_20261214",
+  "role": "MIPLIB 2017 open-v31 Closer B",
+  "generated_utc": "2026-12-14T20:54:14Z",
+  "status": "COMPLETED_WITH_CERTIFIED_GLOBAL_OPTIMALITY_CLOSURE",
+  "breakthrough_closure": {
+    "instance": "neos-3695882-vesdre",
+    "tier_classification": "Tier 2 - Certified Finite Instance Exact Global Optimality (PE-grade)",
+    "open_v31": true,
+    "anthropic_v38": false,
+    "stylianos_s7": false,
+    "llm4mip_oct2026_status": "open",
+    "llm4mip_oct2026_dual": "517.4",
+    "llm4mip_oct2026_primal": "518.5",
+    "copt10h_dual": "-7522.4774",
+    "miplib_v38_solu_float64_note": "miplib2017-v38.solu lists 518.0526087188509 due to M=30000 * 1e-6 big-M integrality relaxation; exact 0-violation integer MIP optimum is strictly 518.5 (matching LLM4MIP exact-lattice convention)",
+    "raw_mps_gz_sha256": "d4659d6d0d325d2e1d9603da22265545f0e2e32f1ac88f901c416d8d663ede4f",
+    "raw_mps_decompressed_sha256": "76edcc47cf037cdc0f2e9d4b255e91e334eb93b6ca5e7747ba2aa60d21fadc7d",
+    "exact_opt_fraction": "1037/2",
+    "exact_opt_decimal": "518.5",
+    "lattice_step_fraction": "1/10",
+    "cutoff_excluded_fraction": "2592/5",
+    "worst_leaf_id": 30006,
+    "worst_leaf_lb_scaled": 5184004245,
+    "scale_divisor": 10000000,
+    "worst_leaf_lb_fraction": "5184004245/10000000",
+    "worst_leaf_lb_decimal": "518.4004245",
+    "strict_margin_above_cutoff": "0.0004245",
+    "solver_wall_seconds": 802.49,
+    "solver_workers": 6,
+    "tree_nodes_total": 31,
+    "tree_internal_branches": 15,
+    "tree_leaves_certified": 16,
+    "tree_open_nodes": 0,
+    "tree_max_depth": 7,
+    "total_sr_cuts_across_leaves": 205,
+    "primal_exact_verification": {
+      "rows_checked": 191504,
+      "cols_checked": 6135,
+      "binary_vars_checked": 5955,
+      "row_violations": 0,
+      "bound_violations": 0,
+      "integrality_violations": 0,
+      "exact_obj": "1037/2"
+    },
+    "zero_trust_independent_verification": {
+      "verifier_script": "scripts/verify_vesdre_bcp_certificate.py",
+      "independent_dp_source": "scripts/vesdre_replay_independent.cpp",
+      "independent_dp_properties": [
+        "ZERO heuristics",
+        "ZERO U==1500 shortcut",
+        "unclamped exact U",
+        "full exact Tilk-Irnich (E, rc_D, rc_U) dominance in 64-bit integer arithmetic"
+      ],
+      "python3_std_pass": true,
+      "python3_std_seconds": 42.09,
+      "python3_opt_O_pass": true,
+      "python3_opt_O_seconds": 40.447
+    },
+    "adversarial_canary_suite": {
+      "script": "scripts/canary_vesdre_verifier.py",
+      "clean_passed": 2,
+      "clean_total": 2,
+      "forged_accepted": 0,
+      "forged_rejected": 18,
+      "forged_total": 18,
+      "mutations_tested": [
+        "M1_inflate_leaf_claimed_lb",
+        "M2_positive_v_dual",
+        "M3_positive_sr_dual",
+        "M4_drop_leaf_10008",
+        "M5_corrupt_branch_path",
+        "M6_corrupt_pi_dual_live_dp",
+        "M7_forged_incumbent_obj",
+        "M8_duplicate_root_child",
+        "M9_corrupt_primal_route"
+      ],
+      "all_passed": true
+    }
+  },
+  "tier3_open_target_calibrations": {
+    "liu": {
+      "status": "open",
+      "standing": "[1074, 1076] (Anthropic v38 primal=1076; LLM4MIP [1074, 1082])",
+      "decision_reduction": "33 rotatable rectangles, all 66 sides even => 537x537 decision problem (area 287,298 vs 288,369, 0.3714% slack)",
+      "dual_probes": "Fekete-Schepers DFF <= 0.996286; 1D subset-sums hit all 523..537; integer-rotation 1D bar CG Z_V=535.05, Z_H=535.89 < 537",
+      "primal_probes": "SP-SA 78.3M evals (3.91M/s) => 544 (1088); CP-SA => 545 (1090)",
+      "daidalos_v2_2_est_core_hours": "2000-10000"
+    },
+    "milo-v13-4-3d-4-0": {
+      "status": "open (100% uncontested)",
+      "standing": "v38 primal=358152.2622, LLM4MIP_d=221230.41, COPT10h_d=253283.45",
+      "structure": "80-bar 4-bay 3D cantilevered truss, 48 DOFs, 80 binary vars, Euler buckling 75x thin-bar bound tightening, exact Z2 mirror symmetry (8 fixed + 36 pairs, y_0 >= y_4)",
+      "primal_probes": "SMW Rank-1 SA (115.8k/s) matched WR 358152.2621937090 (27/80 thick bars); exhaustive 2-drop+1-add (18,603 checks + 2.61M ILS) found 0 improvements",
+      "dual_probes": "Perspective Compliance SOCP root 34408.65 -> 64055.26 (0.06s); MOSEK 11.2.9 MISOCP 90s with Z2 symmetry reached 155473.53 (1,649 branches, 18.3 nodes/s)",
+      "daidalos_v2_2_est_core_hours": "500-2500"
+    },
+    "genus-g61-25": {
+      "status": "open (100% uncontested)",
+      "standing": "[-42, -40]",
+      "primal_probes": "Warm-40 rotation system extracted; 1+2-vertex SA 18.94M evals (540.9k/s, 35s) stayed at 40 faces",
+      "daidalos_v2_2_est_core_hours": "150-600"
+    },
+    "ns1690781": {
+      "status": "open (100% uncontested)",
+      "standing": "v38 primal=-929.7106, LLM4MIP_d=-932.7213 (0.32% gap)",
+      "structure": "4 project groups (16+24+20+8=68 projects x 40 periods), 161 linking period/NPV rows; HiGHS 12s dual=-1053.30 (0 nodes)",
+      "daidalos_v2_2_est_core_hours": "200-800"
+    },
+    "neos-1420790": {
+      "status": "open (100% uncontested)",
+      "standing": "v38 primal=3119.8051, LLM4MIP_d=3067.0673 (1.69% gap)",
+      "probes": "Root LP=2942.750002 (1.65s), 540 int vars, RCF at cutoff 3119.806 = 0",
+      "daidalos_v2_2_est_core_hours": "400-1500"
+    },
+    "supportcase41": {
+      "status": "open (100% uncontested)",
+      "standing": "v38 primal=32.000768, LLM4MIP_d=31.811145 (0.59% gap)",
+      "probes": "Root LP=28.000000 (3.40s), 2000 int vars, RCF at cutoff 32.0008 = 0",
+      "daidalos_v2_2_est_core_hours": "300-1200"
+    }
+  },
+  "hygiene_and_security_audit": {
+    "raw_instances_all_intact": true,
+    "raw_instances_count": 16,
+    "python_scripts_audited": 30,
+    "assert_statements_total": 0,
+    "sec_inv_violations_total": 0,
+    "elf_or_pe_binaries_in_output_dir": 0,
+    "elf_or_pe_binary_paths": [],
+    "tmp_binaries_cleaned": true,
+    "orphan_processes_count": 0
+  },
+  "deliverables": {
+    "REPORT.md": {
+      "size_bytes": 29615,
+      "sha256": "fe282fc7446b841b5760602006ad426d268e8673abc23b2e5c57d83557ca3732"
+    },
+    "standings_snapshot.json": {
+      "size_bytes": 9251,
+      "sha256": "7cefc3d28950089cea4912d830133c625d3281c16e75130216d2278101b12aaf"
+    },
+    "vesdre_opt_cert.json": {
+      "size_bytes": 59435,
+      "sha256": "7efe738f0852d63b611ab30cf7d7f1ace78ea725096f98110020ad969976257c"
+    },
+    "certificates/neos-3695882-vesdre_opt518_5_bcp_cert.json.gz": {
+      "size_bytes": 5254,
+      "sha256": "65505045818a60c9439d67ed7f22c69a19878a71ae1819e04ca563e06c923b96"
+    },
+    "certificates/neos-3695882-vesdre_exact_518_5.sol.gz": {
+      "size_bytes": 387,
+      "sha256": "c0ff216873ec5f4811bfc90afddcf65fff2cc8eba9770b254257dc3372639722"
+    },
+    "scripts/verify_vesdre_bcp_certificate.py": {
+      "size_bytes": 23420,
+      "sha256": "7938c5b7ae05a55caaaca87decf2d48466da7567eec4a807d44dd07e1976d560"
+    },
+    "scripts/vesdre_replay_independent.cpp": {
+      "size_bytes": 11298,
+      "sha256": "a053a980348d4e80dd8f68962cc28079826d33199f48f5283818e884befb047e"
+    },
+    "scripts/canary_vesdre_verifier.py": {
+      "size_bytes": 5000,
+      "sha256": "2930aed44b681e66d9ae0504a09c036fbbe245723ee12323a2c4ac4e48e27eb2"
+    },
+    "scripts/vesdre_parallel_closer_v2.py": {
+      "size_bytes": 26009,
+      "sha256": "8723b157963913b632c09d7a1231ba34c6ff5f24627d8513260a53ccd385bc8a"
+    },
+    "scripts/vesdre_ng_price.cpp": {
+      "size_bytes": 19386,
+      "sha256": "cfa31e99d8494af0e2d32e00adbc6b9f8250e1c181d9f86911e8f6659ce79c39"
+    },
+    "scripts/export_vesdre_sol.py": {
+      "size_bytes": 2345,
+      "sha256": "a9193b462728d3c54a81efce069d44c624cc822044fc003e07926010d225f4ef"
+    }
+  },
+  "raw_instances": {
+    "core2586-950": {
+      "path": "outputs/wave13_20261213/miplib_open_closer/instances/core2586-950.mps.gz",
+      "size_bytes": 493918,
+      "sha256": "a906fd42549287b0604e682167fe867f81ba2b41c2ed76ec4f2fa8e24f5f6dc5",
+      "intact": true,
+      "open_v31": true,
+      "anthropic_v38": false,
+      "llm4mip_dual": "937",
+      "llm4mip_primal": "944",
+      "copt10h_dual": "937.490655"
+    },
+    "genus-g61-25": {
+      "path": "outputs/wave13_20261213/miplib_open_closer/instances/genus-g61-25.mps.gz",
+      "size_bytes": 1908223,
+      "sha256": "f601e791f656d3cd6769180cfcbbce22aedbfb411b439d012be90031ff5277b0",
+      "intact": true,
+      "open_v31": true,
+      "anthropic_v38": false,
+      "llm4mip_dual": "-42",
+      "llm4mip_primal": "-40",
+      "copt10h_dual": "-58"
+    },
+    "genus-sym-g62-2": {
+      "path": "outputs/wave13_20261213/miplib_open_closer/instances/genus-sym-g62-2.mps.gz",
+      "size_bytes": 1596247,
+      "sha256": "fa5e5a27ac21e571f6561fc9a26b6148f0c88276e656baf1cd51633cd3168d2e",
+      "intact": true,
+      "open_v31": true,
+      "anthropic_v38": false,
+      "llm4mip_dual": "-40",
+      "llm4mip_primal": "-38",
+      "copt10h_dual": "-54"
+    },
+    "hgms30": {
+      "path": "outputs/wave13_20261213/miplib_open_closer/instances/hgms30.mps.gz",
+      "size_bytes": 4751345,
+      "sha256": "91ac0cab026ee12ec1fb811d8c871d5061b22e38ab2ec2e403d79acea17e46b8",
+      "intact": true,
+      "open_v31": true,
+      "anthropic_v38": false,
+      "llm4mip_dual": "-44339.653641111276",
+      "llm4mip_primal": "-44338.7448126592095856289605428148148148148148",
+      "copt10h_dual": "-46112.9057"
+    },
+    "liu": {
+      "path": "outputs/wave13_20261213/miplib_open_closer/instances/liu.mps.gz",
+      "size_bytes": 54453,
+      "sha256": "50599cbd1c0ea27d88e97fb3a53f1aae3d240a095c8c7baaa1f1408290c8f85f",
+      "intact": true,
+      "open_v31": true,
+      "anthropic_v38": true,
+      "llm4mip_dual": "1074",
+      "llm4mip_primal": "1082",
+      "copt10h_dual": "560"
+    },
+    "milo-v13-4-3d-4-0": {
+      "path": "outputs/wave13_20261213/miplib_open_closer/instances/milo-v13-4-3d-4-0.mps.gz",
+      "size_bytes": 22588,
+      "sha256": "7d4aabe0b2c5d9f15e86b463851edfbdfbb413c5fb28c468306848b1790f81df",
+      "intact": true,
+      "open_v31": true,
+      "anthropic_v38": false,
+      "llm4mip_dual": "221230.41433552347",
+      "llm4mip_primal": "358152.26219370891",
+      "copt10h_dual": "253283.451"
+    },
+    "neos-1420790": {
+      "path": "outputs/wave13_20261213/miplib_open_closer/instances/neos-1420790.mps.gz",
+      "size_bytes": 73471,
+      "sha256": "ad7bceb13076684ac185803cd88fc3bbc25a527b638ab136432d224fff2e082a",
+      "intact": true,
+      "open_v31": true,
+      "anthropic_v38": false,
+      "llm4mip_dual": "3067.067291069953",
+      "llm4mip_primal": "3119.806001594",
+      "copt10h_dual": "3003.05309"
+    },
+    "neos-3355323-arnon": {
+      "path": "outputs/wave13_20261213/miplib_open_closer/instances/neos-3355323-arnon.mps.gz",
+      "size_bytes": 405587,
+      "sha256": "79c32f6dfc7a1784ece68d4024eae739784b9c69adfc94ef7222a35cdacda5d7",
+      "intact": true,
+      "open_v31": true,
+      "anthropic_v38": false,
+      "llm4mip_dual": null,
+      "llm4mip_primal": null,
+      "copt10h_dual": "0"
+    },
+    "neos-3695882-vesdre": {
+      "path": "outputs/wave13_20261213/miplib_open_closer/instances/neos-3695882-vesdre.mps.gz",
+      "size_bytes": 3141364,
+      "sha256": "d4659d6d0d325d2e1d9603da22265545f0e2e32f1ac88f901c416d8d663ede4f",
+      "intact": true,
+      "open_v31": true,
+      "anthropic_v38": false,
+      "llm4mip_dual": "517.4",
+      "llm4mip_primal": "518.5",
+      "copt10h_dual": "-7522.4774"
+    },
+    "ns1690781": {
+      "path": "outputs/wave13_20261213/miplib_open_closer/instances/ns1690781.mps.gz",
+      "size_bytes": 917431,
+      "sha256": "73491752fd5ef563322b8a26c4040b1925c80b56e8ef33f76c9c19e362b693e1",
+      "intact": true,
+      "open_v31": true,
+      "anthropic_v38": false,
+      "llm4mip_dual": "-932.7213054566289",
+      "llm4mip_primal": "-928.1888286539681",
+      "copt10h_dual": "-1022.68453"
+    },
+    "pb-grow22": {
+      "path": "outputs/wave13_20261213/miplib_open_closer/instances/pb-grow22.mps.gz",
+      "size_bytes": 712644,
+      "sha256": "6407df50ac88f9130f810d7285bd06a41f1894404d82950b86f0e9e1c26ee2bc",
+      "intact": true,
+      "open_v31": true,
+      "anthropic_v38": true,
+      "llm4mip_dual": "-449546",
+      "llm4mip_primal": "-449536",
+      "copt10h_dual": "-449587.303"
+    },
+    "rmine11": {
+      "path": "outputs/wave13_20261213/miplib_open_closer/instances/rmine11.mps.gz",
+      "size_bytes": 1415416,
+      "sha256": "c78691fd9a3aba94f6a74cc62701e41f42d086125dd586bbd96f6d067aafafb1",
+      "intact": true,
+      "open_v31": true,
+      "anthropic_v38": false,
+      "llm4mip_dual": "-2521.353274311517894",
+      "llm4mip_primal": "-2508.404143999999991662",
+      "copt10h_dual": "-2509.7041"
+    },
+    "snp-06-004-052": {
+      "path": "outputs/wave13_20261213/miplib_open_closer/instances/snp-06-004-052.mps.gz",
+      "size_bytes": 5313031,
+      "sha256": "0aba3d3cfb5e4bbcaf78613a2786abed089478ae1d977014143d68550ab50bce",
+      "intact": true,
+      "open_v31": true,
+      "anthropic_v38": false,
+      "llm4mip_dual": "1869530183.5742903",
+      "llm4mip_primal": "1869531794.24497734141876132645546088912270632",
+      "copt10h_dual": "1869529780"
+    },
+    "supportcase41": {
+      "path": "outputs/wave13_20261213/miplib_open_closer/instances/supportcase41.mps.gz",
+      "size_bytes": 899208,
+      "sha256": "114d12f6095afafcb507277dc6f6c8b21bea436e20c5a96eb91ac94cfc63299a",
+      "intact": true,
+      "open_v31": true,
+      "anthropic_v38": false,
+      "llm4mip_dual": "31.81114546990636",
+      "llm4mip_primal": "32.0007683248472060879745287082085960948652024",
+      "copt10h_dual": "28"
+    },
+    "xmas10-2": {
+      "path": "outputs/wave13_20261213/miplib_open_closer/instances/xmas10-2.mps.gz",
+      "size_bytes": 190983,
+      "sha256": "6d47c225fcef5745db70fd0f6adbeafc6a0b23f6edbd253be895c16042e5ee45",
+      "intact": true,
+      "open_v31": true,
+      "anthropic_v38": false,
+      "llm4mip_dual": "-515",
+      "llm4mip_primal": "-497",
+      "copt10h_dual": "-515.926191"
+    },
+    "xmas10": {
+      "path": "outputs/wave13_20261213/miplib_open_closer/instances/xmas10.mps.gz",
+      "size_bytes": 226412,
+      "sha256": "145390d17984c22c426e82b45f63ede4e311f5f064a1e99c3222b9fee87ef414",
+      "intact": true,
+      "open_v31": true,
+      "anthropic_v38": false,
+      "llm4mip_dual": "-507",
+      "llm4mip_primal": "-497",
+      "copt10h_dual": "-516.336258"
+    }
+  }
+}

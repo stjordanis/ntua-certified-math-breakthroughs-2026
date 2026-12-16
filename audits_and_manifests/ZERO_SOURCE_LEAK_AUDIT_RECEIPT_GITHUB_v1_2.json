@@ -1,0 +1,33 @@
+{
+  "audit_utc": "2026-12-16T07:28:13.581085+00:00",
+  "status": "CLEAN_ZERO_LEAK",
+  "violations_count": 0,
+  "violations": [],
+  "total_files": 599,
+  "total_bytes": 120198990,
+  "total_mib": 114.631,
+  "largest_file": {
+    "path": "teorth_world_records/wave15_c1a_1403_wr_sound_verified/c1a_1403_super_certs.json.gz",
+    "bytes": 22672273
+  },
+  "largest_file_mib": 21.622,
+  "all_files_under_50_mib": true,
+  "text_files_scanned": 571,
+  "jl_whitelisted_verifiers_checked": 6,
+  "json_files_validated": 233,
+  "pdfs_scanned_via_pdftotext": 11,
+  "lean4_audit": {
+    "modules_count": 125,
+    "total_lines": 91941,
+    "theorem_and_lemma_decls": 2722,
+    "print_axioms_statements_in_code": 1267,
+    "sorry_admit_native_decide_count": 0
+  },
+  "hardened_verifiers_ast_audit": {
+    "python_files_checked": 21,
+    "assert_statements_found": 0
+  },
+  "version": "1.2",
+  "zenodo_v1_2_doi": "[ZENODO_V1_2_DOI_AFTER_UPLOAD]",
+  "zenodo_concept_doi": "10.5281/zenodo.25161966"
+}

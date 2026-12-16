@@ -69,7 +69,7 @@
         "gz_size_bytes": 2316764,
         "gz_sha256": "2266d6f924288b67da3e049536b34c691fbcc2647249c446e4e7f45746305d75",
         "method": "Strengthened corner-clique short-walk formulation (L=9, 3,072 walks, 684 corners, needed_bonus=172 for F>=40) + custom corner-branching exact B&B across 24/24 subtrees",
-        "solve_host": "local-8core-workstation (8 cores)",
+        "solve_host": "workstation1 (8 cores)",
         "solve_wall_sec": 251.0,
         "tree_stats": {
           "subtrees": 24,
@@ -200,10 +200,10 @@
           "const_term_scaled": 1543401,
           "strip_vals_scaled": [270427939, 226346989],
           "certified_dual": -498,
-          "solve_host": "local-8core-workstation (8 cores)",
+          "solve_host": "workstation1 (8 cores)",
           "solve_wall_sec": 1601.802,
           "independently_verified_both_mps": true,
-          "verify_host": "secondary-workstation (1 core textbook std::unordered_map replay)",
+          "verify_host": "workstation2 (1 core textbook std::unordered_map replay)",
           "verify_sec": {"xmas10_std": 969.16, "xmas10-2_O": 967.63},
           "verifier_script": "outputs/wave13_20261213/miplib_open_closer/scripts/verify_xmas10_certificate.py",
           "verifier_sha256": "f4dfe1788941e2804794f02f6b833c469333e16e56bc457c0cee29ca7feed1ae",
@@ -226,7 +226,7 @@
           "strip_vals_scaled": [270346637, 226310703],
           "certified_dual": -498,
           "bundle_model_lower_bound": 498.1869,
-          "solve_host": "local-8core-workstation (8 cores)",
+          "solve_host": "workstation1 (8 cores)",
           "solve_wall_sec": 1231.052,
           "independently_verified_both_mps": false,
           "note": "Same integer floor OPT >= -498 as independently verified tr_cert; pins the un-branched 16+14 Lagrangian dual optimum tightly inside [498.1869, 498.219278], proving that closing the final 1-unit gap [-498, -497] requires cross-seam cycle cuts or seam branching (DAIDALOS/ARIS 2-4h budget)."
@@ -243,7 +243,7 @@
       "llm4mip": "open (p=-40, d=-42, copt10h=-58)",
       "mps_sha256": "f601e791f656d3cd6769180cfcbbce22aedbfb411b439d012be90031ff5277b0",
       "primal_sol3_sha256": "046e705a0eddcbd66ad62a3df04c6490d26a5c155f5685d1585f9762db03f6c9",
-      "key_findings": "Verified 100% raw MPS soundness (|V|=60, |E|=118, |Aut|=1). Compact deg>=6 + 15 clique-cut rounds reduced LP from 211.29 to 206.33 vs needed=184 (gap=22.33). 90s B&B calibration on local-8core-workstation: 306 nodes, 146/146 integer leaves, 11.0 LP/s, max_depth=30. SA primal hunt reached 38 faces.",
+      "key_findings": "Verified 100% raw MPS soundness (|V|=60, |E|=118, |Aut|=1). Compact deg>=6 + 15 clique-cut rounds reduced LP from 211.29 to 206.33 vs needed=184 (gap=22.33). 90s B&B calibration on workstation1: 306 nodes, 146/146 integer leaves, 11.0 LP/s, max_depth=30. SA primal hunt reached 38 faces.",
       "daidalos_estimate": "Medium HPC (~150-600 CPU core-h) for WP8-Expansion."
     },
     {
@@ -263,7 +263,7 @@
       "anthropic_v38": true,
       "llm4mip": "open (p=1082, d=1074, copt10h=560; Anthropic v38 p=1076)",
       "mps_sha256": "50599cbd1c0ea27d88e97fb3a53f1aae3d240a095c8c7baaa1f1408290c8f85f",
-      "key_findings": "Exact 33-rectangle rotatable square packing (M=8398, total area 1,149,192). PROVED EXACT PARITY THEOREM: all 66 rectangle side lengths are even => every minimal enclosing square side S* is even => S=1075 is impossible, collapsing the open interval [1074, 1076] to a single 537x537 decision problem (after halving all coordinates). 1D-bar CG LP = 535.4148. OR-Tools CP-SAT AddNoOverlap2D+AddCumulative+D4 (4 cores local-8core-workstation): S=1074 UNKNOWN (300s, 972,775 confl), S=1076 UNKNOWN (90s, 251,759 confl).",
+      "key_findings": "Exact 33-rectangle rotatable square packing (M=8398, total area 1,149,192). PROVED EXACT PARITY THEOREM: all 66 rectangle side lengths are even => every minimal enclosing square side S* is even => S=1075 is impossible, collapsing the open interval [1074, 1076] to a single 537x537 decision problem (after halving all coordinates). 1D-bar CG LP = 535.4148. OR-Tools CP-SAT AddNoOverlap2D+AddCumulative+D4 (4 cores workstation1): S=1074 UNKNOWN (300s, 972,775 confl), S=1076 UNKNOWN (90s, 251,759 confl).",
       "daidalos_estimate": "Secondary scout (touched by Anthropic v38 primal); geometric packing CP-SAT/SAT decision problem."
     },
     {
@@ -304,7 +304,7 @@
       "anthropic_v38": false,
       "llm4mip": "open (p=-2508.404, d=-2521.353, copt10h=-2509.704)",
       "mps_sha256": "c78691fd9a3aba94f6a74cc62701e41f42d086125dd586bbd96f6d067aafafb1",
-      "key_findings": "180s HiGHS scout on local-8core-workstation: 2 nodes, dual=-2522.05."
+      "key_findings": "180s HiGHS scout on workstation1: 2 nodes, dual=-2522.05."
     },
     {
       "instance": "ns1690781",
@@ -314,7 +314,7 @@
       "llm4mip": "open (p=-928.189, d=-932.721, copt10h=-1022.685)",
       "mps_sha256": "73491752fd5ef563322b8a26c4040b1925c80b56e8ef33f76c9c19e362b693e1",
       "decompressed_mps_sha256_prefix16": "d11c31844cad9fa2",
-      "key_findings": "180s HiGHS scout on local-8core-workstation: 105 nodes, dual=-1027.42."
+      "key_findings": "180s HiGHS scout on workstation1: 105 nodes, dual=-1027.42."
     },
     {
       "instance": "hgms30",
@@ -324,7 +324,7 @@
       "llm4mip": "open (p=-44338.745, d=-44339.654, copt10h=-46112.906)",
       "mps_sha256": "91ac0cab026ee12ec1fb811d8c871d5061b22e38ab2ec2e403d79acea17e46b8",
       "decompressed_mps_sha256_prefix16": "34b759020e24a86b",
-      "key_findings": "180s HiGHS scout on local-8core-workstation: 0 nodes, dual=-53260.69."
+      "key_findings": "180s HiGHS scout on workstation1: 0 nodes, dual=-53260.69."
     },
     {
       "instance": "neos-3695882-vesdre",
@@ -334,17 +334,17 @@
       "llm4mip": "open (p=518.5, d=517.4, copt10h=-7522.477)",
       "mps_sha256": "d4659d6d0d325d2e1d9603da22265545f0e2e32f1ac88f901c416d8d663ede4f",
       "decompressed_mps_sha256_prefix16": "76edcc47cf037cdc",
-      "key_findings": "180s HiGHS scout on local-8core-workstation: 0 nodes, dual=-155933.5."
+      "key_findings": "180s HiGHS scout on workstation1: 0 nodes, dual=-155933.5."
     }
   ],
   "zero_orphan_cleanup_receipt": {
     "checked_at_utc": "2026-12-13T14:09:00Z",
-    "local-8core-workstation": {
+    "workstation1": {
       "stray_logs_removed": "[REDACTED_LOCAL_HOME]",
       "running_wave13_processes": 0,
       "status": "WORKSTATION_1_ZERO_ORPHANS_VERIFIED (only desktop daemons redshift-gtk, solaar, update-manager)"
     },
-    "secondary-workstation": {
+    "workstation2": {
       "running_wave13_processes": 0,
       "status": "WORKSTATION_2_ZERO_ORPHANS_VERIFIED"
     },

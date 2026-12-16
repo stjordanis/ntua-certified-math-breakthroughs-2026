@@ -1,0 +1,182 @@
+{
+  "referee_id": "wave17_hostile_soundness_referee_9a",
+  "timestamp_utc": "2026-12-14T21:55:16Z",
+  "instance": "neos-3695882-vesdre",
+  "claimed_opt_exact": "1037/2",
+  "claimed_opt_decimal": "518.5",
+  "verdict": "SOUND_VERIFIED",
+  "math_inv_01_tier": "Tier 2 (Certified Finite Instance Exact Zero-Violation Global Optimality)",
+  "epistemic_scope": "Exact zero-violation MIP (x in {0,1}^5955, 0 tolerance); does not bound 1e-6-infeasible float64 M=30000 big-M relaxations below 518.5",
+  "zero_shared_code_verified": true,
+  "immutable_input_hashes": {
+    "mps_gz_size": 3141364,
+    "mps_gz_sha256": "d4659d6d0d325d2e1d9603da22265545f0e2e32f1ac88f901c416d8d663ede4f",
+    "mps_decompressed_size": 22972067,
+    "mps_decompressed_sha256": "76edcc47cf037cdc0f2e9d4b255e91e334eb93b6ca5e7747ba2aa60d21fadc7d",
+    "cert_gz_size": 5254,
+    "cert_gz_sha256": "65505045818a60c9439d67ed7f22c69a19878a71ae1819e04ca563e06c923b96",
+    "cert_decompressed_size": 59435,
+    "cert_decompressed_sha256": "7efe738f0852d63b611ab30cf7d7f1ace78ea725096f98110020ad969976257c",
+    "sol_gz_size": 387,
+    "sol_gz_sha256": "c0ff216873ec5f4811bfc90afddcf65fff2cc8eba9770b254257dc3372639722",
+    "sol_decompressed_size": 815,
+    "sol_decompressed_sha256": "089269eaf990caa239a8ba9a6f96ae02eb0acc0d02598a7aadce7e9ccd6e56bb"
+  },
+  "post_audit_hash_drift": false,
+  "primal_audit": {
+    "compressed_size": 387,
+    "compressed_sha256": "c0ff216873ec5f4811bfc90afddcf65fff2cc8eba9770b254257dc3372639722",
+    "decompressed_size": 815,
+    "decompressed_sha256": "089269eaf990caa239a8ba9a6f96ae02eb0acc0d02598a7aadce7e9ccd6e56bb",
+    "exact_obj_fraction": "1037/2",
+    "exact_obj_decimal": "518.5",
+    "row_violations": 0,
+    "bound_violations": 0,
+    "integrality_violations": 0,
+    "nonzero_vars_in_sol": 83,
+    "verify_seconds": 1.2945667209569365
+  },
+  "tu_and_01_lattice_proof": {
+    "total_constraint_rows": 191504,
+    "tu_difference_rows_plus1_minus1": 5955,
+    "tu_unit_rows_plus1_or_minus1": 205,
+    "zero_continuous_rows": 185344,
+    "total_nnz_verified_tenth_lattice": 598125,
+    "all_rhs_verified_tenth_lattice": true,
+    "all_bounds_verified_tenth_lattice": true,
+    "cont_vars_pointed_nonneg": true,
+    "all_cust_cust_travel_strictly_positive": true,
+    "big_m_non_interference_verified": true,
+    "max_customer_upper_tw_tenths": 2990,
+    "max_customer_lower_tw_tenths": 1500,
+    "max_travel_tenths": 615,
+    "binary_row_breakdown": {
+      "depot_out_eq_1": 5,
+      "cust_in_eq_1": 34,
+      "flow_cons_in_minus_out": 170,
+      "subtour_2_cycle": 5610,
+      "subtour_3_cycle": 179520,
+      "capacity_le_Q": 5
+    }
+  },
+  "tree_and_sr_audit": {
+    "total_tree_nodes": 31,
+    "internal_branches": 15,
+    "leaves_count": 16,
+    "max_depth": 7,
+    "partition_measure": "1/1",
+    "total_sr_cuts": 205,
+    "duplicate_sr_subsets_within_same_leaf": 0,
+    "incumbent_routes_match_sol_gz": true
+  },
+  "edu_vs_bellman_ford_crosscheck": {
+    "incumbent_routes_dur10_sum": 5185,
+    "random_routes_tested": 2000,
+    "random_feasible_routes_tested": 1255,
+    "mismatches": 0
+  },
+  "clean_verification_runs": {
+    "python3": {
+      "verdict": "SOUND_VERIFIED",
+      "python_optimize_flag": 0,
+      "total_seconds": 25.091,
+      "dp_replay_seconds": 6.613,
+      "worst_independent_lb_scaled": 5184004245,
+      "worst_margin_above_518_4_scaled": 4245,
+      "exact_leaf_matches": "16/16"
+    },
+    "python3_O": {
+      "verdict": "SOUND_VERIFIED",
+      "python_optimize_flag": 1,
+      "total_seconds": 22.023,
+      "dp_replay_seconds": 6.544,
+      "worst_independent_lb_scaled": 5184004245,
+      "worst_margin_above_518_4_scaled": 4245,
+      "exact_leaf_matches": "16/16"
+    }
+  },
+  "zero_bwd_brute_force_spot_checks": [
+    {
+      "node_id": 30006,
+      "cert_min_rc": -2,
+      "rhs_dual": 5184004255,
+      "true_lag_lb": 5184004245,
+      "labels_generated": 49537605,
+      "labels_kept": 3710763,
+      "seconds": 28.678
+    },
+    {
+      "node_id": 30008,
+      "cert_min_rc": 0,
+      "rhs_dual": 5184007194,
+      "true_lag_lb": 5184007194,
+      "labels_generated": 32929612,
+      "labels_kept": 2525036,
+      "seconds": 19.558
+    }
+  ],
+  "hostile_negative_controls": {
+    "distinct_attacks": 14,
+    "total_forged_runs": 28,
+    "forged_rejected": 28,
+    "forged_accepted": 0,
+    "semantic_diagnostic_matches": 28,
+    "all_forgeries_rejected": true
+  },
+  "non_fatal_prose_clarifications_on_closer_report": [
+    "Certificate relies on sound ng+prev memory transition M_new = (M & ng_nbr[v]) | {v} | {u}, not bare ng-routes without |{u}; strictly sound because M_new subset-of visited(P).",
+    "Raw MPS customer demands q_i are tenths in (1/10)Z_{>0} (sum=111.8, scaled 10*q_i in {10..150}, 10*Q=250), not raw integers.",
+    "Raw MPS depot arrival times T_{k,0}, T_{k,35} have domain [0, +inf) with no upper bound (optimal witness has T_{3,35}=196.2); 150.0 is max_{i in 1..34} e_i."
+  ],
+  "hygiene_and_security": {
+    "assert_count": 0,
+    "sec_inv_violations_count": 0,
+    "elf_pe_binaries_in_repo": 0,
+    "tmp_leftover_files": 0,
+    "orphan_processes": 0,
+    "ast_files_audited": [
+      "referee9a_audit_core.py",
+      "referee9a_finalize.py",
+      "referee9a_full_verifier.py",
+      "referee9a_negative_controls.py"
+    ]
+  },
+  "deliverable_hashes": {
+    "HOSTILE_REFEREE_9A_REPORT.md": {
+      "size_bytes": 23891,
+      "sha256": "40d82fd50b5664a92050f2987be046524e6725a730bba4d6ccb7f5a3d6d18913"
+    },
+    "referee9a_audit_core.py": {
+      "size_bytes": 38122,
+      "sha256": "9fcf0175dbd4eb7233b6df66848c2c3c87c828ac57719aa475322bdf4e31958e"
+    },
+    "referee9a_exact_dp.cpp": {
+      "size_bytes": 26285,
+      "sha256": "5868342ba097092ff523b78ea78e6191d97b19fa1349f302d8a0658d2cad3779"
+    },
+    "referee9a_full_verifier.py": {
+      "size_bytes": 16793,
+      "sha256": "54a40d40a72d4391b0697d1a685ba397d9b4fd20033a854572b18bc3379d8892"
+    },
+    "referee9a_negative_controls.py": {
+      "size_bytes": 15335,
+      "sha256": "992e78281f0b9e8f684b8f761c5d83e89dc7971f7b86418bd178fb255a865e05"
+    },
+    "referee9a_finalize.py": {
+      "size_bytes": 11874,
+      "sha256": "fe9c4a2089ff9dd895cd71cb19c6884cec8fb0e0ad8e786acfe690bc27754183"
+    },
+    "clean_run_py3.json": {
+      "size_bytes": 11426,
+      "sha256": "a5edfd83590778b83491911877dde3a630a3566ff4ff9523d1bbb2868f5b10d9"
+    },
+    "clean_run_py3_O.json": {
+      "size_bytes": 11426,
+      "sha256": "c6f083bf6e8418549a3d86e9a58977e2954d31e80d50d4713a0698c60c5282ac"
+    },
+    "negative_controls_results.json": {
+      "size_bytes": 13461,
+      "sha256": "619e5d5e0151a341d13165315a3afe60f30bb4c412608acd8ff5059637ba54be"
+    }
+  }
+}

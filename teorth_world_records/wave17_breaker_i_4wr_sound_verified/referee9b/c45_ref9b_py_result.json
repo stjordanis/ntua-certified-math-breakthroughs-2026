@@ -1,0 +1,71 @@
+{
+  "constant": "C_45",
+  "direction": "UB",
+  "engine": "Ref9B Pure Python Exact int/Fraction W=2^96 Interval",
+  "verdict": "SOUND_VERIFIED",
+  "claimed_ub": "122313/250000",
+  "verification": {
+    "total_primes_verified": 5177,
+    "core_primes": 4,
+    "layer1_primes": 53,
+    "tail_primes": 5120,
+    "tail_sizes_by_dS": {
+      "2": 177,
+      "4": 188,
+      "12": 194
+    },
+    "certified_outward_ub_12d": "0.489214894668",
+    "claimed_ub": "122313/250000",
+    "beats_claimed_ub": true,
+    "positive_controls": {
+      "pc1_mod24_exact_diff": 0,
+      "pc2_g44_cu_vs_bitmask_diff": 0,
+      "pc3_ln2_verified": true
+    }
+  },
+  "negative_controls_total": 8,
+  "negative_controls_rejected": 8,
+  "negative_controls": [
+    {
+      "name": "NC1_claim_not_below_live_record",
+      "rejected": true,
+      "reason": "Claimed UB 2447/5000 does not beat live record 4893546741227/10000000000000"
+    },
+    {
+      "name": "NC2_claim_tighter_than_computed_ub",
+      "rejected": true,
+      "reason": "Certified UB 755812144992625320328652608265/1544949169028154583074107031552 exceeds claimed UB 244607/500000"
+    },
+    {
+      "name": "NC3_duplicate_prime_across_layers",
+      "rejected": true,
+      "reason": "Duplicate prime 17 in tail_primes"
+    },
+    {
+      "name": "NC4_composite_fermat_pseudoprime_341",
+      "rejected": true,
+      "reason": "Composite number 341 injected in tail_primes"
+    },
+    {
+      "name": "NC5_carmichael_number_561",
+      "rejected": true,
+      "reason": "Composite number 561 injected in tail_primes"
+    },
+    {
+      "name": "NC6_non_minimal_multiplicative_order",
+      "rejected": true,
+      "reason": "Order 16 not minimal for q=17: 2^8 == 1 mod 17"
+    },
+    {
+      "name": "NC7_non_coprime_layer1_periods",
+      "rejected": true,
+      "reason": "Layer-1 groups G60 and G74 not coprime beyond 12"
+    },
+    {
+      "name": "NC8_order_not_dividing_group_period",
+      "rejected": true,
+      "reason": "Prime 257 order 16 does not divide group L=24"
+    }
+  ],
+  "elapsed_s": 224.26
+}

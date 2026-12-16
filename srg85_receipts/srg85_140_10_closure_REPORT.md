@@ -5,8 +5,8 @@
   - **28.315 GB (`28,315,243,271` bytes)** of strict-verified LRAT proofs across **15** machine-checked UNSAT certificates (`13` branch/sub-cube proofs closing all 4 remaining canonical half-leaves of `140/10`, `1` LRAT proof of the 10-cube partition tautology, and `1` `JordanSolver v62` `CleanRoomCertSAT` certified level-1 branch).
   - Every single proof passed `lrat-check-strict` with **exact line `"c VERIFIED"` and exit code `0`** (`0` `"NOT VERIFIED"` / `"FAILED"` lines, `0` SAT models found).
 - **Compute Fleet & Cleanup:**
-  - **`local-8core-workstation`** (`workstation-1`): Intel Core i7-4770K (4C/8T @ 3.50 GHz, 32 GiB RAM, Ubuntu 22.04.5 LTS) — **`ZERO_SOLVER_PROCESSES_WORKSTATION_1`** verified post-run.
-  - **`secondary-workstation`** (`workstation-2`): Intel Core i5-3330S (4C/4T @ 2.70 GHz, 8 GiB RAM, Ubuntu 24.04 LTS) — **`ZERO_SOLVER_PROCESSES_WORKSTATION_2`** verified post-run.
+  - **`workstation1`** (`researcher-workstation-1`): Intel Core i7-4770K (4C/8T @ 3.50 GHz, 32 GiB RAM, Ubuntu 22.04.5 LTS) — **`ZERO_SOLVER_PROCESSES_WORKSTATION_1`** verified post-run.
+  - **`workstation2`** (`workstation-2`): Intel Core i5-3330S (4C/4T @ 2.70 GHz, 8 GiB RAM, Ubuntu 24.04 LTS) — **`ZERO_SOLVER_PROCESSES_WORKSTATION_2`** verified post-run.
 - **Read-Only Source Integrity:** Zero modifications to `[REDACTED_PRIVATE_PATH]` or `[REDACTED_LOCAL_PATH]` (all SHA-256s verified unchanged), zero touches to Memgraph or `papers/`.
 - **Machine-Readable Receipt:** [closure_receipt.json](outputs/wave9_20261212/srg85_140_10_closure/closure_receipt.json)
 
@@ -58,35 +58,35 @@ An independent zero-trust Python auditor (`build_final_100pct_closure.py`, zero 
 | `base_140_10.cnf` (`250,614` vars, `2,466,565` clauses) | `d22af3fe43e5536b1b99bc8108db9436fd22e8b4c46712827b5b37d412454a65` | Exact canonical prefix `d22af3fe43e5536b` |
 | `extra_sb.py` | `a54f9c2c666a68a22221139c49a106ef2bb5589f78d54c65a88bda0156b003a4` | Exact match with read-only `[REDACTED_PRIVATE_PATH]` |
 | `L/q_140.txt` (read-only) | `e771e4bd374992495ab9a8a030d77b9b47a9b0fe69bc679e24ad6d00558eb19e` | Untouched |
-| `cadical` 3.1.0 (static, `local-8core-workstation` & `secondary-workstation`) | `8d4428624a4fa492c3948cd955e5c6f6d809be3ecc9b46a9181f9852a65edea2` | Exact match with `colab_id12/SHA256SUMS` |
-| `lrat-check-strict` (`local-8core-workstation`, GCC `-O3`) | `5c35ba481a5e81c6cac4116784562c85481de38e711baee261722df1c0873bfa` | Exact match with Wave 6 canary-verified binary |
-| `lrat-check-strict` (`secondary-workstation`, `colab_id12`) | `1de112d1578b95cffab1b3d4d6d53c89c57c28aca80120c3e896c5a199356035` | Exact match with `colab_id12/SHA256SUMS` |
+| `cadical` 3.1.0 (static, `workstation1` & `workstation2`) | `8d4428624a4fa492c3948cd955e5c6f6d809be3ecc9b46a9181f9852a65edea2` | Exact match with `colab_id12/SHA256SUMS` |
+| `lrat-check-strict` (`workstation1`, GCC `-O3`) | `5c35ba481a5e81c6cac4116784562c85481de38e711baee261722df1c0873bfa` | Exact match with Wave 6 canary-verified binary |
+| `lrat-check-strict` (`workstation2`, `colab_id12`) | `1de112d1578b95cffab1b3d4d6d53c89c57c28aca80120c3e896c5a199356035` | Exact match with `colab_id12/SHA256SUMS` |
 | `src/certsat.jl` (`JordanSolver v62` `CleanRoomCertSAT`) | `11366122af1b07d1e368194bfeadeb6015e144212aa76d6d85ffe6a4b6ff70c1` | Zero drift |
 
 ### 3B. All 13 Wave-9 Closure Proofs — CaDiCaL 3.1.0 (`--lrat --no-binary --modelalllits=true`) + `lrat-check-strict` (Zero-Disk FIFO Stream)
 
 | Proof # | Branch / Sub-Cube | Unit Literals | Host | CNF SHA-256 (prefix) | Solve Wall (s) | Conflicts (Rate) | Propagations | LRAT Bytes | LRAT SHA-256 (prefix) | Checker Verdict |
 |---:|---|---|---|---|---:|---:|---:|---:|---|---|
-| 1 | **`halfleaf_01011`** | *(halfleaf)* | `local-8core-workstation` | `32c13c895e7596c2` | `422.784` | `652,299` (`1,542.9/s`) | `1,101,682,012` | `518,454,195` | `463f9db238f53df0` | **`c VERIFIED` (rc=0)** |
-| 2 | **`halfleaf_11100`** | *(halfleaf)* | `local-8core-workstation` | `9bc8d3f68a4c296e` | `1,221.684` | `1,842,944` (`1,508.5/s`) | `3,129,522,281` | `1,508,288,041` | `9da2733bd95ec67c` | **`c VERIFIED` (rc=0)** |
-| 3 | **`halfleaf_01110`** | *(halfleaf)* | `local-8core-workstation` | `9aca2539abf6bb20` | `2,650.707` | `3,945,343` (`1,488.4/s`) | `6,155,046,838` | `2,894,493,948` | `6d7eb7b6054ca879` | **`c VERIFIED` (rc=0)** |
-| 4 | **`01101_c00`** | `122,-425` | `secondary-workstation` | `378716aa9fcecf73` | `1,687.968` | `2,168,341` (`1,284.6/s`) | `3,407,321,233` | `1,700,895,412` | `e107254d621c850a` | **`c VERIFIED` (rc=0)** |
-| 5 | **`01101_c01`** | `122,425,-426` | `secondary-workstation` | `483a1c2cda5b4973` | `1,670.507` | `1,901,165` (`1,138.1/s`) | `3,370,333,824` | `1,563,942,072` | `4b1bf544d40dbd0c` | **`c VERIFIED` (rc=0)** |
-| 6 | **`01101_c02`** | `122,425,426,-427` | `secondary-workstation` | `9de96c01c25c0c64` | `2,475.168` | `3,127,148` (`1,263.4/s`) | `5,155,169,082` | `2,540,778,765` | `d4c06b0f968a34bf` | **`c VERIFIED` (rc=0)** |
-| 7 | **`01101_c03`** | `122,425,426,427,-428` | `secondary-workstation` | `28d82ae82630ed6e` | `1,953.005` | `2,389,926` (`1,223.7/s`) | `4,093,047,077` | `1,892,964,345` | `e95cf67c9e384003` | **`c VERIFIED` (rc=0)** |
-| 8 | **`01101_c04`** | `122,425,426,427,428` | `secondary-workstation` | `d65eb1ea426dd513` | `1,610.775` | `1,729,797` (`1,073.9/s`) | `3,292,095,685` | `1,459,073,466` | `616a48b8e27c9c47` | **`c VERIFIED` (rc=0)** |
-| 9 | **`01101_c10`** | `-122,-425` | `local-8core-workstation` | `ffd0362bb9fbea5a` | `2,954.274` | `5,133,629` (`1,737.7/s`) | `7,058,272,541` | `3,594,913,451` | `5356d69df57fc4b0` | **`c VERIFIED` (rc=0)** |
-| 10 | **`01101_c11`** | `-122,425,-426` | `local-8core-workstation` | `37d301f7d6575989` | `2,618.708` | `4,279,440` (`1,634.2/s`) | `6,021,489,827` | `3,134,369,167` | `ad892bd0da1e7a29` | **`c VERIFIED` (rc=0)** |
-| 11 | **`01101_c12`** | `-122,425,426,-427` | `local-8core-workstation` | `519dd1b6b9ac3b01` | `2,063.704` | `4,729,283` (`2,291.6/s`) | `6,763,410,267` | `3,397,618,725` | `7b45dc13221116f9` | **`c VERIFIED` (rc=0)** |
-| 12 | **`01101_c13`** | `-122,425,426,427,-428` | `secondary-workstation` | `ec511af8cf04c57e` | `1,922.630` | `2,670,795` (`1,389.1/s`) | `3,767,798,450` | `1,870,988,545` | `5457ba2e4cbd77e3` | **`c VERIFIED` (rc=0)** |
-| 13 | **`01101_c14`** | `-122,425,426,427,428` | `local-8core-workstation` | `d7b1f6fbfcb5cb13` | `1,925.068` | `3,269,649` (`1,698.5/s`) | `4,740,925,601` | `2,238,123,673` | `ac0a86073fcc90cc` | **`c VERIFIED` (rc=0)** |
+| 1 | **`halfleaf_01011`** | *(halfleaf)* | `workstation1` | `32c13c895e7596c2` | `422.784` | `652,299` (`1,542.9/s`) | `1,101,682,012` | `518,454,195` | `463f9db238f53df0` | **`c VERIFIED` (rc=0)** |
+| 2 | **`halfleaf_11100`** | *(halfleaf)* | `workstation1` | `9bc8d3f68a4c296e` | `1,221.684` | `1,842,944` (`1,508.5/s`) | `3,129,522,281` | `1,508,288,041` | `9da2733bd95ec67c` | **`c VERIFIED` (rc=0)** |
+| 3 | **`halfleaf_01110`** | *(halfleaf)* | `workstation1` | `9aca2539abf6bb20` | `2,650.707` | `3,945,343` (`1,488.4/s`) | `6,155,046,838` | `2,894,493,948` | `6d7eb7b6054ca879` | **`c VERIFIED` (rc=0)** |
+| 4 | **`01101_c00`** | `122,-425` | `workstation2` | `378716aa9fcecf73` | `1,687.968` | `2,168,341` (`1,284.6/s`) | `3,407,321,233` | `1,700,895,412` | `e107254d621c850a` | **`c VERIFIED` (rc=0)** |
+| 5 | **`01101_c01`** | `122,425,-426` | `workstation2` | `483a1c2cda5b4973` | `1,670.507` | `1,901,165` (`1,138.1/s`) | `3,370,333,824` | `1,563,942,072` | `4b1bf544d40dbd0c` | **`c VERIFIED` (rc=0)** |
+| 6 | **`01101_c02`** | `122,425,426,-427` | `workstation2` | `9de96c01c25c0c64` | `2,475.168` | `3,127,148` (`1,263.4/s`) | `5,155,169,082` | `2,540,778,765` | `d4c06b0f968a34bf` | **`c VERIFIED` (rc=0)** |
+| 7 | **`01101_c03`** | `122,425,426,427,-428` | `workstation2` | `28d82ae82630ed6e` | `1,953.005` | `2,389,926` (`1,223.7/s`) | `4,093,047,077` | `1,892,964,345` | `e95cf67c9e384003` | **`c VERIFIED` (rc=0)** |
+| 8 | **`01101_c04`** | `122,425,426,427,428` | `workstation2` | `d65eb1ea426dd513` | `1,610.775` | `1,729,797` (`1,073.9/s`) | `3,292,095,685` | `1,459,073,466` | `616a48b8e27c9c47` | **`c VERIFIED` (rc=0)** |
+| 9 | **`01101_c10`** | `-122,-425` | `workstation1` | `ffd0362bb9fbea5a` | `2,954.274` | `5,133,629` (`1,737.7/s`) | `7,058,272,541` | `3,594,913,451` | `5356d69df57fc4b0` | **`c VERIFIED` (rc=0)** |
+| 10 | **`01101_c11`** | `-122,425,-426` | `workstation1` | `37d301f7d6575989` | `2,618.708` | `4,279,440` (`1,634.2/s`) | `6,021,489,827` | `3,134,369,167` | `ad892bd0da1e7a29` | **`c VERIFIED` (rc=0)** |
+| 11 | **`01101_c12`** | `-122,425,426,-427` | `workstation1` | `519dd1b6b9ac3b01` | `2,063.704` | `4,729,283` (`2,291.6/s`) | `6,763,410,267` | `3,397,618,725` | `7b45dc13221116f9` | **`c VERIFIED` (rc=0)** |
+| 12 | **`01101_c13`** | `-122,425,426,427,-428` | `workstation2` | `ec511af8cf04c57e` | `1,922.630` | `2,670,795` (`1,389.1/s`) | `3,767,798,450` | `1,870,988,545` | `5457ba2e4cbd77e3` | **`c VERIFIED` (rc=0)** |
+| 13 | **`01101_c14`** | `-122,425,426,427,428` | `workstation1` | `d7b1f6fbfcb5cb13` | `1,925.068` | `3,269,649` (`1,698.5/s`) | `4,740,925,601` | `2,238,123,673` | `ac0a86073fcc90cc` | **`c VERIFIED` (rc=0)** |
 | **SUM** | **All 13 Closure Proofs** | **100% of open `140/10`** | **8C** | — | **`25,176.982s` (`6.99` core-h)** | **`37,839,759`** | **`58,056,114,718`** | **`28,314,903,805` (`28.315 GB`)** | — | **13/13 `c VERIFIED` (rc=0)** |
 
 *Every single FIFO stream had `check_drain_s = 0.0s`, `tee_rc = 0`, and `broken_pipe = false`. Total process CPU time across all 13 closure proofs: `24,448.670s` (`6.79 CPU-hours`).*
 
 ### 3C. `JordanSolver v62` (`CleanRoomCertSAT`, `src/certsat.jl`) Certification & Side-by-Side Benchmark
 
-Run cleanly on 2 idle physical cores of `local-8core-workstation` (`julia -t2`, completely segregated from CaDiCaL runs):
+Run cleanly on 2 idle physical cores of `workstation1` (`julia -t2`, completely segregated from CaDiCaL runs):
 
 | Instance | Engine & Config | Solve / Check (s) | Conflicts / Props | LRAT Proof Size & SHA-256 (prefix) | Status |
 |---|---|---:|---:|---|---|
@@ -100,5 +100,5 @@ Run cleanly on 2 idle physical cores of `local-8core-workstation` (`julia -t2`, 
 - Master Machine-Readable Closure Receipt: [closure_receipt.json](outputs/wave9_20261212/srg85_140_10_closure/closure_receipt.json)
 - Negated-Disjunction Tautology CNF: [partition_01101_tautology_neg.cnf](outputs/wave9_20261212/srg85_140_10_closure/partition_01101_tautology_neg.cnf)
 - Tautology Audit Summary: [tautology_audit.json](outputs/wave9_20261212/srg85_140_10_closure/tautology_audit.json)
-- Raw `local-8core-workstation` Receipts: `outputs/wave9_20261212/srg85_140_10_closure/raw_workstation1/`
-- Raw `secondary-workstation` Receipts: `outputs/wave9_20261212/srg85_140_10_closure/raw_workstation2/`
+- Raw `workstation1` Receipts: `outputs/wave9_20261212/srg85_140_10_closure/raw_workstation1/`
+- Raw `workstation2` Receipts: `outputs/wave9_20261212/srg85_140_10_closure/raw_workstation2/`

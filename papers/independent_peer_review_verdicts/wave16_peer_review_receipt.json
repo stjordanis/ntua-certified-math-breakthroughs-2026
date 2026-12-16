@@ -149,7 +149,7 @@
       }
     },
     "proposals_suite_v2_2": {
-      "receipt_relative_path": "proposals/jordansolver_jordank_v2_20261213/proposal_suite_receipt.json",
+      "receipt_relative_path": "[CONFIDENTIAL_PROPOSAL_EXCLUDED]",
       "receipt_bytes": 17951,
       "receipt_sha256": "70d0c8fa1c50b4457d5a3193aed31c066267f252072929fc076f27872e003d61",
       "total_suite_files_on_disk": 28,
@@ -165,7 +165,7 @@
         "words_excl_pdf_and_receipt": 37058
       },
       "deck_pdf": {
-        "relative_path": "proposals/jordansolver_jordank_v2_20261213/deck_bundle2/JordanSolver_JordanK_Executive_Deck_v2.2.pdf",
+        "relative_path": "[CONFIDENTIAL_PROPOSAL_EXCLUDED]",
         "pages": 18,
         "page_size_pts": "1440 x 810 (16:9)",
         "bytes": 896686,
@@ -213,7 +213,7 @@
       "proprietary-db-engine_hits_all_28_files_and_deck_pdf": 0,
       "licence_trademark_memo_hits_all_28_files_and_deck_pdf": 0,
       "crs_lu_engine_hits_all_28_files_and_deck_pdf": 0,
-      "module_CleanRoomSolver_or_proprietary-solver-engine": 0,
+      "module_proprietary-solver-core_or_proprietary-solver-engine": 0,
       "stale_seven_verticals_in_outward_dossiers_slides_and_deck_pdf": 0,
       "unrendered_latex_md_garbage": 0,
       "status": "PASS"
@@ -257,7 +257,7 @@
   },
   "epistemic_and_harmony_checks": {
     "author_ntua_orcid_verified": true,
-    "jordansolver_jordank_rd_scoping_verified": true,
+    "jordansolver_proprietary-timeseries-engine_rd_scoping_verified": true,
     "eight_of_eight_hostile_referee_suites_sound_verified": true,
     "lean4_115_86368_1264_2642_harmony": true,
     "memgraph_1156809_2828626_57_harmony": true,

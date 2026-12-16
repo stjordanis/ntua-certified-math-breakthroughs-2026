@@ -1,9 +1,9 @@
 # Wave-10A Report: `srg(85,42,20,21)` Compact $D_5/Z_{10}$ `id:{0,4,8}` Tail Closure & `z10:refl:4` Orthogonal Strict-LRAT Spot-Check
 
 - **Generated (UTC):** `2026-12-12T21:41:04Z`
-- **Assigned Host:** `local-8core-workstation` (`workstation-1`, Intel Core i7-4770K 4C/8T @ 3.50 GHz, 32 GiB RAM, Ubuntu 22.04.5 LTS) — **`ZERO_SOLVER_PROCESSES_WORKSTATION_1`** & zero `/dev/shm/srg_*` leftovers verified post-run.
+- **Assigned Host:** `workstation1` (`researcher-workstation-1`, Intel Core i7-4770K 4C/8T @ 3.50 GHz, 32 GiB RAM, Ubuntu 22.04.5 LTS) — **`ZERO_SOLVER_PROCESSES_WORKSTATION_1`** & zero `/dev/shm/srg_*` leftovers verified post-run.
 - **Machine-Readable Receipt:** [closure_receipt.json](outputs/wave10_20261212/srg85_id048_tail/closure_receipt.json)
-- **Read-Only Source Integrity:** `[REDACTED_PRIVATE_PATH]` strictly unmodified (all 9 referenced upstream source/binary SHA-256s verified byte-identical); zero touches to `secondary-workstation`, Oracle ARM VM, Colab, Memgraph, `formal_math/`, or `papers/`.
+- **Read-Only Source Integrity:** `[REDACTED_PRIVATE_PATH]` strictly unmodified (all 9 referenced upstream source/binary SHA-256s verified byte-identical); zero touches to `workstation2`, Oracle ARM VM, Colab, Memgraph, `formal_math/`, or `papers/`.
 
 ## Executive Headlines
 
@@ -26,7 +26,7 @@
 ## 1. Epistemic Ground Truth & Soundness Audits (`MATH-INV-01..04`)
 
 - **Existence Settled:** `srg(85,42,20,21)` exists by H. Verma (`arXiv:2610.08893v1`, Oct 2026: 10 isomorphism classes with $|\mathrm{Aut}| \in \{21, 3, 1\}$, element orders only in $\{1, 3, 7\}$). None of Verma's graphs has an automorphism of order 2 or 5, so all UNSAT exclusions here are 100% consistent with Verma.
-- **Canary Audit Caught `5c35ba48` vs `1de112d1`:** Pre-flight execution of `search/lrat_canaries.sh` showed `local-8core-workstation`'s pre-existing `bin/lrat-check-strict` (`5c35ba48`) failed `N4_long_comment` (`rc=0`). We staged the patched static binary from `[REDACTED_PRIVATE_PATH]` (**`1de112d1578b95cffab1b3d4d6d53c89c57c28aca80120c3e896c5a199356035`**), which passed **7/7 canaries (`N1..N6` rejected, `P1` accepted)**, and verified **every single one of our 27 `UNSAT_VERIFIED` LRAT proofs** (`24` `z10:refl:4` CaDiCaL + `1` `z10:id:4 #38 Q#46` CaDiCaL + `2` `JordanSolver v62` `CleanRoomCertSAT`) directly with `1de112d1` asserting BOTH `checker_rc == 0` AND exact line `"c VERIFIED"` AND zero `"NOT VERIFIED"`/`"FAILED"` lines.
+- **Canary Audit Caught `5c35ba48` vs `1de112d1`:** Pre-flight execution of `search/lrat_canaries.sh` showed `workstation1`'s pre-existing `bin/lrat-check-strict` (`5c35ba48`) failed `N4_long_comment` (`rc=0`). We staged the patched static binary from `[REDACTED_PRIVATE_PATH]` (**`1de112d1578b95cffab1b3d4d6d53c89c57c28aca80120c3e896c5a199356035`**), which passed **7/7 canaries (`N1..N6` rejected, `P1` accepted)**, and verified **every single one of our 27 `UNSAT_VERIFIED` LRAT proofs** (`24` `z10:refl:4` CaDiCaL + `1` `z10:id:4 #38 Q#46` CaDiCaL + `2` `JordanSolver v62` `CleanRoomCertSAT`) directly with `1de112d1` asserting BOTH `checker_rc == 0` AND exact line `"c VERIFIED"` AND zero `"NOT VERIFIED"`/`"FAILED"` lines.
 - **`NOLE=1` Soundness Guard (No $E_2$/`le()` Trap):** Every single orbit-matrix lift CNF in Wave-10A enforced `NOLE=1` (omitting `le()` diagonal-type ordering whenever orbit matrices are deduplicated under $\mathcal{W}(e)$), completely avoiding the $E_2$/`le()` soundness trap discovered on `d5:refl:0 #14`.
 - **Why All Six Open `id:{0,4,8}` Cubes Resisted Kaggle:** Structural audit (`audit_e_structures.json`) revealed that **all six** cubes have every column of $e$ appearing with multiplicity 2, giving $|\mathcal{W}(e)| = 256$! Remarkably, `d5/z10:id:0 #4`, `d5/z10:id:4 #38`, and `d5:id:8 #79` all share the **exact same underlying $e$-multiset** (the `#91` $e$-multiset of `d5:id:16`!).
 
@@ -115,7 +115,7 @@ Every lift below used the exact unmodified `search/cube.py` command from `refl4f
 
 ## 4. Honest `JordanSolver v62` (`CleanRoomCertSAT`) vs `CaDiCaL 3.1.0` Comparison (`MATH-INV-03`)
 
-Executed on idle cores of `local-8core-workstation` with `--keep-proof` and independently checked by 7/7 canary-clean `1de112d1` `lrat-check-strict` (`certsat.jl` SHA-256 `11366122af1b07d1...`):
+Executed on idle cores of `workstation1` with `--keep-proof` and independently checked by 7/7 canary-clean `1de112d1` `lrat-check-strict` (`certsat.jl` SHA-256 `11366122af1b07d1...`):
 
 | Instance (`cube.py NOLE=1`) | CNF SHA-256 (prefix) | `JordanSolver v62` `CleanRoomCertSAT` (1T Julia) | `CaDiCaL 3.1.0` (8-worker C++) | `1de112d1` Strict Verdict |
 |---|---|---|---|---|
@@ -128,7 +128,7 @@ Executed on idle cores of `local-8core-workstation` with `--keep-proof` and inde
 
 ---
 
-## 5. Binary/Source Provenance & `local-8core-workstation` Cleanup Receipt
+## 5. Binary/Source Provenance & `workstation1` Cleanup Receipt
 
 | Artifact | SHA-256 |
 |---|---|
@@ -148,4 +148,4 @@ Executed on idle cores of `local-8core-workstation` with `--keep-proof` and inde
 | `om_check_nocap_jl` | `d23811314802eb4f5f977184a354090f0a25766c8df1319ac101f1ae315bacbe` |
 | `manifest_txt` | `f1fc02a6502f5cd0ae5359286580fb99a9cbfe0d5b1fa9fd755d38b265744a76` |
 
-- **Cleanup Status (`local-8core-workstation`):** `ZERO_SOLVER_PROCESSES_WORKSTATION_1` (`solver_processes_remaining = []`, `dev_shm_srg_leftovers = []`, all temporary `.cnf` and `.lrat` scratch files deleted).
+- **Cleanup Status (`workstation1`):** `ZERO_SOLVER_PROCESSES_WORKSTATION_1` (`solver_processes_remaining = []`, `dev_shm_srg_leftovers = []`, all temporary `.cnf` and `.lrat` scratch files deleted).

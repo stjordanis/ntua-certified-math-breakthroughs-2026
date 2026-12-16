@@ -1,0 +1,351 @@
+{
+  "schema_version": "wave17-breaker-i-receipt-v1",
+  "agent_role": "Wave-17 Untouched teorth/optimizationproblems World-Record Breaker I",
+  "generated_utc": "2026-12-15T02:53:29Z",
+  "workspace_dir": "outputs/wave17_20261214/teorth_breaker_i",
+  "summary": {
+    "certified_world_records": 4,
+    "distinct_untouched_constants": 4,
+    "epistemic_tier": "Tier 2 (Certified Unconditional Structural Bounds)",
+    "all_dual_or_triple_zero_float_verified": true,
+    "all_python_verifiers_pass_normal_and_O": true
+  },
+  "records": [
+    {
+      "record_index": 1,
+      "constant": "C_89d",
+      "name": "Ramsey multiplicity constant of K_7",
+      "direction": "LB",
+      "canonical_spec": "corpora/open_problems_and_ai_2026/teorth_optimizationproblems/constants/89d.md#L33",
+      "prior_live_bound": "1.69556e-9*",
+      "prior_live_reference": "[Roe89d], [Pin89c]",
+      "new_bound_exact_rational": "59293723/12500000000000000",
+      "new_bound_decimal": "4.74349784e-9",
+      "exact_25_digit_floor": "0.0000000047434978401490942",
+      "improvement": "2.797599x (+179.76%, +3.04793784e-9)",
+      "unconditional": true,
+      "certificates": [
+        "c89d_lb_cert.json.gz"
+      ],
+      "builders": [
+        "c89d_fa7_gen.c",
+        "c89d_fa7_solve.py",
+        "c89d_lb_build_cert.py"
+      ],
+      "engines": [
+        {
+          "engine_id": "Engine 1",
+          "language_stack": "Pure Python stdlib Fraction (zero floats)",
+          "verifier": "verify_c89d_lb.py",
+          "python3_pass": true,
+          "python3_elapsed_s": 41.42,
+          "python3_O_pass": true,
+          "python3_O_elapsed_s": 41.96,
+          "positive_controls": "5/5 PASS (partitions of unity & exact clique identities)",
+          "negative_controls_rejected": 7,
+          "negative_controls_total": 7,
+          "negative_control_names": [
+            "NC1_inflated_target_bound",
+            "NC2_inflated_L57_claim",
+            "NC3_mutated_gram_entry_SDP1",
+            "NC4_mutated_gram_entry_SDP2",
+            "NC5_corrupted_knot_weights",
+            "NC6_truncated_SOS_block",
+            "NC7_corrupted_scale_Q"
+          ]
+        },
+        {
+          "engine_id": "Engine 2",
+          "language_stack": "Standalone C99 + GNU GMP mpz_t/mpq_t (zero floats)",
+          "verifier": "verify_c89d_lb_engine2.c",
+          "pass": true,
+          "cross_engine_agreement": "Exact rational match on SDP1=766349687/10^14, SDP2=1256111777/10^14, and 25-digit floor 0.0000000047434978401490942",
+          "negative_controls_rejected": 6,
+          "negative_controls_total": 6
+        }
+      ]
+    },
+    {
+      "record_index": 2,
+      "constant": "C_49a",
+      "name": "Erdos-Szemeredi 3-sunflower-free capacity",
+      "direction": "LB",
+      "canonical_spec": "corpora/open_problems_and_ai_2026/teorth_optimizationproblems/constants/49a.md#L85",
+      "prior_live_bound": "> 1.5678684781350837082* (30,326,721,422 sets)",
+      "prior_live_reference": "[SparksC492026]",
+      "new_bound_exact_rational": "> 1567869736947799/1000000000000000",
+      "new_bound_decimal": "> 1.567869736947799",
+      "block_cardinality_54pt": 30327357332,
+      "exact_port_counts": [
+        4398825976,
+        7212039632,
+        7211847000,
+        11504644724
+      ],
+      "improvement": "+635,910 sets on 54 points (+1.2588e-6)",
+      "unconditional": true,
+      "certificates": [
+        "c49a_best_boxes.json"
+      ],
+      "builders": [
+        "c49a_pack_breaker.py"
+      ],
+      "engines": [
+        {
+          "engine_id": "Engine 1",
+          "language_stack": "Pure Python stdlib arbitrary-precision int (zero floats)",
+          "verifier": "verify_c49a_lb.py",
+          "python3_pass": true,
+          "python3_elapsed_s": 8.09,
+          "python3_O_pass": true,
+          "python3_O_elapsed_s": 10.07,
+          "positive_controls": "2/2 PASS (reproduces [Til2026] and [SparksC492026] finite-chain checks identically)",
+          "negative_controls_rejected": 7,
+          "negative_controls_total": 7,
+          "negative_control_names": [
+            "NC1_inflated_target_q",
+            "NC2_duplicate_box",
+            "NC3_corrupted_P7_sperner",
+            "NC4_injected_Ord_overlap_box",
+            "NC5_corrupted_port_count",
+            "NC6_injected_3SF_violating_box",
+            "NC7_core_mask_domain_violation"
+          ]
+        },
+        {
+          "engine_id": "Engine 2",
+          "language_stack": "Standalone C99 + GNU GMP (zero floats)",
+          "verifier": "verify_c49a_lb_engine2.c",
+          "pass": true,
+          "cross_engine_agreement": "Exact integer match on all 285 boxes, 4 port counts, 30,327,357,332 cardinality, and 50-squaring GMP finite chain",
+          "negative_controls_rejected": 6,
+          "negative_controls_total": 6
+        }
+      ]
+    },
+    {
+      "record_index": 3,
+      "constant": "C_41b",
+      "name": "Ambidextrous moving sofa constant",
+      "direction": "UB",
+      "canonical_spec": "corpora/open_problems_and_ai_2026/teorth_optimizationproblems/constants/41b.md#L18",
+      "prior_live_bound": "4317/2500 = 1.7268* (2,914,790 leaves)",
+      "prior_live_reference": "[Feng2026c41b]",
+      "new_bound_exact_rational": "17263/10000",
+      "new_bound_decimal": "1.7263",
+      "tree_leaf_counts": {
+        "total_7d_leaves": 3326641,
+        "junction_leaves": 21867,
+        "sap_leaves": 51314,
+        "enlargement_leaves": 290391,
+        "brunn_minkowski_leaves": 2963069,
+        "case2_strip_leaves": 390,
+        "max_depth": 67
+      },
+      "improvement": "-1/2000 = -0.00050 below [Feng2026c41b]",
+      "unconditional": true,
+      "certificates": [
+        "c41b_ub_tree.bin.gz",
+        "c41b_strip_lemma_cert.json"
+      ],
+      "builders": [
+        "c41b_solver_exact_u.c",
+        "c41b_trap_solver.py",
+        "c41b_strip_lemma.py"
+      ],
+      "engines": [
+        {
+          "engine_id": "Engine 1",
+          "language_stack": "Julia 1.12 exact Int128 / Rational{BigInt} (zero floats)",
+          "verifier": "verify_c41b_ub_engine1.jl",
+          "pass": true,
+          "elapsed_s": 180.81,
+          "positive_controls": "PASS (exact feasible interior witness in (16/10, 17263/10000))",
+          "negative_controls_rejected": 6,
+          "negative_controls_total": 6
+        },
+        {
+          "engine_id": "Engine 2",
+          "language_stack": "Standalone C99 exact __int128 + GNU GMP mpq_t (zero floats)",
+          "verifier": "verify_c41b_ub_engine2.c",
+          "pass": true,
+          "elapsed_s": 104.94,
+          "positive_controls": "PASS (exact GMP interior peak area = 1.64426520 in (1.6, 1.7263))",
+          "negative_controls_rejected": 6,
+          "negative_controls_total": 6
+        },
+        {
+          "engine_id": "Engine 3",
+          "language_stack": "Pure Python stdlib Fraction (zero floats)",
+          "verifier": "verify_c41b_ub.py",
+          "python3_pass": true,
+          "python3_O_pass": true,
+          "positive_controls": "PASS (exact Fraction area 43930341090163/26717308800000)",
+          "negative_controls_rejected": 7,
+          "negative_controls_total": 7,
+          "cross_engine_agreement": "Exact bit-identical leaf decomposition (3,326,641 total; 21,867/51,314/290,391/2,963,069) + 390/390 Case-2 leaves across all 3 engines"
+        }
+      ]
+    },
+    {
+      "record_index": 4,
+      "constant": "C_45",
+      "name": "Romanoff constant",
+      "direction": "UB",
+      "canonical_spec": "corpora/open_problems_and_ai_2026/teorth_optimizationproblems/constants/45a.md#L23",
+      "prior_live_bound": "0.48935468* (exact 0.4893546741227029...)",
+      "prior_live_reference": "[LaV2026]",
+      "new_bound_exact_rational": "122313/250000",
+      "new_bound_decimal": "0.489252",
+      "certified_outward_ub_mpfr128": "0.489251822607",
+      "certified_outward_ub_python_w2_80": "0.4892518226",
+      "prime_count": 5177,
+      "improvement": "-0.0001028515 below [LaV2026] (standalone 28,736-byte cert, zero external histograms)",
+      "unconditional": true,
+      "certificates": [
+        "c45_ub_cert.json.gz"
+      ],
+      "builders": [
+        "c45_ub_build_cert.py"
+      ],
+      "engines": [
+        {
+          "engine_id": "Engine 1",
+          "language_stack": "Pure Python stdlib int/Fraction fixed-point W=2^80 (zero floats)",
+          "verifier": "verify_c45_ub.py",
+          "python3_pass": true,
+          "python3_elapsed_s": 56.79,
+          "python3_O_pass": true,
+          "python3_O_elapsed_s": 57.47,
+          "positive_controls": "3/3 PASS (PC1 exact mod-48=0.4924420084 diff=0, PC2 d_S Jensen exact, PC3 1/ln2 exact)",
+          "negative_controls_rejected": 7,
+          "negative_controls_total": 7,
+          "negative_control_names": [
+            "NC1_claim_not_below_live_record",
+            "NC2_claim_tighter_than_computed_ub",
+            "NC3_duplicate_prime_across_layers",
+            "NC4_composite_pseudoprime_341",
+            "NC5_corrupted_multiplicative_order",
+            "NC6_non_coprime_layer1_periods",
+            "NC7_order_not_dividing_group_period"
+          ]
+        },
+        {
+          "engine_id": "Engine 2",
+          "language_stack": "Standalone C99 + GNU GMP + GNU MPFR 128-bit strict directed rounding (zero IEEE-754 floats)",
+          "verifier": "verify_c45_ub_engine2.c",
+          "pass": true,
+          "compiler_warnings": 0,
+          "positive_controls": "PASS (PC1 exact GMP mpq_t mod-48 == 24-orbit diff=0)",
+          "cross_engine_agreement": "Exact 10-digit match: 0.4892518226 (Python W=2^80) vs 0.489251822607 (C99 MPFR-128)",
+          "negative_controls_rejected": 7,
+          "negative_controls_total": 7
+        }
+      ]
+    }
+  ],
+  "hygiene_audit": {
+    "total_kept_files_excluding_receipt": 23,
+    "ast_assert_count": 0,
+    "ast_forbidden_calls": [],
+    "verifier_float_calls": 0,
+    "hardcoded_paths_count": 0,
+    "elf_pe_binary_count": 0,
+    "tmp_binary_count": 0,
+    "orphan_process_count": 0
+  },
+  "files": {
+    "REPORT.md": {
+      "bytes": 28621,
+      "sha256": "a2589379ae0633befa2e1d4a26d4b241a1bd365e7b0896728e0d0bcf778f0c04"
+    },
+    "c41b_solver_exact_u.c": {
+      "bytes": 18590,
+      "sha256": "522aeff20432e55a74bf6e7e084b58e99635fa898cb624f80399319e6aaafc04"
+    },
+    "c41b_strip_lemma.py": {
+      "bytes": 4464,
+      "sha256": "a1a0db31593835f0e6ae0cc2aca94ed957de13e7d18381bcf9a2ea226b9a1e89"
+    },
+    "c41b_strip_lemma_cert.json": {
+      "bytes": 1118,
+      "sha256": "1615f0d17dbc9ad79fbee6638567810d8f3f9b0c056561f5cad8fc989a5cab20"
+    },
+    "c41b_trap_solver.py": {
+      "bytes": 5824,
+      "sha256": "3c3dd1ee4148ddc0ec45efc72d060e73efd7daa722c8172a0307f714540ab23e"
+    },
+    "c41b_ub_tree.bin.gz": {
+      "bytes": 2632080,
+      "sha256": "ad3b0e578f299f0c7ae04548e0d7e7d14516b76bcea2b7abda4b17f5a59984a9"
+    },
+    "c45_ub_build_cert.py": {
+      "bytes": 5545,
+      "sha256": "17eb74bb4e7cd5b5cb82816f3d0e90bb0085e7cf60d29840c2551841a149f405"
+    },
+    "c45_ub_cert.json.gz": {
+      "bytes": 28736,
+      "sha256": "ae9d8aba642d9b7f27fb9a417597bac021b8695f164fd7add057764a2e5c0202"
+    },
+    "c49a_best_boxes.json": {
+      "bytes": 11881,
+      "sha256": "06ad839f9d83282b2e49e1fd30d433a0812dd8a919fafee572626c724af8ab16"
+    },
+    "c49a_pack_breaker.py": {
+      "bytes": 18446,
+      "sha256": "1937649da171d384a9deddc61276407a3bf91f715a0dad5b130104e2d8efa461"
+    },
+    "c89d_fa7_gen.c": {
+      "bytes": 15979,
+      "sha256": "ebb65ae34ea32974dee37f5169f4d94d6dcd36e599a87bea8c0777454ae5b45d"
+    },
+    "c89d_fa7_solve.py": {
+      "bytes": 4422,
+      "sha256": "5c9bef9d34e54571161d2fffb62997acbe6c63b41119df89317c65677054ec7a"
+    },
+    "c89d_lb_build_cert.py": {
+      "bytes": 10040,
+      "sha256": "b55bad1bbb4e54c7ee452d0fba9baab5c5000b55e12340f21ea5c7404e7e04e4"
+    },
+    "c89d_lb_cert.json.gz": {
+      "bytes": 145072,
+      "sha256": "8c6fd3c3f49239a51ae4b7f872979c44b6d61feacb3d177f666401947109a95a"
+    },
+    "verify_c41b_ub.py": {
+      "bytes": 19209,
+      "sha256": "433f2381b67740ce213c65dc8ef86bade195c472e6e1126b3341a0c8b5ba8973"
+    },
+    "verify_c41b_ub_engine1.jl": {
+      "bytes": 37790,
+      "sha256": "e425f95be2458d40da9e9a16866a5920b8795f714872d195e9e8e2b3b40375d4"
+    },
+    "verify_c41b_ub_engine2.c": {
+      "bytes": 49735,
+      "sha256": "7e51219eb7eec758b1d5204b9ae1e0aa233805ecb8de5633da09588662437770"
+    },
+    "verify_c45_ub.py": {
+      "bytes": 32916,
+      "sha256": "925621f37d687a0bea3b10369f39d210e5011602180fe0c2873b57dd945f5b52"
+    },
+    "verify_c45_ub_engine2.c": {
+      "bytes": 53506,
+      "sha256": "41c417798712e94dae6301050e25b4d515bae2435c865110fd3b1389d0201d24"
+    },
+    "verify_c49a_lb.py": {
+      "bytes": 22454,
+      "sha256": "127ff4d9c9f454493e46085494e5fd974370721a48e4086603d1bcfe87045c5c"
+    },
+    "verify_c49a_lb_engine2.c": {
+      "bytes": 24114,
+      "sha256": "1aee6d0d620c3b36563dfc592ca3179d0ca613c81d5a37d0c7275aee4adaa2e1"
+    },
+    "verify_c89d_lb.py": {
+      "bytes": 31310,
+      "sha256": "f2650d8890470692dc9ef042b5086580c8313ba5d91a90e686bdaf3bd32fb1fc"
+    },
+    "verify_c89d_lb_engine2.c": {
+      "bytes": 28184,
+      "sha256": "0427dcf35d33f97c961398c0bba1f6b6deb20b2989f945352fd3de9e5854c7a5"
+    }
+  }
+}

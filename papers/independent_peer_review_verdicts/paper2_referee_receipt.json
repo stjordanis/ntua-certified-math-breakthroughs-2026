@@ -36,7 +36,7 @@
       "math_inv_03_provenance_issues": [
         "MAJOR-05: Abstract L90 & Sec 8.3 L735 label 6 SAT witnesses + 4 UNSAT proofs as '10/10 West strict-LRAT proofs'",
         "MAJOR-06: Table 2 caption conflates float64 vs exact residual audits",
-        "MINOR-02: Wave-6 local-8core-workstation lrat-check-strict binary compiled from STRICT 1-7 source (75eb12a0...), not STRICT 1-8 master (4e5b4f68...)"
+        "MINOR-02: Wave-6 workstation1 lrat-check-strict binary compiled from STRICT 1-7 source (75eb12a0...), not STRICT 1-8 master (4e5b4f68...)"
       ]
     },
     "2_programmatic_receipt_and_sha256_verification": {
@@ -125,8 +125,8 @@
         }
       ],
       "internal_hostnames_flagged_nit": [
-        "local-8core-workstation",
-        "secondary-workstation",
+        "workstation1",
+        "workstation2",
         "workstation-2",
         "arm-cloud-node"
       ]
@@ -222,7 +222,7 @@
       "severity": "MINOR",
       "category": "provenance_math_inv_03",
       "lines": [1193, 1211],
-      "summary": "Wave-6 local-8core-workstation lrat-check-strict binary (5c35ba48...) was built from STRICT 1-7 source (75eb12a0...), prior to the STRICT 8 patch in master source (4e5b4f68...) used in Wave-10A."
+      "summary": "Wave-6 workstation1 lrat-check-strict binary (5c35ba48...) was built from STRICT 1-7 source (75eb12a0...), prior to the STRICT 8 patch in master source (4e5b4f68...) used in Wave-10A."
     },
     {
       "id": "MINOR-03",
@@ -264,7 +264,7 @@
       "severity": "NIT",
       "category": "editorial_polish",
       "lines": [81, 117, 137, 317, 448, 450, 453, 503, 1188],
-      "summary": "2 minor Underfull hboxes in .log (L503-504, L1188); L317 truncates 69.958950 to 69.9589; Table 5 lists primary-only rates beside combined move counts; commit f7815697 & 93/77 cards unverifiable in non-git snapshot; consider anonymizing internal hostnames local-8core-workstation/secondary-workstation/workstation-2/arm-cloud-node."
+      "summary": "2 minor Underfull hboxes in .log (L503-504, L1188); L317 truncates 69.958950 to 69.9589; Table 5 lists primary-only rates beside combined move counts; commit f7815697 & 93/77 cards unverifiable in non-git snapshot; consider anonymizing internal hostnames workstation1/workstation2/workstation-2/arm-cloud-node."
     }
   ],
   "receipts_cross_checked": [
@@ -346,7 +346,7 @@
         "id": "CRITICAL-03",
         "status": "VERIFIED_FIXED",
         "v2_lines": [456, 1231],
-        "notes": "0 occurrences of colab-gpu-worker, [REDACTED_LOCAL_HOME], researcher, local-8core-workstation, secondary-workstation, workstation-2, or arm-cloud-node in .tex, 27-page .pdf, or README.md."
+        "notes": "0 occurrences of colab-gpu-worker, [REDACTED_LOCAL_HOME], researcher, workstation1, workstation2, workstation-2, or arm-cloud-node in .tex, 27-page .pdf, or README.md."
       },
       {
         "id": "MAJOR-01",

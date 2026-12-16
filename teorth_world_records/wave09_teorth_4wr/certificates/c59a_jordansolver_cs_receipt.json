@@ -1,0 +1,20 @@
+{
+  "engine": "JordanSolver v62 (proprietary_sdp_exact_verify, exact Rational{BigInt})",
+  "module_source": "outputs/proprietary-solver-engine/src/sdp_exact_certificate.jl",
+  "cert_path": "outputs/wave9_20261212/teorth_opt_world_records/certificates/c59a_lb_cert.json",
+  "status": "CERTIFIED_PASS",
+  "N": 13,
+  "r_exact": "757063/2500000",
+  "r_float": 0.3028252,
+  "tail_type": "cauchy_schwarz",
+  "num_cube_blocks_certified_pd": 102,
+  "main_lmi_dim": 105,
+  "main_lmi_exact_ldlt_reconstructed": true,
+  "min_pivot_S_main": 4.4319074007955484e-7,
+  "min_pivot_Z_blocks": 3.809298389223947e-10,
+  "B_float": 0.999999362626113,
+  "tail_ub_float": 6.144497407080046e-7,
+  "slack_float": 2.29241462944635e-8,
+  "total_exact_rational_ops": 411506,
+  "elapsed_seconds": 21.381916046142578
+}

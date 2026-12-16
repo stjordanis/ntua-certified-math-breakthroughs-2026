@@ -1,0 +1,66 @@
+{
+  "constant": "C_89d",
+  "direction": "LB",
+  "verdict": "SOUND_VERIFIED",
+  "claimed_lb": "59293723/12500000000000000",
+  "verification": {
+    "L57_computed": "766349687/100000000000000",
+    "L57_claimed": "766349687/100000000000000",
+    "L57_min_gi": 0,
+    "L57_total_rank": 1391,
+    "L66_computed": "1256111777/100000000000000",
+    "L66_claimed": "1256111777/100000000000000",
+    "L66_min_gi": 1043,
+    "L66_total_rank": 1396,
+    "piece1_active": true,
+    "piece1_lb_div64_floor25": "0.0000000047434978401490942",
+    "piece2_lb_div64_floor25": "0.0000000047464058551687047",
+    "C89d_floor25": "0.0000000047434978401490942",
+    "beats_claimed_lb": true
+  },
+  "negative_controls_total": 8,
+  "negative_controls_rejected": 8,
+  "negative_controls": [
+    {
+      "name": "NC1_inflated_C89d_claim",
+      "rejected": true,
+      "reason": "Certified C_89d LB 348543480534985154695319819159084261973668577889846907768882591833510485727417523214303900958203135975976939457402215863628050662889236931652"
+    },
+    {
+      "name": "NC2_inflated_L57_claim",
+      "rejected": true,
+      "reason": "SDP 1 bound FAILED: computed 766349687/100000000000000 < claimed 95793711/12500000000000"
+    },
+    {
+      "name": "NC3_inflated_L66_claim",
+      "rejected": true,
+      "reason": "SDP 2 bound FAILED: computed 1256111777/100000000000000 < claimed 628055889/50000000000000"
+    },
+    {
+      "name": "NC4_mutated_L57_gram_factor",
+      "rejected": true,
+      "reason": "SDP 1 bound FAILED: computed 766099687/100000000000000 < claimed 766349687/100000000000000"
+    },
+    {
+      "name": "NC5_mutated_L66_gram_factor",
+      "rejected": true,
+      "reason": "SDP 2 bound FAILED: computed -1243888223/100000000000000 < claimed 1256111777/100000000000000"
+    },
+    {
+      "name": "NC6_corrupted_scale_Q",
+      "rejected": true,
+      "reason": "scale_Q must equal scale_L^2: 50000000000000 != 100000000000000"
+    },
+    {
+      "name": "NC7_corrupted_gamma_beta_sum",
+      "rejected": true,
+      "reason": "Expected gamma + beta == 1 for single-knot proof, got 11/20 + 19/40"
+    },
+    {
+      "name": "NC8_indefinite_matrices_rejected_by_LDLT",
+      "rejected": true,
+      "reason": "exact_pivoted_ldlt_psd rejected both [[1,2],[2,1]] and [[0,1],[1,0]]"
+    }
+  ],
+  "elapsed_s": 43.06
+}

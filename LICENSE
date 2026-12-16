@@ -1,7 +1,5 @@
-Dual License — NTUA Certified Mathematical Breakthroughs Archive (v1.1)
+Dual License — NTUA Certified Mathematical Breakthroughs Archive (v1.2)
 Copyright (c) 2026 Stylianos Iordanis (National Technical University of Athens, NTUA)
-
-This repository is distributed under a dual license depending on content type:
 
 ================================================================================
 1. PAPERS, DATA, AUDIT RECEIPTS, AND MATHEMATICAL CERTIFICATES — CC-BY-4.0
@@ -9,19 +7,9 @@ This repository is distributed under a dual license depending on content type:
 
 All academic manuscripts (`papers/*.pdf`), documentation (`*.md`), audit reports,
 JSON receipts, and mathematical witnesses/certificates (`*.json`, `*.json.gz`,
-`*.sol.gz`, `*.bin`) are licensed under the Creative Commons Attribution 4.0
-International License (CC-BY-4.0).
+`*.sol.gz`, `*.bin`, `*.bin.gz`) are licensed under CC-BY-4.0.
 
-You are free to:
-  - Share — copy and redistribute the material in any medium or format
-  - Adapt — remix, transform, and build upon the material for any purpose, even
-    commercially
-
-Under the following terms:
-  - Attribution — You must give appropriate credit to Stylianos Iordanis (NTUA,
-    ORCID 0000-0002-1217-5591, DOI https://doi.org/10.5281/zenodo.25199634), provide a link
-    to the license, and indicate if changes were made.
-
+Attribution: Stylianos Iordanis (NTUA, ORCID 0000-0002-1217-5591, DOI https://doi.org/10.5281/zenodo.25161966).
 Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
 
 ================================================================================
@@ -55,6 +43,6 @@ SOFTWARE.
 3. PROPRIETARY SOFTWARE BOUNDARY
 ================================================================================
 
-No proprietary `JordanSolver`, `CleanRoomSolver`, or `JordanK` source code is
+No proprietary optimization solver or time-series database source code is
 distributed in this repository. All rights to proprietary discovery and solver
 software remain exclusively reserved by the author.

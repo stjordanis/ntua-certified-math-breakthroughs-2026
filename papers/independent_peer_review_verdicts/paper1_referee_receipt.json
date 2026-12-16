@@ -38,9 +38,9 @@
       "status": "PASS",
       "exact_author_verified": true,
       "exact_affiliation_orcid_verified": true,
-      "stray_CleanRoomSolver_occurrences_tex": 0,
-      "stray_CleanRoomSolver_occurrences_pdf": 0,
-      "stray_CleanRoomSolver_occurrences_readme": 0,
+      "stray_proprietary-solver-core_occurrences_tex": 0,
+      "stray_proprietary-solver-core_occurrences_pdf": 0,
+      "stray_proprietary-solver-core_occurrences_readme": 0,
       "math_inv_03_provenance_clean": true
     },
     "2_numerical_and_sha256_cross_verification": {

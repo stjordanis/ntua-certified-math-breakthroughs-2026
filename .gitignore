@@ -1,31 +1,23 @@
-# Python artifacts
 __pycache__/
 *.py[cod]
-*$py.class
 .venv/
 venv/
-*.egg-info/
-
-# Lean 4 / Lake build artifacts
 .lake/
 lake-packages/
 build/
 *.olean
 *.ilean
 *.trace
-
-# Compiled C / C++ local test verifier binaries
 referee8_dp
+referee9a_dp
+vesdre_replay
 xmas10_dp
-verify_83a_c99
-verify_91a_c99
+verify_*_c99
 *.exe
 *.out
 *.o
 *.so
 *.dylib
-
-# Temporary verification logs & OS files
 *.log
 *.tmp
 .DS_Store

@@ -1,0 +1,448 @@
+{
+  "schema_version": "wave17-hostile-referee-9b-receipt-v1",
+  "referee_role": "Wave-17 Hostile Zero-Shared-Code Soundness Referee #9B",
+  "generated_utc": "2026-12-15T03:39:21Z",
+  "target_dir_read_only": "outputs/wave17_20261214/teorth_breaker_i",
+  "referee_dir": "outputs/wave17_20261214/soundness_referee_9b_breaker_i",
+  "overall_summary": {
+    "constants_audited": 4,
+    "sound_verified": 4,
+    "rejected": 0,
+    "epistemic_tier": "Tier 2 (Certified Unconditional Structural World-Record Bounds)",
+    "zero_shared_code": true,
+    "all_python_verifiers_pass_normal_and_O": true,
+    "total_negative_controls_tested": 45,
+    "total_negative_controls_rejected": 45,
+    "negative_controls_accepted": 0,
+    "pre_post_certificate_drift_count": 0
+  },
+  "verdicts": [
+    {
+      "constant": "C_89d",
+      "direction": "LB",
+      "canonical_spec": "corpora/open_problems_and_ai_2026/teorth_optimizationproblems/constants/89d.md#L5-L33",
+      "claimed_bound": "59293723/12500000000000000",
+      "prior_live_bound": "1.69556e-9* ([Roe89d], [Pin89c])",
+      "verdict": "SOUND_VERIFIED",
+      "ref9b_certified_25digit_floor": "0.0000000047434978401490942",
+      "wolframscript_50digit_xcheck": "4.74349784014909420631175505623e-9",
+      "engines": [
+        {
+          "engine": "verify_c89d_ref9b.py (Pure Python exact Fraction + pivoted Fraction LDL^T on all 78 blocks)",
+          "python3_pass": true,
+          "python3_elapsed_s": 45.05,
+          "python3_O_pass": true,
+          "python3_O_elapsed_s": 43.06,
+          "negative_controls_rejected": 8,
+          "negative_controls_total": 8,
+          "negative_control_names": [
+            "NC1_inflated_C89d_claim",
+            "NC2_inflated_L57_claim",
+            "NC3_inflated_L66_claim",
+            "NC4_mutated_L57_gram_factor",
+            "NC5_mutated_L66_gram_factor",
+            "NC6_corrupted_scale_Q",
+            "NC7_corrupted_gamma_beta_sum",
+            "NC8_indefinite_matrices_rejected_by_LDLT"
+          ]
+        }
+      ],
+      "details": {
+        "L57_computed": "766349687/100000000000000",
+        "L57_claimed": "766349687/100000000000000",
+        "L57_min_gi": 0,
+        "L57_total_rank": 1391,
+        "L66_computed": "1256111777/100000000000000",
+        "L66_claimed": "1256111777/100000000000000",
+        "L66_min_gi": 1043,
+        "L66_total_rank": 1396,
+        "piece1_active": true,
+        "piece1_lb_div64_floor25": "0.0000000047434978401490942",
+        "piece2_lb_div64_floor25": "0.0000000047464058551687047",
+        "C89d_floor25": "0.0000000047434978401490942",
+        "beats_claimed_lb": true
+      }
+    },
+    {
+      "constant": "C_49a",
+      "direction": "LB",
+      "canonical_spec": "corpora/open_problems_and_ai_2026/teorth_optimizationproblems/constants/49a.md#L5-L96",
+      "claimed_bound": "> 1567869736947799/1000000000000000",
+      "prior_live_bound": "> 1.5678684781350837082* ([SparksC492026])",
+      "verdict": "SOUND_VERIFIED",
+      "wolframscript_30digit_rate": "1.56786973694779965979464147379",
+      "editorial_note": "Single 54-pt block gives 30327357332^(1/54) ~= 1.56353 < q; claimed bound holds unconditionally via [DEGKM1997] 52-pt opposite-port glued chain certified in exact int by both rho(M) > q^52 and finite chain k=2^50+1.",
+      "engines": [
+        {
+          "engine": "verify_c49a_ref9b.py (Pure Python exact int; 83,232 pairs + 3,981,264 triples + Perron + k=2^50+1 chain)",
+          "python3_pass": true,
+          "python3_elapsed_s": 11.1,
+          "python3_O_pass": true,
+          "python3_O_elapsed_s": 11.4,
+          "negative_controls_rejected": 8,
+          "negative_controls_total": 8,
+          "negative_control_names": [
+            "NC1_inflated_target_q",
+            "NC2_duplicate_box",
+            "NC3_corrupted_P7_sperner",
+            "NC4_injected_Ord_overlap_box",
+            "NC5_strict_sperner_superset_box",
+            "NC6_injected_3SF_triple_boxes",
+            "NC7_corrupted_port_count",
+            "NC8_core_mask_domain_violation"
+          ]
+        }
+      ],
+      "details": {
+        "n_added_boxes": 285,
+        "n_total_components": 289,
+        "component_pairs_checked": 83232,
+        "component_triples_checked": 3981264,
+        "unique_L_labels": 199,
+        "unique_R_labels": 195,
+        "recomputed_ports": [
+          4398825976,
+          7212039632,
+          7211847000,
+          11504644724
+        ],
+        "recomputed_total_sets": 30327357332,
+        "added_sets": 2353292,
+        "q_claimed": "1567869736947799/1000000000000000",
+        "perron_rho_gt_q52": true,
+        "finite_chain_k_2pow50_plus_1_gt_q_N": true,
+        "single_block_54pt_exceeds_q54": false,
+        "til2026_pc_passed": true
+      }
+    },
+    {
+      "constant": "C_41b",
+      "direction": "UB",
+      "canonical_spec": "corpora/open_problems_and_ai_2026/teorth_optimizationproblems/constants/41b.md#L5-L18",
+      "claimed_bound": "17263/10000",
+      "prior_live_bound": "4317/2500 = 1.7268* ([Feng2026c41b])",
+      "verdict": "SOUND_VERIFIED",
+      "editorial_note": "Single-arm/junction pruning (0x83/0x80) is unconditionally sound via Case-2 Strip+L_left(arcsin(20/29)) Lemma <= 17/10 = 1.70 (raw single strip at theta_1 is 185/104 ~= 1.7788 > 1.7263).",
+      "engines": [
+        {
+          "engine": "verify_c41b_full_ref9b.c (C99 Cramer-Vertex exact __int128 zero-GCD + GNU GMP mpq_t fallback/xcheck; ALL 3,326,641/3,326,641 leaves)",
+          "pass": true,
+          "compiler_warnings": 0,
+          "elapsed_s": 24.78,
+          "leaves_verified": 3326641,
+          "gmp_fallbacks": 0,
+          "gmp_xchecks": 501,
+          "negative_controls_rejected": 6,
+          "negative_controls_total": 6
+        },
+        {
+          "engine": "verify_c41b_ref9b.py (Pure Python exact Fraction; ALL 390/390 Case-2 leaves + full 3,326,641 tree vol=1 + 1,098 Fraction 7D leaves)",
+          "python3_pass": true,
+          "python3_elapsed_s": 158.46,
+          "python3_O_pass": true,
+          "python3_O_elapsed_s": 155.59,
+          "negative_controls_rejected": 8,
+          "negative_controls_total": 8,
+          "negative_control_names": [
+            "NC1_case2_too_tight_target",
+            "NC2_case2_incomplete_root_box",
+            "NC3_case2_truncated_tree",
+            "NC4_case3_truncated_7d_tree",
+            "NC5_case3_trailing_garbage_byte",
+            "NC6_case3_too_tight_target_1p65",
+            "NC7_forged_root_junction_leaf",
+            "NC8_forged_root_sap_leaf"
+          ]
+        }
+      ],
+      "details": {
+        "case2_strip_lemma": {
+          "total_leaves": 390,
+          "target": "17/10",
+          "cases": {
+            "T_minus": {
+              "leaves": 244,
+              "max_ub_frac": "49306553347/29006315520",
+              "volume_exact_match": true
+            },
+            "T_plus": {
+              "leaves": 146,
+              "max_ub_frac": "135576541218841/79756721487872",
+              "volume_exact_match": true
+            }
+          }
+        },
+        "case3_tree_and_sample": {
+          "total_leaves": 3326641,
+          "counts": {
+            "junction_0x83": 21867,
+            "sap_0x80": 51314,
+            "enlargement_0x81": 290391,
+            "bm_0x82": 2963069
+          },
+          "max_depth": 67,
+          "volume_partition_exact_1": true,
+          "exact_fraction_sampled_leaves": 1098,
+          "sampled_by_type": {
+            "0x80": 44,
+            "0x81": 115,
+            "0x82": 909,
+            "0x83": 30
+          },
+          "max_sampled_ub_num_den": "1772842264545475839256394187877054689866879139185119129763451888263643/1026963275904971184222414347801567610399794349486210259765654399221760"
+        },
+        "positive_control": {
+          "witness_z": [
+            "-63/256",
+            "-789/2048",
+            "-4025/8192",
+            "-4431/4096",
+            "97/256",
+            "-4603/4096",
+            "2089/4096"
+          ],
+          "exact_area": "10246447094943239/5976560809017344"
+        }
+      }
+    },
+    {
+      "constant": "C_45",
+      "direction": "UB",
+      "canonical_spec": "corpora/open_problems_and_ai_2026/teorth_optimizationproblems/constants/45a.md#L5-L71",
+      "claimed_bound": "122313/250000",
+      "prior_live_bound": "0.48935468* ([LaV2026])",
+      "verdict": "SOUND_VERIFIED",
+      "ref9b_certified_ub_python_w2_96": "0.489214894668",
+      "ref9b_certified_ub_c99_mpfr256": "0.489214894667420",
+      "editorial_note": "Breaker I REPORT.md line 93 has a minor prose typo omitting 2M/phi(M); actual certificate & mechanism match canonical 45a.md formula exactly. Clean-room W=2^96 and MPFR-256 verifiers certify even tighter UB 0.489214894667420 (-3.69e-5 below Breaker I's 0.489251822607) on the exact same 5,177-prime certificate.",
+      "engines": [
+        {
+          "engine": "verify_c45_ref9b.py (Pure Python exact int/Fraction W=2^96 strict interval)",
+          "python3_pass": true,
+          "python3_elapsed_s": 229.8,
+          "python3_O_pass": true,
+          "python3_O_elapsed_s": 224.26,
+          "negative_controls_rejected": 8,
+          "negative_controls_total": 8,
+          "negative_control_names": [
+            "NC1_claim_not_below_live_record",
+            "NC2_claim_tighter_than_computed_ub",
+            "NC3_duplicate_prime_across_layers",
+            "NC4_composite_fermat_pseudoprime_341",
+            "NC5_carmichael_number_561",
+            "NC6_non_minimal_multiplicative_order",
+            "NC7_non_coprime_layer1_periods",
+            "NC8_order_not_dividing_group_period"
+          ]
+        },
+        {
+          "engine": "verify_c45_mpfr256_ref9b.c (Standalone C99 + GNU GMP + GNU MPFR 256-bit strict directed rounding)",
+          "pass": true,
+          "compiler_warnings": 0,
+          "elapsed_s": 84.02,
+          "certified_ub_mpfr256": "0.489214894667420",
+          "negative_controls_rejected": 7,
+          "negative_controls_total": 7
+        }
+      ],
+      "details": {
+        "total_primes_verified": 5177,
+        "core_primes": 4,
+        "layer1_primes": 53,
+        "tail_primes": 5120,
+        "tail_sizes_by_dS": {
+          "2": 177,
+          "4": 188,
+          "12": 194
+        },
+        "certified_outward_ub_12d": "0.489214894668",
+        "claimed_ub": "122313/250000",
+        "beats_claimed_ub": true,
+        "positive_controls": {
+          "pc1_mod24_exact_diff": 0,
+          "pc2_g44_cu_vs_bitmask_diff": 0,
+          "pc3_ln2_verified": true
+        }
+      }
+    }
+  ],
+  "hygiene_audit": {
+    "py_ast_assert_count": 0,
+    "py_ast_forbidden_calls": 0,
+    "py_ast_float_calls": 0,
+    "c_float_or_double_declarations": 0,
+    "hardcoded_path_hits": 0,
+    "elf_pe_binaries_in_workspace": 0,
+    "tmp_binaries_remaining": 0,
+    "orphan_processes": 0,
+    "breaker_i_files_verified_zero_drift": 24
+  },
+  "immutable_breaker_i_hashes_post_audit": {
+    "breaker_i_receipt.json": {
+      "bytes": 13315,
+      "sha256": "44e94f6bb4c1c089ae29b211321a91f335de73272d1acc4d6f7df130d94172e0",
+      "zero_drift_vs_pre_audit": true
+    },
+    "c41b_solver_exact_u.c": {
+      "bytes": 18590,
+      "sha256": "522aeff20432e55a74bf6e7e084b58e99635fa898cb624f80399319e6aaafc04",
+      "zero_drift_vs_pre_audit": true
+    },
+    "c41b_strip_lemma.py": {
+      "bytes": 4464,
+      "sha256": "a1a0db31593835f0e6ae0cc2aca94ed957de13e7d18381bcf9a2ea226b9a1e89",
+      "zero_drift_vs_pre_audit": true
+    },
+    "c41b_strip_lemma_cert.json": {
+      "bytes": 1118,
+      "sha256": "1615f0d17dbc9ad79fbee6638567810d8f3f9b0c056561f5cad8fc989a5cab20",
+      "zero_drift_vs_pre_audit": true
+    },
+    "c41b_trap_solver.py": {
+      "bytes": 5824,
+      "sha256": "3c3dd1ee4148ddc0ec45efc72d060e73efd7daa722c8172a0307f714540ab23e",
+      "zero_drift_vs_pre_audit": true
+    },
+    "c41b_ub_tree.bin.gz": {
+      "bytes": 2632080,
+      "sha256": "ad3b0e578f299f0c7ae04548e0d7e7d14516b76bcea2b7abda4b17f5a59984a9",
+      "zero_drift_vs_pre_audit": true
+    },
+    "c45_ub_build_cert.py": {
+      "bytes": 5545,
+      "sha256": "17eb74bb4e7cd5b5cb82816f3d0e90bb0085e7cf60d29840c2551841a149f405",
+      "zero_drift_vs_pre_audit": true
+    },
+    "c45_ub_cert.json.gz": {
+      "bytes": 28736,
+      "sha256": "ae9d8aba642d9b7f27fb9a417597bac021b8695f164fd7add057764a2e5c0202",
+      "zero_drift_vs_pre_audit": true
+    },
+    "c49a_best_boxes.json": {
+      "bytes": 11881,
+      "sha256": "06ad839f9d83282b2e49e1fd30d433a0812dd8a919fafee572626c724af8ab16",
+      "zero_drift_vs_pre_audit": true
+    },
+    "c49a_pack_breaker.py": {
+      "bytes": 18446,
+      "sha256": "1937649da171d384a9deddc61276407a3bf91f715a0dad5b130104e2d8efa461",
+      "zero_drift_vs_pre_audit": true
+    },
+    "c89d_fa7_gen.c": {
+      "bytes": 15979,
+      "sha256": "ebb65ae34ea32974dee37f5169f4d94d6dcd36e599a87bea8c0777454ae5b45d",
+      "zero_drift_vs_pre_audit": true
+    },
+    "c89d_fa7_solve.py": {
+      "bytes": 4422,
+      "sha256": "5c9bef9d34e54571161d2fffb62997acbe6c63b41119df89317c65677054ec7a",
+      "zero_drift_vs_pre_audit": true
+    },
+    "c89d_lb_build_cert.py": {
+      "bytes": 10040,
+      "sha256": "b55bad1bbb4e54c7ee452d0fba9baab5c5000b55e12340f21ea5c7404e7e04e4",
+      "zero_drift_vs_pre_audit": true
+    },
+    "c89d_lb_cert.json.gz": {
+      "bytes": 145072,
+      "sha256": "8c6fd3c3f49239a51ae4b7f872979c44b6d61feacb3d177f666401947109a95a",
+      "zero_drift_vs_pre_audit": true
+    },
+    "REPORT.md": {
+      "bytes": 28621,
+      "sha256": "a2589379ae0633befa2e1d4a26d4b241a1bd365e7b0896728e0d0bcf778f0c04",
+      "zero_drift_vs_pre_audit": true
+    },
+    "verify_c41b_ub.py": {
+      "bytes": 19209,
+      "sha256": "433f2381b67740ce213c65dc8ef86bade195c472e6e1126b3341a0c8b5ba8973",
+      "zero_drift_vs_pre_audit": true
+    },
+    "verify_c41b_ub_engine1.jl": {
+      "bytes": 37790,
+      "sha256": "e425f95be2458d40da9e9a16866a5920b8795f714872d195e9e8e2b3b40375d4",
+      "zero_drift_vs_pre_audit": true
+    },
+    "verify_c41b_ub_engine2.c": {
+      "bytes": 49735,
+      "sha256": "7e51219eb7eec758b1d5204b9ae1e0aa233805ecb8de5633da09588662437770",
+      "zero_drift_vs_pre_audit": true
+    },
+    "verify_c45_ub.py": {
+      "bytes": 32916,
+      "sha256": "925621f37d687a0bea3b10369f39d210e5011602180fe0c2873b57dd945f5b52",
+      "zero_drift_vs_pre_audit": true
+    },
+    "verify_c45_ub_engine2.c": {
+      "bytes": 53506,
+      "sha256": "41c417798712e94dae6301050e25b4d515bae2435c865110fd3b1389d0201d24",
+      "zero_drift_vs_pre_audit": true
+    },
+    "verify_c49a_lb.py": {
+      "bytes": 22454,
+      "sha256": "127ff4d9c9f454493e46085494e5fd974370721a48e4086603d1bcfe87045c5c",
+      "zero_drift_vs_pre_audit": true
+    },
+    "verify_c49a_lb_engine2.c": {
+      "bytes": 24114,
+      "sha256": "1aee6d0d620c3b36563dfc592ca3179d0ca613c81d5a37d0c7275aee4adaa2e1",
+      "zero_drift_vs_pre_audit": true
+    },
+    "verify_c89d_lb.py": {
+      "bytes": 31310,
+      "sha256": "f2650d8890470692dc9ef042b5086580c8313ba5d91a90e686bdaf3bd32fb1fc",
+      "zero_drift_vs_pre_audit": true
+    },
+    "verify_c89d_lb_engine2.c": {
+      "bytes": 28184,
+      "sha256": "0427dcf35d33f97c961398c0bba1f6b6deb20b2989f945352fd3de9e5854c7a5",
+      "zero_drift_vs_pre_audit": true
+    }
+  },
+  "referee_9b_artifacts": {
+    "c41b_ref9b_py_result.json": {
+      "bytes": 3465,
+      "sha256": "6af6988321dc7d2e9ea8d2051aeae16c8b951938ffd2e11b3ff6410fb562f57b"
+    },
+    "c45_ref9b_py_result.json": {
+      "bytes": 2125,
+      "sha256": "423f6a225314a41af44b1a7ac82e1c4d2da05502f64d0a8040984849dcbe864b"
+    },
+    "c49a_ref9b_result.json": {
+      "bytes": 2255,
+      "sha256": "fbf44964811460151514f0c6343734aeb79d0ef1a6dafa26b4fb84b303d91372"
+    },
+    "c89d_ref9b_result.json": {
+      "bytes": 2380,
+      "sha256": "cf28ae2165987d8507131ce074ef6cd0752afba0aad39d497e59420a267e0a6c"
+    },
+    "HOSTILE_REFEREE_9B_REPORT.md": {
+      "bytes": 22819,
+      "sha256": "26d041715551622a15d52bc98d5a297d08139d922b1c11eec28d39ad70e38d2e"
+    },
+    "verify_c41b_full_ref9b.c": {
+      "bytes": 40107,
+      "sha256": "1b6279273ab48c988b69f5f534fdddc74dd2566cd0065a7a01a8f8e262339731"
+    },
+    "verify_c41b_ref9b.py": {
+      "bytes": 30549,
+      "sha256": "c3e62c76bed8a3e9937f5d923efeb8a6585fdf1b08a8a1181119d1c9123c4343"
+    },
+    "verify_c45_mpfr256_ref9b.c": {
+      "bytes": 35015,
+      "sha256": "9ee7e36d0d414e432e3a18883afeccb89f40c6d9b42e71a00ec2f4fb8111d529"
+    },
+    "verify_c45_ref9b.py": {
+      "bytes": 35583,
+      "sha256": "9dd2934452fdb95d5d5606156d2f84e631835a50839ef2d2497fc0526979eb13"
+    },
+    "verify_c49a_ref9b.py": {
+      "bytes": 33543,
+      "sha256": "1f91e0ee874babacec36d9d81cdb893ecd34ff185e05622d8f82540d1432a03f"
+    },
+    "verify_c89d_ref9b.py": {
+      "bytes": 36887,
+      "sha256": "400bc41bdb18df19e89290f32169097213337b880d20555878013df90b45fbf5"
+    }
+  }
+}

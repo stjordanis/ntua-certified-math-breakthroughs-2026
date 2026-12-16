@@ -126,7 +126,7 @@
     "affiliation_verified": "National Technical University of Athens (NTUA)",
     "orcid_verified": "0000-0002-1217-5591",
     "primary_solver_branding": "JordanSolver",
-    "primary_db_branding": "JordanK",
+    "primary_db_branding": "proprietary-timeseries-engine",
     "cleanroomsolver_misuse_hits": 0,
     "internal_cleanroom_submodules_footnoted": true,
     "pii_email_leaks": 0,

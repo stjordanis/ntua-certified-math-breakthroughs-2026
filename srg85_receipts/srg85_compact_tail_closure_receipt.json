@@ -2,15 +2,15 @@
   "schema_version": "wave12_srg85_compact_tail_v1",
   "generated_utc": "2026-12-13T04:17:33Z",
   "hosts": {
-    "local-8core-workstation": {
-      "hostname": "workstation-1",
+    "workstation1": {
+      "hostname": "researcher-workstation-1",
       "cpu": "Intel Core i7-4770K (4C/8T @ 3.50 GHz)",
       "ram_gib": 32,
       "lrat_checker_sha256": "1de112d1578b95cffab1b3d4d6d53c89c57c28aca80120c3e896c5a199356035",
       "lrat_canaries": "7/7 PASS (N1..N6 rejected, P1 accepted)",
       "cleanup_verified": "ZERO_ORPHANS_WORKSTATION_1 & ZERO_SHM_WORKSTATION_1"
     },
-    "secondary-workstation": {
+    "workstation2": {
       "hostname": "workstation-2",
       "cpu": "Intel Core i5-3330S (4C/4T @ 2.70-3.20 GHz)",
       "ram_gib": 7.7,
@@ -23,7 +23,7 @@
     "existence_status": "SETTLED IN LITERATURE: H. Verma, arXiv:2610.08893v1 (Oct 2026), 10 isomorphism classes with |Aut| in {21, 3, 1}, element orders in {1, 3, 7}.",
     "math_inv_01_tiers": {
       "z10_refl_4_18_of_18_cubes_strict_lrat": "Tier 2: Certified Finite Decidable Orthogonal Confirmation \u2014 ALL 18/18 (100.00%) open cubes of z10:refl:4 now have independent unmodified cube.py NOLE=1 vertex-domain strict-LRAT refutations verified by 7/7 canary-clean 1de112d1 lrat-check-strict (24 Wave-10A manifest lifts across 16 cubes + 2 new Wave-12 lifts z10_refl_4_25_q2 and z10_refl_4_26_q5 covering the final 2 cubes #25 and #26 = 26 CaDiCaL UNSAT_VERIFIED lifts, 3.246 GB cumulative verified LRAT; remaining 12/36 hardest manifest lifts cleanly calibrated at 1500s-1800s and reserved for DAIDALOS WP5). Note: z10:refl:4 itself was already 100% closed (27/27 cubes) via dual algebraic Stage-2 in Paper 6.",
-      "jordansolver_v62_certsat_elim_breakthrough": "Tier 2: Certified Independent Second-Engine Strict-LRAT Refutations \u2014 Pure-Julia JordanSolver v62 CleanRoomCertSAT with LRAT-certified RUP BVE (--elim) certified z10_refl_4_10_q0 UNSAT_VERIFIED in 2.646s on local-8core-workstation (3.192s on secondary-workstation) with bit-for-bit deterministic 7,425,207 B LRAT proof (sha256=47b341f4d68cafff272116a74d96bc9d492ca60609bd989ad99e309c1b300fea, 3.45x smaller than CaDiCaL's 25.62 MB and >90x faster than CertSAT elim=false which timed out at 240s!), plus z10_refl_4_22_q0 in 0.813s (1,404,501 B, exact 1de112d1 c VERIFIED).",
+      "jordansolver_v62_certsat_elim_breakthrough": "Tier 2: Certified Independent Second-Engine Strict-LRAT Refutations \u2014 Pure-Julia JordanSolver v62 CleanRoomCertSAT with LRAT-certified RUP BVE (--elim) certified z10_refl_4_10_q0 UNSAT_VERIFIED in 2.646s on workstation1 (3.192s on workstation2) with bit-for-bit deterministic 7,425,207 B LRAT proof (sha256=47b341f4d68cafff272116a74d96bc9d492ca60609bd989ad99e309c1b300fea, 3.45x smaller than CaDiCaL's 25.62 MB and >90x faster than CertSAT elim=false which timed out at 240s!), plus z10_refl_4_22_q0 in 0.813s (1,404,501 B, exact 1de112d1 c VERIFIED).",
       "d5_id_0_4_fullsym_breaker_and_cnc": "Tier 2 (Verified Sound Symmetry Breaker + Tautology Cover) / RESOURCE_LIMITED_INCONCLUSIVE (SAT Closure): Constructed and 500/500 full-85-vertex verified an order-(128 * 5^8 = 50,000,000) sound normalizer symmetry breaker (gen_d5id0_fullsym.py, 509 clauses, zero vacuous shift anchors, full <mu_2, F_stab> incl. kappa, Stab_W(e)(Q0)/<iota>, gauge-corrected mu_{-1}) + 4-way disjoint C&C partition cover (4/4 truth table + Kraft=1.0 + 1de112d1 strict-LRAT tautology proof sha256=156708e784c9cc06dfd10d18edebfef4409c0d1e01892965544cca942e973fe1). All 4 sub-cubes ran 900s (2.838M combined conflicts, 2.659 GB LRAT, TIMEOUT) -> cleanly reserved for DAIDALOS CERTCOMB-v2.1 WP5.",
       "d5_id_4_38_and_d5_id_8_79_212_and_z10_id_0_4": "Tier 2 (Exact Orbit-Stabilizer Structural Audit across all 202 canonical orbits) / RESOURCE_LIMITED_INCONCLUSIVE (Bounded 300s SAT Probes): All 7 extremal-orbit & monolithic probes timed out cleanly at 300s (186k-313k conflicts, 620-1,045 conf/s) -> cleanly calibrated for DAIDALOS CERTCOMB-v2.1 WP5."
     },
@@ -59,7 +59,7 @@
   "ab_solver_profile_benchmark": [
     {
       "label": "ab_default",
-      "host": "workstation-1",
+      "host": "researcher-workstation-1",
       "base_cnf_arg": "/dev/shm/w12_ab_4_q5.cnf",
       "extra_lits": [],
       "cadical_flags": [],
@@ -106,7 +106,7 @@
     },
     {
       "label": "ab_unsat_noelim",
-      "host": "workstation-1",
+      "host": "researcher-workstation-1",
       "base_cnf_arg": "/dev/shm/w12_ab_4_q5.cnf",
       "extra_lits": [],
       "cadical_flags": [
@@ -690,7 +690,7 @@
   "z10_refl4_manifest12_extended_calibration": [
     {
       "label": "z10_refl_4_2_q2",
-      "host": "workstation-1",
+      "host": "researcher-workstation-1",
       "base_cnf_arg": "/dev/shm/w12_z10_refl_4_2_q2.cnf",
       "extra_lits": [],
       "cadical_flags": [],
@@ -743,7 +743,7 @@
     },
     {
       "label": "z10_refl_4_3_q7",
-      "host": "workstation-1",
+      "host": "researcher-workstation-1",
       "base_cnf_arg": "/dev/shm/w12_z10_refl_4_3_q7.cnf",
       "extra_lits": [],
       "cadical_flags": [],
@@ -796,7 +796,7 @@
     },
     {
       "label": "z10_refl_4_5_q7",
-      "host": "workstation-1",
+      "host": "researcher-workstation-1",
       "base_cnf_arg": "/dev/shm/w12_z10_refl_4_5_q7.cnf",
       "extra_lits": [],
       "cadical_flags": [],
@@ -849,7 +849,7 @@
     },
     {
       "label": "z10_refl_4_10_q11",
-      "host": "workstation-1",
+      "host": "researcher-workstation-1",
       "base_cnf_arg": "/dev/shm/w12_z10_refl_4_10_q11.cnf",
       "extra_lits": [],
       "cadical_flags": [],
@@ -1008,7 +1008,7 @@
     },
     {
       "label": "z10_refl_4_21_q7",
-      "host": "workstation-1",
+      "host": "researcher-workstation-1",
       "base_cnf_arg": "/dev/shm/w12_z10_refl_4_21_q7.cnf",
       "extra_lits": [],
       "cadical_flags": [],
@@ -1061,7 +1061,7 @@
     },
     {
       "label": "z10_refl_4_22_q10",
-      "host": "workstation-1",
+      "host": "researcher-workstation-1",
       "base_cnf_arg": "/dev/shm/w12_z10_refl_4_22_q10.cnf",
       "extra_lits": [],
       "cadical_flags": [],
@@ -1167,7 +1167,7 @@
     },
     {
       "label": "z10_refl_4_25_q1",
-      "host": "workstation-1",
+      "host": "researcher-workstation-1",
       "base_cnf_arg": "/dev/shm/w12_z10_refl_4_25_q1.cnf",
       "extra_lits": [],
       "cadical_flags": [],
@@ -1273,7 +1273,7 @@
     },
     {
       "label": "z10_refl_4_26_q7",
-      "host": "workstation-1",
+      "host": "researcher-workstation-1",
       "base_cnf_arg": "/dev/shm/w12_z10_refl_4_26_q7.cnf",
       "extra_lits": [],
       "cadical_flags": [],
@@ -1495,7 +1495,7 @@
       "depth": 0,
       "elim": false,
       "engine": "certsat-1 (2026-12-01)",
-      "host": "workstation-1",
+      "host": "researcher-workstation-1",
       "jit_warmup_s": 0.067,
       "jobs": 1,
       "julia_threads": 2,
@@ -1547,7 +1547,7 @@
       "depth": 0,
       "elim": false,
       "engine": "certsat-1 (2026-12-01)",
-      "host": "workstation-1",
+      "host": "researcher-workstation-1",
       "jit_warmup_s": 0.125,
       "jobs": 1,
       "julia_threads": 2,
@@ -1601,7 +1601,7 @@
       "depth": 0,
       "elim": false,
       "engine": "certsat-1 (2026-12-01)",
-      "host": "workstation-1",
+      "host": "researcher-workstation-1",
       "jit_warmup_s": 0.067,
       "jobs": 1,
       "julia_threads": 2,
@@ -1655,7 +1655,7 @@
       "depth": 0,
       "elim": false,
       "engine": "certsat-1 (2026-12-01)",
-      "host": "workstation-1",
+      "host": "researcher-workstation-1",
       "jit_warmup_s": 0.127,
       "jobs": 1,
       "julia_threads": 2,
@@ -1707,7 +1707,7 @@
       "depth": 0,
       "elim": false,
       "engine": "certsat-1 (2026-12-01)",
-      "host": "workstation-1",
+      "host": "researcher-workstation-1",
       "jit_warmup_s": 0.07,
       "jobs": 1,
       "julia_threads": 2,
@@ -1806,7 +1806,7 @@
           "restarts": 0
         }
       ],
-      "host": "workstation-1",
+      "host": "researcher-workstation-1",
       "jit_warmup_s": 1.276,
       "jobs": 4,
       "julia_threads": 4,
@@ -1846,7 +1846,7 @@
       "depth": 0,
       "elim": false,
       "engine": "certsat-1 (2026-12-01)",
-      "host": "workstation-1",
+      "host": "researcher-workstation-1",
       "jit_warmup_s": 0.126,
       "jobs": 1,
       "julia_threads": 2,
@@ -1901,7 +1901,7 @@
       "elim": true,
       "eliminated": 17120,
       "engine": "certsat-1 (2026-12-01)",
-      "host": "workstation-1",
+      "host": "researcher-workstation-1",
       "jit_warmup_s": 0.125,
       "jobs": 1,
       "julia_threads": 2,
@@ -1956,7 +1956,7 @@
       "elim": true,
       "eliminated": 17222,
       "engine": "certsat-1 (2026-12-01)",
-      "host": "workstation-1",
+      "host": "researcher-workstation-1",
       "jit_warmup_s": 0.069,
       "jobs": 1,
       "julia_threads": 2,
@@ -2009,7 +2009,7 @@
       "elim": true,
       "eliminated": 17247,
       "engine": "certsat-1 (2026-12-01)",
-      "host": "workstation-1",
+      "host": "researcher-workstation-1",
       "jit_warmup_s": 0.127,
       "jobs": 1,
       "julia_threads": 2,
@@ -2062,7 +2062,7 @@
       "elim": true,
       "eliminated": 17258,
       "engine": "certsat-1 (2026-12-01)",
-      "host": "workstation-1",
+      "host": "researcher-workstation-1",
       "jit_warmup_s": 0.126,
       "jobs": 1,
       "julia_threads": 2,
@@ -2115,7 +2115,7 @@
       "elim": true,
       "eliminated": 17430,
       "engine": "certsat-1 (2026-12-01)",
-      "host": "workstation-1",
+      "host": "researcher-workstation-1",
       "jit_warmup_s": 0.127,
       "jobs": 1,
       "julia_threads": 2,
@@ -2168,7 +2168,7 @@
       "elim": true,
       "eliminated": 17153,
       "engine": "certsat-1 (2026-12-01)",
-      "host": "workstation-1",
+      "host": "researcher-workstation-1",
       "jit_warmup_s": 0.128,
       "jobs": 1,
       "julia_threads": 2,
@@ -2530,7 +2530,7 @@
     "runs": [
       {
         "label": "d5_id0_4_fullsym_C00",
-        "host": "workstation-1",
+        "host": "researcher-workstation-1",
         "base_cnf_arg": "/dev/shm/w12_d5_id0_4_fullsym.cnf",
         "extra_lits": [
           -229489,
@@ -2580,7 +2580,7 @@
       },
       {
         "label": "d5_id0_4_fullsym_C01",
-        "host": "workstation-1",
+        "host": "researcher-workstation-1",
         "base_cnf_arg": "/dev/shm/w12_d5_id0_4_fullsym.cnf",
         "extra_lits": [
           -229489,
@@ -2630,7 +2630,7 @@
       },
       {
         "label": "d5_id0_4_fullsym_C10",
-        "host": "workstation-1",
+        "host": "researcher-workstation-1",
         "base_cnf_arg": "/dev/shm/w12_d5_id0_4_fullsym.cnf",
         "extra_lits": [
           229489,
@@ -2680,7 +2680,7 @@
       },
       {
         "label": "d5_id0_4_fullsym_C11",
-        "host": "workstation-1",
+        "host": "researcher-workstation-1",
         "base_cnf_arg": "/dev/shm/w12_d5_id0_4_fullsym.cnf",
         "extra_lits": [
           229489,
@@ -2730,7 +2730,7 @@
       },
       {
         "label": "d5_id0_4_partition_tautology_neg",
-        "host": "workstation-1",
+        "host": "researcher-workstation-1",
         "base_cnf_arg": "[REDACTED_LOCAL_HOME]",
         "extra_lits": [],
         "cadical_flags": [],

@@ -1,0 +1,134 @@
+{
+  "constant": "C_29a (Kissing number K(5) Bachoc-Vallentin 3-point SDP showcase)",
+  "tier_classification": "Tier-3 numerical / DDFloat(106) conic conditioning showcase (NOT claiming improvement over K(5) <= 44)",
+  "solver": "JordanSolver v65 (CleanRoomConicHSD Float64 + CleanRoomConicHighPrec DDFloat(106), read-only import from outputs/proprietary-solver-engine/src)",
+  "basis_comparison": "Raw Monomial u^p v^q t^r vs Swarm Beta Shifted-Legendre P_p((4/3)(u+1/4)) on [-1, 1/2]",
+  "isomorphism_checks": {
+    "d6": {
+      "both_highprec_optimal": true,
+      "abs_obj_diff_dd106": 7.105e-15,
+      "cond_AAt_improvement_factor": 69.5,
+      "dd106_dual_res_improvement_factor": 1750.5
+    },
+    "d8": {
+      "both_highprec_optimal": false,
+      "abs_obj_diff_dd106": 1.611e-06,
+      "cond_AAt_improvement_factor": 467.1,
+      "dd106_dual_res_improvement_factor": 509.0
+    },
+    "d10": {
+      "both_highprec_optimal": false,
+      "abs_obj_diff_dd106": 3.838e-03,
+      "cond_AAt_improvement_factor": 2049.3,
+      "float64_rank_restored": "379/381 (monomial rank-deficient) -> 381/381 (shifted-Legendre full rank)",
+      "float64_dual_res_improvement_factor": 1246428.6,
+      "dd106_dual_res_improvement_factor": 319.6
+    }
+  },
+  "key_engineering_finding": "Swarm Beta's shifted-Legendre basis cuts row-space condition number cond(AA^T) exponentially (69.5x at d=6, 467x at d=8, 2,049x at d=10), restores full numerical rank 381/381 at d=10 where raw monomials lose 2 ranks (379/381), sharpens DDFloat(106) dual residuals by 320x-1,750x (down to 9.14e-23 at d=6) and Float64 dual residuals by 1.25e6x at d=10, and attains a tighter d=10 primal objective (45.1257 vs monomial's stalled 45.1296). Tradeoff: Clebsch-Gordan product fill-in increases nnz(A) by 3.1x (d=6), 4.6x (d=8), and 6.5x (d=10), motivating sparse-block Legendre Schur assembly in future v66 work.",
+  "total_wall_sec": 575.0,
+  "runs": [
+    {
+      "meta": {
+        "d": 6, "basis": "monomial", "D_u": 14, "n_canon": 102, "m_rows": 117, "n_total": 4010,
+        "n_psd_blocks": 26, "max_psd_dim": 34, "nnz_A": 22425,
+        "cond_AAt_f64": 2.243e+07, "rank_AAt_f64": 117, "build_sec": 0.47
+      },
+      "float64_hsd": {
+        "status": "HSD_NEAR_OPTIMAL", "primal_obj_plus1": 46.2687508577, "dual_obj_plus1": 46.2687508834,
+        "rel_primal_res": 6.01e-09, "rel_dual_res": 1.37e-11, "rel_gap": 5.67e-10, "iterations": 36, "wall_sec": 0.75
+      },
+      "ddfloat106": {
+        "status": "HIGHPREC_OPTIMAL", "arithmetic": "dd106",
+        "primal_obj_plus1": 46.268751852125, "dual_obj_plus1": 46.268751852125,
+        "rel_primal_res": 7.02e-17, "rel_dual_res": 1.60e-19, "rel_gap": 6.47e-18,
+        "min_primal_cone_slack": 0.0, "min_dual_cone_slack": 0.0, "iterations": 10, "polish_sec": 3.91
+      }
+    },
+    {
+      "meta": {
+        "d": 6, "basis": "shifted_legendre", "D_u": 14, "n_canon": 102, "m_rows": 117, "n_total": 4010,
+        "n_psd_blocks": 26, "max_psd_dim": 34, "nnz_A": 69295,
+        "cond_AAt_f64": 3.228e+05, "rank_AAt_f64": 117, "build_sec": 0.46
+      },
+      "float64_hsd": {
+        "status": "HSD_NEAR_OPTIMAL", "primal_obj_plus1": 46.2687509266, "dual_obj_plus1": 46.2687512267,
+        "rel_primal_res": 1.29e-08, "rel_dual_res": 1.67e-14, "rel_gap": 6.63e-09, "iterations": 39, "wall_sec": 0.81
+      },
+      "ddfloat106": {
+        "status": "HIGHPREC_OPTIMAL", "arithmetic": "dd106",
+        "primal_obj_plus1": 46.268751852125, "dual_obj_plus1": 46.268751852125,
+        "rel_primal_res": 7.01e-17, "rel_dual_res": 9.14e-23, "rel_gap": 3.46e-17,
+        "min_primal_cone_slack": 0.0, "min_dual_cone_slack": 0.0, "iterations": 10, "polish_sec": 4.39
+      }
+    },
+    {
+      "meta": {
+        "d": 8, "basis": "monomial", "D_u": 18, "n_canon": 204, "m_rows": 223, "n_total": 17289,
+        "n_psd_blocks": 28, "max_psd_dim": 70, "nnz_A": 113307,
+        "cond_AAt_f64": 1.130e+10, "rank_AAt_f64": 223, "build_sec": 0.53
+      },
+      "float64_hsd": {
+        "status": "HSD_NEAR_OPTIMAL", "primal_obj_plus1": 45.4896466549, "dual_obj_plus1": 45.4896473267,
+        "rel_primal_res": 5.55e-07, "rel_dual_res": 3.10e-09, "rel_gap": 1.51e-08, "iterations": 46, "wall_sec": 5.07
+      },
+      "ddfloat106": {
+        "status": "HIGHPREC_TIME_LIMIT", "arithmetic": "dd106",
+        "primal_obj_plus1": 45.489030178723, "dual_obj_plus1": 45.489030180196,
+        "rel_primal_res": 9.07e-10, "rel_dual_res": 5.07e-12, "rel_gap": 3.31e-11,
+        "min_primal_cone_slack": 0.0, "min_dual_cone_slack": 0.0, "iterations": 8, "polish_sec": 51.13
+      }
+    },
+    {
+      "meta": {
+        "d": 8, "basis": "shifted_legendre", "D_u": 18, "n_canon": 204, "m_rows": 223, "n_total": 17289,
+        "n_psd_blocks": 28, "max_psd_dim": 70, "nnz_A": 519915,
+        "cond_AAt_f64": 2.419e+07, "rank_AAt_f64": 223, "build_sec": 1.82
+      },
+      "float64_hsd": {
+        "status": "HSD_NEAR_OPTIMAL", "primal_obj_plus1": 45.4874974005, "dual_obj_plus1": 45.4875114113,
+        "rel_primal_res": 1.84e-06, "rel_dual_res": 1.95e-11, "rel_gap": 3.15e-07, "iterations": 45, "wall_sec": 7.05
+      },
+      "ddfloat106": {
+        "status": "HIGHPREC_TIME_LIMIT", "arithmetic": "dd106",
+        "primal_obj_plus1": 45.489028567494, "dual_obj_plus1": 45.489028574655,
+        "rel_primal_res": 9.40e-10, "rel_dual_res": 9.96e-15, "rel_gap": 1.61e-10,
+        "min_primal_cone_slack": 0.0, "min_dual_cone_slack": 0.0, "iterations": 7, "polish_sec": 50.58
+      }
+    },
+    {
+      "meta": {
+        "d": 10, "basis": "monomial", "D_u": 22, "n_canon": 358, "m_rows": 381, "n_total": 57017,
+        "n_psd_blocks": 30, "max_psd_dim": 125, "nnz_A": 417222,
+        "cond_AAt_f64": 6.740e+12, "rank_AAt_f64": 379, "build_sec": 1.56
+      },
+      "float64_hsd": {
+        "status": "HSD_NEAR_OPTIMAL", "primal_obj_plus1": 45.1335345445, "dual_obj_plus1": 45.1335398935,
+        "rel_primal_res": 3.17e-06, "rel_dual_res": 3.49e-08, "rel_gap": 1.21e-07, "iterations": 53, "wall_sec": 28.39
+      },
+      "ddfloat106": {
+        "status": "HIGHPREC_TIME_LIMIT", "arithmetic": "dd106",
+        "primal_obj_plus1": 45.129594018251, "dual_obj_plus1": 45.129596342116,
+        "rel_primal_res": 1.06e-06, "rel_dual_res": 1.16e-08, "rel_gap": 5.27e-08,
+        "min_primal_cone_slack": 0.0, "min_dual_cone_slack": 0.0, "iterations": 2, "polish_sec": 123.52
+      }
+    },
+    {
+      "meta": {
+        "d": 10, "basis": "shifted_legendre", "D_u": 22, "n_canon": 358, "m_rows": 381, "n_total": 57017,
+        "n_psd_blocks": 30, "max_psd_dim": 125, "nnz_A": 2719849,
+        "cond_AAt_f64": 3.289e+09, "rank_AAt_f64": 381, "build_sec": 7.34
+      },
+      "float64_hsd": {
+        "status": "HSD_MAX_ITERS", "primal_obj_plus1": 45.1263857572, "dual_obj_plus1": 45.1256320317,
+        "rel_primal_res": 2.17e-05, "rel_dual_res": 2.80e-14, "rel_gap": 1.71e-05, "iterations": 90, "wall_sec": 77.05
+      },
+      "ddfloat106": {
+        "status": "HIGHPREC_TIME_LIMIT", "arithmetic": "dd106",
+        "primal_obj_plus1": 45.125756092602, "dual_obj_plus1": 45.125643232526,
+        "rel_primal_res": 2.78e-06, "rel_dual_res": 3.63e-11, "rel_gap": 2.56e-06,
+        "min_primal_cone_slack": 0.0, "min_dual_cone_slack": 0.0, "iterations": 2, "polish_sec": 152.56
+      }
+    }
+  ]
+}
