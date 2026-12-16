@@ -1,6 +1,6 @@
 # NTUA Certified Mathematical Breakthroughs Archive (`v1.2`, December 2026)
 
-[![Zenodo Concept DOI](https://img.shields.io/badge/Zenodo%20Concept%20DOI-10.5281%2Fzenodo.25161966-blue.svg)](https://doi.org/10.5281/zenodo.25161966)
+[![Zenodo v1.2 DOI](https://img.shields.io/badge/Zenodo%20v1.2%20DOI-10.5281%2Fzenodo.25275957-007ec6.svg)](https://doi.org/10.5281/zenodo.25275957)
 [![Zenodo Concept DOI](https://img.shields.io/badge/Zenodo%20Concept%20DOI-10.5281%2Fzenodo.25161966-blue.svg)](https://doi.org/10.5281/zenodo.25161966)
 [![Lean 4.33.1](https://img.shields.io/badge/Lean%204.33.1-125%20modules%20%C2%B7%200%20sorry-brightgreen.svg)](lean4_modules/)
 [![MIPLIB 2017](https://img.shields.io/badge/MIPLIB%202017-4%20uncontested%20closures-success.svg)](miplib2017_zib_package/)
@@ -10,7 +10,7 @@
 
 **Author:** Stylianos Iordanis — National Technical University of Athens (NTUA)  
 **ORCID:** [`0000-0002-1217-5591`](https://orcid.org/0000-0002-1217-5591)  
-**Canonical Archival Release (`v1.2`):** `[ZENODO_V1_2_DOI_AFTER_UPLOAD]` *(prior live `v1.1`: [`https://doi.org/10.5281/zenodo.25199634`](https://doi.org/10.5281/zenodo.25199634))*  
+**Canonical Archival Release (`v1.2`):** [`https://doi.org/10.5281/zenodo.25275957`](https://doi.org/10.5281/zenodo.25275957)  
 **Concept DOI (all versions):** [`https://doi.org/10.5281/zenodo.25161966`](https://doi.org/10.5281/zenodo.25161966) *(supersedes `v1.0` `10.5281/zenodo.25161967` & `v1.1` `10.5281/zenodo.25199634`)*  
 **Release Date:** December 16, 2026
 

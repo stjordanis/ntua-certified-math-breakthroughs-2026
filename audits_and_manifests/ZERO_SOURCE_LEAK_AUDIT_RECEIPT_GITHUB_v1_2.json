@@ -1,10 +1,10 @@
 {
-  "audit_utc": "2026-12-16T07:28:13.581085+00:00",
+  "audit_utc": "2026-12-16T08:00:15.616968+00:00",
   "status": "CLEAN_ZERO_LEAK",
   "violations_count": 0,
   "violations": [],
   "total_files": 599,
-  "total_bytes": 120198990,
+  "total_bytes": 120198923,
   "total_mib": 114.631,
   "largest_file": {
     "path": "teorth_world_records/wave15_c1a_1403_wr_sound_verified/c1a_1403_super_certs.json.gz",
@@ -28,6 +28,6 @@
     "assert_statements_found": 0
   },
   "version": "1.2",
-  "zenodo_v1_2_doi": "[ZENODO_V1_2_DOI_AFTER_UPLOAD]",
+  "zenodo_v1_2_doi": "10.5281/zenodo.25275957",
   "zenodo_concept_doi": "10.5281/zenodo.25161966"
 }
