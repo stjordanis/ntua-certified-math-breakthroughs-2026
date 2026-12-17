@@ -1,0 +1,28 @@
+{
+  "wave": "Wave-18I",
+  "ingested_utc": "2026-12-17T14:46:22Z",
+  "elapsed_sec": 288.54,
+  "memgraph_endpoint": "bolt://127.0.0.1:7687",
+  "nodes_before": 1230857,
+  "nodes_after": 1231220,
+  "nodes_delta": 363,
+  "edges_before": 2907678,
+  "edges_after": 2908673,
+  "edges_delta": 995,
+  "merged_counts": {
+    "corpus": 1,
+    "web_pages": 25,
+    "bibtex_references": 3,
+    "soviet_institutes": 47,
+    "soviet_hardware_systems": 23,
+    "researchers": 116,
+    "primary_papers": 117,
+    "mathematical_bridges": 30,
+    "soundness_audits": 1
+  },
+  "total_edges_wired": 996,
+  "existing_blackhole_anchor_edges_wired": 68,
+  "missing_edges_count": 0,
+  "missing_edges": [],
+  "snapshot_created": true
+}

@@ -1,0 +1,1033 @@
+{
+  "schema": "hostile_soundness_referee_22_pass2_receipt_v1",
+  "referee": "Independent Hostile Soundness Referee #22 (Pass 2)",
+  "target_wave": "Wave-18 Pure-Math Hunter Theta Pass 2 (WR #67 - WR #70)",
+  "generated_utc": "2026-12-17T19:18:01Z",
+  "overall_verdict": "4 / 4 SOUND_VERIFIED",
+  "wr_verdicts": {
+    "WR #67 (C_38a LB)": {
+      "verdict": "SOUND_VERIFIED",
+      "cert_immutable_from_pass1": true,
+      "claimed_bound_exact": "9007199254740992/3420487744140625",
+      "certified_decimal": "2.633308442683",
+      "certified_total_mass": "1.000026650869",
+      "beats_live_main": true,
+      "beats_live_open_prs": true,
+      "open_pr_note": "Beats main [Tir2026-38a] (+6.917e-7) AND open PR #1040 (2.633308226535349*, +2.161e-7)",
+      "defects_closed": [
+        "DEF-THETA-C38A-01",
+        "DEF-THETA-C38A-02",
+        "DEF-THETA-PARSER-01"
+      ],
+      "open_defects": []
+    },
+    "WR #68 (C_4b LB)": {
+      "verdict": "SOUND_VERIFIED",
+      "cert_upgraded_pass2": true,
+      "claimed_bound_exact": "75807646554311/100000000000000",
+      "certified_decimal": "0.75807646554311",
+      "budget_surplus_exact": "1991/2500000000000000",
+      "e3_max_achievable_alpha": "0.7580764655431332",
+      "beats_live_main": true,
+      "beats_live_open_prs": true,
+      "open_pr_note": "Beats main [Tir2026-4b] (+6.10e-13) AND open PR #1053 (0.758076465542968*, +1.42e-13)",
+      "defects_closed": [
+        "DEF-THETA-C4B-01",
+        "DEF-THETA-C4B-02",
+        "DEF-THETA-C4B-03",
+        "DEF-THETA-PARSER-01",
+        "ADVISORY-UPSTREAM-PR1053"
+      ],
+      "open_defects": []
+    },
+    "WR #69 (C_86a UB)": {
+      "verdict": "SOUND_VERIFIED",
+      "cert_immutable_from_pass1": true,
+      "claimed_bound_exact": "214564422549623364744811784731/118842243771396368000731840512",
+      "certified_decimal": "1.805455835741",
+      "beats_live_main": true,
+      "beats_live_open_prs": true,
+      "open_pr_note": "Beats main [NW2026-86aC] (-5.950e-6); 0 open PRs; 100% self-contained",
+      "defects_closed": [
+        "DEF-THETA-PARSER-01"
+      ],
+      "open_defects": []
+    },
+    "WR #70 (C_10a LB)": {
+      "verdict": "SOUND_VERIFIED",
+      "cert_immutable_from_pass1": true,
+      "claimed_bound_exact": "10000000000/5639315367",
+      "certified_decimal": "1.77326489994117",
+      "certified_b_max_hi_decimal": "0.563931536507359",
+      "beats_live_main": true,
+      "beats_live_open_prs": true,
+      "open_pr_note": "Beats main [Kaw2026-10a] (+7.386e-6); 0 open LB PRs (PR #1068 is opposite-side UB)",
+      "defects_closed": [
+        "DEF-THETA-C10A-01",
+        "DEF-THETA-C10A-02",
+        "DEF-THETA-PARSER-01",
+        "ADVISORY-C10A-PROVENANCE-HASH"
+      ],
+      "open_defects": []
+    }
+  },
+  "gate1_hash_provenance": {
+    "manifest_sha256_expected": "89f6cb4499ba73ac9bf3926b2fd0992625569b8b5b1ca4f8663ad6ffc500a6e6",
+    "manifest_sha256_pre_audit": "89f6cb4499ba73ac9bf3926b2fd0992625569b8b5b1ca4f8663ad6ffc500a6e6",
+    "manifest_sha256_post_audit": "89f6cb4499ba73ac9bf3926b2fd0992625569b8b5b1ca4f8663ad6ffc500a6e6",
+    "target_tree_read_only_intact": true,
+    "indexed_files_verified": 13,
+    "pass1_immutable_certs_verified": {
+      "c38a_lb/c38a_lb_cert.json": true,
+      "c86a_ub/c86a_ub_cert.json": true,
+      "c10a_lb/c10a_lb_cert.json": true
+    },
+    "c4b_pass2_upgraded_cert_verified": true,
+    "unindexed_receipts_sha256": "c38d188166b4d7dfbf3e72f7aeb26bcc4b90da5dd9d721a821b74ac8b6423942",
+    "cc_by_nc_sa_hits": 0,
+    "ip_firewall_hits": 0,
+    "american_opencode_models": 0,
+    "held_wr_collisions_1_to_66": 0,
+    "live_open_prs_total": 39,
+    "relevant_open_prs": [
+      {
+        "number": 1068,
+        "title": "10a: improved upper bound K_G^R < 1.7796664913* [Tir2026-10a]",
+        "user": "theslyprofessor",
+        "created_at": "2026-12-17T18:10:57Z",
+        "updated_at": "2026-12-17T18:14:14Z",
+        "html_url": "https://github.com/teorth/optimizationproblems/pull/1068"
+      },
+      {
+        "number": 1053,
+        "title": "4b: Raise the square-difference lower bound to 0.758076465542968*",
+        "user": "d3lefts",
+        "created_at": "2026-12-17T17:37:54Z",
+        "updated_at": "2026-12-17T17:37:54Z",
+        "html_url": "https://github.com/teorth/optimizationproblems/pull/1053"
+      },
+      {
+        "number": 1040,
+        "title": "38a: Raise the walk connective constant lower bound to 2.633308226535349*",
+        "user": "d3lefts",
+        "created_at": "2026-12-17T17:15:10Z",
+        "updated_at": "2026-12-17T17:15:10Z",
+        "html_url": "https://github.com/teorth/optimizationproblems/pull/1040"
+      }
+    ],
+    "post_audit_file_digests": {
+      "HUNTER_THETA_REPORT.md": {
+        "sha256": "867903baea60eccac8193941c5e3325b3882d3408ae649dd4806b100666bd87d",
+        "bytes": 16468,
+        "intact": true
+      },
+      "c38a_lb/c38a_lb_cert.json": {
+        "sha256": "8fed3528e65897f4fdb60647a20e20a59f4452dd6d76412aa3f6c5b8e122b64c",
+        "bytes": 4130592,
+        "intact": true
+      },
+      "c38a_lb/verify_c38a_lb_independent.py": {
+        "sha256": "19e30c732f70d51025c88392f81cc562feb226741b644cdeba64e19fd740c256",
+        "bytes": 31492,
+        "intact": true
+      },
+      "c38a_lb/verify_c38a_lb_engine2.jl": {
+        "sha256": "9fb7819f1ce9e0fc760af33bba19d45eece9a6ba183e463e2806cebe1f1a128c",
+        "bytes": 41006,
+        "intact": true
+      },
+      "c4b_lb/c4b_lb_cert.json": {
+        "sha256": "d776dd82b400006d32ad759d3dbc6a81775b1bc73c16a46586299254d0b43b2f",
+        "bytes": 2641477,
+        "intact": true
+      },
+      "c4b_lb/verify_c4b_lb_independent.py": {
+        "sha256": "1cd0ca3e9d02cb059f88bf4a2f233dd43e5c05572271f58e5f71d121532240f2",
+        "bytes": 32832,
+        "intact": true
+      },
+      "c4b_lb/verify_c4b_lb_engine2.jl": {
+        "sha256": "9fb5b17b85a3a98a6e60587fd87445d5088a379c6d22a20ee72cbbd222928220",
+        "bytes": 47982,
+        "intact": true
+      },
+      "c86a_ub/c86a_ub_cert.json": {
+        "sha256": "afb54f31d40be8dce77f6d4b51ea73749cabbda6afe69b2aceb1eb07228f421e",
+        "bytes": 115003,
+        "intact": true
+      },
+      "c86a_ub/verify_c86a_ub_independent.py": {
+        "sha256": "b739baba5aa81ef5692c3c540f1c877244b0449f95d49101d2cd31c56cef3fcc",
+        "bytes": 65430,
+        "intact": true
+      },
+      "c86a_ub/verify_c86a_ub_engine2.jl": {
+        "sha256": "bd7ccb348b0cea214df08465ace02c80bea857a51802e18ff8d9318360968905",
+        "bytes": 73098,
+        "intact": true
+      },
+      "c10a_lb/c10a_lb_cert.json": {
+        "sha256": "31d388fd2ba9d359cf3070f1a62f4b4cbc519810e550d36d1343380f7e30f3f2",
+        "bytes": 388617,
+        "intact": true
+      },
+      "c10a_lb/verify_c10a_lb_independent.py": {
+        "sha256": "9c9b537089806bce23784d61fbd20a29ad69a36ea082c491a992516de263b33c",
+        "bytes": 41034,
+        "intact": true
+      },
+      "c10a_lb/verify_c10a_lb_engine2.jl": {
+        "sha256": "d0378c7a097e65c06d65504a8a9212af1004f05577290234f1b92d8a225e6c6c",
+        "bytes": 46622,
+        "intact": true
+      }
+    }
+  },
+  "gate2_static_and_fips180_4": {
+    "python_ast_issues": 0,
+    "julia_regex_issues": 0,
+    "cert_json_issues": 0,
+    "zero_bare_isdigit_all_python": true,
+    "zero_float_all_certs_and_verifiers": true,
+    "zero_assert_all_verifiers": true,
+    "zero_bigfloat_all_julia": true,
+    "zero_import_all_julia": true,
+    "julia_fips180_4_sha256_audit": {
+      "core_sha256_identical_across_c38a_c4b_c10a": true,
+      "nist_vectors_passed": 19,
+      "julia_stdout": "NIST_SHA256_PASSED=19"
+    },
+    "hardcoded_pins_upstream_recomputation": {
+      "C_4b_chords_437_upstream_pin_match": true,
+      "C_4b_chords_437_pin": "3ae319e8c1ca249769bc09e5938085fa2de5ba192b1102f1e8bcda57b7871849",
+      "C_4b_chords_437_upstream_txt_sha256": "1dd111dc9ebaf0bf8ed679beacc6bb7c06fd4fa611b84e52d6a8f98a9b7205bc",
+      "C_38a_base_pin_match": true,
+      "C_38a_base_fhi_in_upstream_base_gz": false,
+      "C_38a_fresh_pin_match": true,
+      "C_38a_base_pin": "91f06df5e4a51f468509a90c7935de303cc1ab549a959c51469665a3d1ce6d94",
+      "C_38a_fresh_pin": "be316d0ba7ad62aa8915145f77f624c3a4923e3557e8e182cec15f092d519b21",
+      "C_10a_pin_match_from_upstream_HJM": true,
+      "C_10a_uyar_regex_matched_rows": 0,
+      "C_10a_pin": "2343481817b8ca87e8011233cedd7b50b38b8642d2bb44b37855878453e5817c"
+    }
+  },
+  "gate3_three_way_replay": {
+    "C_38a": {
+      "three_way_bit_identical": true,
+      "diffs": {},
+      "e1_win_rc": 0,
+      "e1_win_ms": 3819,
+      "e1_wsl_rc": 0,
+      "e1_wsl_ms": 3614,
+      "e1_wsl_peak_rss_kb": 68992,
+      "e1_ncs": "17/17",
+      "e2_wsl_rc": 0,
+      "e2_wsl_ms": 8198,
+      "e2_wsl_peak_rss_kb": 722052,
+      "e2_ncs": "17/17",
+      "wsl_rss_under_2048mb": true
+    },
+    "C_10a": {
+      "three_way_bit_identical": true,
+      "diffs": {},
+      "e1_win_rc": 0,
+      "e1_win_ms": 2952,
+      "e1_wsl_rc": 0,
+      "e1_wsl_ms": 2937,
+      "e1_wsl_peak_rss_kb": 25156,
+      "e1_ncs": "16/16",
+      "e2_wsl_rc": 0,
+      "e2_wsl_ms": 10218,
+      "e2_wsl_peak_rss_kb": 555804,
+      "e2_ncs": "16/16",
+      "wsl_rss_under_2048mb": true
+    },
+    "C_4b": {
+      "three_way_bit_identical": true,
+      "diffs": {},
+      "e1_win_rc": 0,
+      "e1_win_ms": 8897,
+      "e1_wsl_rc": 0,
+      "e1_wsl_ms": 8153,
+      "e1_wsl_peak_rss_kb": 77684,
+      "e1_ncs": "18/18",
+      "e2_wsl_rc": 0,
+      "e2_wsl_ms": 14740,
+      "e2_wsl_peak_rss_kb": 1359520,
+      "e2_ncs": "18/18",
+      "wsl_rss_under_2048mb": true
+    },
+    "C_86a": {
+      "three_way_bit_identical": true,
+      "diffs": {},
+      "e1_win_rc": 0,
+      "e1_win_ms": 109402,
+      "e1_wsl_rc": 0,
+      "e1_wsl_ms": 96117,
+      "e1_wsl_peak_rss_kb": 30116,
+      "e1_ncs": "15/15",
+      "e2_wsl_rc": 0,
+      "e2_wsl_ms": 72383,
+      "e2_wsl_peak_rss_kb": 1305448,
+      "e2_ncs": "15/15",
+      "wsl_rss_under_2048mb": true
+    }
+  },
+  "gate3_totals": {
+    "runs_passed": "12/12",
+    "e1_builtin_ncs_rejected": "66/66",
+    "e2_builtin_ncs_rejected": "66/66",
+    "total_builtin_ncs_rejected": "132/132",
+    "max_wsl_peak_rss_kb": 1359520
+  },
+  "gate4_clean_room_e3": {
+    "C_38a": {
+      "cert_immutable_from_pass1": true,
+      "e1_e2_e3_direct_w1_total_mass_match": "1.000026650869 (E1=E2=E3 exact match to 12 dec, zero transport on infinite w=1)",
+      "upstream_pins_verified": true,
+      "status": "PASS"
+    },
+    "C_4b": {
+      "script": "e3_c4b_lb.py (re-run on Pass-2 upgraded cert d776dd82...)",
+      "arithmetic": "80-digit outward-directed Decimal",
+      "claimed_alpha": "75807646554311/100000000000000 = 0.758076465543110",
+      "budget_surplus": "1991/2500000000000000",
+      "paley_6_chains_min_margin": "1.084e-16 > 0",
+      "q215_exact_len3_distinct_edges": 6031254,
+      "q215_log_margin": "4.486e-16 > 0",
+      "chords_437_log_margin": "7.461e-16 > 0",
+      "chords_437_upstream_pin_verified": true,
+      "binary_depth32_leaves": 452,
+      "binary_depth32_edges": 66435,
+      "binary_moment_lo": "1.0000000000000002 (surplus 1.853e-16 > 0)",
+      "max_achievable_alpha": "0.7580764655431332 (> PR #1053 0.7580764655429680)",
+      "status": "PASS"
+    },
+    "C_86a": {
+      "cert_immutable_from_pass1": true,
+      "self_contained_pass1_e3_verified": true,
+      "status": "PASS"
+    },
+    "C_10a": {
+      "cert_immutable_from_pass1": true,
+      "e1_e2_e3_b_max_hi_match": "0.563931536507359 (exact 2^(N-1) angular enumeration + 16-row HJM/Uyar SHA-256 pin)",
+      "status": "PASS"
+    }
+  },
+  "gate5_hostile_probes": {
+    "total_probes": 50,
+    "total_engine_runs": 100,
+    "e1_clean_rejects": 50,
+    "e2_clean_rejects": 50,
+    "e1_false_accepts": [],
+    "e2_false_accepts": [],
+    "e1_timeouts": [],
+    "e2_timeouts": [],
+    "e1_unexpected_errors": [],
+    "e2_unexpected_errors": [],
+    "probes": [
+      {
+        "id": "P01b_float_literal_fixed",
+        "wr": "C_38a",
+        "desc": "Actual float literal 500.0 in C_38a",
+        "e1_rc": 1,
+        "e1_clean_reject": true,
+        "e1_ms": 98,
+        "e1_reason": "REJECTED: JSON float literal forbidden: 500.0",
+        "e2_rc": 1,
+        "e2_clean_reject": true,
+        "e2_ms": 4563,
+        "e2_reason": "REJECTED: JSON float/scientific literal forbidden"
+      },
+      {
+        "id": "P02_sci_int_literal",
+        "wr": "C_4b",
+        "desc": "Scientific notation integer 1E2",
+        "e1_rc": 1,
+        "e1_clean_reject": true,
+        "e1_ms": 84,
+        "e1_reason": "REJECTED: JSON float literal forbidden: 1E2",
+        "e2_rc": 1,
+        "e2_clean_reject": true,
+        "e2_ms": 5324,
+        "e2_reason": "REJECTED: JSON float/scientific literal forbidden"
+      },
+      {
+        "id": "P03_nan_constant",
+        "wr": "C_86a",
+        "desc": "Non-finite constant NaN",
+        "e1_rc": 1,
+        "e1_clean_reject": true,
+        "e1_ms": 99,
+        "e1_reason": "REJECTED: JSON non-finite constant forbidden: NaN",
+        "e2_rc": 1,
+        "e2_clean_reject": true,
+        "e2_ms": 4712,
+        "e2_reason": "REJECTED: invalid JSON token (possibly NaN/Infinity)"
+      },
+      {
+        "id": "P04_nested_dup_key",
+        "wr": "C_10a",
+        "desc": "Nested duplicate JSON key",
+        "e1_rc": 1,
+        "e1_clean_reject": true,
+        "e1_ms": 85,
+        "e1_reason": "REJECTED: Duplicate JSON key forbidden: base",
+        "e2_rc": 1,
+        "e2_clean_reject": true,
+        "e2_ms": 5301,
+        "e2_reason": "REJECTED: Duplicate JSON key forbidden: base"
+      },
+      {
+        "id": "P05_malformed_u_escape",
+        "wr": "C_38a",
+        "desc": "Malformed \\uGGGG unicode escape",
+        "e1_rc": 1,
+        "e1_clean_reject": true,
+        "e1_ms": 85,
+        "e1_reason": "REJECTED: Malformed JSON: Invalid \\uXXXX escape: line 1 column 21 (char 20)",
+        "e2_rc": 1,
+        "e2_clean_reject": true,
+        "e2_ms": 4500,
+        "e2_reason": "REJECTED: invalid hex in \\u escape: GGGG"
+      },
+      {
+        "id": "P06_lone_surrogate",
+        "wr": "C_4b",
+        "desc": "Lone UTF-16 surrogate \\uD800",
+        "e1_rc": 1,
+        "e1_clean_reject": true,
+        "e1_ms": 86,
+        "e1_reason": "REJECTED: Lone UTF-16 surrogate forbidden in JSON string",
+        "e2_rc": 1,
+        "e2_clean_reject": true,
+        "e2_ms": 5272,
+        "e2_reason": "REJECTED: lone UTF-16 surrogate in \\u escape"
+      },
+      {
+        "id": "P07_bitcap_2pow600",
+        "wr": "C_86a",
+        "desc": "Integer bit-cap overflow 2^600 in knot_ints[0]",
+        "e1_rc": 1,
+        "e1_clean_reject": true,
+        "e1_ms": 94,
+        "e1_reason": "REJECTED: knot_ints[0]: bit length exceeded",
+        "e2_rc": 1,
+        "e2_clean_reject": true,
+        "e2_ms": 4866,
+        "e2_reason": "REJECTED: knot_ints: bit length exceeded"
+      },
+      {
+        "id": "P08_int64_wrap_2pow63",
+        "wr": "C_10a",
+        "desc": "Int64 wraparound 2^63 in angular.N",
+        "e1_rc": 1,
+        "e1_clean_reject": true,
+        "e1_ms": 96,
+        "e1_reason": "REJECTED: Unsupported angular N=9223372036854775808",
+        "e2_rc": 1,
+        "e2_clean_reject": true,
+        "e2_ms": 6307,
+        "e2_reason": "REJECTED: Unsupported angular N"
+      },
+      {
+        "id": "P09_trailing_garbage",
+        "wr": "C_86a",
+        "desc": "Trailing garbage after root JSON object",
+        "e1_rc": 1,
+        "e1_clean_reject": true,
+        "e1_ms": 107,
+        "e1_reason": "REJECTED: Malformed JSON: Extra data: line 1 column 48 (char 47)",
+        "e2_rc": 1,
+        "e2_clean_reject": true,
+        "e2_ms": 5373,
+        "e2_reason": "REJECTED: trailing content after JSON document"
+      },
+      {
+        "id": "P10_unicode_arabic_digits",
+        "wr": "C_38a",
+        "desc": "Pass-1 EXPLOIT: Arabic-Indic '\\u0661\\u0666\\u0663' in C_38a lam_num",
+        "e1_rc": 1,
+        "e1_clean_reject": true,
+        "e1_ms": 180,
+        "e1_reason": "REJECTED: lam_num: invalid integer '\u0661\u0666\u0663'",
+        "e2_rc": 1,
+        "e2_clean_reject": true,
+        "e2_ms": 4809,
+        "e2_reason": "REJECTED: lam_num: invalid unsigned integer"
+      },
+      {
+        "id": "P11_unicode_superscript_digit",
+        "wr": "C_10a",
+        "desc": "Pass-1 EXPLOIT: Superscript '\\u00b2' in C_10a rational denominator",
+        "e1_rc": 1,
+        "e1_clean_reject": true,
+        "e1_ms": 93,
+        "e1_reason": "REJECTED: claimed_b_upper: invalid denominator '5639315367/1000000000\u00b2'",
+        "e2_rc": 1,
+        "e2_clean_reject": true,
+        "e2_ms": 5570,
+        "e2_reason": "REJECTED: claimed_b_upper: invalid denominator"
+      },
+      {
+        "id": "P37_c86a_unicode_arabic_digits",
+        "wr": "C_86a",
+        "desc": "Pass-1 EXPLOIT: Arabic-Indic Unicode digits in C_86a knot_ints[0]",
+        "e1_rc": 1,
+        "e1_clean_reject": true,
+        "e1_ms": 110,
+        "e1_reason": "REJECTED: knot_ints[0]: invalid integer '\u0666\u0660\u0664\u0661\u0666\u0660'",
+        "e2_rc": 1,
+        "e2_clean_reject": true,
+        "e2_ms": 5441,
+        "e2_reason": "REJECTED: knot_ints: invalid unsigned integer"
+      },
+      {
+        "id": "P40_c4b_unicode_arabic_digits",
+        "wr": "C_4b",
+        "desc": "Pass-2 NEW: Arabic-Indic Unicode digits in C_4b budget_den",
+        "e1_rc": 1,
+        "e1_clean_reject": true,
+        "e1_ms": 149,
+        "e1_reason": "REJECTED: budget_den: invalid integer '\u0661\u0660\u0660\u0660\u0660\u0660\u0660\u0660\u0660\u0660\u0660\u0660\u0660\u0660\u0660\u0660\u0660'",
+        "e2_rc": 1,
+        "e2_clean_reject": true,
+        "e2_ms": 5645,
+        "e2_reason": "REJECTED: budget_den: invalid unsigned integer"
+      },
+      {
+        "id": "P46_c10a_unicode_arabic_digits",
+        "wr": "C_10a",
+        "desc": "Pass-2 NEW: Arabic-Indic Unicode digits in C_10a claimed_b_upper",
+        "e1_rc": 1,
+        "e1_clean_reject": true,
+        "e1_ms": 107,
+        "e1_reason": "REJECTED: claimed_b_upper: invalid numerator '\u0665\u0666\u0663\u0669\u0663\u0661\u0665\u0663\u0666\u0667/\u0661\u0660\u0660\u0660\u0660\u0660\u0660\u0660\u0660\u0660\u0660'",
+        "e2_rc": 1,
+        "e2_clean_reject": true,
+        "e2_ms": 6315,
+        "e2_reason": "REJECTED: claimed_b_upper.num: invalid unsigned integer"
+      },
+      {
+        "id": "P12_c38a_sota_equal",
+        "wr": "C_38a",
+        "desc": "Exact Live SOTA equality q_cert = Tir2026-38a",
+        "e1_rc": 1,
+        "e1_clean_reject": true,
+        "e1_ms": 172,
+        "e1_reason": "REJECTED: Monotone fugacity ordering 0 < q_cert <= q1 < q0 < 2^64 violated",
+        "e2_rc": 1,
+        "e2_clean_reject": true,
+        "e2_ms": 4624,
+        "e2_reason": "REJECTED: Monotone fugacity ordering violated"
+      },
+      {
+        "id": "P13_c38a_fugacity_offby1",
+        "wr": "C_38a",
+        "desc": "Off-by-1 fugacity q_cert = q1 + 1",
+        "e1_rc": 1,
+        "e1_clean_reject": true,
+        "e1_ms": 153,
+        "e1_reason": "REJECTED: Monotone fugacity ordering 0 < q_cert <= q1 < q0 < 2^64 violated",
+        "e2_rc": 1,
+        "e2_clean_reject": true,
+        "e2_ms": 4888,
+        "e2_reason": "REJECTED: Monotone fugacity ordering violated"
+      },
+      {
+        "id": "P14_c38a_w1_b1lo_tamper",
+        "wr": "C_38a",
+        "desc": "Inflated analytic B1_lo + I_fresh[1]",
+        "e1_rc": 1,
+        "e1_clean_reject": true,
+        "e1_ms": 592,
+        "e1_reason": "REJECTED: Analytic w=1: B1_lo > B1_hi",
+        "e2_rc": 1,
+        "e2_clean_reject": true,
+        "e2_ms": 5614,
+        "e2_reason": "REJECTED: Analytic w=1: B1_lo > B1_hi"
+      },
+      {
+        "id": "P15b_c38a_subsolution_U0x2",
+        "wr": "C_38a",
+        "desc": "U[0]*2 breaks subsolution slack",
+        "e1_rc": 1,
+        "e1_clean_reject": true,
+        "e1_ms": 970,
+        "e1_reason": "REJECTED: Subsolution inequality failed at i=0: slack=-51962989258392115476285219494548",
+        "e2_rc": 1,
+        "e2_clean_reject": true,
+        "e2_ms": 6390,
+        "e2_reason": "REJECTED: Subsolution inequality failed"
+      },
+      {
+        "id": "P16_c38a_contraction_fail",
+        "wr": "C_38a",
+        "desc": "Contraction ratio r = 1/2 violation",
+        "e1_rc": 1,
+        "e1_clean_reject": true,
+        "e1_ms": 17608,
+        "e1_reason": "REJECTED: Contraction inequality failed at i=0",
+        "e2_rc": 1,
+        "e2_clean_reject": true,
+        "e2_ms": 6029,
+        "e2_reason": "REJECTED: Contraction inequality failed"
+      },
+      {
+        "id": "P17_c38a_forged_I2_impossible_mu",
+        "wr": "C_38a",
+        "desc": "Forged I_fresh[2] at mu > 2.71275",
+        "e1_rc": 1,
+        "e1_clean_reject": true,
+        "e1_ms": 765,
+        "e1_reason": "REJECTED: Fresh MIT strip/kernel table SHA-256 pin mismatch: got 068b9de552015319279ad3801190a78c5585f090868105d2c17f7f1685c7d155",
+        "e2_rc": 1,
+        "e2_clean_reject": true,
+        "e2_ms": 5254,
+        "e2_reason": "REJECTED: Fresh MIT strip/kernel table SHA-256 pin mismatch: got 068b9de552015319279ad3801190a78c5585f090868105d2c17f7f1685c7d155"
+      },
+      {
+        "id": "P17b_c38a_EXPLOIT_forged_I2_mu2635",
+        "wr": "C_38a",
+        "desc": "Pass-1 EXPLOIT: Forged I_fresh[2] claiming bogus mu > 2.63525",
+        "e1_rc": 1,
+        "e1_clean_reject": true,
+        "e1_ms": 760,
+        "e1_reason": "REJECTED: Fresh MIT strip/kernel table SHA-256 pin mismatch: got 3af965e99ba0c8a761781822b85f6f6d89cfdc7d44509b75c2d3d8087443ad70",
+        "e2_rc": 1,
+        "e2_clean_reject": true,
+        "e2_ms": 5776,
+        "e2_reason": "REJECTED: Fresh MIT strip/kernel table SHA-256 pin mismatch: got 3af965e99ba0c8a761781822b85f6f6d89cfdc7d44509b75c2d3d8087443ad70"
+      },
+      {
+        "id": "P17c_c38a_forged_tables_mu2712",
+        "wr": "C_38a",
+        "desc": "Forged multi-table mu > 2.71275",
+        "e1_rc": 1,
+        "e1_clean_reject": true,
+        "e1_ms": 745,
+        "e1_reason": "REJECTED: Base MIT table SHA-256 pin mismatch: got d1621b02070e89e3ff710ee60f799781ec5648df4d56e4dbe2b573901b9263a5",
+        "e2_rc": 1,
+        "e2_clean_reject": true,
+        "e2_ms": 5207,
+        "e2_reason": "REJECTED: Base MIT table SHA-256 pin mismatch: got d1621b02070e89e3ff710ee60f799781ec5648df4d56e4dbe2b573901b9263a5"
+      },
+      {
+        "id": "P42_c38a_Vbase_1lsb_pin_tamper",
+        "wr": "C_38a",
+        "desc": "Pass-2 NEW: +1 LSB tamper on V_base[4][0] (base SHA-256 pin)",
+        "e1_rc": 1,
+        "e1_clean_reject": true,
+        "e1_ms": 767,
+        "e1_reason": "REJECTED: Base MIT table SHA-256 pin mismatch: got f9757b7d1e05021e6067e6c595419894fb3dffe348cc7260bc8b23ee90c6102b",
+        "e2_rc": 1,
+        "e2_clean_reject": true,
+        "e2_ms": 5813,
+        "e2_reason": "REJECTED: Base MIT table SHA-256 pin mismatch: got f9757b7d1e05021e6067e6c595419894fb3dffe348cc7260bc8b23ee90c6102b"
+      },
+      {
+        "id": "P43_c38a_Fhi17_1lsb_pin_tamper",
+        "wr": "C_38a",
+        "desc": "Pass-2 NEW: +1 LSB tamper on F_hi[17][0] (base SHA-256 pin)",
+        "e1_rc": 1,
+        "e1_clean_reject": true,
+        "e1_ms": 759,
+        "e1_reason": "REJECTED: Base MIT table SHA-256 pin mismatch: got f51047b3e03a1dcd1c95ff2113bb671f1ef5c281a780dbc39ea3ff81b95df070",
+        "e2_rc": 1,
+        "e2_clean_reject": true,
+        "e2_ms": 5243,
+        "e2_reason": "REJECTED: Base MIT table SHA-256 pin mismatch: got f51047b3e03a1dcd1c95ff2113bb671f1ef5c281a780dbc39ea3ff81b95df070"
+      },
+      {
+        "id": "P18_c4b_sota_equal",
+        "wr": "C_4b",
+        "desc": "Exact Live SOTA equality alpha = Tir2026-4b",
+        "e1_rc": 1,
+        "e1_clean_reject": true,
+        "e1_ms": 142,
+        "e1_reason": "REJECTED: Live SOTA gate failed: 303230586217/400000000000 <= 303230586217/400000000000",
+        "e2_rc": 1,
+        "e2_clean_reject": true,
+        "e2_ms": 5606,
+        "e2_reason": "REJECTED: Live SOTA gate failed: alpha <= LIVE_SOTA"
+      },
+      {
+        "id": "P19_c4b_paley_qnr",
+        "wr": "C_4b",
+        "desc": "Paley chain mod 7 QNR forward difference",
+        "e1_rc": 1,
+        "e1_clean_reject": true,
+        "e1_ms": 147,
+        "e1_reason": "REJECTED: Paley chain 7 invalid forward difference (0->3)",
+        "e2_rc": 1,
+        "e2_clean_reject": true,
+        "e2_ms": 5799,
+        "e2_reason": "REJECTED: Paley chain invalid forward difference"
+      },
+      {
+        "id": "P20_c4b_binary_2adic_precedence",
+        "wr": "C_4b",
+        "desc": "Binary leaf shifted to violate 2-adic precedence",
+        "e1_rc": 1,
+        "e1_clean_reject": true,
+        "e1_ms": 2041,
+        "e1_reason": "REJECTED: Binary 2-adic precedence failed for (449, 2)",
+        "e2_rc": 1,
+        "e2_clean_reject": true,
+        "e2_ms": 7418,
+        "e2_reason": "REJECTED: Binary 2-adic precedence failed"
+      },
+      {
+        "id": "P21_c4b_binary_dropped_leaf",
+        "wr": "C_4b",
+        "desc": "Dropped 1 binary leaf breaking DFA completeness",
+        "e1_rc": 1,
+        "e1_clean_reject": true,
+        "e1_ms": 1951,
+        "e1_reason": "REJECTED: Binary leaf count mismatch",
+        "e2_rc": 1,
+        "e2_clean_reject": true,
+        "e2_ms": 6492,
+        "e2_reason": "REJECTED: Binary leaf count mismatch"
+      },
+      {
+        "id": "P22_c4b_EXPLOIT_forged_chords437_07586",
+        "wr": "C_4b",
+        "desc": "Pass-1 EXPLOIT: Forged 1-row chords_437 claiming 0.7586",
+        "e1_rc": 1,
+        "e1_clean_reject": true,
+        "e1_ms": 1276,
+        "e1_reason": "REJECTED: chords_437 canonical SHA-256 pin mismatch: got ec71305b9f1db7b99dc9a59170b2bc808289f0e0cfbd7c8c053bca2b31e99f70",
+        "e2_rc": 1,
+        "e2_clean_reject": true,
+        "e2_ms": 5999,
+        "e2_reason": "REJECTED: chords_437 canonical SHA-256 pin mismatch: got ec71305b9f1db7b99dc9a59170b2bc808289f0e0cfbd7c8c053bca2b31e99f70"
+      },
+      {
+        "id": "P23_c4b_EXPLOIT_q215_word_len4",
+        "wr": "C_4b",
+        "desc": "Pass-1 EXPLOIT: Length-4 (5,43) words under 215^3 modulus",
+        "e1_rc": 1,
+        "e1_clean_reject": true,
+        "e1_ms": 150,
+        "e1_reason": "REJECTED: q215.points[0] word length must be (3, 3) for modulus 215^3",
+        "e2_rc": 1,
+        "e2_clean_reject": true,
+        "e2_ms": 5689,
+        "e2_reason": "REJECTED: q215.points word length must be (3, 3) for modulus 215^3"
+      },
+      {
+        "id": "P24_c4b_paley_2pow63m1",
+        "wr": "C_4b",
+        "desc": "Paley p = 2^63 - 1",
+        "e1_rc": 1,
+        "e1_clean_reject": true,
+        "e1_ms": 140,
+        "e1_reason": "REJECTED: Paley p=9223372036854775807 not in allowed prime set [3, 7, 11, 31, 59, 103]",
+        "e2_rc": 1,
+        "e2_clean_reject": true,
+        "e2_ms": 5977,
+        "e2_reason": "REJECTED: Paley p not in allowed prime set {3,7,11,31,59,103}"
+      },
+      {
+        "id": "P24b_c4b_EXPLOIT_paley_int64_prime_hang",
+        "wr": "C_4b",
+        "desc": "Pass-1 EXPLOIT: Prime p=9223372036854775783 (==3 mod 4)",
+        "e1_rc": 1,
+        "e1_clean_reject": true,
+        "e1_ms": 160,
+        "e1_reason": "REJECTED: Paley p=9223372036854775783 not in allowed prime set [3, 7, 11, 31, 59, 103]",
+        "e2_rc": 1,
+        "e2_clean_reject": true,
+        "e2_ms": 5846,
+        "e2_reason": "REJECTED: Paley p not in allowed prime set {3,7,11,31,59,103}"
+      },
+      {
+        "id": "P38_c4b_duplicate_q215_word_pair",
+        "wr": "C_4b",
+        "desc": "Pass-2 NEW: Duplicate (5,43) word pair in q215.points",
+        "e1_rc": 1,
+        "e1_clean_reject": true,
+        "e1_ms": 143,
+        "e1_reason": "REJECTED: q215.points[1] duplicate word pair under modulus 215^3",
+        "e2_rc": 1,
+        "e2_clean_reject": true,
+        "e2_ms": 5975,
+        "e2_reason": "REJECTED: q215.points duplicate word pair under modulus 215^3"
+      },
+      {
+        "id": "P39_c4b_nonmonotone_retimed_grid",
+        "wr": "C_4b",
+        "desc": "Pass-2 NEW: Non-monotone upgraded (5,43) retimed_grid",
+        "e1_rc": 1,
+        "e1_clean_reject": true,
+        "e1_ms": 1376,
+        "e1_reason": "REJECTED: Non-monotone (5,43) retiming grid at 100",
+        "e2_rc": 1,
+        "e2_clean_reject": true,
+        "e2_ms": 5718,
+        "e2_reason": "REJECTED: Non-monotone (5,43) retiming grid"
+      },
+      {
+        "id": "P41_c4b_chords437_subtle_count_swap",
+        "wr": "C_4b",
+        "desc": "Pass-2 NEW: Sum-preserving 1-count swap in chords_437 (SHA-256 pin)",
+        "e1_rc": 1,
+        "e1_clean_reject": true,
+        "e1_ms": 1925,
+        "e1_reason": "REJECTED: chords_437 canonical SHA-256 pin mismatch: got d3c4db6b0175fe57305d597e4007babeddc9f07cac976bd98c875a9cde25d9f7",
+        "e2_rc": 1,
+        "e2_clean_reject": true,
+        "e2_ms": 6244,
+        "e2_reason": "REJECTED: chords_437 canonical SHA-256 pin mismatch: got d3c4db6b0175fe57305d597e4007babeddc9f07cac976bd98c875a9cde25d9f7"
+      },
+      {
+        "id": "P47_c4b_paley_nonwhitelist_p19",
+        "wr": "C_4b",
+        "desc": "Pass-2 NEW: Non-whitelisted prime p=19 (==3 mod 4) in Paley chains",
+        "e1_rc": 1,
+        "e1_clean_reject": true,
+        "e1_ms": 147,
+        "e1_reason": "REJECTED: Paley p=19 not in allowed prime set [3, 7, 11, 31, 59, 103]",
+        "e2_rc": 1,
+        "e2_clean_reject": true,
+        "e2_ms": 5763,
+        "e2_reason": "REJECTED: Paley p not in allowed prime set {3,7,11,31,59,103}"
+      },
+      {
+        "id": "P25_c86a_worse_than_sota",
+        "wr": "C_86a",
+        "desc": "Tight worse-than-SOTA measure (~1.805462)",
+        "e1_rc": 1,
+        "e1_clean_reject": true,
+        "e1_ms": 92,
+        "e1_reason": "REJECTED: Live SOTA gate failed: 30290625/16777216 >= 18054617859/10000000000",
+        "e2_rc": 1,
+        "e2_clean_reject": true,
+        "e2_ms": 4669,
+        "e2_reason": "REJECTED: Live SOTA gate failed: T/m >= LIVE_SOTA"
+      },
+      {
+        "id": "P26_c86a_reducible_p_div_lc",
+        "wr": "C_86a",
+        "desc": "Reducible 3x^2-4x+1 with inert_prime=3 dividing lc",
+        "e1_rc": 1,
+        "e1_clean_reject": true,
+        "e1_ms": 195,
+        "e1_reason": "REJECTED: Inert prime 3 divides leading coefficient",
+        "e2_rc": 1,
+        "e2_clean_reject": true,
+        "e2_ms": 4942,
+        "e2_reason": "REJECTED: Inert prime divides leading coefficient"
+      },
+      {
+        "id": "P27_c86a_reducible_deg4",
+        "wr": "C_86a",
+        "desc": "Reducible deg-4 polynomial x^4+4",
+        "e1_rc": 1,
+        "e1_clean_reject": true,
+        "e1_ms": 210,
+        "e1_reason": "REJECTED: Rabin irreducibility failed at step 2 mod 5",
+        "e2_rc": 1,
+        "e2_clean_reject": true,
+        "e2_ms": 5249,
+        "e2_reason": "REJECTED: Rabin irreducibility failed at proper divisor step"
+      },
+      {
+        "id": "P28_c86a_non_primitive_poly",
+        "wr": "C_86a",
+        "desc": "Non-primitive polynomial 2x (content=2)",
+        "e1_rc": 1,
+        "e1_clean_reject": true,
+        "e1_ms": 197,
+        "e1_reason": "REJECTED: polynomials[0] not primitive (content=2)",
+        "e2_rc": 1,
+        "e2_clean_reject": true,
+        "e2_ms": 4832,
+        "e2_reason": "REJECTED: polynomial not primitive"
+      },
+      {
+        "id": "P29_c86a_broken_conjugate_root",
+        "wr": "C_86a",
+        "desc": "Non-real root perturbed breaking exact conjugate pair",
+        "e1_rc": 1,
+        "e1_clean_reject": true,
+        "e1_ms": 1769,
+        "e1_reason": "REJECTED: Non-real root 6 missing exact conjugate partner",
+        "e2_rc": 1,
+        "e2_clean_reject": true,
+        "e2_ms": 6324,
+        "e2_reason": "REJECTED: Non-real root missing exact conjugate partner"
+      },
+      {
+        "id": "P30_c86a_zero_left_knot",
+        "wr": "C_86a",
+        "desc": "Leftmost knot = 0 violating support in (0, inf)",
+        "e1_rc": 1,
+        "e1_clean_reject": true,
+        "e1_ms": 103,
+        "e1_reason": "REJECTED: Leftmost knot must be strictly positive",
+        "e2_rc": 1,
+        "e2_clean_reject": true,
+        "e2_ms": 4697,
+        "e2_reason": "REJECTED: Leftmost knot must be strictly positive"
+      },
+      {
+        "id": "P31_c86a_subtle_layer_c_fail",
+        "wr": "C_86a",
+        "desc": "Layer A & B pass, +5% bump on b[0] breaks Layer C",
+        "e1_rc": 1,
+        "e1_clean_reject": true,
+        "e1_ms": 22432,
+        "e1_reason": "REJECTED: Layer C counterexample: f(c) <= 0 on cell 1514",
+        "e2_rc": 1,
+        "e2_clean_reject": true,
+        "e2_ms": 20900,
+        "e2_reason": "REJECTED: Layer C counterexample: f(c) <= 0"
+      },
+      {
+        "id": "P32_c10a_sota_equal",
+        "wr": "C_10a",
+        "desc": "Exact Live SOTA equality K_G^R = Kaw2026-10a",
+        "e1_rc": 1,
+        "e1_clean_reject": true,
+        "e1_ms": 128,
+        "e1_reason": "REJECTED: Live SOTA gate failed: 250000000000/140983471389 <= 250000000000/140983471389",
+        "e2_rc": 1,
+        "e2_clean_reject": true,
+        "e2_ms": 6304,
+        "e2_reason": "REJECTED: Live SOTA gate failed: claimed <= Kaw2026-10a"
+      },
+      {
+        "id": "P33_c10a_asymmetric_gram",
+        "wr": "C_10a",
+        "desc": "Asymmetric Gram matrix H0[0][1] != H0[1][0]",
+        "e1_rc": 1,
+        "e1_clean_reject": true,
+        "e1_ms": 118,
+        "e1_reason": "REJECTED: rows[0].H0 not symmetric at (0,1)",
+        "e2_rc": 1,
+        "e2_clean_reject": true,
+        "e2_ms": 6543,
+        "e2_reason": "REJECTED: H0 not symmetric"
+      },
+      {
+        "id": "P34_c10a_ldlt_nonpos_pivot",
+        "wr": "C_10a",
+        "desc": "Perturbed H1 diagonal breaking LDL^T PD",
+        "e1_rc": 1,
+        "e1_clean_reject": true,
+        "e1_ms": 293,
+        "e1_reason": "REJECTED: LDL^T non-positive pivot at row6_tail_slot1 j=10",
+        "e2_rc": 1,
+        "e2_clean_reject": true,
+        "e2_ms": 6725,
+        "e2_reason": "REJECTED: LDL^T non-positive pivot at tail_slot"
+      },
+      {
+        "id": "P35_c10a_panel_gap",
+        "wr": "C_10a",
+        "desc": "Panel 50 coverage gap on [0, 1]",
+        "e1_rc": 1,
+        "e1_clean_reject": true,
+        "e1_ms": 826,
+        "e1_reason": "REJECTED: panels[51] coverage gap: ua=281/320 != expected 140497/160000",
+        "e2_rc": 1,
+        "e2_clean_reject": true,
+        "e2_ms": 7613,
+        "e2_reason": "REJECTED: panel coverage gap"
+      },
+      {
+        "id": "P36_c10a_EXPLOIT_forged_fibre_kg100",
+        "wr": "C_10a",
+        "desc": "Pass-1 EXPLOIT: Forged fibre_receipt claiming IMPOSSIBLE K_G^R > 100",
+        "e1_rc": 1,
+        "e1_clean_reject": true,
+        "e1_ms": 695,
+        "e1_reason": "REJECTED: HJM/Uyar 16-row + fibre_receipt SHA-256 pin mismatch: got 31e84ae96b3964cd60650b933720d7a840590a4fd72bfeaaf5a33ef58ac98be1",
+        "e2_rc": 1,
+        "e2_clean_reject": true,
+        "e2_ms": 7460,
+        "e2_reason": "REJECTED: HJM/Uyar 16-row + fibre_receipt SHA-256 pin mismatch: got 31e84ae96b3964cd60650b933720d7a840590a4fd72bfeaaf5a33ef58ac98be1"
+      },
+      {
+        "id": "P44_c10a_row0_t_subtle_pin_tamper",
+        "wr": "C_10a",
+        "desc": "Pass-2 NEW: Subtle +1e-15 tweak on rows[0].t (16-row SHA-256 pin)",
+        "e1_rc": 1,
+        "e1_clean_reject": true,
+        "e1_ms": 730,
+        "e1_reason": "REJECTED: HJM/Uyar 16-row + fibre_receipt SHA-256 pin mismatch: got a44b1b86108c0a77c56a692bf1ca793086d8db1cb57a50391da159dbbe7b36a3",
+        "e2_rc": 1,
+        "e2_clean_reject": true,
+        "e2_ms": 7407,
+        "e2_reason": "REJECTED: HJM/Uyar 16-row + fibre_receipt SHA-256 pin mismatch: got a44b1b86108c0a77c56a692bf1ca793086d8db1cb57a50391da159dbbe7b36a3"
+      },
+      {
+        "id": "P45_c10a_angular_weight_pin_tamper",
+        "wr": "C_10a",
+        "desc": "Pass-2 NEW: Subtle +1e-12 tweak on angular weight (SHA-256 pin)",
+        "e1_rc": 1,
+        "e1_clean_reject": true,
+        "e1_ms": 772,
+        "e1_reason": "REJECTED: HJM/Uyar 16-row + fibre_receipt SHA-256 pin mismatch: got 658c09993faa22f7dd60fd405dbe83b7816c34911a126bf28540c73d5c6fd99c",
+        "e2_rc": 1,
+        "e2_clean_reject": true,
+        "e2_ms": 7305,
+        "e2_reason": "REJECTED: HJM/Uyar 16-row + fibre_receipt SHA-256 pin mismatch: got 658c09993faa22f7dd60fd405dbe83b7816c34911a126bf28540c73d5c6fd99c"
+      }
+    ]
+  },
+  "pass1_defects_closure_matrix": [
+    {
+      "id": "DEF-THETA-C38A-01",
+      "status": "CLOSED_VERIFIED",
+      "proof": "P17b, P17c, P42, P43 cleanly rejected by hardcoded SHA-256 base/fresh pins (upstream recomputed)"
+    },
+    {
+      "id": "DEF-THETA-C38A-02",
+      "status": "CLOSED_VERIFIED",
+      "proof": "Direct compute_analytic_w1_exact(G, q2) at q_cert with zero transport; TOTAL_MASS=1.000026650869 matches E3"
+    },
+    {
+      "id": "DEF-THETA-C4B-01",
+      "status": "CLOSED_VERIFIED",
+      "proof": "P22 & P41 cleanly rejected by hardcoded PIN_CHORDS_437_SHA256 (recomputed directly from [Chen2026] .txt.gz)"
+    },
+    {
+      "id": "DEF-THETA-C4B-02",
+      "status": "CLOSED_VERIFIED",
+      "proof": "P23 (len 4) & P38 (duplicate pair) cleanly rejected on E1 & E2"
+    },
+    {
+      "id": "DEF-THETA-C4B-03",
+      "status": "CLOSED_VERIFIED",
+      "proof": "P24, P24b (prime 2^63-25), P47 (p=19) cleanly rejected in <160ms E1 / <6s E2 via whitelist-first + div(n,d)"
+    },
+    {
+      "id": "DEF-THETA-C10A-01",
+      "status": "CLOSED_VERIFIED",
+      "proof": "P36, P44, P45 cleanly rejected by hardcoded PIN_HJM_UYAR_16ROWS_SHA256 covering all 14 fields x 16 rows"
+    },
+    {
+      "id": "DEF-THETA-C10A-02",
+      "status": "CLOSED_VERIFIED",
+      "proof": "Julia E2 max_env_hi & min_piv_global replaced with explicit has_max/has_min_piv Bool flags"
+    },
+    {
+      "id": "DEF-THETA-PARSER-01",
+      "status": "CLOSED_VERIFIED",
+      "proof": "All 4 Python E1s enforce s.isascii() and s.isdigit(); P10, P11, P37, P40, P46 cleanly rejected on E1 & E2"
+    },
+    {
+      "id": "ADVISORY-UPSTREAM-PR1053",
+      "status": "CLOSED_VERIFIED",
+      "proof": "Upgraded C_4b cert = 75807646554311/10^14 beats PR #1053 (0.758076465542968*) by +1.42e-13, verified by E3"
+    },
+    {
+      "id": "ADVISORY-C10A-PROVENANCE-HASH",
+      "status": "CLOSED_VERIFIED",
+      "proof": "Exact 2^(N-1) sign-enumeration exact_angular_cap_cost in E1 & E2 + canonical 16-row SHA-256 pin verified from HJM"
+    }
+  ]
+}

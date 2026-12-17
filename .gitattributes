@@ -32,3 +32,8 @@ teorth_world_records/wave18_hunter_eta_4wr_sound_verified/**/*.jl -text
 teorth_world_records/wave18_hunter_eta_4wr_sound_verified/**/*.py -text
 audits_and_manifests/Referee20_referee20_receipt.json -text
 audits_and_manifests/Referee20_referee20_pass2_receipt.json -text
+teorth_world_records/wave18_hunter_theta_4wr_sound_verified/**/*.jl -text
+teorth_world_records/wave18_hunter_theta_4wr_sound_verified/**/*.py -text
+audits_and_manifests/Referee22_referee22_receipt.json -text
+audits_and_manifests/Referee22_referee22_pass2_receipt.json -text
+audits_and_manifests/blackhole_memgraph_waves18h_to_18k/*.json -text

@@ -1,0 +1,204 @@
+{
+  "schema": "opencode_hunter_theta_manifest_v1",
+  "hunter": "Wave-18 Pure-Math Hunter Theta (WR #67 - WR #70)",
+  "pass": "Pass-2 Referee #22 Remediation Build (8/8 defects + 2/2 advisories closed; ready for Referee #22 Pass 2)",
+  "generated_utc": "2026-12-17T19:00:00Z",
+  "live_upstream_audit_utc": "2026-12-17T12:37:00Z",
+  "live_upstream_reaudit_utc": "2026-12-17T18:48:52Z",
+  "live_open_pr_collisions_at_audit": 0,
+  "pass2_live_pr_status_note": "Re-audited 2026-12-17T18:48:52Z (38 open PRs, 0 competing merges to main): WR #67 (C_38a LB 2.633308442683...) beats both live main [Tir2026-38a] (+6.917e-7) and external PR #1040 (+2.161e-7); WR #68 (C_4b LB Pass-2 upgraded 75807646554311/100000000000000 = 0.75807646554311) beats both live main [Tir2026-4b] (+6.10e-13) and external PR #1053 (0.758076465542968*, +1.42e-13); WR #69 (C_86a UB) has 0 open PRs; WR #70 (C_10a LB) has 0 LB open PRs (PR #1068 is for opposite-side UB).",
+  "pass2_referee22_defects_closed": [
+    "DEF-THETA-PARSER-01",
+    "DEF-THETA-C38A-01",
+    "DEF-THETA-C38A-02",
+    "DEF-THETA-C4B-01",
+    "DEF-THETA-C4B-02",
+    "DEF-THETA-C4B-03",
+    "DEF-THETA-C10A-01",
+    "DEF-THETA-C10A-02",
+    "ADVISORY-UPSTREAM-PR1053",
+    "ADVISORY-C10A-PROVENANCE-HASH"
+  ],
+  "immutable_pass1_certs": [
+    "c38a_lb/c38a_lb_cert.json",
+    "c86a_ub/c86a_ub_cert.json",
+    "c10a_lb/c10a_lb_cert.json"
+  ],
+  "held_wr_collisions_1_to_66": 0,
+  "zero_float_json_enforced": true,
+  "zero_bigfloat_all_four_wrs": true,
+  "zero_import_julia_all_four_wrs": true,
+  "zero_cc_by_nc_sa_provenance": true,
+  "world_records": [
+    {
+      "wr_number": 67,
+      "constant_id": "C_38a",
+      "side": "lower_bound",
+      "problem": "Square-lattice self-avoiding walk connective constant mu_{Z^2}",
+      "claimed_bound_exact": "9007199254740992/3420487744140625",
+      "certified_tight_decimal": "2.633308442683",
+      "certified_total_mass_decimal": "1.000026650869",
+      "live_sota_beaten_ref": "[Tir2026-38a]",
+      "live_sota_beaten_exact": "9007199254740992/3420488642578125",
+      "scope": "Tier 2 (100% Unconditional) exact zero-float decoupled-horizon H1 seam renewal subsolution on G=64 grid with direct analytic w=1 evaluation at q_cert and hardcoded SHA-256-pinned MIT base/fresh tables",
+      "e1_win_BO_ms": 4490,
+      "e1_wsl_BO_ms": 3360,
+      "e1_ncs_rejected": 17,
+      "e2_wsl_julia_wall_ms": 10590,
+      "e2_wsl_julia_inner_ms": 4516,
+      "e2_wsl_peak_rss_kb": 740748,
+      "e2_ncs_rejected": 17,
+      "e1_e2_bit_identical": true
+    },
+    {
+      "wr_number": 68,
+      "constant_id": "C_4b",
+      "side": "lower_bound",
+      "problem": "Furstenberg-Sarkozy square-difference density exponent",
+      "claimed_bound_exact": "75807646554311/100000000000000",
+      "certified_tight_decimal": "0.75807646554311",
+      "budget_surplus_exact": "1991/2500000000000000",
+      "live_sota_beaten_ref": "[Tir2026-4b]",
+      "live_sota_beaten_exact": "303230586217/400000000000",
+      "scope": "Tier 2 (100% Unconditional) exact rational multi-prime Paley/Hensel + Pass-2 re-optimized (5,43) retimed block (4,913 distinct length-(3,3) words, 6,031,254 edges) + SHA-256-pinned (19,23) 437-chord + original depth-32 binary dictionary (452 leaves, 66,435 precedence edges; Apache-2.0 + public-domain basis)",
+      "e1_win_BO_ms": 8848,
+      "e1_wsl_BO_ms": 8324,
+      "e1_ncs_rejected": 18,
+      "e2_wsl_julia_wall_ms": 14890,
+      "e2_wsl_julia_inner_ms": 8901,
+      "e2_wsl_peak_rss_kb": 1363980,
+      "e2_ncs_rejected": 18,
+      "e1_e2_bit_identical": true
+    },
+    {
+      "wr_number": 69,
+      "constant_id": "C_86a",
+      "side": "upper_bound",
+      "problem": "Schur-Siegel-Smyth trace constant",
+      "claimed_bound_exact": "214564422549623364744811784731/118842243771396368000731840512",
+      "certified_tight_decimal": "1.805455835741",
+      "live_sota_beaten_ref": "[NW2026-86aC]",
+      "live_sota_beaten_exact": "18054617859/10000000000",
+      "scope": "Tier 2 (100% Unconditional) Smith [Smi24] Prop. 5.15 / Thm. 1.5 certified via 27 Rabin F_p[x] irreducibility proofs, 223 Gershgorin disjoint root disks, and 128-bit outward-rounded Layer B/C intervals (3,800 exact 2^25 knots, 39,587 leaves, MIT polynomial basis)",
+      "e1_win_BO_ms": 111568,
+      "e1_wsl_BO_ms": 97074,
+      "e1_ncs_rejected": 15,
+      "e2_wsl_julia_wall_ms": 77660,
+      "e2_wsl_julia_inner_ms": 72580,
+      "e2_wsl_peak_rss_kb": 1305180,
+      "e2_ncs_rejected": 15,
+      "e1_e2_bit_identical": true
+    },
+    {
+      "wr_number": 70,
+      "constant_id": "C_10a",
+      "side": "lower_bound",
+      "problem": "Real Grothendieck constant K_G^R",
+      "claimed_bound_exact": "10000000000/5639315367",
+      "claimed_b_upper_exact": "5639315367/10000000000",
+      "certified_tight_decimal": "1.77326489994117",
+      "certified_b_max_hi_decimal": "0.563931536507359",
+      "live_sota_beaten_ref": "[Kaw2026-10a]",
+      "live_sota_beaten_exact": "250000000000/140983471389",
+      "scope": "Tier 2 (100% Unconditional) full-spectrum all-r lambda=0 Gaussian heat evolution + SHA-256-pinned 16-row [HJM2026]/[Uyar2026] exact LDL^T PSD & exact 2^(N-1) angular cap witnesses + 120-panel exact rational Bernstein envelope (MIT + Apache-2.0 framework)",
+      "e1_win_BO_ms": 3187,
+      "e1_wsl_BO_ms": 2629,
+      "e1_ncs_rejected": 16,
+      "e2_wsl_julia_wall_ms": 10910,
+      "e2_wsl_julia_inner_ms": 4802,
+      "e2_wsl_peak_rss_kb": 559388,
+      "e2_ncs_rejected": 16,
+      "e1_e2_bit_identical": true
+    }
+  ],
+  "opencode_go_usage": {
+    "models_called": [
+      "opencode-go/glm-5.3-flash",
+      "opencode-go/beam-contributor",
+      "opencode-go/kimi-k3.1-pro"
+    ],
+    "total_calls": 3,
+    "american_opencode_calls": 0,
+    "codex_cli_calls": 0,
+    "overage_usd_cents": 0,
+    "receipts_file": "opencode_theta_receipts.jsonl"
+  },
+  "self_audit": {
+    "static_issues_all_files": 0,
+    "builtin_ncs_rejected_e1": 66,
+    "builtin_ncs_rejected_e2": 66,
+    "ref22_exploit_vectors_rejected_e1": 10,
+    "ref22_exploit_vectors_rejected_e2": 10,
+    "external_hostile_probes_rejected_e1": 28,
+    "external_hostile_probes_rejected_e2": 28,
+    "max_wsl_julia_peak_rss_kb": 1363980,
+    "wsl_rss_cap_kb": 2097152
+  },
+  "files": [
+    {
+      "path": "HUNTER_THETA_REPORT.md",
+      "bytes": 16468,
+      "sha256": "867903baea60eccac8193941c5e3325b3882d3408ae649dd4806b100666bd87d"
+    },
+    {
+      "path": "c38a_lb/c38a_lb_cert.json",
+      "bytes": 4130592,
+      "sha256": "8fed3528e65897f4fdb60647a20e20a59f4452dd6d76412aa3f6c5b8e122b64c"
+    },
+    {
+      "path": "c38a_lb/verify_c38a_lb_independent.py",
+      "bytes": 31492,
+      "sha256": "19e30c732f70d51025c88392f81cc562feb226741b644cdeba64e19fd740c256"
+    },
+    {
+      "path": "c38a_lb/verify_c38a_lb_engine2.jl",
+      "bytes": 41006,
+      "sha256": "9fb7819f1ce9e0fc760af33bba19d45eece9a6ba183e463e2806cebe1f1a128c"
+    },
+    {
+      "path": "c4b_lb/c4b_lb_cert.json",
+      "bytes": 2641477,
+      "sha256": "d776dd82b400006d32ad759d3dbc6a81775b1bc73c16a46586299254d0b43b2f"
+    },
+    {
+      "path": "c4b_lb/verify_c4b_lb_independent.py",
+      "bytes": 32832,
+      "sha256": "1cd0ca3e9d02cb059f88bf4a2f233dd43e5c05572271f58e5f71d121532240f2"
+    },
+    {
+      "path": "c4b_lb/verify_c4b_lb_engine2.jl",
+      "bytes": 47982,
+      "sha256": "9fb5b17b85a3a98a6e60587fd87445d5088a379c6d22a20ee72cbbd222928220"
+    },
+    {
+      "path": "c86a_ub/c86a_ub_cert.json",
+      "bytes": 115003,
+      "sha256": "afb54f31d40be8dce77f6d4b51ea73749cabbda6afe69b2aceb1eb07228f421e"
+    },
+    {
+      "path": "c86a_ub/verify_c86a_ub_independent.py",
+      "bytes": 65430,
+      "sha256": "b739baba5aa81ef5692c3c540f1c877244b0449f95d49101d2cd31c56cef3fcc"
+    },
+    {
+      "path": "c86a_ub/verify_c86a_ub_engine2.jl",
+      "bytes": 73098,
+      "sha256": "bd7ccb348b0cea214df08465ace02c80bea857a51802e18ff8d9318360968905"
+    },
+    {
+      "path": "c10a_lb/c10a_lb_cert.json",
+      "bytes": 388617,
+      "sha256": "31d388fd2ba9d359cf3070f1a62f4b4cbc519810e550d36d1343380f7e30f3f2"
+    },
+    {
+      "path": "c10a_lb/verify_c10a_lb_independent.py",
+      "bytes": 41034,
+      "sha256": "9c9b537089806bce23784d61fbd20a29ad69a36ea082c491a992516de263b33c"
+    },
+    {
+      "path": "c10a_lb/verify_c10a_lb_engine2.jl",
+      "bytes": 46622,
+      "sha256": "d0378c7a097e65c06d65504a8a9212af1004f05577290234f1b92d8a225e6c6c"
+    }
+  ]
+}

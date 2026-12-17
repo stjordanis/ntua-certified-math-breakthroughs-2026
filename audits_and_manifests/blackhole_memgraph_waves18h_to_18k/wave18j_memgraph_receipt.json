@@ -1,0 +1,33 @@
+{
+  "wave": "Wave-18J",
+  "ingested_utc": "2026-12-17T16:01:53Z",
+  "elapsed_sec": 181.6,
+  "memgraph_endpoint": "bolt://127.0.0.1:7687",
+  "nodes_before": 1231220,
+  "nodes_after": 1231320,
+  "nodes_delta": 100,
+  "edges_before": 2908673,
+  "edges_after": 2909054,
+  "edges_delta": 381,
+  "merged_counts": {
+    "master_corpus": 1,
+    "new_corpora_and_repos": 6,
+    "enriched_existing_nodes": 12,
+    "research_papers": 21,
+    "secondary_explainers_and_webpages": 6,
+    "researchers": 25,
+    "prizes": 1,
+    "obstructions": 5,
+    "proof_techniques_and_concepts": 15,
+    "verification_infrastructure": 5,
+    "ai_breakthroughs": 3,
+    "mathematical_bridges": 8,
+    "soundness_audits": 4
+  },
+  "existing_nodes_enriched_ok": 12,
+  "existing_nodes_enriched_missing": [],
+  "total_edges_wired": 383,
+  "missing_edges_count": 0,
+  "missing_edges": [],
+  "snapshot_created": true
+}

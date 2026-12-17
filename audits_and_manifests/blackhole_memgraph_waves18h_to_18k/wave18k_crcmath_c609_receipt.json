@@ -1,0 +1,68 @@
+{
+  "wave": "Wave-18K",
+  "ingested_utc": "2026-12-17T17:34:11Z",
+  "elapsed_sec": 34.01,
+  "memgraph_endpoint": "bolt://127.0.0.1:7687",
+  "neo4j_used": false,
+  "indexes_created": [
+    ":MathematicalConstant(id)",
+    ":Concept(id)",
+    ":Source(id)",
+    ":Paper(id)"
+  ],
+  "nodes_before": 1231320,
+  "nodes_after": 1231535,
+  "nodes_delta": 215,
+  "edges_before": 2909054,
+  "edges_after": 2909908,
+  "edges_delta": 854,
+  "registered_sources_before": 622,
+  "registered_sources_added": 3,
+  "registered_sources_after": 625,
+  "crawl_summary": {
+    "total_target_constants": 134,
+    "pages_fetched_ok": 134,
+    "pages_failed": 0,
+    "index_page_ok": true,
+    "internal_see_also_edges_in_134": 54,
+    "internal_body_edges_in_134": 42,
+    "total_internal_edges_in_134": 96,
+    "entries_with_numerical_values": 98,
+    "entries_with_open_problem_notes": 40,
+    "entries_citing_finch": 73,
+    "entries_with_finch_essay_banner": 47,
+    "entries_citing_plouffe": 27,
+    "entries_citing_le_lionnais": 31,
+    "entries_citing_hardy_wright": 3,
+    "total_extracted_bibliographic_refs": 656
+  },
+  "pre_wave18k_coverage_audit": {
+    "exact_hit": 41,
+    "stem_only": 30,
+    "previously_missing": 63
+  },
+  "merged_counts": {
+    "source_corpora": 3,
+    "index_webpages": 1,
+    "mathematical_constants": 134,
+    "canonical_papers": 31,
+    "mathematicians": 46
+  },
+  "total_edges_wired": 854,
+  "edge_counts_by_type": {
+    "IN_CORPUS": 212,
+    "CITES": 227,
+    "RELATED_CONSTANT": 96,
+    "BRIDGES_TO": 94,
+    "AUTHORED": 37,
+    "NAMED_AFTER": 62,
+    "SAME_CONSTANT_AS": 24,
+    "OPEN_PROBLEM_LINK": 102
+  },
+  "oeis_auto_bridges_wired": 1,
+  "missing_edges_count": 0,
+  "missing_edges": [],
+  "cold_tier_journal_path": "outputs/wave18_20261216/blackhole_dec2026_expansion/wave18k_graph_mutations.jsonl",
+  "cold_tier_journal_entries": 1069,
+  "snapshot_created": true
+}

@@ -1,0 +1,21 @@
+{
+  "wave": "Wave-18H",
+  "ingested_utc": "2026-12-17T14:26:28Z",
+  "elapsed_sec": 91.54,
+  "memgraph_endpoint": "bolt://127.0.0.1:7687",
+  "nodes_before": 1230614,
+  "nodes_after": 1230857,
+  "nodes_delta": 243,
+  "edges_before": 2907086,
+  "edges_after": 2907678,
+  "edges_delta": 592,
+  "primary_sources_merged": 19,
+  "bridge_papers_merged": 8,
+  "mathematicians_merged": 23,
+  "related_works_merged": 174,
+  "theorems_and_thresholds_merged": 18,
+  "openai_atg_manuscripts_verified_in_memgraph": 4,
+  "semantic_edges_wired": 592,
+  "missing_edges": [],
+  "snapshot_created": true
+}
