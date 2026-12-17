@@ -1,0 +1,361 @@
+{
+  "wave": "Wave-18",
+  "agent": "OpenCode Chinese/Free + Codex (gpt-6-luna) Pure-Math Hunter Delta",
+  "date_utc": "2026-12-17",
+  "live_teorth_verified_date": "2026-12-17",
+  "open_prs_scanned": 15,
+  "competing_open_prs_on_targets": 0,
+  "zero_collision_vs_held_50_wrs": true,
+  "ip_firewall_pure_open_math_only": true,
+  "new_certified_wrs": 4,
+  "world_record_slots": ["WR #51", "WR #52", "WR #53", "WR #54"],
+  "new_wr_ids": ["WR-51", "WR-52", "WR-53", "WR-54"],
+  "new_disjoint_constants": ["C_96a", "C_17a", "C_57b", "C_47a"],
+  "all_static_and_ast_checks_pass": true,
+  "ready_for_hostile_referee_14_pass2": true,
+  "pass2_referee14_remediation": {
+    "raw_certificates_immutable_unchanged": true,
+    "blocking_defects_closed": [
+      "C96a-D1 (E1 Python + E2 Julia): inverted CKLS beta guard fixed to 1077/1250 <= beta <= 1 and NC updated to test forged beta = 1076/1250.",
+      "C96a-D2 (E2 Julia): duplicate-index Set{Int}/Set{String} guards added on ckls_g2, ckls_g3, lin_f6_nz, lin_f5_nz + built-in duplicate ckls_g2 e2e NC.",
+      "C96a-D3 (E2 Julia): independent canonical basis re-enumeration across all 6,583 F_6 graphs & rooted bases, exact schema key whitelisting, 3 adversarial out-regular graphons, and 7/7 end-to-end NCs.",
+      "C57b-D1 (E2 Julia): enforced K >= 4 && f >= 1 on 3pt/4pt leaves and sector_bins helpers + built-in K=0 and f=0 NCs.",
+      "C57b-D2 (E2 Julia): eliminated all denominator-squaring rounding inversions by computing H_lo^2/Hmin_lo^2 in RoundDown prior to RoundUp division (and symmetrically H_hi^2 in RoundUp prior to RoundDown division).",
+      "C57b-D3 (E2 Julia): hardened bf_dn/bf_up for arbitrary-bit rationals (opposite numerator/denominator rounding), exact-key schema validation, and explicit prune rejection check."
+    ],
+    "non_blocking_polish_closed": [
+      "C17a E2 Julia: hardened arbitrary-bit rat_to_bf_up_cur/rat_to_bf_down_cur and exact 60-digit floor/ceil display strings; C17a E1 Python: removed harmless dead line in NC9.",
+      "C47a E2 Julia: added exact-key summary validation, fixed_measure_area_ceiling, and claim_decimal_13 checks; manifest.json prose aligned to conservative ((N-2h)^2 / N^2) * q.",
+      "HUNTER_DELTA_REPORT.md: transparently reported actual WSL Julia peak RSS (2.99 GB Pass-2 / 3.10 GB Referee #14 on C_17a, 1.32 GB on C_96a, 626 MB on C_57b, 672 MB on C_47a)."
+    ],
+    "live_referee14_exploits_retested": "8/8 REJECTED (P96a_1_unsound_beta_1076_1250, P96a_2_dup_ckls_g2_overwrite, P57b_1_vacuous_4pt_K0, P57b_1b_vacuous_4pt_f0 across both E1 python -O and E2 julia --startup-file=no)",
+    "cross_os_3way_bit_identity": "PASS (Win python == Win python -O == WSL python3 -O on C_96a & C_17a)"
+  },
+  "ai_usage_receipt": {
+    "opencode_go_direct_https": {
+      "american_models_used": 0,
+      "billed_cost_usd": "0",
+      "go_allowance_usd_equivalent": "0.254030",
+      "total_calls": 16,
+      "complete_ideation_responses": 3,
+      "successful_models": ["kimi-k3.1-pro", "deepseek-v4-pro", "glm-5.3"],
+      "all_models_attempted": [
+        "deepseek-v4-pro",
+        "deepseek-v4.1-flash",
+        "glm-5.3",
+        "iceman-contributor-free",
+        "kimi-k3.1-pro",
+        "minimax-m4",
+        "qwen4-max",
+        "subq-savant-1.4-free"
+      ],
+      "prompt_tokens": 9163,
+      "completion_tokens": 39687,
+      "secret_leakage": false
+    },
+    "codex_desktop_cli": {
+      "model": "gpt-6-luna",
+      "sandbox": "read-only",
+      "ideation_calls": 2,
+      "quota_used_percent_before": 57,
+      "quota_used_percent_after_calls": 63,
+      "quota_used_percent_final_shared": 65,
+      "quota_remaining_percent": 35,
+      "below_90_percent_cap": true
+    }
+  },
+  "world_records": [
+    {
+      "world_record_slot": "WR #51",
+      "id": "WR-51",
+      "constant": "C_96a",
+      "side": "UB",
+      "field": "Extremal Graph Theory / Flag Algebras",
+      "name": "Caccetta-Haggkvist directed triangle constant upper bound C_96a < 33839/100000 via full-B primal-dual F_6 flag-algebra optimization",
+      "constant_definition_verbatim_ref": "constants/96a.md: C_96 := sup { delta^+(D) / |V(D)| : D is a finite simple oriented graph containing no directed 3-cycle C_3 }",
+      "epistemic_tier": "Tier 2 (Exact zero-float F_6 flag-algebra certificate with 43 exact integer Cholesky PSD blocks, 242 AM-GM cones, 6,583 affine-monotone graph inequalities, 0/6,583 F and F' violations; conditional on published [CKLS2015] feedback arc set bound beta(G) <= 1077/1250 * gamma(G) and the unrefereed [Xia2026b] F_6 flag-algebra reduction, identical upstream dependencies to [Xia2026b] and [NW2026-96a])",
+      "upstream_dependencies": [
+        "[CKLS2015] (Chudnovsky-Kim-Liu-Seymour, peer-reviewed): feedback arc set inequality beta(G) <= 0.8616 * gamma(G) = (1077/1250) * gamma(G).",
+        "[Xia2026b] (Xiang 2026, unrefereed, doi:10.5281/zenodo.24792731): F_6 flag-algebra reduction, 6,583 unlabelled 6-vertex graph basis, 43 SOS block structure, and affine monotonicity lemma (identical upstream framework as [NW2026-96a])."
+      ],
+      "prior_live_teorth_record": {
+        "bound": "< 0.33841*",
+        "reference": "[NW2026-96a] (building on [Xia2026b] 0.3385*)"
+      },
+      "new_certified_bound": {
+        "headline_rational": "33839/100000",
+        "headline_decimal": "0.338390",
+        "exact_rational_root": "2491571271111778070519/7363017350750646920000",
+        "exact_root_dec12": "0.338389976883",
+        "bottleneck_graph_row": 28,
+        "max_F_at_cstar_dec8": "-0.00275758",
+        "max_dF_at_cstar_dec8": "-0.02082067",
+        "monotone_for_all_c_ge_cstar": true
+      },
+      "exact_margin": "-2/100000 (-0.000020 below live WR [NW2026-96a] 0.33841*, -0.000110 below [Xia2026b] 0.3385*); zero F_5 linear induction inequalities needed (lin_f5_nz empty)",
+      "competing_open_prs": 0,
+      "certificate": {
+        "path": "c96a_ub/c96a_ub_cert.json",
+        "bytes": 587753,
+        "sha256": "f4a96d091763a8f6bd1ca721ff8308f3cb3fc910cce5b61d2f984a6dcb5faa87",
+        "zero_json_floats": true,
+        "auxiliary_basis_path": "c96a_ub/f6_basis_graphs.json",
+        "auxiliary_basis_bytes": 618013,
+        "auxiliary_basis_sha256": "307cdb46cce615566bfb38e0e026ddcf47b480527767f33fe61edb1c06401515",
+        "auxiliary_basis_zero_json_floats": true
+      },
+      "verifier_engine1_python": {
+        "path": "c96a_ub/verify_c96a_ub_independent.py",
+        "bytes": 53048,
+        "sha256": "cbda6105dfb509acc6246b46d2f9fc8bc79a25aef73a527da831ee46d6dbb9fe",
+        "exit_python": 0,
+        "exit_python_O": 0,
+        "exit_wsl_python3_O": 0,
+        "std_opt_wsl_math_nc_bit_identical": true,
+        "elapsed_ms_std": 127875,
+        "elapsed_ms_opt": 130859,
+        "elapsed_ms_wsl_opt": 65293,
+        "wsl_peak_rss_kbytes": 71100,
+        "ast_asserts": 0,
+        "float_literals": 0,
+        "float_refs": 0,
+        "adversarial_graphons_passed": "3/3 (iter-C4, G8^wt, iter-G5)",
+        "negative_controls_rejected": "10/10"
+      },
+      "verifier_engine2_julia": {
+        "path": "c96a_ub/verify_c96a_ub_engine2.jl",
+        "bytes": 55720,
+        "sha256": "1a1d4a3e4d1c8a15a3a64f92eec26560d738269faa53a50af9defaeae783a4d8",
+        "exit_julia": 0,
+        "elapsed_ms": 41982,
+        "peak_rss_kbytes": 1353600,
+        "julia_asserts": 0,
+        "float64_refs": 0,
+        "float_literals": 0,
+        "canonical_basis_re_enumerated": true,
+        "adversarial_graphons_passed": "3/3 (iter-C4, G8^wt, iter-G5)",
+        "negative_controls_rejected": "7/7"
+      },
+      "verifier_engine3_upstream_unmodified": {
+        "tool": "refs/c96a/xia_verify_f6_exact.py (unmodified Xiang [Xia2026b] verifier)",
+        "result": "Q.E.D. 100% VERIFIED WITH ZERO TOLERANCE (61.8s)"
+      }
+    },
+    {
+      "world_record_slot": "WR #52",
+      "id": "WR-52",
+      "constant": "C_17a",
+      "side": "UB",
+      "field": "Ramsey Theory",
+      "name": "Diagonal Ramsey exponential growth constant upper bound C_17a < 3421997331/10^9 (< 3.422) via tightened off-diagonal anti-cycle and quadratic 961-row diagonal recursion",
+      "constant_definition_verbatim_ref": "constants/17a.md: C_17 is the limit (if it exists) of R(k)^(1/k) as k -> infinity (upper bound on limsup R(k)^(1/k))",
+      "epistemic_tier": "Tier 2 (100% exact zero-float rational recursion + dual-engine 60-digit/512-bit transcendental log/exp certification; conditional on [CFW2026] Section 2 and [Gu2026] Propositions 3.2, 3.5 & Lemma 3.6 book-algorithm score framework, identical upstream dependency as [Gu2026] and [NW2026-17a])",
+      "upstream_dependencies": [
+        "[CFW2026] (Section 2 two-set score Phi(X, Y)) and [Gu2026] (Propositions 3.2, 3.5 & Lemma 3.6, unrefereed): book-algorithm recursion reducing limsup R(k)^(1/k) <= exp(c_star) via certified off-diagonal anti-cycle (I* <-> O*) and diagonal recursion up to p = 1/2 (identical framework to [NW2026-17a])."
+      ],
+      "prior_live_teorth_record": {
+        "bound": "< 3.424434455* (exp(1230936335241469/10^15) = 3.42443445427833...)",
+        "reference": "[NW2026-17a] (building on [Gu2026] < 3.4270852*)"
+      },
+      "new_certified_bound": {
+        "headline_rational": "3421997331/1000000000",
+        "headline_decimal": "3.421997331 (< 3.422)",
+        "exact_exponent_c_star": "1230224395290983/1000000000000000",
+        "exp_c_star_60d_lo": "3.421997330228439338287292287190465745371327428967527358358208",
+        "exp_c_star_60d_hi": "3.421997330228439338287292287190465745371327428967527358358209",
+        "diagonal_rows": 961,
+        "diagonal_weight_steps": 302933,
+        "anticycle_intervals": 30,
+        "cached_L_arguments_audited_mpfr": 865237
+      },
+      "exact_margin": "-0.002437124 below live WR [NW2026-17a] (3.424434455*) and -0.005087869 below [Gu2026] (3.4270852*); first bound breaking 3.422",
+      "competing_open_prs": 0,
+      "certificate": {
+        "path": "c17a_ub/c17a_ub_cert.json",
+        "bytes": 4564,
+        "sha256": "d2c2b0e77976048ba9789839973baf4b53b1f07291fd3f1d50b2aa28ce845729",
+        "zero_json_floats": true
+      },
+      "verifier_engine1_python": {
+        "path": "c17a_ub/verify_c17a_ub_independent.py",
+        "bytes": 32880,
+        "sha256": "8619d1325c10861af31d8c2dbf8b49a862cc318f14483f3a3560646109b2f3b7",
+        "exit_python": 0,
+        "exit_python_O": 0,
+        "exit_wsl_python3_O": 0,
+        "std_opt_wsl_math_nc_bit_identical": true,
+        "elapsed_ms_std": 507702,
+        "elapsed_ms_opt": 465687,
+        "elapsed_ms_wsl_opt": 337282,
+        "wsl_peak_rss_kbytes": 373564,
+        "ast_asserts": 0,
+        "float_literals": 0,
+        "float_refs": 0,
+        "calibrations_passed": "1/1 ([Gu2026] From I_0 to O_0 exact rational match)",
+        "negative_controls_rejected": "10/10"
+      },
+      "verifier_engine2_julia": {
+        "path": "c17a_ub/verify_c17a_ub_engine2.jl",
+        "bytes": 23978,
+        "sha256": "38993e1f33813901a015d171fb0c9cb4e1722dc4a2235a8e16b9cb2998d975a7",
+        "exit_julia": 0,
+        "elapsed_ms": 172456,
+        "peak_rss_kbytes": 2988044,
+        "julia_asserts": 0,
+        "float64_refs": 0,
+        "float_literals": 0,
+        "mpfr_precision_bits": 512,
+        "all_L_args_mpfr_audited": 865237,
+        "calibrations_passed": "1/1 ([Gu2026] From I_0 to O_0 exact rational match)",
+        "negative_controls_rejected": "5/5"
+      }
+    },
+    {
+      "world_record_slot": "WR #53",
+      "id": "WR-53",
+      "constant": "C_57b",
+      "side": "LB",
+      "field": "Complex Analysis",
+      "name": "Landau's constant lower bound C_57b >= 209/400 (0.5225) via exact Degree-6 radial-energy ceiling (M_K=35, r=93/100) and 2,074-leaf two-sector exact tree",
+      "constant_definition_verbatim_ref": "constants/57b.md: L := inf_{f in F} L_f where F = { f : D -> C holomorphic, f'(0) = 1 } and L_f is the radius of the largest disk in f(D)",
+      "epistemic_tier": "Tier 2 (100% exact zero-float tree & Degree-6 Lagrange Lemma 1 certification in 64/128-bit integer Python and 256-bit MPFR+Int128 Julia; conditional on [Gu2026]/[Kaw2026-57b] Ahlfors hyperbolic-density reduction, Lemma 1 radial-energy inequality for 1 <= M_K <= 35, and decoupled S^1 disjoint-arc theorem, identical analytic framework to [Kaw2026-57b] and [NW2026-57b])",
+      "upstream_dependencies": [
+        "[Gu2026] (14 Dec 2026) and [Kaw2026-57b] (15 Dec 2026, doi:10.5281/zenodo.25250832, Lean 4 core C57bLandauCore.lean, unrefereed): hyperbolic density rescaling R = 2*L, Degree-6 radial energy Lemma 1 (valid for 1 <= M_K <= 35, tail cancellation for all n >= 7), and decoupled two-sector S^1 disjoint-arc refutation theorem (identical framework to [NW2026-57b]).",
+        "Sharpened certified |l_n| bounds (|l_3| <= 3953/1000, |l_4| <= 4919/1000, |l_5| <= 5677/1000) independently certified from scratch via -2*log(1 - s^2) < b_n * s^n in both Engine 1 and Engine 2."
+      ],
+      "prior_live_teorth_record": {
+        "bound": ">= 261/500 = 0.5220* (R = 261/250 = 1.0440)",
+        "reference": "[NW2026-57b] (building on [Kaw2026-57b] 0.5210* and [Gu2026] 0.5162*)"
+      },
+      "new_certified_bound": {
+        "headline_rational": "209/400",
+        "headline_decimal": "0.5225",
+        "rescaled_inradius_R": "209/200",
+        "M_K": 35,
+        "r": "93/100",
+        "K": "8649/1400000",
+        "T0": "761899947/500000000",
+        "T1": "192151839/125000000",
+        "T2": "2319562439/1000000000",
+        "slabs": 6,
+        "total_nodes": 4142,
+        "certified_leaves": 2074,
+        "leaves_2pt": 23,
+        "leaves_3pt": 0,
+        "leaves_4pt": 2051,
+        "pruned_leaves": 0
+      },
+      "exact_margin": "+1/2000 (+0.0005 above live WR [NW2026-57b] 0.5220*, +0.0015 above [Kaw2026-57b] 0.5210*, +0.0063 above [Gu2026] 0.5162*)",
+      "competing_open_prs": 0,
+      "certificate": {
+        "path": "c57b_lb/c57b_lb_cert.json",
+        "bytes": 325932,
+        "sha256": "c2e36a017d0dbd3a9430103921ccc318cd242d02b72d251703b39d35a1d931b2",
+        "zero_json_floats": true
+      },
+      "verifier_engine1_python": {
+        "path": "c57b_lb/verify_c57b_lb_independent.py",
+        "bytes": 44739,
+        "sha256": "701cfe34ed37705fcda27a559ea461d589a7d4eba9a7b2f206b5df78ab914691",
+        "exit_python": 0,
+        "exit_python_O": 0,
+        "std_opt_math_nc_bit_identical": true,
+        "elapsed_ms_std": 585641,
+        "elapsed_ms_opt": 500516,
+        "ast_asserts": 0,
+        "float_literals": 0,
+        "float_refs": 0,
+        "calibrations_passed": "1/1 ([Kaw2026-57b]/[NW2026-57b] Lemma 1 calibration)",
+        "negative_controls_rejected": "10/10"
+      },
+      "verifier_engine2_julia": {
+        "path": "c57b_lb/verify_c57b_lb_engine2.jl",
+        "bytes": 55337,
+        "sha256": "c0bb79034fd0c9125591767c85d15690cc4a3f4fc41392751c9fc4a6e34c235d",
+        "exit_julia": 0,
+        "elapsed_ms": 73710,
+        "peak_rss_kbytes": 640908,
+        "julia_asserts": 0,
+        "float64_refs": 0,
+        "float_literals": 0,
+        "mpfr_self_tests": "PASS (401 angles + 81 mul64 checks)",
+        "negative_controls_rejected": "10/10"
+      }
+    },
+    {
+      "world_record_slot": "WR #54",
+      "id": "WR-54",
+      "constant": "C_47a",
+      "side": "LB",
+      "field": "Harmonic Analysis",
+      "name": "Centered 2D square Hardy-Littlewood maximal constant lower bound C_47a > 17074484668471/10^13 via exact-boundary Frank-Wolfe dual-potential mass ascent and hole box harvesting",
+      "constant_definition_verbatim_ref": "constants/47a.md: c_2 is the smallest constant such that |{x in R^2 : M_2 f(x) > alpha}| <= (c_2 / alpha) ||f||_{L^1(R^2)} for all f in L^1(R^2) and alpha > 0, where M_2 is centered over axis-aligned squares Q(x, r)",
+      "epistemic_tier": "Tier 2 (100% unconditional finite rational L^1(R^2) witness check via exact integer 2D sweep-line area, strict mass-vs-area margin > 0, and finite truncated smeared tiling reduction [Ald2011]/[Lin2026]/[Tom2026] Lemma 6.2; zero unrefereed conjectures, zero floats)",
+      "upstream_dependencies": [
+        "Elementary L^1(R^2) smearing & finite N x N tiling reduction ([Ald2011], [Lin2026], [Tom2026] Lemma 6.2, formalized in Lean 4 by [Kawane47a2026] C47aLowerBound.lean): for periodic positive rational atoms with strict margin delta_min > 0, finite smeared step function f_{N,eps} in L^1(R^2) on N x N cells with halo h gives explicit c_2 > ((N - 2h)^2 / N^2) * q."
+      ],
+      "prior_live_teorth_record": {
+        "bound": "> 1.7072190420678* (4,682 atoms, 27,300 witness rectangles)",
+        "reference": "[NW2026-47a] (building on [Kawane47a2026] > 1.707175791470*)"
+      },
+      "new_certified_bound": {
+        "headline_rational": "17074484668471/10000000000000",
+        "headline_decimal": "1.7074484668471",
+        "exact_periodic_ratio_q": "361123945259488611767830639093/211499176854400000000000000000",
+        "periodic_ratio_dec18": "1.707448466847193020",
+        "exact_finite_L1_ratio": "2257024657871802017929215196888552284792064023611767830639093/1321869855340000000000000000000000000000000000000000000000000",
+        "finite_L1_ratio_dec18": "1.707448466847191654",
+        "n_atoms": 4552,
+        "n_witnesses": 27740,
+        "total_mass": "66093492767/12500000000",
+        "union_area": "361123945259488611767830639093/40000000000000000000000000000",
+        "delta_min": "31079/6250000000000000000000000",
+        "finite_N": 10000000000000000,
+        "halo_h": 2,
+        "smearing_eps": "1/1000000000000000000000000000000"
+      },
+      "exact_margin": "+0.0002294247793 above live WR [NW2026-47a] (5.3x larger than [NW2026-47a]'s gain over [Kawane47a2026]!) while pruning 130 low-potential atoms (4,552 vs 4,682)",
+      "competing_open_prs": 0,
+      "certificate": {
+        "path": "c47a_lb/c47a_lb_cert.json",
+        "bytes": 8895533,
+        "sha256": "7a4373dc9164f50a7a0455b0558edf4eb23dd528aad82631576aa493a77b107a",
+        "zero_json_floats": true
+      },
+      "verifier_engine1_python": {
+        "path": "c47a_lb/verify_c47a_lb_independent.py",
+        "bytes": 23644,
+        "sha256": "8b06906d589d8c58de56309521f49e79177df6e27a86d74ee1345ad66d3af1e0",
+        "exit_python": 0,
+        "exit_python_O": 0,
+        "std_opt_math_nc_bit_identical": true,
+        "elapsed_ms_std": 12750,
+        "elapsed_ms_opt": 11766,
+        "ast_asserts": 0,
+        "float_literals": 0,
+        "float_refs": 0,
+        "sweep_cross_check": "Exact X-sweep == Y-sweep integer area match",
+        "calibrations_passed": "1/1 (trivial lattice periodic ratio 4/5)",
+        "negative_controls_rejected": "11/11"
+      },
+      "verifier_engine2_julia": {
+        "path": "c47a_lb/verify_c47a_lb_engine2.jl",
+        "bytes": 20306,
+        "sha256": "c1f1affb92324397cbbe88d1f610b7fdebf9d727b5f685600cbbcc564590e6ad",
+        "exit_julia": 0,
+        "elapsed_ms": 4610,
+        "peak_rss_kbytes": 687836,
+        "julia_asserts": 0,
+        "float64_refs": 0,
+        "float_literals": 0,
+        "negative_controls_rejected": "5/5"
+      }
+    }
+  ],
+  "investigated_and_pivoted": [
+    {
+      "constant": "C_10b",
+      "reason": "Checked [Du2026-10b] & [NW2026-10b] mixture Lean/certificate stack; pivoted to C_47a where exact-boundary Frank-Wolfe dual-potential mass ascent delivered a 5.3x record leap (+0.000229425) with 130 fewer atoms and fast 4s/12s dual verification."
+    }
+  ]
+}

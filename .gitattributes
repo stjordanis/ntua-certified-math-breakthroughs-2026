@@ -18,3 +18,6 @@
 *.gz binary
 *.bin binary
 *.zip binary
+# Preserve exact raw bytes of immutable mathematical certificates & receipts across OS checkouts
+teorth_world_records/**/*.json -text
+teorth_world_records/wave18_hunter_alpha_and_c71a_6wr_sound_verified/c71a_lb/verification_receipt.txt -text

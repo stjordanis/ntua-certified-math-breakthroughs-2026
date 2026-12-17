@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "Certified Mathematical Breakthroughs Archive (v1.4): 50/50 Dual-Certified teorth/optimizationproblems World Records Across 39 Constants, 146 Kernel-Verified Lean 4.33.1 Modules (104,329 Lines), Five MIPLIB 2017 Closures & Upgraded Refereed Papers 9-10"
+title: "Certified Mathematical Breakthroughs Archive (v1.5): 54/54 Dual-Certified teorth/optimizationproblems World Records Across 43 Constants, 153 Kernel-Verified Lean 4.33.1 Modules (105,679 Lines), Five MIPLIB 2017 Closures & Upgraded Refereed Papers 9-10"
 message: "If you use these proofs, certificates, Lean 4 modules, verification scripts, or manuscripts, please cite the archive below."
 type: dataset
 authors:
@@ -7,14 +7,17 @@ authors:
     given-names: Stylianos
     affiliation: "National Technical University of Athens (NTUA)"
     orcid: "https://orcid.org/0000-0002-1217-5591"
-version: "1.4"
-date-released: "2026-12-16"
+version: "1.5"
+date-released: "2026-12-17"
 doi: "10.5281/zenodo.25161966"
 url: "https://doi.org/10.5281/zenodo.25161966"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.25161966"
     description: "Zenodo Concept DOI representing all versions of this archive"
+  - type: doi
+    value: "10.5281/zenodo.25310143"
+    description: "Prior Zenodo archival deposit version 1.4"
   - type: doi
     value: "10.5281/zenodo.25302519"
     description: "Prior Zenodo archival deposit version 1.3"
@@ -37,24 +40,25 @@ keywords:
   - MIPLIB 2017
   - exact certificates
   - LRAT
-  - Fourier entropy-influence conjecture
-  - Beardwood-Halton-Hammersley TSP constant
-  - Davenport constant
-  - KLS conjecture
+  - Caccetta-Haggkvist conjecture
+  - diagonal Ramsey constant
+  - Landau constant
+  - Hardy-Littlewood maximal constant
+  - flag algebras
   - Macaulay2 Nullstellensatz
-  - sum of squares
   - strongly regular graphs
 abstract: >-
   Self-contained, cryptographically checksummed archive of independently verified
   mathematical breakthroughs produced at the National Technical University of Athens
-  (NTUA): 50/50 SOUND_VERIFIED teorth/optimizationproblems world records across 39
-  distinct constants (11 held on both sides, adding WR-45 C_20c UB, WR-46 C_75a UB
-  breaking 3/2 - 5e-18, WR-47 C_53a unconditional UB 463/142, WR-48 & WR-49 C_12a
-  BHH TSP LB/UB, and WR-50 C_71a unconditional FEI LB > 65218511676814/10^13) audited
-  across 12 independent hostile soundness referee suites (14 passes, 0 retracted),
-  146 zero-sorry zero-native_decide Lean 4.33.1 / Mathlib v4.33.1 modules (104,329
-  lines, incl. Macaulay2 1.22 Nullstellensatz/SOS pipeline), five uncontested MIPLIB
-  2017 open-v31 global optimality closures plus ns1690781 exact primal repair,
+  (NTUA): 54/54 SOUND_VERIFIED teorth/optimizationproblems world records across 43
+  distinct constants (11 held on both sides, adding Hunter Delta WR-51 C_96a UB
+  < 33839/100000, WR-52 C_17a UB < 3421997331/10^9 < 3.422, WR-53 Landau C_57b LB
+  >= 209/400, and WR-54 100% unconditional 2D maximal C_47a LB > 17074484668471/10^13)
+  audited across 13 independent hostile soundness referee suites (16 passes, 0
+  retracted), 153 zero-sorry zero-native_decide Lean 4.33.1 / Mathlib v4.33.1 modules
+  (105,679 lines, adding Wave18LeftToSolve #147-#153 plus live CI-green PR
+  lefttosolve2/open-math-agents#304537 oeis-a362006.R1), five uncontested MIPLIB 2017
+  open-v31 global optimality closures plus ns1690781 exact primal repair,
   srg(85,42,20,21) strict-LRAT closure manifests, and 10 refereed academic papers
-  (incl. Paper 9 v1.5, Paper 10 v1.4, Paper 8 v1.2) plus DAIDALOS CERTCOMB-v2.2.
+  (incl. Paper 9 v1.6, Paper 10 v1.5, Paper 8 v1.2) plus DAIDALOS CERTCOMB-v2.2.
   Zero proprietary solver source code is required or included.

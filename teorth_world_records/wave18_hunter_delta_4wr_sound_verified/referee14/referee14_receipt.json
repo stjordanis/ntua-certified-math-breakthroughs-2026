@@ -1,0 +1,807 @@
+{
+  "referee": "Independent Hostile Soundness Referee #14",
+  "audit_pass": "Pass 2 (Final Regression Re-Verification Complete)",
+  "date_utc": "2026-12-17",
+  "target_directory": "outputs/wave18_20261216/opencode_hunter_delta",
+  "read_only_integrity_verified": true,
+  "overall_summary": {
+    "final_release_gate_verdict": "ALL 4 WORLD RECORDS (WR #51 - WR #54) SOUND_VERIFIED — CLEARED FOR v1.5 PUBLIC RELEASE",
+    "raw_mathematical_certificates_sound": "4/4 (ALL 5 raw cert/basis JSON files 100% immutable & bit-identical to Pass 1; verified by Clean-Room Engine 3)",
+    "sound_verified_count": 4,
+    "rejected_count": 0,
+    "pass1_blocking_defects_closed": "6/6 CLOSED (C96a-D1, C96a-D2, C96a-D3, C57b-D1, C57b-D2, C57b-D3)",
+    "pass1_polish_items_closed": "ALL CLOSED (C_17a opposite-direction MPFR + 60d ceil + dead line; C_47a E2 summary exact keys + claim_decimal_13; manifest.json L295 N x N prose; HUNTER_DELTA_REPORT.md L124 honest WSL peak RSS)",
+    "pass2_adversarial_probes": "E1=12/12 REJECTED, E2=12/12 REJECTED (100% across all 4 Pass-1 live exploits + 8 new Pass-2 probes)",
+    "high_bit_rounding_stress": "HIGH_BIT_ROUNDING_STRESS_PASS: 256b/400b=80 512b/700b=80"
+  },
+  "step1_live_leaderboard_and_non_collision": {
+    "open_prs_scanned": 19,
+    "competing_open_prs": 0,
+    "collision_with_held_wr_1_to_50": 0,
+    "live_records_verified": {
+      "C_96a": {
+        "prior_live": "< 0.33841* [NW2026-96a]",
+        "claimed": "< 33839/100000 = 0.338390",
+        "strictly_beats": true
+      },
+      "C_17a": {
+        "prior_live": "< 3.424434455* [NW2026-17a]",
+        "claimed": "< 3421997331/1000000000 = 3.421997331",
+        "strictly_beats": true
+      },
+      "C_57b": {
+        "prior_live": ">= 0.5220* [NW2026-57b]",
+        "claimed": ">= 209/400 = 0.5225",
+        "strictly_beats": true
+      },
+      "C_47a": {
+        "prior_live": "> 1.7072190420678* [NW2026-47a]",
+        "claimed": "> 17074484668471/10000000000000 = 1.7074484668471",
+        "strictly_beats": true
+      }
+    }
+  },
+  "pass2_crypto_and_static_audit": {
+    "raw_certs_all_bit_identical_to_pass1": true,
+    "all_13_match_manifest": true,
+    "zero_json_floats_all_6": true,
+    "python_all_clean": true,
+    "julia_all_clean": true,
+    "report_ip_hits": false,
+    "meta_hashes": {
+      "manifest.json": {
+        "bytes": 19428,
+        "sha256": "b5cff4645cb441e2ebcb050b24fc62e142bca6146ac56d184a402d67bc982f86"
+      },
+      "HUNTER_DELTA_REPORT.md": {
+        "bytes": 17060,
+        "sha256": "af5d75f5e7315bb90ab0d147a660cde34c0f0638ba0e67104ba53ced9ab44434"
+      }
+    },
+    "hunter_delta_files_pass2": {
+      "c96a_ub/c96a_ub_cert.json": {
+        "bytes": 587753,
+        "expected_bytes": 587753,
+        "sha256": "f4a96d091763a8f6bd1ca721ff8308f3cb3fc910cce5b61d2f984a6dcb5faa87",
+        "expected_sha256": "f4a96d091763a8f6bd1ca721ff8308f3cb3fc910cce5b61d2f984a6dcb5faa87",
+        "match": true
+      },
+      "c96a_ub/verify_c96a_ub_independent.py": {
+        "bytes": 53048,
+        "expected_bytes": 53048,
+        "sha256": "cbda6105dfb509acc6246b46d2f9fc8bc79a25aef73a527da831ee46d6dbb9fe",
+        "expected_sha256": "cbda6105dfb509acc6246b46d2f9fc8bc79a25aef73a527da831ee46d6dbb9fe",
+        "match": true
+      },
+      "c96a_ub/verify_c96a_ub_engine2.jl": {
+        "bytes": 55720,
+        "expected_bytes": 55720,
+        "sha256": "1a1d4a3e4d1c8a15a3a64f92eec26560d738269faa53a50af9defaeae783a4d8",
+        "expected_sha256": "1a1d4a3e4d1c8a15a3a64f92eec26560d738269faa53a50af9defaeae783a4d8",
+        "match": true
+      },
+      "c96a_ub/f6_basis_graphs.json": {
+        "bytes": 618013,
+        "expected_bytes": 618013,
+        "sha256": "307cdb46cce615566bfb38e0e026ddcf47b480527767f33fe61edb1c06401515",
+        "expected_sha256": "307cdb46cce615566bfb38e0e026ddcf47b480527767f33fe61edb1c06401515",
+        "match": true
+      },
+      "c17a_ub/c17a_ub_cert.json": {
+        "bytes": 4564,
+        "expected_bytes": 4564,
+        "sha256": "d2c2b0e77976048ba9789839973baf4b53b1f07291fd3f1d50b2aa28ce845729",
+        "expected_sha256": "d2c2b0e77976048ba9789839973baf4b53b1f07291fd3f1d50b2aa28ce845729",
+        "match": true
+      },
+      "c17a_ub/verify_c17a_ub_independent.py": {
+        "bytes": 32880,
+        "expected_bytes": 32880,
+        "sha256": "8619d1325c10861af31d8c2dbf8b49a862cc318f14483f3a3560646109b2f3b7",
+        "expected_sha256": "8619d1325c10861af31d8c2dbf8b49a862cc318f14483f3a3560646109b2f3b7",
+        "match": true
+      },
+      "c17a_ub/verify_c17a_ub_engine2.jl": {
+        "bytes": 23978,
+        "expected_bytes": 23978,
+        "sha256": "38993e1f33813901a015d171fb0c9cb4e1722dc4a2235a8e16b9cb2998d975a7",
+        "expected_sha256": "38993e1f33813901a015d171fb0c9cb4e1722dc4a2235a8e16b9cb2998d975a7",
+        "match": true
+      },
+      "c57b_lb/c57b_lb_cert.json": {
+        "bytes": 325932,
+        "expected_bytes": 325932,
+        "sha256": "c2e36a017d0dbd3a9430103921ccc318cd242d02b72d251703b39d35a1d931b2",
+        "expected_sha256": "c2e36a017d0dbd3a9430103921ccc318cd242d02b72d251703b39d35a1d931b2",
+        "match": true
+      },
+      "c57b_lb/verify_c57b_lb_independent.py": {
+        "bytes": 44739,
+        "expected_bytes": 44739,
+        "sha256": "701cfe34ed37705fcda27a559ea461d589a7d4eba9a7b2f206b5df78ab914691",
+        "expected_sha256": "701cfe34ed37705fcda27a559ea461d589a7d4eba9a7b2f206b5df78ab914691",
+        "match": true
+      },
+      "c57b_lb/verify_c57b_lb_engine2.jl": {
+        "bytes": 55337,
+        "expected_bytes": 55337,
+        "sha256": "c0bb79034fd0c9125591767c85d15690cc4a3f4fc41392751c9fc4a6e34c235d",
+        "expected_sha256": "c0bb79034fd0c9125591767c85d15690cc4a3f4fc41392751c9fc4a6e34c235d",
+        "match": true
+      },
+      "c47a_lb/c47a_lb_cert.json": {
+        "bytes": 8895533,
+        "expected_bytes": 8895533,
+        "sha256": "7a4373dc9164f50a7a0455b0558edf4eb23dd528aad82631576aa493a77b107a",
+        "expected_sha256": "7a4373dc9164f50a7a0455b0558edf4eb23dd528aad82631576aa493a77b107a",
+        "match": true
+      },
+      "c47a_lb/verify_c47a_lb_independent.py": {
+        "bytes": 23644,
+        "expected_bytes": 23644,
+        "sha256": "8b06906d589d8c58de56309521f49e79177df6e27a86d74ee1345ad66d3af1e0",
+        "expected_sha256": "8b06906d589d8c58de56309521f49e79177df6e27a86d74ee1345ad66d3af1e0",
+        "match": true
+      },
+      "c47a_lb/verify_c47a_lb_engine2.jl": {
+        "bytes": 20306,
+        "expected_bytes": 20306,
+        "sha256": "c1f1affb92324397cbbe88d1f610b7fdebf9d727b5f685600cbbcc564590e6ad",
+        "expected_sha256": "c1f1affb92324397cbbe88d1f610b7fdebf9d727b5f685600cbbcc564590e6ad",
+        "match": true
+      }
+    },
+    "engine3_verifiers": {
+      "C_96a": {
+        "path": "outputs/wave18_20261216/soundness_referee_14_hunter_delta/verify_ref14_c96a.py",
+        "bytes": 43787,
+        "sha256": "57f27f7345d62741208b90932e40a2412baf023418d2c9b9829d423415f4c36b"
+      },
+      "C_17a": {
+        "path": "outputs/wave18_20261216/soundness_referee_14_hunter_delta/verify_ref14_c17a.py",
+        "bytes": 19542,
+        "sha256": "ccc6ea5fd396783c5f9979314b6256df915ba5b4f5b1be9f96d1e5b81dbc7501"
+      },
+      "C_57b": {
+        "path": "outputs/wave18_20261216/soundness_referee_14_hunter_delta/verify_ref14_c57b.py",
+        "bytes": 34569,
+        "sha256": "bc46be04f20bc38b39e332fe4d9b9d932273740ca6847494c73dd854c9ed564f"
+      },
+      "C_47a": {
+        "path": "outputs/wave18_20261216/soundness_referee_14_hunter_delta/verify_ref14_c47a.py",
+        "bytes": 16193,
+        "sha256": "cc4f2f1715116e84dbeef39518ede09d9761b2b2adc2f7340946870d4a44b7d1"
+      }
+    }
+  },
+  "pass2_execution_replays": {
+    "windows_patched_python_replays": {
+      "c96a_ub": {
+        "std": {
+          "exit": 0,
+          "elapsed_s": 100.33,
+          "stdout_bytes": 2221
+        },
+        "O": {
+          "exit": 0,
+          "elapsed_s": 121.85,
+          "stdout_bytes": 2221
+        },
+        "std_vs_O_bit_identical": true,
+        "negative_controls": {
+          "controls": {
+            "NC10_missing_psd_block_key": "REJECTED: L_f6_sos: missing required keys ['e33']",
+            "NC1_json_float_injected": "REJECTED: JSON float forbidden: 0.33839",
+            "NC2_schema_extra_key": "REJECTED: root: unexpected extra keys ['rogue_field']",
+            "NC3_nonpositive_cholesky_diag": "REJECTED: SOS:f5_lam: non-positive Cholesky diagonal at 0: 0",
+            "NC4_amgm_cone_violated": "REJECTED: AM-GM violated on ckls_g2[0]: 4*2725342744*1856238371732 < 1142251689305^2",
+            "NC5_negative_y6_multiplier": "REJECTED: bad lin_f6_nz entry [10, -1]",
+            "NC6_negative_y5_multiplier": "REJECTED: bad lin_f5_nz [0, 'ind4_q0', -1]",
+            "NC7_overtight_c_below_exact_root": "REJECTED: F(c*, H) >= 0 on 1812 graphs",
+            "NC8_bad_D_not_square_of_DL": "REJECTED: D != D_L^2: 1000000000001 vs 1000000^2",
+            "NC9_unsound_beta_below_ckls": "REJECTED: unsound beta below CKLS bound 1077/1250 or above 1: 538/625"
+          },
+          "count": 10
+        }
+      },
+      "c17a_ub": {
+        "std": {
+          "exit": 0,
+          "elapsed_s": 690.51,
+          "stdout_bytes": 2311
+        },
+        "O": {
+          "exit": 0,
+          "elapsed_s": 721.93,
+          "stdout_bytes": 2311
+        },
+        "std_vs_O_bit_identical": true,
+        "negative_controls": {
+          "controls": {
+            "NC10_unsound_zeta_cut": "REJECTED: From O* to I* zeta_cut dominance failed",
+            "NC1_overtight_target_base": "REJECTED: Target base 342199733/100000000 REJECTED: L=False, dec=False, bin=False",
+            "NC2_unsound_biased_L": "REJECTED: Decimal engine caught L(1/2) < ln(1/2)",
+            "NC3_overtight_bO": "REJECTED: From I* to O* dominance failed",
+            "NC4_overtight_aI": "REJECTED: IO_alpha mismatch",
+            "NC5_noncontiguous_OI_intervals": "REJECTED: OI_intervals[1] non-contiguous: expected 28531/1000000, got 7133/250000",
+            "NC6_truncated_OI_intervals": "REJECTED: OI_intervals did not cover [0, 23193/100000]: stopped at 21331/100000",
+            "NC7_overstepped_delta_eq311": "REJECTED: ub_step Eq (3.11a) violated",
+            "NC8_schema_extra_key": "REJECTED: root: unexpected extra keys ['rogue_key']",
+            "NC9_json_float_injected": "REJECTED: JSON float forbidden at $.target_base: 3.422"
+          },
+          "count": 10
+        }
+      }
+    },
+    "wsl_patched_replays": {
+      "c47a_lb_julia": {
+        "exit": 0,
+        "elapsed_s": 9.39,
+        "peak_rss_kb": 664616
+      },
+      "c96a_ub_julia": {
+        "exit": 0,
+        "elapsed_s": 48.63,
+        "peak_rss_kb": 1385528
+      },
+      "c57b_lb_julia": {
+        "exit": 0,
+        "elapsed_s": 45.76,
+        "peak_rss_kb": 726236
+      },
+      "c17a_ub_julia": {
+        "exit": 0,
+        "elapsed_s": 208.7,
+        "peak_rss_kb": 3222232
+      },
+      "c96a_ub_py3_O": {
+        "exit": 0,
+        "elapsed_s": 91.49,
+        "peak_rss_kb": 71356
+      },
+      "c17a_ub_py3_O": {
+        "exit": 0,
+        "elapsed_s": 735.03,
+        "peak_rss_kb": 373180
+      }
+    },
+    "three_way_cross_os_bit_identity": {
+      "c96a_ub_pass2": true,
+      "c17a_ub_pass2": true,
+      "c57b_lb_pass1_unchanged_e1": true,
+      "c47a_lb_pass1_unchanged_e1": true
+    },
+    "builtin_negative_controls_pass2": {
+      "python_engine1_total": "41/41 REJECTED (10 C_96a [NC9 fixed] + 10 C_17a + 10 C_57b + 11 C_47a)",
+      "julia_engine2_total": "27/27 REJECTED (7 C_96a e2e + 5 C_17a + 10 C_57b + 5 C_47a)"
+    },
+    "high_bit_rounding_stress_pass": {
+      "exit": 0,
+      "stdout": "HIGH_BIT_ROUNDING_STRESS_PASS: 256b/400b=80 512b/700b=80",
+      "stderr": ""
+    }
+  },
+  "cleanroom_engine3_receipts": {
+    "C_96a": {
+      "verifier": "verify_ref14_c96a.py",
+      "status": "CERTIFIED_PASS",
+      "elapsed_s": 124.7,
+      "exact_root": "2491571271111778070519/7363017350750646920000",
+      "exact_root_dec12": "0.338389976883",
+      "bottleneck_row": 28,
+      "max_F_dec8": "-0.00275758",
+      "max_dF_dec8": "-0.02082067",
+      "method": "Full canonical re-enumeration of 6,583 F_6 graphs & 52 rooted bases + BLIND exact Bareiss Sylvester PD on 43/43 blocks + corrected beta >= 1077/1250 + 242 AM-GM cones + 3 adversarial graphons"
+    },
+    "C_17a": {
+      "verifier": "verify_ref14_c17a.py",
+      "status": "CERTIFIED_PASS",
+      "elapsed_s": 200.48,
+      "c_star": "1230224395290983/1000000000000000",
+      "target_base": "3421997331/1000000000",
+      "exp_c_star_60d_lo": "3.421997330228439338287292287190465745371327428967527358358208",
+      "exp_c_star_60d_hi": "3.421997330228439338287292287190465745371327428967527358358209",
+      "total_cached_L_args": 865237,
+      "max_L_arg_bitlen": 70,
+      "max_L_val_bitlen": 51,
+      "method": "Exact Fraction recursion over 30 contiguous anti-cycle intervals & 961 diagonal rows (302,933 steps) + mpmath.iv (dps=120)"
+    },
+    "C_57b": {
+      "verifier": "verify_ref14_c57b.py",
+      "status": "CERTIFIED_PASS",
+      "elapsed_s": 437.75,
+      "target_L": "209/400",
+      "R": "209/200",
+      "M_K": 35,
+      "r": "93/100",
+      "K": "8649/1400000",
+      "max_lemma1_rat_bits": 170,
+      "slabs_verified": 6,
+      "total_nodes": 4142,
+      "certified_leaves": 2074,
+      "empty_sector_4pt_leaves": 0,
+      "method": "Independent SymPy symbolic Degree-6 Lagrange inversion + mpmath.iv (dps=80 Lemma 1, exact binary _mpi_ -> scale 2^80 integer accumulators)"
+    },
+    "C_47a": {
+      "verifier": "verify_ref14_c47a.py",
+      "status": "CERTIFIED_PASS",
+      "elapsed_s": 40.6,
+      "n_atoms": 4552,
+      "n_witnesses": 27740,
+      "total_mass": "66093492767/12500000000",
+      "union_area": "361123945259488611767830639093/40000000000000000000000000000",
+      "periodic_ratio_q": "361123945259488611767830639093/211499176854400000000000000000",
+      "delta_min": "31079/6250000000000000000000000",
+      "finite_ratio": "2257024657871802017929215196888552284792064023611767830639093/1321869855340000000000000000000000000000000000000000000000000",
+      "claim_lower_bound": "17074484668471/10000000000000",
+      "method": "2D spatial grid + 505-box brute-force cross-check + independent X-sweep == Y-sweep interval-merging area + exact N x N smeared formula"
+    }
+  },
+  "pass2_adversarial_probes": {
+    "total_probes": 12,
+    "engine1_python_rejected": "12/12",
+    "engine2_julia_rejected": "12/12",
+    "julia_verbatim_err_heads": {
+      "P96a_1": {
+        "rc": 1,
+        "head": "ERROR: LoadError: CertError(\"VERIFICATION_FAILED: unsound beta below CKLS 1077/1250 or above 1\")"
+      },
+      "P96a_2": {
+        "rc": 1,
+        "head": "ERROR: LoadError: CertError(\"VERIFICATION_FAILED: duplicate ckls_g2 index\")"
+      },
+      "P96a_5": {
+        "rc": 1,
+        "head": "ERROR: LoadError: CertError(\"VERIFICATION_FAILED: duplicate ckls_g3 index\")"
+      },
+      "P96a_6": {
+        "rc": 1,
+        "head": "ERROR: LoadError: CertError(\"VERIFICATION_FAILED: duplicate lin_f6_nz index\")"
+      },
+      "P96a_7": {
+        "rc": 1,
+        "head": "ERROR: LoadError: CertError(\"VERIFICATION_FAILED: root: unexpected extra keys [/\"rogue_pass2_key/\"]\")"
+      },
+      "P96a_8": {
+        "rc": 1,
+        "head": "ERROR: LoadError: VERIFICATION_FAILED: directed C3 found"
+      },
+      "P57b_1": {
+        "rc": 1,
+        "head": "ERROR: LoadError: CertError(\"4pt requires K >= 4 and f >= 1\")"
+      },
+      "P57b_1b": {
+        "rc": 1,
+        "head": "ERROR: LoadError: CertError(\"4pt requires K >= 4 and f >= 1\")"
+      },
+      "P57b_5": {
+        "rc": 1,
+        "head": "ERROR: LoadError: CertError(\"4pt: unexpected extra keys [/\"rogue_leaf_key/\"]\")"
+      },
+      "P57b_6": {
+        "rc": 1,
+        "head": "ERROR: LoadError: CertError(\"illegal prune on non-empty box\")"
+      },
+      "P47a_5": {
+        "rc": 1,
+        "head": "ERROR: LoadError: VERIFICATION_FAILED: summary exact keys mismatch"
+      },
+      "P47a_6": {
+        "rc": 1,
+        "head": "ERROR: LoadError: VERIFICATION_FAILED: claim_decimal_13 mismatch"
+      }
+    },
+    "results": [
+      {
+        "probe_id": "P96a_1_unsound_beta_1076_1250",
+        "constant": "C_96a",
+        "description": "RE-ATTACK Pass-1 Exploit #1: beta=1076/1250",
+        "engine1_py_O": {
+          "rejected": true,
+          "exit_code": 1,
+          "elapsed_s": 54.27,
+          "tail": "nd beta below CKLS bound 1077/1250 or above 1: {b_frac}\")\n  File \"outputs/wave18_20261216/opencode_hunter_delta/c96a_ub/verify_c96a_ub_independent.py\", line 40, in require\n    raise CertError(msg)\nCertError: unsound beta below CKLS bound 1077/1250 or above 1: 538/625"
+        },
+        "engine2_julia": {
+          "rejected": true,
+          "exit_code": 1,
+          "elapsed_s": 30.25,
+          "tail": "1346\n [5] top-level scope\n   @ outputs/wave18_20261216/opencode_hunter_delta/c96a_ub/verify_c96a_ub_engine2.jl:1362\nin expression starting at outputs/wave18_20261216/opencode_hunter_delta/c96a_ub/verify_c96a_ub_engine2.jl:1362"
+        }
+      },
+      {
+        "probe_id": "P96a_2_dup_ckls_g2_overwrite",
+        "constant": "C_96a",
+        "description": "RE-ATTACK Pass-1 Exploit #2: duplicate ckls_g2",
+        "engine1_py_O": {
+          "rejected": true,
+          "exit_code": 1,
+          "elapsed_s": 69.03,
+          "tail": "< 236 and idx not in seen_g2 and pi >= 0 and wi >= 0 and mui >= 0, f\"bad g2 entry {entry}\")\n  File \"outputs/wave18_20261216/opencode_hunter_delta/c96a_ub/verify_c96a_ub_independent.py\", line 40, in require\n    raise CertError(msg)\nCertError: bad g2 entry [0, 0, 0, 0]"
+        },
+        "engine2_julia": {
+          "rejected": true,
+          "exit_code": 1,
+          "elapsed_s": 45.71,
+          "tail": "1346\n [5] top-level scope\n   @ outputs/wave18_20261216/opencode_hunter_delta/c96a_ub/verify_c96a_ub_engine2.jl:1362\nin expression starting at outputs/wave18_20261216/opencode_hunter_delta/c96a_ub/verify_c96a_ub_engine2.jl:1362"
+        }
+      },
+      {
+        "probe_id": "P96a_5_dup_ckls_g3",
+        "constant": "C_96a",
+        "description": "NEW Pass-2 Probe: duplicate ckls_g3 index",
+        "engine1_py_O": {
+          "rejected": true,
+          "exit_code": 1,
+          "elapsed_s": 52.53,
+          "tail": "x < 6 and idx not in seen_g3 and pi >= 0 and wi >= 0 and mui >= 0, f\"bad g3 entry {entry}\")\n  File \"outputs/wave18_20261216/opencode_hunter_delta/c96a_ub/verify_c96a_ub_independent.py\", line 40, in require\n    raise CertError(msg)\nCertError: bad g3 entry [0, 0, 0, 0]"
+        },
+        "engine2_julia": {
+          "rejected": true,
+          "exit_code": 1,
+          "elapsed_s": 41.97,
+          "tail": "1346\n [5] top-level scope\n   @ outputs/wave18_20261216/opencode_hunter_delta/c96a_ub/verify_c96a_ub_engine2.jl:1362\nin expression starting at outputs/wave18_20261216/opencode_hunter_delta/c96a_ub/verify_c96a_ub_engine2.jl:1362"
+        }
+      },
+      {
+        "probe_id": "P96a_6_dup_lin_f6_nz",
+        "constant": "C_96a",
+        "description": "NEW Pass-2 Probe: duplicate lin_f6_nz index",
+        "engine1_py_O": {
+          "rejected": true,
+          "exit_code": 1,
+          "elapsed_s": 69.49,
+          "tail": "uire(0 <= idx < 4549 and idx not in seen_y6 and val >= 0, f\"bad lin_f6_nz entry {entry}\")\n  File \"outputs/wave18_20261216/opencode_hunter_delta/c96a_ub/verify_c96a_ub_independent.py\", line 40, in require\n    raise CertError(msg)\nCertError: bad lin_f6_nz entry [10, 0]"
+        },
+        "engine2_julia": {
+          "rejected": true,
+          "exit_code": 1,
+          "elapsed_s": 63.05,
+          "tail": "1346\n [5] top-level scope\n   @ outputs/wave18_20261216/opencode_hunter_delta/c96a_ub/verify_c96a_ub_engine2.jl:1362\nin expression starting at outputs/wave18_20261216/opencode_hunter_delta/c96a_ub/verify_c96a_ub_engine2.jl:1362"
+        }
+      },
+      {
+        "probe_id": "P96a_7_extra_schema_key",
+        "constant": "C_96a",
+        "description": "NEW Pass-2 Probe: extra top-level schema key",
+        "engine1_py_O": {
+          "rejected": true,
+          "exit_code": 1,
+          "elapsed_s": 60.0,
+          "tail": "eys\n    require(not extra, f\"{label}: unexpected extra keys {extra}\")\n  File \"outputs/wave18_20261216/opencode_hunter_delta/c96a_ub/verify_c96a_ub_independent.py\", line 40, in require\n    raise CertError(msg)\nCertError: root: unexpected extra keys ['rogue_pass2_key']"
+        },
+        "engine2_julia": {
+          "rejected": true,
+          "exit_code": 1,
+          "elapsed_s": 25.45,
+          "tail": "1346\n [6] top-level scope\n   @ outputs/wave18_20261216/opencode_hunter_delta/c96a_ub/verify_c96a_ub_engine2.jl:1362\nin expression starting at outputs/wave18_20261216/opencode_hunter_delta/c96a_ub/verify_c96a_ub_engine2.jl:1362"
+        }
+      },
+      {
+        "probe_id": "P96a_8_c3_injected_F6_basis",
+        "constant": "C_96a",
+        "description": "NEW Pass-2 Probe: keep count=6583 but inject directed C3 into f6_basis_graphs.json",
+        "engine1_py_O": {
+          "rejected": true,
+          "exit_code": 1,
+          "elapsed_s": 0.28,
+          "tail": " = [edges_to_adj(6, e) for e in basis[\"F6\"]]\n               ^^^^^^^^^^^^^^^^^^\n  File \"outputs/wave18_20261216/opencode_hunter_delta/c96a_ub/verify_c96a_ub_independent.py\", line 88, in edges_to_adj\n    raise CertError(\"directed C3 found\")\nCertError: directed C3 found"
+        },
+        "engine2_julia": {
+          "rejected": true,
+          "exit_code": 1,
+          "elapsed_s": 17.94,
+          "tail": "46\n [12] top-level scope\n    @ outputs/wave18_20261216/opencode_hunter_delta/c96a_ub/verify_c96a_ub_engine2.jl:1362\nin expression starting at outputs/wave18_20261216/opencode_hunter_delta/c96a_ub/verify_c96a_ub_engine2.jl:1362"
+        }
+      },
+      {
+        "probe_id": "P57b_1_vacuous_4pt_K0",
+        "constant": "C_57b",
+        "description": "RE-ATTACK Pass-1 Exploit #3: K=0 on 4pt leaf",
+        "engine1_py_O": {
+          "rejected": true,
+          "exit_code": 1,
+          "elapsed_s": 2.16,
+          "tail": "/c57b_lb/verify_c57b_lb_independent.py\", line 1098, in check_node\n    require(Kb >= 4 and fs >= 1, \"bad K/f\")\n  File \"outputs/wave18_20261216/opencode_hunter_delta/c57b_lb/verify_c57b_lb_independent.py\", line 43, in require\n    raise CertError(msg)\nCertError: bad K/f"
+        },
+        "engine2_julia": {
+          "rejected": true,
+          "exit_code": 1,
+          "elapsed_s": 10.53,
+          "tail": "87\n [13] top-level scope\n    @ outputs/wave18_20261216/opencode_hunter_delta/c57b_lb/verify_c57b_lb_engine2.jl:1245\nin expression starting at outputs/wave18_20261216/opencode_hunter_delta/c57b_lb/verify_c57b_lb_engine2.jl:1245"
+        }
+      },
+      {
+        "probe_id": "P57b_1b_vacuous_4pt_f0",
+        "constant": "C_57b",
+        "description": "RE-ATTACK Pass-1 Exploit #4: f=0 on 4pt leaf",
+        "engine1_py_O": {
+          "rejected": true,
+          "exit_code": 1,
+          "elapsed_s": 2.06,
+          "tail": "/c57b_lb/verify_c57b_lb_independent.py\", line 1098, in check_node\n    require(Kb >= 4 and fs >= 1, \"bad K/f\")\n  File \"outputs/wave18_20261216/opencode_hunter_delta/c57b_lb/verify_c57b_lb_independent.py\", line 43, in require\n    raise CertError(msg)\nCertError: bad K/f"
+        },
+        "engine2_julia": {
+          "rejected": true,
+          "exit_code": 1,
+          "elapsed_s": 10.46,
+          "tail": "87\n [13] top-level scope\n    @ outputs/wave18_20261216/opencode_hunter_delta/c57b_lb/verify_c57b_lb_engine2.jl:1245\nin expression starting at outputs/wave18_20261216/opencode_hunter_delta/c57b_lb/verify_c57b_lb_engine2.jl:1245"
+        }
+      },
+      {
+        "probe_id": "P57b_5_leaf_extra_key",
+        "constant": "C_57b",
+        "description": "NEW Pass-2 Probe: unexpected key inside 4pt leaf node",
+        "engine1_py_O": {
+          "rejected": true,
+          "exit_code": 1,
+          "elapsed_s": 2.17,
+          "tail": "_keys\n    require(not extra, f\"{label}: unexpected extra keys {extra}\")\n  File \"outputs/wave18_20261216/opencode_hunter_delta/c57b_lb/verify_c57b_lb_independent.py\", line 43, in require\n    raise CertError(msg)\nCertError: 4pt: unexpected extra keys ['rogue_leaf_key']"
+        },
+        "engine2_julia": {
+          "rejected": true,
+          "exit_code": 1,
+          "elapsed_s": 11.86,
+          "tail": "87\n [14] top-level scope\n    @ outputs/wave18_20261216/opencode_hunter_delta/c57b_lb/verify_c57b_lb_engine2.jl:1245\nin expression starting at outputs/wave18_20261216/opencode_hunter_delta/c57b_lb/verify_c57b_lb_engine2.jl:1245"
+        }
+      },
+      {
+        "probe_id": "P57b_6_illegal_prune_nonempty",
+        "constant": "C_57b",
+        "description": "NEW Pass-2 Probe: explicit prune check on non-empty box",
+        "engine1_py_O": {
+          "rejected": true,
+          "exit_code": 1,
+          "elapsed_s": 2.18,
+          "tail": "y\", line 1027, in check_node\n    require(b0e >= b1e, \"illegal prune on non-empty box\")\n  File \"outputs/wave18_20261216/opencode_hunter_delta/c57b_lb/verify_c57b_lb_independent.py\", line 43, in require\n    raise CertError(msg)\nCertError: illegal prune on non-empty box"
+        },
+        "engine2_julia": {
+          "rejected": true,
+          "exit_code": 1,
+          "elapsed_s": 11.35,
+          "tail": "87\n [13] top-level scope\n    @ outputs/wave18_20261216/opencode_hunter_delta/c57b_lb/verify_c57b_lb_engine2.jl:1245\nin expression starting at outputs/wave18_20261216/opencode_hunter_delta/c57b_lb/verify_c57b_lb_engine2.jl:1245"
+        }
+      },
+      {
+        "probe_id": "P47a_5_summary_extra_key",
+        "constant": "C_47a",
+        "description": "NEW Pass-2 Probe: unexpected key in summary",
+        "engine1_py_O": {
+          "rejected": true,
+          "exit_code": 1,
+          "elapsed_s": 9.0,
+          "tail": "   require(not extra, f\"{label}: unexpected extra keys {extra}\")\n  File \"outputs/wave18_20261216/opencode_hunter_delta/c47a_lb/verify_c47a_lb_independent.py\", line 36, in require\n    raise CertError(msg)\nCertError: summary: unexpected extra keys ['rogue_summary_key']"
+        },
+        "engine2_julia": {
+          "rejected": true,
+          "exit_code": 1,
+          "elapsed_s": 13.6,
+          "tail": "jl:541\n [6] top-level scope\n   @ outputs/wave18_20261216/opencode_hunter_delta/c47a_lb/verify_c47a_lb_engine2.jl:555\nin expression starting at outputs/wave18_20261216/opencode_hunter_delta/c47a_lb/verify_c47a_lb_engine2.jl:555"
+        }
+      },
+      {
+        "probe_id": "P47a_6_bad_claim_dec13",
+        "constant": "C_47a",
+        "description": "NEW Pass-2 Probe: tampered claim_decimal_13",
+        "engine1_py_O": {
+          "rejected": true,
+          "exit_code": 1,
+          "elapsed_s": 8.5,
+          "tail": "quire(cert[\"claim_decimal_13\"] == format_dec_floor(claim, 13), \"claim_decimal_13 mismatch\")\n  File \"outputs/wave18_20261216/opencode_hunter_delta/c47a_lb/verify_c47a_lb_independent.py\", line 36, in require\n    raise CertError(msg)\nCertError: claim_decimal_13 mismatch"
+        },
+        "engine2_julia": {
+          "rejected": true,
+          "exit_code": 1,
+          "elapsed_s": 13.57,
+          "tail": "jl:541\n [6] top-level scope\n   @ outputs/wave18_20261216/opencode_hunter_delta/c47a_lb/verify_c47a_lb_engine2.jl:555\nin expression starting at outputs/wave18_20261216/opencode_hunter_delta/c47a_lb/verify_c47a_lb_engine2.jl:555"
+        }
+      }
+    ]
+  },
+  "pass1_historical_audit": {
+    "pass1_step3_cross_os_bit_identity": {
+      "c47a_lb": {
+        "ready": true,
+        "win_std_vs_win_O_bit_identical": true,
+        "win_O_vs_wsl_py3_O_bit_identical": true,
+        "all_three_bit_identical": true,
+        "optimize_flags": {
+          "win_std": 0,
+          "win_O": 1,
+          "wsl_py3_O": 1
+        },
+        "elapsed_ms": {
+          "win_std": 9969,
+          "win_O": 10359,
+          "wsl_py3_O": 9282
+        },
+        "negative_controls": {
+          "controls": {
+            "NC10_broken_halo_h": "REJECTED: halo guard failed: h*min(Px,Py)=1 <= Rmax=1",
+            "NC11_full_cert_summary_tamper": "REJECTED: summary.n_atoms mismatch",
+            "NC1_json_float_injected": "REJECTED: JSON float forbidden: 1.707",
+            "NC2_schema_extra_key": "REJECTED: root: unexpected extra keys ['rogue_field']",
+            "NC3_overclaimed_lower_bound": "REJECTED: overclaimed lower bound: finite_ratio=6245001/7812500 <= claim=4/5",
+            "NC4_nonstrict_mass_4r2": "REJECTED: witness[0]: non-strict mass inequality mass=4 <= 4*r^2=4",
+            "NC5_inflated_rectangle_containment": "REJECTED: witness[0]: rectangle x-containment violated",
+            "NC6_duplicate_atom_coord": "REJECTED: duplicate atom coordinate at index 1",
+            "NC7_atom_outside_cell": "REJECTED: atom[1].x out of [0, Px)",
+            "NC8_nonpositive_atom_mass": "REJECTED: atom[1].m must be strictly positive",
+            "NC9_broken_smearing_epsilon": "REJECTED: smearing guard failed: 4*(2*Rmax+1)*eps=6/5 >= delta_min=1"
+          },
+          "count": 11
+        },
+        "status": null
+      },
+      "c96a_ub": {
+        "ready": true,
+        "win_std_vs_win_O_bit_identical": true,
+        "win_O_vs_wsl_py3_O_bit_identical": true,
+        "all_three_bit_identical": true,
+        "optimize_flags": {
+          "win_std": 0,
+          "win_O": 1,
+          "wsl_py3_O": 1
+        },
+        "elapsed_ms": {
+          "win_std": 73828,
+          "win_O": 72547,
+          "wsl_py3_O": 63299
+        },
+        "negative_controls": {
+          "controls": {
+            "NC10_missing_psd_block_key": "REJECTED: L_f6_sos: missing required keys ['e33']",
+            "NC1_json_float_injected": "REJECTED: JSON float forbidden: 0.33839",
+            "NC2_schema_extra_key": "REJECTED: root: unexpected extra keys ['rogue_field']",
+            "NC3_nonpositive_cholesky_diag": "REJECTED: SOS:f5_lam: non-positive Cholesky diagonal at 0: 0",
+            "NC4_amgm_cone_violated": "REJECTED: AM-GM violated on ckls_g2[0]: 4*2725342744*1856238371732 < 1142251689305^2",
+            "NC5_negative_y6_multiplier": "REJECTED: bad lin_f6_nz entry [10, -1]",
+            "NC6_negative_y5_multiplier": "REJECTED: bad lin_f5_nz [0, 'ind4_q0', -1]",
+            "NC7_overtight_c_below_exact_root": "REJECTED: F(c*, H) >= 0 on 1812 graphs",
+            "NC8_bad_D_not_square_of_DL": "REJECTED: D != D_L^2: 1000000000001 vs 1000000^2",
+            "NC9_beta_above_ckls_bound": "REJECTED: beta exceeds CKLS bound 1077/1250: 539/625"
+          },
+          "count": 10
+        },
+        "status": null
+      },
+      "c17a_ub": {
+        "ready": true,
+        "win_std_vs_win_O_bit_identical": true,
+        "win_O_vs_wsl_py3_O_bit_identical": true,
+        "all_three_bit_identical": true,
+        "optimize_flags": {
+          "win_std": 0,
+          "win_O": 1,
+          "wsl_py3_O": 1
+        },
+        "elapsed_ms": {
+          "win_std": 343922,
+          "win_O": 532796,
+          "wsl_py3_O": 440498
+        },
+        "negative_controls": {
+          "controls": {
+            "NC10_unsound_zeta_cut": "REJECTED: From O* to I* zeta_cut dominance failed",
+            "NC1_overtight_target_base": "REJECTED: Target base 342199733/100000000 REJECTED: L=False, dec=False, bin=False",
+            "NC2_unsound_biased_L": "REJECTED: Decimal engine caught L(1/2) < ln(1/2)",
+            "NC3_overtight_bO": "REJECTED: From I* to O* dominance failed",
+            "NC4_overtight_aI": "REJECTED: IO_alpha mismatch",
+            "NC5_noncontiguous_OI_intervals": "REJECTED: OI_intervals[1] non-contiguous: expected 28531/1000000, got 7133/250000",
+            "NC6_truncated_OI_intervals": "REJECTED: OI_intervals did not cover [0, 23193/100000]: stopped at 21331/100000",
+            "NC7_overstepped_delta_eq311": "REJECTED: ub_step Eq (3.11a) violated",
+            "NC8_schema_extra_key": "REJECTED: root: unexpected extra keys ['rogue_key']",
+            "NC9_json_float_injected": "REJECTED: JSON float forbidden at $.target_base: 3.422"
+          },
+          "count": 10
+        },
+        "status": null
+      },
+      "c57b_lb": {
+        "ready": true,
+        "win_std_vs_win_O_bit_identical": true,
+        "win_O_vs_wsl_py3_O_bit_identical": true,
+        "all_three_bit_identical": true,
+        "optimize_flags": {
+          "win_std": 0,
+          "win_O": 1,
+          "wsl_py3_O": 1
+        },
+        "elapsed_ms": {
+          "win_std": 800375,
+          "win_O": 597297,
+          "wsl_py3_O": 753205
+        },
+        "negative_controls": {
+          "controls": {
+            "NC10_unsound_enlarged_R_2pt": "REJECTED: node.bm below exact bmax(R, a0, delta0)",
+            "NC1_json_float_injected": "REJECTED: JSON float forbidden: 1.045",
+            "NC2_schema_extra_key": "REJECTED: root: unexpected extra keys ['rogue_key']",
+            "NC3_overtight_T0": "REJECTED: Lemma 1 T0 failed",
+            "NC4_invalid_MK_above_35": "REJECTED: M_K out of [1, 35]: 36",
+            "NC5_bad_R_not_2L": "REJECTED: R != 2*target_L or R <= 1",
+            "NC6_h_cuts_gap_start": "REJECTED: h_cuts must span [0, h_top] contiguously",
+            "NC7_b_top_too_small": "REJECTED: b_top below global bmax(R, 1, delta0)",
+            "NC8_split_out_of_bounds": "REJECTED: split b out of bounds",
+            "NC9_4pt_center_outside_disk": "REJECTED: |y| >= R outside open disk"
+          },
+          "count": 10
+        },
+        "status": null
+      }
+    },
+    "pass1_probes_count": 17,
+    "pass1_exploits_caught": [
+      "P96a_1_unsound_beta_1076_1250 (bypassed E1 & E2 in Pass 1 -> REJECTED by both in Pass 2)",
+      "P96a_2_dup_ckls_g2_overwrite (bypassed E2 in Pass 1 -> REJECTED by both in Pass 2)",
+      "P57b_1_vacuous_4pt_K0 (bypassed E2 in Pass 1 -> REJECTED by both in Pass 2)",
+      "P57b_1b_vacuous_4pt_f0 (bypassed E2 in Pass 1 -> REJECTED by both in Pass 2)"
+    ]
+  },
+  "per_constant_final_verdicts": {
+    "WR_51_C_96a_UB": {
+      "verdict": "SOUND_VERIFIED",
+      "pass1_verdict": "REJECTED",
+      "raw_certificate_sound": true,
+      "raw_certificate_immutable_vs_pass1": true,
+      "engine1_verdict": "SOUND_VERIFIED",
+      "engine2_verdict": "SOUND_VERIFIED",
+      "engine3_cleanroom_verdict": "CERTIFIED_PASS",
+      "defects_closed": [
+        "C96a-D1 (1077/1250 <= beta <= 1 in E1 & E2)",
+        "C96a-D2 (duplicate index guards across ckls_g2/g3, lin_f6_nz, lin_f5_nz)",
+        "C96a-D3 (full 6,583-graph inductive canonical re-enumeration, exact schema keys, 3/3 adversarial graphons, 7/7 end-to-end CertError NCs)"
+      ],
+      "remaining_defects": [],
+      "epistemic_tier": "Tier 2 (Conditional on peer-reviewed [CKLS2015] beta(G) <= (1077/1250)*gamma(G) and unrefereed [Xia2026b] F_6 flag-algebra reduction; transparently disclosed)"
+    },
+    "WR_52_C_17a_UB": {
+      "verdict": "SOUND_VERIFIED",
+      "pass1_verdict": "SOUND_VERIFIED",
+      "raw_certificate_sound": true,
+      "raw_certificate_immutable_vs_pass1": true,
+      "engine1_verdict": "SOUND_VERIFIED",
+      "engine2_verdict": "SOUND_VERIFIED",
+      "engine3_cleanroom_verdict": "CERTIFIED_PASS",
+      "polish_closed": [
+        "Arbitrary-bit opposite-direction rat_to_bf_up_cur/down_cur verified across 400-bit & 700-bit +/- rationals",
+        "60-digit exact floor/ceil display fmt_bf_dec (...358208 / ...358209)",
+        "Dead NC9 line removed in E1",
+        "Honest 2.99-3.22 GB WSL Julia RSS documented in report"
+      ],
+      "remaining_defects": [],
+      "epistemic_tier": "Tier 2 (Conditional on [CFW2026] Section 2 and [Gu2026] Propositions 3.2, 3.5 & Lemma 3.6; transparently disclosed)"
+    },
+    "WR_53_C_57b_LB": {
+      "verdict": "SOUND_VERIFIED",
+      "pass1_verdict": "REJECTED",
+      "raw_certificate_sound": true,
+      "raw_certificate_immutable_vs_pass1": true,
+      "engine1_verdict": "SOUND_VERIFIED",
+      "engine2_verdict": "SOUND_VERIFIED",
+      "engine3_cleanroom_verdict": "CERTIFIED_PASS",
+      "defects_closed": [
+        "C57b-D1 (Kb >= 4 && fs >= 1 enforced in check_node & sector_bins_*; K=0 and f=0 exploits rejected)",
+        "C57b-D2 (all denominator squares precomputed in opposite rounding mode in q_point_iv, certify_lemma1_mpfr, get_row!; every setrounding block audited clean)",
+        "C57b-D3 (opposite-direction arbitrary-bit bf_dn/bf_up verified on 400b/700b +/- rationals; exact schema keys on root/table/summary/all node types; explicit prune check; 10/10 NCs)"
+      ],
+      "remaining_defects": [],
+      "epistemic_tier": "Tier 2 (Conditional on [Gu2026]/[Kaw2026-57b] hyperbolic-density reduction, Degree-6 radial-energy Lemma 1 for 1 <= M_K <= 35, and decoupled two-sector S^1 disjoint-arc theorem; transparently disclosed)"
+    },
+    "WR_54_C_47a_LB": {
+      "verdict": "SOUND_VERIFIED",
+      "pass1_verdict": "SOUND_VERIFIED",
+      "raw_certificate_sound": true,
+      "raw_certificate_immutable_vs_pass1": true,
+      "engine1_verdict": "SOUND_VERIFIED",
+      "engine2_verdict": "SOUND_VERIFIED",
+      "engine3_cleanroom_verdict": "CERTIFIED_PASS",
+      "polish_closed": [
+        "Exact summary key set + fixed_measure_area_ceiling + claim_decimal_13 verified in E2 (tested by P47a_5 & P47a_6)",
+        "manifest.json L295 prose aligned to actual N x N formula ((N-2h)^2/N^2)*q"
+      ],
+      "remaining_defects": [],
+      "epistemic_tier": "Tier 2 (100% unconditional finite explicit L^1(R^2) lower bound via elementary finite smeared tiling lemma; transparently disclosed)"
+    }
+  }
+}
