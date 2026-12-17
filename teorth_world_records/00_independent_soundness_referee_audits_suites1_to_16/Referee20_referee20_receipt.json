@@ -1,0 +1,623 @@
+{
+  "schema": "hostile_soundness_referee_20_receipt_v1",
+  "referee": "Independent Hostile Soundness Referee #20",
+  "audit_pass": 1,
+  "audit_date_utc": "2026-12-17",
+  "audited_package_root": "outputs/wave18_20261216/opencode_hunter_eta",
+  "manifest_sha256": "1ac9268bd04c85628de8df1a2fb7be2d1cfac0919e808c7cfb445803da8b1791",
+  "manifest_bytes": 6343,
+  "manifest_files_matched": 13,
+  "manifest_files_total": 13,
+  "audited_tree_total_files": 276,
+  "immutability_added": 0,
+  "immutability_deleted": 0,
+  "immutability_modified": 0,
+  "zero_float_json_audited_files": 5,
+  "zero_float_json_violations": 0,
+  "zero_dup_key_json_violations": 0,
+  "live_open_pr_collisions": 0,
+  "held_wr_1_to_62_collisions": 0,
+  "overall_summary": {
+    "total_wrs_audited": 4,
+    "sound_verified_count": 2,
+    "rejected_count": 2,
+    "raw_certificates_mathematically_sound_e3": 4,
+    "cleanroom_e3_pass_count": 4,
+    "total_hostile_probes": 33,
+    "e1_total_clean_rejects": 29,
+    "e1_total_exit_0_exploits": 3,
+    "e1_total_uncaught_crashes": 1,
+    "e2_total_clean_rejects": 29,
+    "e2_total_exit_0_exploits": 3,
+    "e2_total_uncaught_crashes": 1,
+    "max_wsl_julia_peak_rss_kb": 1784284,
+    "wsl_julia_peak_rss_cap_kb": 2097152
+  },
+  "static_security_audit": {
+    "python_e1_files": 4,
+    "python_e1_asserts": 0,
+    "python_e1_float_literals": 0,
+    "python_e1_float_calls": 0,
+    "python_e1_non_stdlib_imports": 0,
+    "python_e1_eval_exec_pickle_shell": 0,
+    "python_e1_firewall_hits": 0,
+    "julia_e2_files": 4,
+    "julia_e2_asserts": 0,
+    "julia_e2_float_types_or_literals": 0,
+    "julia_e2_bigfloat_or_setrounding": 0,
+    "julia_e2_using_or_import": 0,
+    "julia_e2_eval_include_run": 0,
+    "julia_e2_firewall_hits": 0
+  },
+  "verdicts": [
+    {
+      "wr_number": 63,
+      "constant_id": "C_68a",
+      "side": "lower_bound",
+      "verdict": "SOUND_VERIFIED",
+      "raw_certificate_sound": true,
+      "cert_sha256": "0e7a816c1de0130ced8787aa757f9ae85629d6726edf8d475e0eb0c549b84ff2",
+      "claimed_bound_exact": "5275503/10000000",
+      "live_sota_beaten_exact": "105510001/200000000",
+      "live_sota_ref": "[Tir2026-68a]",
+      "epistemic_scope": "Tier 2 modulo published [Wik2026b] Theorems 1.2, 4.6, 5.1 & Lemma 6.1",
+      "cleanroom_e3": {
+        "script": "cleanroom_e3_c68a.py",
+        "backend": "mpmath.iv (80 dps / ~266-bit) + exact Fraction",
+        "status": "PASS",
+        "elapsed_ms": 86220,
+        "blocks_A_verified": 5154,
+        "blocks_B_verified": 5264,
+        "random_interior_spot_checks": 200
+      },
+      "replays": {
+        "win_e1_rc": 0,
+        "win_e1_ms": 44935,
+        "wsl_e1_rc": 0,
+        "wsl_e1_ms": 44448,
+        "wsl_e2_rc": 0,
+        "wsl_e2_ms": 74741,
+        "wsl_e2_peak_rss_kb": 1784284,
+        "builtin_ncs_e1": 14,
+        "builtin_ncs_e2": 14,
+        "three_way_bit_identical": true
+      },
+      "hostile_probes": {
+        "total_probes": 8,
+        "e1_clean_cert_reject": 8,
+        "e1_accepted_exit_0": 0,
+        "e1_uncaught_crashes": 0,
+        "e2_clean_cert_reject": 8,
+        "e2_accepted_exit_0": 0,
+        "e2_uncaught_crashes": 0,
+        "details": [
+          {
+            "file": "probe_c68a_01_nested_dup_key.json",
+            "desc": "Nested duplicate key 'c' inside parameters (first bogus, second valid)",
+            "e1_rc": 1,
+            "e1_class": "CLEAN_CertRejectError",
+            "e1_ms": 119,
+            "e2_rc": 1,
+            "e2_class": "CLEAN_CertRejectError",
+            "e2_ms": 6887
+          },
+          {
+            "file": "probe_c68a_02_sci_float_upper.json",
+            "desc": "Uppercase scientific float literal 9E1 in N_phi_factors",
+            "e1_rc": 1,
+            "e1_class": "CLEAN_CertRejectError",
+            "e1_ms": 121,
+            "e2_rc": 1,
+            "e2_class": "CLEAN_CertRejectError",
+            "e2_ms": 6771
+          },
+          {
+            "file": "probe_c68a_03_nan_constant.json",
+            "desc": "Non-finite NaN constant in JSON",
+            "e1_rc": 1,
+            "e1_class": "CLEAN_CertRejectError",
+            "e1_ms": 127,
+            "e2_rc": 1,
+            "e2_class": "CLEAN_CertRejectError",
+            "e2_ms": 7266
+          },
+          {
+            "file": "probe_c68a_04_int100_overflow.json",
+            "desc": "2^100 integer in k_cut_exact (InexactError hunt)",
+            "e1_rc": 1,
+            "e1_class": "CLEAN_CertRejectError",
+            "e1_ms": 121,
+            "e2_rc": 1,
+            "e2_class": "CLEAN_CertRejectError",
+            "e2_ms": 7589
+          },
+          {
+            "file": "probe_c68a_05_blocksA_gap_1deg.json",
+            "desc": "Surgical 1-degree gap in blocks_A[2500]",
+            "e1_rc": 1,
+            "e1_class": "CLEAN_CertRejectError",
+            "e1_ms": 190,
+            "e2_rc": 1,
+            "e2_class": "CLEAN_CertRejectError",
+            "e2_ms": 8260
+          },
+          {
+            "file": "probe_c68a_06_blocksB_rolle_overwide.json",
+            "desc": "Gap-free merged overwide block in blocks_B (Rolle C^2 attack)",
+            "e1_rc": 1,
+            "e1_class": "CLEAN_CertRejectError",
+            "e1_ms": 24288,
+            "e2_rc": 1,
+            "e2_class": "CLEAN_CertRejectError",
+            "e2_ms": 39485
+          },
+          {
+            "file": "probe_c68a_07_tailB_forged_r1_eq_R.json",
+            "desc": "Tail B boundary violation r1_tail_B == R",
+            "e1_rc": 1,
+            "e1_class": "CLEAN_CertRejectError",
+            "e1_ms": 157,
+            "e2_rc": 1,
+            "e2_class": "CLEAN_CertRejectError",
+            "e2_ms": 8172
+          },
+          {
+            "file": "probe_c68a_08_c_eq_sota.json",
+            "desc": "Claimed c equal to live SOTA [Tir2026-68a] (must not pass)",
+            "e1_rc": 1,
+            "e1_class": "CLEAN_CertRejectError",
+            "e1_ms": 179,
+            "e2_rc": 1,
+            "e2_class": "CLEAN_CertRejectError",
+            "e2_ms": 10453
+          }
+        ]
+      },
+      "blocking_defects": [],
+      "non_blocking_notes": [
+        "verify_c68a_lb_engine2.jl:72 uses parse(UInt32, hex; base=16) without tryparse (invalid JSON \\uXXXX raises ArgumentError instead of CertRejectError; still exits non-zero)."
+      ]
+    },
+    {
+      "wr_number": 64,
+      "constant_id": "C_22a",
+      "side": "upper_bound",
+      "verdict": "REJECTED",
+      "raw_certificate_sound": true,
+      "cert_sha256": "25226e8b70e29f9ffe7da29a5b5fe6fdc711885f7ca436e673eb2905cb87df4b",
+      "claimed_bound_exact": "8568889/1000000",
+      "certified_tight_decimal": "8.5688888344",
+      "live_sota_beaten_exact": "8568893/1000000",
+      "live_sota_ref": "[Gu2026]",
+      "epistemic_scope": "Tier 2 (100% unconditional modulo published [Gu2026] smooth closed-braid realization & Shumakovitch slice-Bennequin)",
+      "cleanroom_e3": {
+        "script": "cleanroom_e3_c22a.py",
+        "backend": "SymPy DMP QQ Poly + exact Bernstein (strict B>0 on U=0) + independent Clenshaw-Curtis 860x370 in 384-bit outward-rounded integer intervals seeded by mpmath.iv 130 dps",
+        "status": "PASS",
+        "elapsed_ms": 74960,
+        "sympy_exact_div_1_minus_u": true,
+        "strict_B_pos_on_U_zero_leaves": 11,
+        "cc_quadrature_I_width_neg_log2_bits": 259,
+        "certified_ub_decimal_e3": "8.5688888343379"
+      },
+      "replays": {
+        "win_e1_rc": 0,
+        "win_e1_ms": 41305,
+        "wsl_e1_rc": 0,
+        "wsl_e1_ms": 32115,
+        "wsl_e2_rc": 0,
+        "wsl_e2_ms": 74335,
+        "wsl_e2_peak_rss_kb": 1474600,
+        "builtin_ncs_e1": 12,
+        "builtin_ncs_e2": 12,
+        "three_way_bit_identical": true
+      },
+      "hostile_probes": {
+        "total_probes": 8,
+        "e1_clean_cert_reject": 7,
+        "e1_accepted_exit_0": 0,
+        "e1_uncaught_crashes": 1,
+        "e2_clean_cert_reject": 7,
+        "e2_accepted_exit_0": 0,
+        "e2_uncaught_crashes": 1,
+        "details": [
+          {
+            "file": "probe_c22a_01_nested_dup_key.json",
+            "desc": "Nested duplicate key 'd' inside parameters",
+            "e1_rc": 1,
+            "e1_class": "CLEAN_CertRejectError",
+            "e1_ms": 158,
+            "e2_rc": 1,
+            "e2_class": "CLEAN_CertRejectError",
+            "e2_ms": 11623
+          },
+          {
+            "file": "probe_c22a_02_sci_float_upper.json",
+            "desc": "Uppercase scientific float 1E9 in parameters.d",
+            "e1_rc": 1,
+            "e1_class": "CLEAN_CertRejectError",
+            "e1_ms": 127,
+            "e2_rc": 1,
+            "e2_class": "CLEAN_CertRejectError",
+            "e2_ms": 15166
+          },
+          {
+            "file": "probe_c22a_03_nan_constant.json",
+            "desc": "Non-finite NaN constant in JSON",
+            "e1_rc": 1,
+            "e1_class": "CLEAN_CertRejectError",
+            "e1_ms": 155,
+            "e2_rc": 1,
+            "e2_class": "CLEAN_CertRejectError",
+            "e2_ms": 13683
+          },
+          {
+            "file": "probe_c22a_04_int100_overflow.json",
+            "desc": "2^100 integer in parameters.Z (InexactError hunt)",
+            "e1_rc": 1,
+            "e1_class": "CLEAN_CertRejectError",
+            "e1_ms": 123,
+            "e2_rc": 1,
+            "e2_class": "CLEAN_CertRejectError",
+            "e2_ms": 12441
+          },
+          {
+            "file": "probe_c22a_05_odd_Nu857_crash.json",
+            "desc": "Valid odd Nu_fejer=857 >= D_u+1 (uncaught IndexError/BoundsError!)",
+            "e1_rc": 1,
+            "e1_class": "UNCAUGHT_IndexError",
+            "e1_ms": 2475,
+            "e2_rc": 1,
+            "e2_class": "UNCAUGHT_BoundsError",
+            "e2_ms": 17512
+          },
+          {
+            "file": "probe_c22a_06_insufficient_Ns367.json",
+            "desc": "Insufficient Ns_fejer=367 (2*Ns=734 < D_s+2=736)",
+            "e1_rc": 1,
+            "e1_class": "CLEAN_CertRejectError",
+            "e1_ms": 1510,
+            "e2_rc": 1,
+            "e2_class": "CLEAN_CertRejectError",
+            "e2_ms": 14410
+          },
+          {
+            "file": "probe_c22a_07_bernstein_E_tamper.json",
+            "desc": "Tampered g_int[0] breaking Bernstein geometry positivity",
+            "e1_rc": 1,
+            "e1_class": "CLEAN_CertRejectError",
+            "e1_ms": 423,
+            "e2_rc": 1,
+            "e2_class": "CLEAN_CertRejectError",
+            "e2_ms": 12286
+          },
+          {
+            "file": "probe_c22a_08_forged_tight_ub.json",
+            "desc": "Forged tight UB 8.5688888 < certified 8.5688888344",
+            "e1_rc": 1,
+            "e1_class": "CLEAN_CertRejectError",
+            "e1_ms": 15103,
+            "e2_rc": 1,
+            "e2_class": "CLEAN_CertRejectError",
+            "e2_ms": 29537
+          }
+        ]
+      },
+      "blocking_defects": [
+        {
+          "id": "DEF-ETA-C22A-1",
+          "severity": "BLOCKING_UNCAUGHT_CRASH",
+          "affected_files": [
+            "c22a_ub/verify_c22a_ub_independent.py:583,693,794,842,873",
+            "c22a_ub/verify_c22a_ub_engine2.jl:813,1052,1099,1130"
+          ],
+          "reproducer_probe": "forged_probes/probe_c22a_05_odd_Nu857_crash.json",
+          "description": "Both E1 and E2 accept odd Nu_fejer >= D_u+1 (e.g. Nu_fejer=857) in parameter validation, then index Tu_half[Nu-1-i] / M_uP[half_Nu] using half_Nu=Nu//2, crashing with uncaught IndexError (Python E1 L873) and uncaught BoundsError (Julia E2 L1130) instead of handling the center node or raising CertRejectError.",
+          "minimal_surgical_fix": "Reject odd Nu_fejer cleanly via CertRejectError (if Nu % 2 != 0) or include the midpoint i=half_Nu explicitly; also tighten bern_separate to require B>0 (mn1>0 only, matching [Gu2026] Sec 4.1 Item 2 directly) and wrap main() in CertRejectError handler."
+        }
+      ]
+    },
+    {
+      "wr_number": 65,
+      "constant_id": "C_89a",
+      "side": "upper_bound",
+      "verdict": "SOUND_VERIFIED",
+      "raw_certificate_sound": true,
+      "cert_sha256": "7bbfe6a4cca9e2bef312d3f92c6a3c55a919f98feb11784d1ad8ee3d271b9f7d",
+      "claimed_bound_exact": "30138829/1000000000",
+      "claimed_c4_exact": "514186139378584499415302934565549385208428986369790556402554834652841/17060587860671579683729676014106984053752854791541179348782826913792000",
+      "certified_tight_decimal": "0.0301388289534792",
+      "live_sota_beaten_exact": "301388301229195/10000000000000000",
+      "live_sota_ref": "[Du2026-89a]",
+      "epistemic_scope": "Tier 2 (100% unconditional exact finite 7,680-block step-graphon witness built from MIT-licensed SK2026 base; 0 CC-BY-NC-SA leakage)",
+      "cleanroom_e3": {
+        "script": "cleanroom_e3_c89a.py",
+        "backend": "Stage A full uncompressed 7680x7680 matrix trace mod 700001 (12 roots + g=17 shift invariance) + Stage B 15-prime CRT (292-bit modulus > 252-bit denom) + F_p Abelian Character DFT (Z_5 x Z_2^3) + blind 16th check prime p=700781",
+        "status": "PASS",
+        "elapsed_ms": 137170,
+        "uncompressed_7680_roots_matched": 12,
+        "crt_modulus_bits": 292,
+        "denom_bits": 252,
+        "blind_16th_prime": 700781,
+        "exact_69_71_digit_match": true
+      },
+      "replays": {
+        "win_e1_rc": 0,
+        "win_e1_ms": 28372,
+        "wsl_e1_rc": 0,
+        "wsl_e1_ms": 22737,
+        "wsl_e2_rc": 0,
+        "wsl_e2_ms": 20402,
+        "wsl_e2_peak_rss_kb": 1138116,
+        "builtin_ncs_e1": 13,
+        "builtin_ncs_e2": 13,
+        "three_way_bit_identical": true
+      },
+      "hostile_probes": {
+        "total_probes": 8,
+        "e1_clean_cert_reject": 8,
+        "e1_accepted_exit_0": 0,
+        "e1_uncaught_crashes": 0,
+        "e2_clean_cert_reject": 8,
+        "e2_accepted_exit_0": 0,
+        "e2_uncaught_crashes": 0,
+        "details": [
+          {
+            "file": "probe_c89a_01_nested_dup_key.json",
+            "desc": "Nested duplicate key inside live_record_beaten",
+            "e1_rc": 1,
+            "e1_class": "CLEAN_CertRejectError",
+            "e1_ms": 611,
+            "e2_rc": 1,
+            "e2_class": "CLEAN_CertRejectError",
+            "e2_ms": 10842
+          },
+          {
+            "file": "probe_c89a_02_sci_float_upper.json",
+            "desc": "Scientific float literal in edge_probability_denominator",
+            "e1_rc": 1,
+            "e1_class": "CLEAN_CertRejectError",
+            "e1_ms": 644,
+            "e2_rc": 1,
+            "e2_class": "CLEAN_CertRejectError",
+            "e2_ms": 11010
+          },
+          {
+            "file": "probe_c89a_03_nan_constant.json",
+            "desc": "Non-finite NaN constant in JSON",
+            "e1_rc": 1,
+            "e1_class": "CLEAN_CertRejectError",
+            "e1_ms": 714,
+            "e2_rc": 1,
+            "e2_class": "CLEAN_CertRejectError",
+            "e2_ms": 11680
+          },
+          {
+            "file": "probe_c89a_04_int100_overflow.json",
+            "desc": "2^100 integer in coarse_weights[0] (InexactError hunt)",
+            "e1_rc": 1,
+            "e1_class": "CLEAN_CertRejectError",
+            "e1_ms": 553,
+            "e2_rc": 1,
+            "e2_class": "CLEAN_CertRejectError",
+            "e2_ms": 10403
+          },
+          {
+            "file": "probe_c89a_05_1ulp_graphon_tamper.json",
+            "desc": "Surgical 1-ULP tamper in frac_edges[500][20]",
+            "e1_rc": 1,
+            "e1_class": "CLEAN_CertRejectError",
+            "e1_ms": 9248,
+            "e2_rc": 1,
+            "e2_class": "CLEAN_CertRejectError",
+            "e2_ms": 13898
+          },
+          {
+            "file": "probe_c89a_06_asymmetric_Cc.json",
+            "desc": "Asymmetric coarse_matrix[10][20] != coarse_matrix[20][10]",
+            "e1_rc": 1,
+            "e1_class": "CLEAN_CertRejectError",
+            "e1_ms": 786,
+            "e2_rc": 1,
+            "e2_class": "CLEAN_CertRejectError",
+            "e2_ms": 25662
+          },
+          {
+            "file": "probe_c89a_07_weight_1ulp_tamper.json",
+            "desc": "1-ULP coarse weight tamper breaking exact 69/71-digit rational",
+            "e1_rc": 1,
+            "e1_class": "CLEAN_CertRejectError",
+            "e1_ms": 11657,
+            "e2_rc": 1,
+            "e2_class": "CLEAN_CertRejectError",
+            "e2_ms": 15896
+          },
+          {
+            "file": "probe_c89a_08_D_2p31_int128_cap.json",
+            "desc": "D = 2^31 exceeding Julia Int128 overflow cap 2^30",
+            "e1_rc": 1,
+            "e1_class": "CLEAN_CertRejectError",
+            "e1_ms": 29237,
+            "e2_rc": 1,
+            "e2_class": "CLEAN_CertRejectError",
+            "e2_ms": 15136
+          }
+        ]
+      },
+      "blocking_defects": [],
+      "non_blocking_notes": [
+        "verify_c89a_ub_engine2.jl:73 uses parse(UInt32, hex; base=16) without tryparse (same minor invalid-JSON-escape note as c68a)."
+      ]
+    },
+    {
+      "wr_number": 66,
+      "constant_id": "C_81a",
+      "side": "upper_bound",
+      "verdict": "REJECTED",
+      "raw_certificate_sound": true,
+      "cert_sha256": "a2297e7312297619fb65947b20b0b1a778b29bf6fa359d839606394214542bbe",
+      "claimed_bound_exact": "1038049/500000",
+      "certified_tight_decimal": "2.07609677056389",
+      "live_sota_beaten_exact": "2076299/1000000",
+      "live_sota_ref": "[Tir2026-81a]",
+      "epistemic_scope": "Tier 2 modulo ERH [OAI26e] and Chaffin/[PT2018] finite prefix (identical basis to [Gu2026] & [Tir2026-81a])",
+      "cleanroom_e3": {
+        "script": "cleanroom_e3_c81a.py",
+        "backend": "mpmath.iv (60 dps / ~200-bit) + exact Fraction + strict soundness guards (shift_G_lo >= 0, q_shift_lo >= 0, claimed < SOTA)",
+        "status": "PASS",
+        "elapsed_ms": 1160,
+        "actual_cert_shift_G_lo_approx": "2.049641498",
+        "actual_cert_q_shift_lo_approx": "3.273442995",
+        "certified_total_ub_e3": "2.076096770563895"
+      },
+      "replays": {
+        "win_e1_rc": 0,
+        "win_e1_ms": 23824,
+        "wsl_e1_rc": 0,
+        "wsl_e1_ms": 20918,
+        "wsl_e2_rc": 0,
+        "wsl_e2_ms": 8384,
+        "wsl_e2_peak_rss_kb": 532180,
+        "builtin_ncs_e1": 12,
+        "builtin_ncs_e2": 12,
+        "three_way_bit_identical": true
+      },
+      "hostile_probes": {
+        "total_probes": 9,
+        "e1_clean_cert_reject": 6,
+        "e1_accepted_exit_0": 3,
+        "e1_uncaught_crashes": 0,
+        "e2_clean_cert_reject": 6,
+        "e2_accepted_exit_0": 3,
+        "e2_uncaught_crashes": 0,
+        "details": [
+          {
+            "file": "probe_c81a_01_nested_dup_key.json",
+            "desc": "Nested duplicate key 't' inside analytic_parameters",
+            "e1_rc": 1,
+            "e1_class": "CLEAN_CertRejectError",
+            "e1_ms": 189,
+            "e2_rc": 1,
+            "e2_class": "CLEAN_CertRejectError",
+            "e2_ms": 11851
+          },
+          {
+            "file": "probe_c81a_02_sci_float_upper.json",
+            "desc": "Uppercase scientific float 1E19 in Y_prefix_cutoff_int",
+            "e1_rc": 1,
+            "e1_class": "CLEAN_CertRejectError",
+            "e1_ms": 190,
+            "e2_rc": 1,
+            "e2_class": "CLEAN_CertRejectError",
+            "e2_ms": 10450
+          },
+          {
+            "file": "probe_c81a_03_nan_constant.json",
+            "desc": "Non-finite NaN constant in JSON",
+            "e1_rc": 1,
+            "e1_class": "CLEAN_CertRejectError",
+            "e1_ms": 194,
+            "e2_rc": 1,
+            "e2_class": "CLEAN_CertRejectError",
+            "e2_ms": 16461
+          },
+          {
+            "file": "probe_c81a_04_int100_overflow.json",
+            "desc": "2^100 integer in P0_euler_head (InexactError hunt)",
+            "e1_rc": 1,
+            "e1_class": "CLEAN_CertRejectError",
+            "e1_ms": 253,
+            "e2_rc": 1,
+            "e2_class": "CLEAN_CertRejectError",
+            "e2_ms": 8467
+          },
+          {
+            "file": "probe_c81a_05_forged_chaffin_Brem.json",
+            "desc": "Tampered pinned Chaffin prefix B_rem_upper (-1e-5)",
+            "e1_rc": 1,
+            "e1_class": "CLEAN_CertRejectError",
+            "e1_ms": 146,
+            "e2_rc": 1,
+            "e2_class": "CLEAN_CertRejectError",
+            "e2_ms": 12946
+          },
+          {
+            "file": "probe_c81a_06_forged_CE_quad_4.json",
+            "desc": "Forged C_E_quad=4 below exact 120/24=5",
+            "e1_rc": 1,
+            "e1_class": "CLEAN_CertRejectError",
+            "e1_ms": 278,
+            "e2_rc": 1,
+            "e2_class": "CLEAN_CertRejectError",
+            "e2_ms": 13796
+          },
+          {
+            "file": "probe_c81a_07_LIVE_EXPLOIT_neg_qshift_wedge.json",
+            "desc": "LIVE SOUNDNESS EXPLOIT: w0_psi=1e10 => q_shift=-6.69<0 under-bounds J2 & J3 by 1.43e-5; forged UB 2.076675 lies strictly inside unsound wedge!",
+            "e1_rc": 0,
+            "e1_class": "ACCEPTED_EXIT_0",
+            "e1_ms": 25674,
+            "e2_rc": 0,
+            "e2_class": "ACCEPTED_EXIT_0",
+            "e2_ms": 13528
+          },
+          {
+            "file": "probe_c81a_08_LIVE_EXPLOIT_neg_shiftG_wedge.json",
+            "desc": "LIVE SOUNDNESS EXPLOIT: c_shift=-2, a=3/5 => shift_G=-1.36<0 under-bounds P_0 eps term by 2.46e-6; forged UB 2.1056995 lies strictly inside unsound wedge!",
+            "e1_rc": 0,
+            "e1_class": "ACCEPTED_EXIT_0",
+            "e1_ms": 27653,
+            "e2_rc": 0,
+            "e2_class": "ACCEPTED_EXIT_0",
+            "e2_ms": 8509
+          },
+          {
+            "file": "probe_c81a_09_LIVE_EXPLOIT_worse_than_sota.json",
+            "desc": "LIVE SOTA GATE BYPASS: claimed_upper_bound 2.076300 worse than [Tir2026-81a] 2.076299!",
+            "e1_rc": 0,
+            "e1_class": "ACCEPTED_EXIT_0",
+            "e1_ms": 29068,
+            "e2_rc": 0,
+            "e2_class": "ACCEPTED_EXIT_0",
+            "e2_ms": 10837
+          }
+        ]
+      },
+      "blocking_defects": [
+        {
+          "id": "DEF-ETA-C81A-1",
+          "severity": "CRITICAL_LIVE_EXIT_0_SOUNDNESS_EXPLOIT",
+          "affected_files": [
+            "c81a_ub/verify_c81a_ub_independent.py:776-778,813,831",
+            "c81a_ub/verify_c81a_ub_engine2.jl:899-901,933,948"
+          ],
+          "reproducer_probe": "forged_probes/probe_c81a_07_LIVE_EXPLOIT_neg_qshift_wedge.json",
+          "description": "Missing q_shift_lo >= 0 precondition check allows w0_psi=10^10 -> q_shift_lo=-6.69376 < 0, causing J2_poly to drop +6.69/u and Gr_p (J3) to under-bound +6.69/u by +6.69/(U+h). Buggy E1/E2 compute 2.076668366 vs true sound bound 2.076682653 (gap +1.429e-5) and ACCEPT forged unproved wedge bound 2076675/1000000 with EXIT 0 on BOTH E1 and E2!",
+          "minimal_surgical_fix": "Add require(q_shift_lo >= 0, ...) in E1 after line 776 and req(q_shift_lo >= 0, ...) in E2 after line 899, plus a built-in negative control testing w0_psi=10^10."
+        },
+        {
+          "id": "DEF-ETA-C81A-2",
+          "severity": "CRITICAL_LIVE_EXIT_0_SOUNDNESS_EXPLOIT",
+          "affected_files": [
+            "c81a_ub/verify_c81a_ub_independent.py:674-688",
+            "c81a_ub/verify_c81a_ub_engine2.jl:829-842"
+          ],
+          "reproducer_probe": "forged_probes/probe_c81a_08_LIVE_EXPLOIT_neg_shiftG_wedge.json",
+          "description": "Missing shift_G_lo >= 0 precondition check allows c_shift=-2, a=3/5 -> shift_G_lo=-1.36200 < 0, causing pole_ub to drop +1.362*eps*I3 inside eps*int E_v*(u-shift_G)/u^3 dv. Buggy E1/E2 compute 2.105698294 vs true sound bound 2.105700753 (gap +2.459e-6) and ACCEPT forged unproved wedge bound 21056995/10000000 with EXIT 0 on BOTH E1 and E2!",
+          "minimal_surgical_fix": "Add require(shift_G_lo >= 0, ...) in E1 after line 674 and req(shift_G_lo >= 0, ...) in E2 after line 829, plus a built-in negative control testing c_shift=-2, a=3/5."
+        },
+        {
+          "id": "DEF-ETA-C81A-3",
+          "severity": "HIGH_LIVE_SOTA_GATE_MISSING",
+          "affected_files": [
+            "c81a_ub/verify_c81a_ub_independent.py:560-561",
+            "c81a_ub/verify_c81a_ub_engine2.jl:720-721"
+          ],
+          "reproducer_probe": "forged_probes/probe_c81a_09_LIVE_EXPLOIT_worse_than_sota.json",
+          "description": "Neither E1 nor E2 checks claimed_ub < LIVE_SOTA (2076299/1000000, [Tir2026-81a]), accepting claimed_upper_bound=2076300/1000000 with EXIT 0 on BOTH E1 and E2.",
+          "minimal_surgical_fix": "Add require(claimed_ub < Fraction(2076299, 1000000), ...) in E1 and req(claimed_ub < big(2076299)//big(1000000), ...) in E2 (and enforce string-only rationals + 512-bit cap in E2 parse_exact_rat to match E1)."
+        }
+      ]
+    }
+  ]
+}

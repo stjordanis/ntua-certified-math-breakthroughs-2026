@@ -1,0 +1,110 @@
+{
+  "repository": "ntua-certified-math-breakthroughs-2026",
+  "version": "1.8",
+  "staging_status": "STAGED_LOCALLY_PENDING_REFEREE_21_ACCEPT",
+  "author": "Stylianos Iordanis",
+  "affiliation": "National Technical University of Athens (NTUA)",
+  "orcid": "0000-0002-1217-5591",
+  "zenodo_v1_8_doi": "[ZENODO_V1_8_DOI_AFTER_REFEREE21_ACCEPT_AND_PUBLISH]",
+  "github_v1_7_live_commit": "dcd78e74a56b6f6cc86f952103bc36042ede53cf",
+  "github_v1_7_live_tag_sha": "48d1c22f7eec95281a4a7a3eafe7ef0dbdcef648",
+  "zenodo_v1_7_doi": "10.5281/zenodo.25316224",
+  "github_v1_6_live_commit": "f884f13ff493e3cf82d251524930f4e364f5844d",
+  "github_v1_6_live_tag_sha": "a59b787497ef089580835aec1523121bc125f64e",
+  "github_v1_5_live_commit": "50c48e11f7fd8fbf8c0bca03473df22a9ff9b8c9",
+  "zenodo_v1_4_doi": "10.5281/zenodo.25310143",
+  "zenodo_v1_3_doi": "10.5281/zenodo.25302519",
+  "zenodo_v1_2_doi": "10.5281/zenodo.25275957",
+  "zenodo_v1_1_doi": "10.5281/zenodo.25199634",
+  "zenodo_concept_doi": "10.5281/zenodo.25161966",
+  "generated_utc": "2026-12-17T14:26:48.652155+00:00",
+  "source_archives_verified": {
+    "giga_dump_v1_8": {
+      "file": "iordanis_ntua_2026_12_17_math_breakthroughs_giga_dump_v1_8.zip",
+      "entries": 942,
+      "bytes": 145935940,
+      "md5": "cec00f2a0aa61dc9ec491f58a4f14f81",
+      "sha256": "4d515c267b3b670aa7f9468960f2588956712c9890c61dc9b2914dfbc7cdf003"
+    },
+    "zib_package_v1_3_unchanged": {
+      "file": "zib_miplib2017_submission_v1_3_2026_12_16.zip",
+      "bytes": 2971114,
+      "md5": "a4a48e53cfb5d839131b278a254dbd5a",
+      "sha256": "4552986946c57efd65358385830393c9cdba9fba74606bd48a56afb763749761"
+    }
+  },
+  "wave18j_wr63_to_wr66_certs_bit_identical": {
+    "hunter_eta_manifest.json": "db4d3e64e34fa263e2902a24790d28d45412aad5ecf21ec95fb0ed65f9adad95",
+    "c68a_lb/c68a_lb_cert.json": "0e7a816c1de0130ced8787aa757f9ae85629d6726edf8d475e0eb0c549b84ff2",
+    "c22a_ub/c22a_ub_cert.json": "25226e8b70e29f9ffe7da29a5b5fe6fdc711885f7ca436e673eb2905cb87df4b",
+    "c89a_ub/c89a_ub_cert.json": "7bbfe6a4cca9e2bef312d3f92c6a3c55a919f98feb11784d1ad8ee3d271b9f7d",
+    "c81a_ub/c81a_ub_cert.json": "a2297e7312297619fb65947b20b0b1a778b29bf6fa359d839606394214542bbe",
+    "c68a_lb/verify_c68a_lb_independent.py": "08c9c6f26fba520d1ee908c2af25bfa75836025f04a8f8c672c18f18f69edc17",
+    "c22a_ub/verify_c22a_ub_independent.py": "475b688a6624c5a869394f3fc8a5d620fb2aad16a7516e92a9a824b3033c8f15",
+    "c89a_ub/verify_c89a_ub_independent.py": "205d9e5e4015d76bde619d9da3cda2d5f09751ccfe682db74c06f6761ab87b95",
+    "c81a_ub/verify_c81a_ub_independent.py": "4adbf9059e9ff39351d7a598672637ed6d6e0a564af0f97a1a381a2af1d58698",
+    "c68a_lb/verify_c68a_lb_engine2.jl": "4f8e897aae715e76a809b49c12ab10e9a31eab8f7cb808a6c0385691af80aee2",
+    "c22a_ub/verify_c22a_ub_engine2.jl": "31cacd644f6a53e7bf3863a0cc53cb86ad8e213491913235818c31d9598e8183",
+    "c89a_ub/verify_c89a_ub_engine2.jl": "f4bcf396254d71a0dccbdb8fd037187ebd3cf973c92e7a18b014c89f4d432148",
+    "c81a_ub/verify_c81a_ub_engine2.jl": "eec5fa18d092790227eaf7d3b210d6afbd0756db30e0cf06cdac27ed5a1faf98",
+    "referee20/referee20_receipt.json": "40fd1362c622c6a4fee4a743cef9f882aa7f6b99fa0a1958c3bfa0e04f86de07",
+    "referee20/referee20_pass2_receipt.json": "391bd04683699cb99ce789efc073a75bad56305f47f5a9b0bbaf260322ebb810"
+  },
+  "lean4_batches4_to_6_modules_160_to_174_bit_identical": {
+    "OeisA386482EkgEvenDensityReduction.lean": "1737e66bc4839cece8bd618e17226fefdf054e9f642dc87cc902436547446ea5",
+    "OeisA396908LochsContinuedFractionReduction.lean": "083bda4fce84e916397fa485a7b5629fa6b120527ca67f5a0fd9048a42d9f1f6",
+    "OeisA376971OhPolycubeSymmetryReduction.lean": "542d585daf70cf83ba8441ceb149bba1c55aa40704d22c4148ea7d062feb064c",
+    "Arxiv200203617SteinLieGroupReflexivityReduction.lean": "33db30eda09e0683d1b55617ddd28a2af2f9f263857a52359a717610aafee05d",
+    "Arxiv190609614HermitianMorseMassReduction.lean": "4b83f9644fc3bc5d5617b8fb74bea72a4f47c9be5d981c689d2ce814e5982725",
+    "OeisA371473SquarefreeCollapseReduction.lean": "f2db3af2bdf4939d6b2e68ece370a098ffbdffb393b0b935dba372609117fe18",
+    "Arxiv180509362AlexandrovOrbitExtentReduction.lean": "099c574a583e0f2b181f821c8792836661090585aea86bb9d6e32ffff8bb33cf",
+    "OeisA286657DicksonPrimePairsReduction.lean": "b98ae25783248095526ae7c8355625b7c754ecfca76cc79ee2c18c6d4b3dd3ce",
+    "Arxiv200700438HypoellipticNilmanifoldReduction.lean": "9b6a3c4286c189f6c8d91cab95d65f1a2487873a4289964317d8b2c32c2b16ee",
+    "Arxiv210305659EinsteinMinVolReduction.lean": "42720d4f83403ebc3f71124dd49bf54bbf8a338cb7797e29f67063a7ca1c7536",
+    "OeisA398129GoldbachPrimeTreeReduction.lean": "1f7cafddf5bb351d3db363bf8b763764a720c023c69338c900e384a9d4f29d85",
+    "Arxiv200805916SchurHadamardCircularLawReduction.lean": "3b2943501a076fef7131cbce4696b572a4a0422a2171eacbce4d1bff030fc6ad",
+    "OeisA224416CatalanPolyGaloisReduction.lean": "78b86d8d5a37d8561e72309015c2d6506c57a8b592188e262e49ccf7e06969c7",
+    "Arxiv230804204ComplexHyperbolicToledoReduction.lean": "86b4e359f58ca66ada571932b5f8ef074f0184c645718d2cf588d7e67c2b17b0",
+    "Arxiv241201811AdjointHyperbolicityReduction.lean": "e9a71c8b83b7520c6ce96d8534ac6d07f24e1482761a77829a4831d04f35b7ce"
+  },
+  "lefttosolve_submissions_bit_identical": {
+    "PR_304537_oeis-a362006.R1": "26044b06e1c69926bd29721011530dc270821795d53e5231e7f484809383ec7d",
+    "PR_305030_oeis-a347009.R1": "f3cf69683ab5011ee55f77348aabcd36cd4d8b3be713a7a8ab5124c0cc340d7b",
+    "PR_305035_oeis-a351261.R1": "787a8b537a69cec87b6eaf52743e5bb8dd5437c3ade524a3767d6dd0acff65c5",
+    "PR_305040_oeis-a319116.R1": "95ab756f1ee7ae5593f12a002b66799ab3201ac8047d349bc0cb5b61dc0d3b77",
+    "PR_305048_oeis-a383047.R1": "9f0cae4adf3402a3a1624799bad187d932bc5c9700c9f4a220283c6f0ab82b29",
+    "PR_305765_oeis-a379446.R1": "82df6549701332ba46e5257becc87fdec476f139a44ab0eff57317de856ad92f",
+    "PR_305767_oeis-a241605.R1": "cc62b095726e8f97bb85a592c96c2b6d7122c1f179e5c62ee4b0b6da92a68033",
+    "PR_305770_oeis-a341685.R1": "3856bc750a18d90e89bee235438a77bef5e3f0863a7338dec67c97cb278c881e",
+    "PR_305775_oeis-a262136.R1": "f9e142e856b2234aeea660266171f5d20c4543ef063c94db309f3465cf4fd440",
+    "PR_305780_oeis-a246055.R1": "628f515d25ad56a88395b9ddcf5c1536c7a7df7371309ab4081f94ae7be288db",
+    "PR_306399_oeis-a386482.R1": "8d2134b56d85c0820e0ca9bf93217f18ec847260fb60a22faa5c4ae280f66a99",
+    "PR_306403_oeis-a396908.R1": "3f5be7b1c2584104aa3acb9efdb915ac360be2ebd6c685b891544b1ea3fccee5",
+    "PR_306416_oeis-a376971.R1": "91ddb0d4321e0e8fb44a128bd038f75670b86d00052c63c2d924dcf6919698b5",
+    "PR_306421_arxiv-2002.03617.R1": "e07ae8bc03dc594d64c84bf48169d5dbb0d9ee5609e71824e4dd732165d8a896",
+    "PR_306423_arxiv-1906.09614.R1": "6dd12e81a38d942b33aae096dfe26f414e88536085730b6e7142372639b8a6e4",
+    "PR_306835_oeis-a371473.R1": "b0dd4a74c8336ec700597ffdde24cf7b36daa5106b35189aec0f31e9c7879989",
+    "PR_306841_arxiv-1805.09362.R1": "0905e838538b12deeb27999e27072a19bf09b3d6c5e2ac5cf7acb7a79dc805bb",
+    "PR_306846_oeis-a286657.R1": "f9bef42f8a39031577a570c1d84a03f33e85aed960aeccf22223d25feff856d2",
+    "PR_306850_arxiv-2007.00438.R1": "281359cfb43b687866c0126baaecf9a10673748a26e4e426ee70e2a4bb7f52b1",
+    "PR_306856_arxiv-2103.05659.R1": "405769a70e7f84ec49c1fcd32150a6b030141f7a14a1a09eefddd8a349fddb39",
+    "PR_307418_oeis-a398129.R1": "2b4daf5fb6e8ced6c2eb889e67f508265dabfe0d21ae04918205cd1bf020bdc0",
+    "PR_307423_arxiv-2008.05916.R1": "7612817112f9f1ad16cd010292d1bcadbab6e4dbb186b833cf7c07dc3c2b3bec",
+    "PR_307430_oeis-a224416.R1": "fb29274e1af7080199c4dfc2d5759a9c1be9d43e7e58b8e91ab3b79e9b5260dd",
+    "PR_307437_arxiv-2308.04204.R1": "4113c67a6b5023d088beb28574106ddb92aaba18f81d4c20ff9a26389cfad08f",
+    "PR_307444_arxiv-2412.01811.R1": "fd62165b7b6833e60abab065a7701139e2220a7e2af01842004cd4abb0167979",
+    "QUEUED_PR6_oeis-a362006.R1.H1": "9e8c3ddae3eb1348d221b79e1b8c15bf65c92399da7a5f565e76b6cf7039a3bd"
+  },
+  "upgraded_papers_v1_8_bit_identical": {
+    "Paper09_AI_Math_Discovery_Methodologies_and_Sovereign_Workflow_v1.9.pdf": "bafc11cbf4bf290e19cab3c443416d0cea37325751cf3c6d9cad80b9ca4c8a77",
+    "Paper10_BlackHole_Math_Graph_Universe_Discovery_Engine_v1.8.pdf": "51f07511d3cc24bcd252ed5e76daa5a9159363faf6a088610a8768c6be380416"
+  },
+  "excluded_over_50mib_github_cap": [
+    {
+      "file": "02b_NS1690781_FULL_1404_DUALS_ARCHIVE/ns169_1404_lp_duals.json.gz",
+      "bytes": 52719344,
+      "sha256": "877af32faadb7976f013111939e34ccf234134adb39128fd001d0ce6a47f75aa",
+      "location": "Zenodo v1.8 Giga-Dump ZIP"
+    }
+  ]
+}

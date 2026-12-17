@@ -1,0 +1,178 @@
+{
+  "schema": "opencode_hunter_eta_manifest_v1",
+  "hunter": "Wave-18 Pure-Math Hunter Eta (WR #63 - WR #66)",
+  "remediation_pass": "Pass-2 Referee #20 surgical verifier remediation (4/4 raw cert JSONs byte-identical to Pass-1)",
+  "generated_utc": "2026-12-17T12:15:00Z",
+  "live_upstream_audit_utc": "2026-12-17T07:50:00Z",
+  "live_open_pr_collisions": 0,
+  "held_wr_collisions_1_to_62": 0,
+  "zero_float_json_enforced": true,
+  "zero_bigfloat_all_four_wrs": true,
+  "world_records": [
+    {
+      "wr_number": 63,
+      "constant_id": "C_68a",
+      "side": "lower_bound",
+      "problem": "Korenblum constant (Bergman space domination radius c_2)",
+      "claimed_bound_exact": "5275503/10000000",
+      "certified_tight_decimal": "0.5275503000",
+      "live_sota_beaten_ref": "[Tir2026-68a]",
+      "live_sota_beaten_exact": "527550005/1000000000",
+      "scope": "Tier 2 modulo published [Wik2026b] Theorems 1.2, 4.6, 5.1 & Lemma 6.1",
+      "e1_win_B_ms": 50990,
+      "e1_win_BO_ms": 50590,
+      "e1_wsl_BO_ms": 34560,
+      "e1_ncs_rejected": 14,
+      "e2_wsl_julia_wall_ms": 67056,
+      "e2_wsl_peak_rss_kb": 1898312,
+      "e2_ncs_rejected": 14,
+      "e1_e2_bit_identical": true
+    },
+    {
+      "wr_number": 64,
+      "constant_id": "C_22a",
+      "side": "upper_bound",
+      "problem": "Tight Knot Constant (helical ropelength ratio)",
+      "claimed_bound_exact": "8568889/1000000",
+      "certified_tight_decimal": "8.5688888344",
+      "live_sota_beaten_ref": "[Gu2026]",
+      "live_sota_beaten_exact": "8568893/1000000",
+      "scope": "Tier 2 (100% unconditional modulo published [Gu2026] smooth closed-braid realization & Shumakovitch slice-Bennequin)",
+      "e1_win_B_ms": 48075,
+      "e1_win_BO_ms": 42288,
+      "e1_wsl_BO_ms": 29672,
+      "e1_ncs_rejected": 13,
+      "e2_wsl_julia_wall_ms": 51936,
+      "e2_wsl_peak_rss_kb": 1373556,
+      "e2_ncs_rejected": 13,
+      "e1_e2_bit_identical": true
+    },
+    {
+      "wr_number": 65,
+      "constant_id": "C_89a",
+      "side": "upper_bound",
+      "problem": "Ramsey multiplicity constant of K_4",
+      "claimed_bound_exact": "30138829/1000000000",
+      "certified_c4_exact": "514186139378584499415302934565549385208428986369790556402554834652841/17060587860671579683729676014106984053752854791541179348782826913792000",
+      "certified_tight_decimal": "0.0301388289534792",
+      "live_sota_beaten_ref": "[Du2026-89a]",
+      "live_sota_beaten_exact": "301388301229195/10000000000000000",
+      "scope": "Tier 2 (100% unconditional exact finite 7,680-block step-graphon witness built from MIT-licensed SK2026 base)",
+      "e1_win_B_ms": 27440,
+      "e1_win_BO_ms": 25330,
+      "e1_wsl_BO_ms": 16380,
+      "e1_ncs_rejected": 13,
+      "e2_wsl_julia_wall_ms": 16619,
+      "e2_wsl_peak_rss_kb": 1246384,
+      "e2_ncs_rejected": 13,
+      "e1_e2_bit_identical": true
+    },
+    {
+      "wr_number": 66,
+      "constant_id": "C_81a",
+      "side": "upper_bound",
+      "problem": "Brun constant B_2 (sum of reciprocals of twin primes)",
+      "claimed_bound_exact": "2076098/1000000",
+      "certified_tight_decimal": "2.07609677056389",
+      "live_sota_beaten_ref": "[Tir2026-81a]",
+      "live_sota_beaten_exact": "2076299/1000000",
+      "scope": "Tier 2 modulo ERH [OAI26e] and Chaffin/[PT2018] finite prefix (identical basis to [Gu2026] & [Tir2026-81a])",
+      "e1_win_B_ms": 35282,
+      "e1_win_BO_ms": 34734,
+      "e1_wsl_BO_ms": 26393,
+      "e1_ncs_rejected": 15,
+      "e2_wsl_julia_wall_ms": 9137,
+      "e2_wsl_peak_rss_kb": 596300,
+      "e2_ncs_rejected": 15,
+      "e1_e2_bit_identical": true
+    }
+  ],
+  "opencode_go_usage": {
+    "models_called": [
+      "glm-5.3",
+      "kimi-k3.1-pro",
+      "qwen4-max"
+    ],
+    "total_calls": 3,
+    "american_opencode_calls": 0,
+    "codex_cli_calls": 0,
+    "overage_usd_cents": 0
+  },
+  "self_audit": {
+    "builtin_ncs_rejected_e1": 55,
+    "builtin_ncs_rejected_e2": 55,
+    "external_hostile_probes_rejected_e1": 20,
+    "external_hostile_probes_rejected_e2": 16,
+    "referee20_live_forged_probes_rejected_e1": 17,
+    "referee20_live_forged_probes_rejected_e2": 21,
+    "max_wsl_julia_peak_rss_kb": 1898312,
+    "wsl_rss_cap_kb": 2097152
+  },
+  "files": [
+    {
+      "path": "HUNTER_ETA_REPORT.md",
+      "bytes": 13702,
+      "sha256": "e559d8e6f105dd13ecb0ff47f7db7c41793b1f4edc04790bec342ae5e2137f20"
+    },
+    {
+      "path": "c68a_lb/c68a_lb_cert.json",
+      "bytes": 779625,
+      "sha256": "0e7a816c1de0130ced8787aa757f9ae85629d6726edf8d475e0eb0c549b84ff2"
+    },
+    {
+      "path": "c68a_lb/verify_c68a_lb_independent.py",
+      "bytes": 33311,
+      "sha256": "08c9c6f26fba520d1ee908c2af25bfa75836025f04a8f8c672c18f18f69edc17"
+    },
+    {
+      "path": "c68a_lb/verify_c68a_lb_engine2.jl",
+      "bytes": 39753,
+      "sha256": "4f8e897aae715e76a809b49c12ab10e9a31eab8f7cb808a6c0385691af80aee2"
+    },
+    {
+      "path": "c22a_ub/c22a_ub_cert.json",
+      "bytes": 47183,
+      "sha256": "25226e8b70e29f9ffe7da29a5b5fe6fdc711885f7ca436e673eb2905cb87df4b"
+    },
+    {
+      "path": "c22a_ub/verify_c22a_ub_independent.py",
+      "bytes": 51007,
+      "sha256": "475b688a6624c5a869394f3fc8a5d620fb2aad16a7516e92a9a824b3033c8f15"
+    },
+    {
+      "path": "c22a_ub/verify_c22a_ub_engine2.jl",
+      "bytes": 52183,
+      "sha256": "31cacd644f6a53e7bf3863a0cc53cb86ad8e213491913235818c31d9598e8183"
+    },
+    {
+      "path": "c89a_ub/c89a_ub_cert.json",
+      "bytes": 433450,
+      "sha256": "7bbfe6a4cca9e2bef312d3f92c6a3c55a919f98feb11784d1ad8ee3d271b9f7d"
+    },
+    {
+      "path": "c89a_ub/verify_c89a_ub_independent.py",
+      "bytes": 28599,
+      "sha256": "205d9e5e4015d76bde619d9da3cda2d5f09751ccfe682db74c06f6761ab87b95"
+    },
+    {
+      "path": "c89a_ub/verify_c89a_ub_engine2.jl",
+      "bytes": 38624,
+      "sha256": "f4bcf396254d71a0dccbdb8fd037187ebd3cf973c92e7a18b014c89f4d432148"
+    },
+    {
+      "path": "c81a_ub/c81a_ub_cert.json",
+      "bytes": 1605,
+      "sha256": "a2297e7312297619fb65947b20b0b1a778b29bf6fa359d839606394214542bbe"
+    },
+    {
+      "path": "c81a_ub/verify_c81a_ub_independent.py",
+      "bytes": 48509,
+      "sha256": "4adbf9059e9ff39351d7a598672637ed6d6e0a564af0f97a1a381a2af1d58698"
+    },
+    {
+      "path": "c81a_ub/verify_c81a_ub_engine2.jl",
+      "bytes": 42814,
+      "sha256": "eec5fa18d092790227eaf7d3b210d6afbd0756db30e0cf06cdac27ed5a1faf98"
+    }
+  ]
+}

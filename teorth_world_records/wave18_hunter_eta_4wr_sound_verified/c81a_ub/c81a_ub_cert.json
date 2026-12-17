@@ -1,0 +1,52 @@
+{
+  "schema_version": "hunter_eta_c81a_ub_v1",
+  "constant_id": "C_81a",
+  "constant_name": "Brun's constant (sum of reciprocals of twin primes)",
+  "side": "upper_bound",
+  "tier_classification": "Tier 2 (exact zero-float rational proof modulo ERH [OAI26e] and Chaffin/[PT2018] finite prefix, identical basis to [Gu2026] and [Tir2026-81a])",
+  "claimed_upper_bound": "2076098/1000000",
+  "live_record_beaten": {
+    "reference": "[Tir2026-81a]",
+    "reported_bound": "2076299/1000000",
+    "actual_certified_value": "20762963712/10000000000"
+  },
+  "upstream_inputs": {
+    "wheel_W": 105,
+    "wheel_modulus": 210,
+    "V": "43399/1000",
+    "h": "35/100",
+    "L": "43749/1000",
+    "Y_prefix_cutoff_int": 10000000000000000000,
+    "B_rem_upper": "184158884967281558953693/100000000000000000000000",
+    "twin_prime_C_lower": "1320323/1000000",
+    "twin_prime_C_upper": "1320324/1000000"
+  },
+  "analytic_parameters": {
+    "t": "119/500",
+    "a": "71/125",
+    "B0": "9/40",
+    "c_shift": "1411639/1000000",
+    "w0_psi": "22",
+    "K_digamma_complex": 6,
+    "K_digamma_real": 15,
+    "C_E_quad": "5",
+    "C_E_pow": "1/8",
+    "E_split_lo": "9/100",
+    "E_split_hi": "5",
+    "E_grid_panels": 240,
+    "E_trunc_M": 120,
+    "K_cut_small_k": 600,
+    "P0_euler_head": 500,
+    "Nz_zeta_tail": 500,
+    "tail_negligible_eps": "1/10000000000",
+    "b0_gamma_third_upper": "284/100",
+    "zeta210_four_thirds_upper": "152/100",
+    "eq22_const_upper": "7/10"
+  },
+  "discrepancy_mod210_claimed": {
+    "density_D": "8/35",
+    "M_max": "53/35",
+    "M_min": "-53/35",
+    "span_J0": "106/35"
+  }
+}

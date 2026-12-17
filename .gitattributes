@@ -28,3 +28,7 @@ teorth_world_records/wave18_hunter_zeta_4wr_sound_verified/**/*.py -text
 audits_and_manifests/Referee18_referee18_receipt.json -text
 lean4_modules/14_wave18_lefttosolve_batch3/*.lean -text
 audits_and_manifests/lefttosolve_submissions/reductions/oeis-a262136.R1.lean -text
+teorth_world_records/wave18_hunter_eta_4wr_sound_verified/**/*.jl -text
+teorth_world_records/wave18_hunter_eta_4wr_sound_verified/**/*.py -text
+audits_and_manifests/Referee20_referee20_receipt.json -text
+audits_and_manifests/Referee20_referee20_pass2_receipt.json -text
