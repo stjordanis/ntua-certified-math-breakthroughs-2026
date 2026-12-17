@@ -1,0 +1,159 @@
+{
+  "auditor": "Independent Hostile Soundness Referee #24 (Pass 2)",
+  "audit_date_utc": "2026-12-17",
+  "target_dir": "outputs/wave18_20261216/opencode_hunter_iota",
+  "referee_dir": "outputs/wave18_20261216/soundness_referee_24_hunter_iota",
+  "overall_verdict": "4 / 4 SOUND_VERIFIED",
+  "sound_verified_count": 4,
+  "needs_fix_count": 0,
+  "total_wrs": 4,
+  "blocking_defects_remaining": 0,
+  "moderate_defects_remaining": 0,
+  "minor_defects_remaining": 0,
+  "defect_closures": {
+    "DEF-IOTA-01": {
+      "status": "CLOSED_VERIFIED",
+      "mechanism": "Removed hardcoded 188 from E1 & E2; certified dynamic eff_rate_lo = min(studentFourierSigma_lo, compactRate_lo) >= 94 and dynamic fourier_gap > 0 at Option-A w_tube=29/200, omega=1/6, compact_delta=1/2000 (sigma_lo=94.518003774, compact_lo=119.747979763, fourier_gap_lo=+0.027911293)."
+    },
+    "DEF-IOTA-02": {
+      "status": "CLOSED_VERIFIED",
+      "mechanism": "Added explicit fourier_tube block to c84a_lb_cert.json and full exact verification in E1 & E2 of StudentComplexRoots quadratic constant term (34113/240000 > 0) & discriminant (1279/480000 > 0), RelativeTube.relative_certificate (max_rel_loss=0.3164997742 <= 1/3 < 3/5), and WitnessFourierConstants.fourierTubeConstant_le_four (1.900786298 <= 4)."
+    },
+    "DEF-IOTA-03": {
+      "status": "CLOSED_VERIFIED",
+      "mechanism": "Consistent unconditional=false across manifest.json, c84a_lb_cert.json, E1/E2 (enforced by parser check rejecting true/missing), and HUNTER_IOTA_REPORT.md, transparently matching [SDP2026-84a-2]* ERH-port scope."
+    },
+    "DEF-IOTA-04": {
+      "status": "CLOSED_VERIFIED",
+      "mechanism": "Added explicit GammaConversionEndpoint.concrete_conversion hm (m >= 10^9) and hd (D + 1 <= 2^40) checks in c7b_ub E1 (L856-857) & E2 (L1105-1106); verified rejected cleanly by probes P2_19 & P2_20."
+    },
+    "DEF-IOTA-05": {
+      "status": "CLOSED_VERIFIED",
+      "mechanism": "Replaced all unguarded Int(...) narrowing casts with explicit range guards (parse_bounded_int 0..64 in c102c E2 L897-922; explicit bounds in c33a E2 L629-640); verified 0 InexactErrors across probes P2_22..P2_26."
+    },
+    "DEF-IOTA-06": {
+      "status": "CLOSED_VERIFIED",
+      "mechanism": "Updated stale docstring & NC08 literal 1609367945 -> 1609367004 in c33a E1 (L15, L398) & E2 (L696)."
+    }
+  },
+  "per_wr_verdicts": {
+    "WR #71 (C_7b UB)": {
+      "constant_id": "7b",
+      "side": "upper_bound",
+      "verdict": "SOUND_VERIFIED",
+      "unconditional": true,
+      "tier": "Tier 2 (Unconditional MIT [Bas2026] outward-interval witness)",
+      "cert_immutable_from_pass1": true,
+      "cert_sha256": "8c173f0ff4eae83732a09ea958f8fefd1481a2be90d29e041dd4ba34f299f2ab",
+      "claimed_bound_exact": "391008035231152448001",
+      "live_sota_exact": "676192086804691384797",
+      "competing_open_prs": []
+    },
+    "WR #72 (C_102c UB)": {
+      "constant_id": "102c",
+      "side": "upper_bound",
+      "verdict": "SOUND_VERIFIED",
+      "unconditional": true,
+      "tier": "Tier 2 (Unconditional MIT [Xia2026b] exact rational SOS-SDP witness)",
+      "cert_immutable_from_pass1": true,
+      "cert_sha256": "3cefe3e65d715987c012365141467813c2f754712146c3a118ef33aefbce28c6",
+      "claimed_bound_exact": "974381575659/1000000000000",
+      "live_sota_exact": "974381684617/1000000000000",
+      "competing_open_prs": []
+    },
+    "WR #73 (C_33a LB)": {
+      "constant_id": "33a",
+      "side": "lower_bound",
+      "verdict": "SOUND_VERIFIED",
+      "unconditional": true,
+      "tier": "Tier 2 (Unconditional Apache-2.0 [SDP2026-33a] exact rational PBW witness)",
+      "cert_immutable_from_pass1": true,
+      "cert_sha256": "5bcc03a165d01b9e65bb11d11224fd02c4b14b9d4bfa7ad9a682b7882d673389",
+      "claimed_bound_exact": "1073741822/3004733081",
+      "live_sota_exact": "16382/45843",
+      "competing_open_prs": [
+        {
+          "number": 1075,
+          "user": "d3lefts",
+          "bound_exact": "3495250/9781023",
+          "strictly_beaten_by_hunter_iota": true,
+          "exact_gain": "+22239808/4198480482017409 (+5.297e-9)"
+        }
+      ]
+    },
+    "WR #74 (C_84a LB)": {
+      "constant_id": "84a",
+      "side": "lower_bound",
+      "verdict": "SOUND_VERIFIED",
+      "unconditional": false,
+      "epistemic_scope": "Same ERH-port scope as live SOTA [SDP2026-84a-2]* (Apache-2.0 degree-18 binary tower @ 8c5d8175 importing unrefereed openai/math dedekindZeta_criticalLine @ 0a7d702b; asterisk marker retained).",
+      "tier": "Tier 2 (Certified Exact Outward-Interval Analytic / Profile + Option-A Complex-Tube Witness; conditional on ERH-port *)",
+      "cert_sha256": "68c91550275de85053a7c35d8a7987f8014498dab0c044adcfd703b0ac015890",
+      "claimed_bound_exact": "262012009/250000000",
+      "live_sota_exact": "1048048/1000000",
+      "competing_open_prs": [],
+      "option_a_e3_certified": {
+        "w_tube": "29/200",
+        "omega": "1/6",
+        "fourier_tube_loss": "1/3",
+        "compact_delta": "1/2000",
+        "tube_disc_exact": "1279/480000",
+        "max_rel_loss_dec10": "0.3164997742",
+        "fourierTubeConstant_hi": "1.900786298",
+        "studentFourierSigma_lo": "94.518003774",
+        "compactRate_lo": "119.747979763",
+        "fourier_gap_lo": "0.027911293",
+        "O_lo_dec9": "491.778290977",
+        "M_hi_dec9_grid24": "63.121066916",
+        "margin_lo_dec12_grid24": "0.000000026690"
+      }
+    }
+  },
+  "gates_pass2": {
+    "gate1_hashes_immutability_live_prs": {
+      "pass": true,
+      "manifest_sha256": "a6b7b5272e7f7bd26b7b5e29ede5ab52be78649957d7773e4d16d542291567dc",
+      "indexed_files_ok": "13/13",
+      "pre_post_15_files_bit_identical": true,
+      "immutable_files_bit_identical_to_pass1": "5/5 (c7b_cert, c102c_cert, c102c_e1, c33a_cert, receipts)",
+      "teorth_main_sha": "965c866653906f1a4bf5373ff30e21528bca0b3c",
+      "teorth_open_prs_checked": 52,
+      "pr_hits": ["PR #1075 on 33a (strictly beaten by +5.297e-9)"]
+    },
+    "gate2_static_sha256_pins": {
+      "pass": true,
+      "total_static_issues": 0,
+      "json_floats_or_dups_across_5_jsons": 0,
+      "hardcoded_188_in_c84a_code": 0,
+      "unguarded_julia_int_casts": 0,
+      "julia_sha256_nist_fips180_4": "52/52",
+      "upstream_pins_match": "4/4"
+    },
+    "gate3_sequential_3way_replay": {
+      "pass": true,
+      "runs_rc0": "12/12",
+      "bit_identical_3way": "4/4",
+      "matches_manifest_stdout_sha256": "4/4",
+      "builtin_ncs_e1_e2": "146/146",
+      "peak_wsl_rss_kb": 532560,
+      "peak_wsl_rss_mb": 520.08,
+      "wsl_rss_cap_mb": 2048
+    },
+    "gate4_cleanroom_e3": {
+      "pass": true,
+      "sound_verified": "4/4"
+    },
+    "gate5_pass2_hostile_probes": {
+      "pass": true,
+      "probes_total": 26,
+      "sequential_cli_runs": 52,
+      "e1_clean_rejected": "26/26",
+      "e2_clean_rejected": "26/26",
+      "false_accepts": 0,
+      "tracebacks": 0,
+      "inexact_errors": 0,
+      "cumulative_pass1_plus_pass2_custom_probes": "71 probes (142/142 sequential runs cleanly rejected)",
+      "cumulative_with_builtin_ncs": "288/288 adversarial rejections (100%)"
+    }
+  }
+}

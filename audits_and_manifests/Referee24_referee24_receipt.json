@@ -1,0 +1,256 @@
+{
+  "auditor": "Independent Hostile Soundness Referee #24",
+  "audit_date_utc": "2026-12-17",
+  "target_dir": "outputs/wave18_20261216/opencode_hunter_iota",
+  "referee_dir": "outputs/wave18_20261216/soundness_referee_24_hunter_iota",
+  "overall_verdict": "NEEDS_FIX",
+  "sound_verified_count": 3,
+  "needs_fix_count": 1,
+  "total_wrs": 4,
+  "per_wr_verdicts": {
+    "WR #71 (C_7b UB)": {
+      "constant_id": "7b",
+      "side": "upper_bound",
+      "verdict": "SOUND_VERIFIED",
+      "tier": "Tier 2 (Certified Structural / Outward-Interval Witness instantiating MIT [Bas2026] Lean 4 theorem architecture)",
+      "unconditional": true,
+      "claimed_bound_exact": "391008035231152448001",
+      "live_sota_ref": "Du2026-7b",
+      "live_sota_exact": "676192086804691384797",
+      "competing_open_prs": [],
+      "blocking_defects": [],
+      "minor_notes": ["DEF-IOTA-04"]
+    },
+    "WR #72 (C_102c UB)": {
+      "constant_id": "102c",
+      "side": "upper_bound",
+      "verdict": "SOUND_VERIFIED",
+      "tier": "Tier 2 (Certified Exact Rational Algebraic / Markov-Lukacs SOS-SDP Witness extending MIT [Xia2026b] global certificate)",
+      "unconditional": true,
+      "claimed_bound_exact": "974381575659/1000000000000",
+      "live_sota_ref": "NW2026-102c",
+      "live_sota_exact": "974381684617/1000000000000",
+      "competing_open_prs": [],
+      "blocking_defects": [],
+      "minor_notes": ["DEF-IOTA-05"]
+    },
+    "WR #73 (C_33a LB)": {
+      "constant_id": "33a",
+      "side": "lower_bound",
+      "verdict": "SOUND_VERIFIED",
+      "tier": "Tier 2 (Certified Exact Rational Combinatorial / PBW Witness instantiating Apache-2.0 [SDP2026-33a] Lean 4 criterion)",
+      "unconditional": true,
+      "claimed_bound_exact": "1073741822/3004733081",
+      "live_sota_ref": "SDP2026-33a",
+      "live_sota_exact": "16382/45843",
+      "competing_open_prs": [
+        {
+          "number": 1075,
+          "user": "d3lefts",
+          "bound_exact": "3495250/9781023",
+          "url": "https://github.com/teorth/optimizationproblems/pull/1075",
+          "strictly_beaten_by_hunter_iota": true,
+          "exact_gain_over_pr1075": "+22239808/4198480482017409 (+5.297e-9)"
+        }
+      ],
+      "blocking_defects": [],
+      "minor_notes": ["DEF-IOTA-05", "DEF-IOTA-06"]
+    },
+    "WR #74 (C_84a LB)": {
+      "constant_id": "84a",
+      "side": "lower_bound",
+      "verdict": "NEEDS_FIX",
+      "tier": "Tier 3 -> Rejected Pending Fix (Fails upstream fourier_gap at verbatim w_tube=1/7; unverified complex tube preconditions)",
+      "unconditional": false,
+      "epistemic_scope": "Conditional on unrefereed Lean 4 ERH port (openai/math dedekindZeta_criticalLine @ 0a7d702b, 1016 imported modules); same scope as [SDP2026-84a-2] (*).",
+      "claimed_bound_exact": "262012009/250000000",
+      "live_sota_ref": "SDP2026-84a-2",
+      "live_sota_exact": "1048048/1000000",
+      "competing_open_prs": [],
+      "blocking_defects": ["DEF-IOTA-01", "DEF-IOTA-02"],
+      "moderate_defects": ["DEF-IOTA-03"],
+      "verified_remediation_paths": {
+        "option_A_wider_tube_keep_record": {
+          "description": "Keep exact a_inv=10763, C_int, and record 262012009/250000000; explicitly parameterize & certify w_tube=29/200, omega=1/6 in cert + E1 + E2.",
+          "student_complex_roots_discriminant_ok": true,
+          "max_rel_loss": "0.3164997742 (< 1/3 < 3/5)",
+          "fourierTubeConstant_hi": "1.8552538468 (<= 4)",
+          "studentFourierSigma_lo": "94.5180037739 (>= 94)",
+          "fourier_gap_lo": "+0.0279112934 (> 0)"
+        },
+        "option_B_keep_verbatim_tube_raise_ainv": {
+          "description": "Keep verbatim upstream w_tube=1/7, omega=1/6; raise a_inv >= 10947 (for exact 2*sigma*exp > LHS) or >= 10968 (for rate >= 94), and re-verify margin > 1e-8."
+        }
+      }
+    }
+  },
+  "gates": {
+    "gate1_hash_provenance_live_pr": {
+      "pass": true,
+      "manifest_sha256_expected": "57b2a65e46b903913a32e29b397800a00a0f31426e9a04788177cb07d8070fc6",
+      "manifest_sha256_pre": "57b2a65e46b903913a32e29b397800a00a0f31426e9a04788177cb07d8070fc6",
+      "manifest_sha256_post": "57b2a65e46b903913a32e29b397800a00a0f31426e9a04788177cb07d8070fc6",
+      "indexed_files_verified": "13/13",
+      "total_target_files_untouched": "15/15",
+      "teorth_main_commit": "965c866653906f1a4bf5373ff30e21528bca0b3c",
+      "teorth_open_prs_checked": 49,
+      "cc_by_nc_sa_provenance_hits": 0,
+      "ip_firewall_hits": 0,
+      "american_opencode_models": 0,
+      "opencode_overage_usd": "0.00",
+      "prior_wr_1_to_70_collisions": 0,
+      "epistemic_scope_flag": "DEF-IOTA-03 (manifest.json L247 unconditional:true contradicts C_84a ERH-port scope)"
+    },
+    "gate2_static_sha256_pins": {
+      "pass": true,
+      "json_floats": 0,
+      "python_floats_or_asserts_or_bare_isdigit": 0,
+      "python_non_stdlib_imports": 0,
+      "julia_using_import_or_at_assert_or_floats": 0,
+      "julia_sha256_nist_fips180_4": "52/52 (13 vectors x 4 embedded Sha256Ctx, incl. 1M-'a' & chunked)",
+      "upstream_pin_recomputations": {
+        "c7b_ub": {
+          "pin": "8c36347abd269b90d5de710e108cf8ce18d0736b8b7f40155297b353ecd2f3d4",
+          "source": "Fresh Z^2 ball 1 <= i^2+j^2 <= 64 (196 pts)",
+          "match": true
+        },
+        "c102c_ub": {
+          "pin": "0bd678c9e6095f94f9459fee61d067922a3f10a6770d34c5fbbd6eb15a2f2522",
+          "source": "Authentic upstream dod_s28_s5_cert.json @ 8ee13e80 (file SHA-256 56965820...)",
+          "match": true
+        },
+        "c33a_lb": {
+          "pin": "1246325021e78e53b2ec3e9b140604414e2ee03efa017a6f5a96e83a4a8dd9f3",
+          "source": "Authentic upstream UnitDistance/Ihara/Eight/Signatures/Data.lean @ 7e4ddc8a (22 probes)",
+          "match": true
+        },
+        "c84a_lb": {
+          "pin": "fef706fe378649d8c6db294f041d302315564ac13dd3353da3fb95d80a1b83a5",
+          "source": "Authentic upstream MarginDirect.lean + DirectMarked.lean @ 8c5d8175",
+          "match": true
+        }
+      }
+    },
+    "gate3_sequential_3way_replay": {
+      "pass": true,
+      "runs_rc0": "12/12",
+      "bit_identical_3way_lf": "4/4",
+      "matches_manifest_stdout_sha256": "4/4",
+      "builtin_ncs_rejected_e1_e2": "136/136",
+      "peak_wsl_rss_kb": 531492,
+      "peak_wsl_rss_mb": 519.04,
+      "wsl_rss_cap_mb": 2048,
+      "per_wr_metrics": {
+        "c7b_ub": {"win_py_ms": 679, "wsl_py_ms": 901, "wsl_jl_ms": 4632, "wsl_py_rss_kb": 23064, "wsl_jl_rss_kb": 487680},
+        "c102c_ub": {"win_py_ms": 1135, "wsl_py_ms": 1364, "wsl_jl_ms": 8464, "wsl_py_rss_kb": 24496, "wsl_jl_rss_kb": 531492},
+        "c33a_lb": {"win_py_ms": 107, "wsl_py_ms": 368, "wsl_jl_ms": 3458, "wsl_py_rss_kb": 21916, "wsl_jl_rss_kb": 412360},
+        "c84a_lb": {"win_py_ms": 2032, "wsl_py_ms": 2140, "wsl_jl_ms": 4951, "wsl_py_rss_kb": 23644, "wsl_jl_rss_kb": 451372}
+      }
+    },
+    "gate4_cleanroom_e3": {
+      "pass": false,
+      "sound_verified": 3,
+      "failed": 1,
+      "arithmetic_engine": "80-digit outward-rounded Decimal (ROUND_FLOOR/ROUND_CEILING) + exact Fraction + Bareiss Sylvester minors + 3D Gaussian-moment kernel",
+      "results_file": "outputs/wave18_20261216/soundness_referee_24_hunter_iota/gate4_e3_results.json"
+    },
+    "gate5_hostile_probes": {
+      "standard_forgery_probes_group_A": {
+        "count": 45,
+        "sequential_cli_runs": 90,
+        "e1_clean_rejected": "45/45",
+        "e2_clean_rejected": "45/45",
+        "false_accepts": 0,
+        "tracebacks": 0,
+        "hangs": 0
+      },
+      "live_soundness_exploit_probes_group_B": {
+        "X04_84a_submitted_ainv10763": {"E1_rc": 0, "E2_rc": 0, "proves": "DEF-IOTA-01 (submitted cert fails verbatim fourier_gap by -0.036329 yet passes both engines)"},
+        "X01c_84a_DEF01_ainv10650_live_exploit": {"E1_rc": 0, "E2_rc": 0, "proves": "DEF-IOTA-01 (a_inv=10650, fourier_gap=-0.05886, false-accepted by both engines)"},
+        "X02d_84a_DEF02_relloss0341_live_exploit": {"E1_rc": 0, "E2_rc": 0, "proves": "DEF-IOTA-02 (max_rel_loss=0.340586 > 1/3, violates RelativeTube.relative_certificate, false-accepted by both engines)"},
+        "X03_7b_D_gt_2pow40_check": {"E1_rc": 1, "E2_rc": 1, "note": "Rejected cleanly via contraction failure; DEF-IOTA-04 remains non-blocking"}
+      }
+    },
+    "gate6_post_audit_rehash": {
+      "pass": true,
+      "pre_post_100pct_identical": true,
+      "files_checked": 15
+    }
+  },
+  "defects": [
+    {
+      "id": "DEF-IOTA-01",
+      "severity": "BLOCKING",
+      "wr": "WR #74 (C_84a LB)",
+      "title": "fourier_gap fails at submitted a_inv=10763 under verbatim w_tube=1/7; E1 & E2 hardcode stale constant 188",
+      "locations": [
+        "c84a_lb/c84a_lb_cert.json:29",
+        "c84a_lb/verify_c84a_lb_independent.py:829",
+        "c84a_lb/verify_c84a_lb_engine2.jl:1082"
+      ],
+      "quantitative_evidence": "At w_tube=1/7 and a_inv=10763, studentFourierSigma = (2*pi/7)*sqrt(10763) = 93.1211859842 < 94; 2*sigma*exp(period/2-ell) = 4.2826938904 < 4.3190230054 = ln(2)+2*ln(5)+407/1000 (deficit = -0.0363291150). Live false-accept confirmed on E1 & E2 (X04, X01c)."
+    },
+    {
+      "id": "DEF-IOTA-02",
+      "severity": "BLOCKING",
+      "wr": "WR #74 (C_84a LB)",
+      "title": "Missing verification of RelativeTube.relative_certificate, StudentComplexRoots quadratic bound, and fourierTubeConstant <= 4",
+      "locations": [
+        "c84a_lb/c84a_lb_cert.json",
+        "c84a_lb/verify_c84a_lb_independent.py",
+        "c84a_lb/verify_c84a_lb_engine2.jl"
+      ],
+      "quantitative_evidence": "Changing bernstein_int/s/p invalidates upstream relative_certificate and fourierTubeConstant_le_four unless re-certified. Live false-accept confirmed on E1 & E2 (X02d: max_rel_loss = 0.340586 > 1/3)."
+    },
+    {
+      "id": "DEF-IOTA-03",
+      "severity": "MODERATE",
+      "wr": "WR #74 (C_84a LB)",
+      "title": "Epistemic scope metadata contradiction (manifest.json sets unconditional:true despite ERH-port dependency)",
+      "locations": [
+        "manifest.json:247",
+        "c84a_lb/c84a_lb_cert.json:12",
+        "c84a_lb/verify_c84a_lb_engine2.jl:14-15"
+      ],
+      "quantitative_evidence": "Upstream [SDP2026-84a-2] imports 1016 modules of unrefereed openai/math ERH proof (dedekindZeta_criticalLine @ 0a7d702b) and carries the '*' marker on teorth/optimizationproblems."
+    },
+    {
+      "id": "DEF-IOTA-04",
+      "severity": "MINOR",
+      "wr": "WR #71 (C_7b UB)",
+      "title": "Missing explicit concrete_conversion bounds hm (m >= 10^9) and hd (D + 1 <= 2^40) in E1/E2",
+      "locations": [
+        "c7b_ub/verify_c7b_ub_independent.py:855-860",
+        "c7b_ub/verify_c7b_ub_engine2.jl:1104-1109"
+      ],
+      "quantitative_evidence": "Non-blocking: actual witness satisfies m = 29,706,800,304 >= 10^9 and D + 1 = 39,550,000,001 <= 2^40, and D > 2^40 probe X03 is rejected by contraction."
+    },
+    {
+      "id": "DEF-IOTA-05",
+      "severity": "MINOR",
+      "wr": "WR #72 (C_102c UB) & WR #73 (C_33a LB)",
+      "title": "Unguarded Int(parse_exact_int(...)) narrowing casts in Julia E2",
+      "locations": [
+        "c102c_ub/verify_c102c_ub_engine2.jl:902",
+        "c102c_ub/verify_c102c_ub_engine2.jl:911",
+        "c102c_ub/verify_c102c_ub_engine2.jl:916",
+        "c33a_lb/verify_c33a_lb_engine2.jl:629",
+        "c33a_lb/verify_c33a_lb_engine2.jl:633",
+        "c33a_lb/verify_c33a_lb_engine2.jl:634"
+      ],
+      "quantitative_evidence": "Non-blocking: probes P13 and P14 confirmed top-level catch converts InexactError cleanly into rc=1 REJECTED with 0 tracebacks."
+    },
+    {
+      "id": "DEF-IOTA-06",
+      "severity": "MINOR",
+      "wr": "WR #73 (C_33a LB)",
+      "title": "Stale docstring & NC08 literal 1609367945 vs actual cut a = 1609367004",
+      "locations": [
+        "c33a_lb/verify_c33a_lb_independent.py:15",
+        "c33a_lb/verify_c33a_lb_independent.py:398",
+        "c33a_lb/verify_c33a_lb_engine2.jl:690"
+      ],
+      "quantitative_evidence": "Cosmetic only; actual verification and cert use exact a = 1609367004."
+    }
+  ]
+}

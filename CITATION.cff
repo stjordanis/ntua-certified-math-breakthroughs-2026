@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "Certified Mathematical Breakthroughs Archive (v1.9): 70/70 Dual-Certified teorth/optimizationproblems World Records Across 58 Constants (12 Both Sides), 189 Kernel-Verified Lean 4.33.1 Modules (129,624 Lines) + 40/40 Live Green lefttosolve PRs, Five MIPLIB 2017 Closures & Upgraded Refereed Papers 9-10"
+title: "Certified Mathematical Breakthroughs Archive (v2.0): 74/74 Dual-Certified teorth/optimizationproblems World Records Across 62 Constants (12 Both Sides), 194 Kernel-Verified Lean 4.33.1 Modules (133,825 Lines) + 45/45 Live Green lefttosolve PRs, Five MIPLIB 2017 Closures & Upgraded Refereed Papers 9-10"
 message: "If you use these proofs, certificates, Lean 4 modules, verification scripts, or manuscripts, please cite the archive below."
 type: dataset
 authors:
@@ -7,7 +7,7 @@ authors:
     given-names: Stylianos
     affiliation: "National Technical University of Athens (NTUA)"
     orcid: "https://orcid.org/0000-0002-1217-5591"
-version: "1.9"
+version: "2.0"
 date-released: "2026-12-17"
 doi: "10.5281/zenodo.25161966"
 url: "https://doi.org/10.5281/zenodo.25161966"
@@ -43,32 +43,34 @@ keywords:
   - MIPLIB 2017
   - exact certificates
   - LRAT
+  - irrationality measure of Gamma(1/4)
+  - dodecahedron packing density
+  - binary Ihara constant
+  - Erdos planar unit distances
   - self-avoiding walk connective constant
   - Furstenberg-Sarkozy exponent
   - Schur-Siegel-Smyth trace constant
   - real Grothendieck constant
-  - Korenblum constant
-  - tight knot constant
-  - Ramsey multiplicity of K4
   - lefttosolve
   - strongly regular graphs
 abstract: >-
   Self-contained, cryptographically checksummed archive of independently verified
   mathematical breakthroughs produced at the National Technical University of Athens
-  (NTUA): 70/70 SOUND_VERIFIED teorth/optimizationproblems world records across 58
-  distinct constants (12 held on both sides; adding Hunter Theta 100% unconditional
-  zero-BigFloat WR-67 2D SAW C_38a LB >= 2^64/7005158900000000000, WR-68
-  Furstenberg-Sarkozy C_4b LB >= 75807646554311/10^14, WR-69 Schur-Siegel-Smyth
-  C_86a UB <= 214564422549623364744811784731/118842243771396368000731840512, and
-  WR-70 Real Grothendieck C_10a LB >= 10^10/5639315367, all beating live main and
-  all 39 open PRs) audited across 17 independent hostile soundness referee suites
-  (25 passes, 0 retracted), 189 zero-sorry zero-native_decide Lean 4.33.1 / Mathlib
-  v4.33.1 modules (129,624 lines, 4,103 proved declarations, adding Batches 7-9
-  #175-#189 plus ALL 40/40 LIVE CI-green lefttosolve2/open-math-agents PRs
-  #304537..#308476 and queued PR #6 oeis-a362006.R1.H1), five MIPLIB 2017 open-v31
+  (NTUA): 74/74 SOUND_VERIFIED teorth/optimizationproblems world records across 62
+  distinct constants (12 held on both sides; adding Hunter Iota zero-BigFloat
+  WR #71 100% unconditional Gamma(1/4) C_7b UB <= 391,008,035,231,152,448,001,
+  WR #72 100% unconditional 3D Dodecahedron Packing C_102c UB <= 974381575659/10^12,
+  WR #73 100% unconditional Binary Ihara C_33a LB >= 1073741822/3004733081 beating
+  live main and PR #1075, and WR #74 Erdos Planar Unit Distances C_84a LB >=
+  262012009/250000000 conditional on [SDP2026-84a-2]* ERH-port dedekindZeta_criticalLine
+  explicitly labeled unconditional=false) audited across 18 independent hostile
+  soundness referee suites (27 passes, 0 retracted), 194 zero-sorry zero-native_decide
+  Lean 4.33.1 / Mathlib v4.33.1 modules (133,825 lines, 4,252 proved declarations,
+  adding Batch 10 #190-#194 plus ALL 45/45 LIVE CI-green lefttosolve2/open-math-agents
+  PRs #304537..#309137 and queued PR #6 oeis-a362006.R1.H1), five MIPLIB 2017 open-v31
   global optimality closures plus ns1690781 1,403/1,404 ZIB viprchk refutation,
   Black-Hole Memgraph Waves 18H-18K receipts (1,231,535 V / 2,909,908 E / 625
   sources / 61 indexes incl. 134/134 CRC c609.htm constants), srg(85,42,20,21)
-  strict-LRAT manifests, and 10 refereed academic papers (incl. Paper 9 v2.0,
-  Paper 10 v1.9, Paper 8 v1.2) plus DAIDALOS CERTCOMB-v2.2. Zero proprietary
+  strict-LRAT manifests, and 10 refereed academic papers (incl. Paper 9 v2.1,
+  Paper 10 v2.0, Paper 8 v1.2) plus DAIDALOS CERTCOMB-v2.2. Zero proprietary
   solver source code is required or included.

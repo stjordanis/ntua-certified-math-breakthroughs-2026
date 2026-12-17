@@ -1,11 +1,13 @@
 {
   "repository": "ntua-certified-math-breakthroughs-2026",
-  "version": "1.9",
-  "staging_status": "STAGED_LOCALLY_PENDING_REFEREE_23_ACCEPT",
+  "version": "2.0",
+  "staging_status": "STAGED_LOCALLY_PENDING_REFEREE_25_ACCEPT",
   "author": "Stylianos Iordanis",
   "affiliation": "National Technical University of Athens (NTUA)",
   "orcid": "0000-0002-1217-5591",
-  "zenodo_v1_9_doi": "[ZENODO_V1_9_DOI_AFTER_REFEREE23_ACCEPT_AND_PUBLISH]",
+  "zenodo_v2_0_doi": "[ZENODO_V2_0_DOI_AFTER_REFEREE25_ACCEPT_AND_PUBLISH]",
+  "github_v1_9_live_commit": "3688bb77a52db441d4d18d7a3b85374b80c60c49",
+  "github_v1_9_live_tag_sha": "6423aae7c451da1e5a5233d35ddfe51431aad177",
   "github_v1_8_live_commit": "ad6de93950b3758640c3112addbbf1838fb0f235",
   "github_v1_8_live_tag_sha": "29bee5135b0197f02aec35841c1a2b797e8aeaee",
   "github_v1_7_live_commit": "dcd78e74a56b6f6cc86f952103bc36042ede53cf",
@@ -19,14 +21,14 @@
   "zenodo_v1_2_doi": "10.5281/zenodo.25275957",
   "zenodo_v1_1_doi": "10.5281/zenodo.25199634",
   "zenodo_concept_doi": "10.5281/zenodo.25161966",
-  "generated_utc": "2026-12-17T20:37:56.164011+00:00",
+  "generated_utc": "2026-12-17T22:42:12.526466+00:00",
   "source_archives_verified": {
-    "giga_dump_v1_9": {
-      "file": "iordanis_ntua_2026_12_17_math_breakthroughs_giga_dump_v1_9.zip",
-      "entries": 1022,
-      "bytes": 149411615,
-      "md5": "9368ab6c5d6053183fc8d8a819c79136",
-      "sha256": "d2dc0645177d6baa725d4da237349f92d9df1160831f8c38ad7c6f0f412ce054"
+    "giga_dump_v2_0": {
+      "file": "iordanis_ntua_2026_12_17_math_breakthroughs_giga_dump_v2_0.zip",
+      "entries": 1064,
+      "bytes": 149728557,
+      "md5": "4f84a7282d0a29b2228aed564ad32a4e",
+      "sha256": "a985d4d256eab46806cbe1e061e7586317e95d3a9be76ce70b1af1fee0dba88d"
     },
     "zib_package_v1_3_unchanged": {
       "file": "zib_miplib2017_submission_v1_3_2026_12_16.zip",
@@ -35,43 +37,44 @@
       "sha256": "4552986946c57efd65358385830393c9cdba9fba74606bd48a56afb763749761"
     }
   },
-  "wave18k_wr67_to_wr70_certs_bit_identical": {
-    "hunter_theta_manifest.json": "89f6cb4499ba73ac9bf3926b2fd0992625569b8b5b1ca4f8663ad6ffc500a6e6",
-    "c38a_lb/c38a_lb_cert.json": "8fed3528e65897f4fdb60647a20e20a59f4452dd6d76412aa3f6c5b8e122b64c",
-    "c38a_lb/verify_c38a_lb_engine2.jl": "9fb7819f1ce9e0fc760af33bba19d45eece9a6ba183e463e2806cebe1f1a128c",
-    "c38a_lb/verify_c38a_lb_independent.py": "19e30c732f70d51025c88392f81cc562feb226741b644cdeba64e19fd740c256",
-    "c4b_lb/c4b_lb_cert.json": "d776dd82b400006d32ad759d3dbc6a81775b1bc73c16a46586299254d0b43b2f",
-    "c4b_lb/verify_c4b_lb_engine2.jl": "9fb5b17b85a3a98a6e60587fd87445d5088a379c6d22a20ee72cbbd222928220",
-    "c4b_lb/verify_c4b_lb_independent.py": "1cd0ca3e9d02cb059f88bf4a2f233dd43e5c05572271f58e5f71d121532240f2",
-    "c86a_ub/c86a_ub_cert.json": "afb54f31d40be8dce77f6d4b51ea73749cabbda6afe69b2aceb1eb07228f421e",
-    "c86a_ub/verify_c86a_ub_engine2.jl": "bd7ccb348b0cea214df08465ace02c80bea857a51802e18ff8d9318360968905",
-    "c86a_ub/verify_c86a_ub_independent.py": "b739baba5aa81ef5692c3c540f1c877244b0449f95d49101d2cd31c56cef3fcc",
-    "c10a_lb/c10a_lb_cert.json": "31d388fd2ba9d359cf3070f1a62f4b4cbc519810e550d36d1343380f7e30f3f2",
-    "c10a_lb/verify_c10a_lb_engine2.jl": "d0378c7a097e65c06d65504a8a9212af1004f05577290234f1b92d8a225e6c6c",
-    "c10a_lb/verify_c10a_lb_independent.py": "9c9b537089806bce23784d61fbd20a29ad69a36ea082c491a992516de263b33c",
-    "referee22/cleanroom_e3_c38a.py": "dd354ea45050c74f1c866f17d61e6dd6289f8fa9cf7e819c85631a53ece57bbf",
-    "referee22/cleanroom_e3_c4b.py": "d712b90020cbf9705bc8385152d639bf4b445cfcd681e35e614102d71afe29c5",
-    "referee22/cleanroom_e3_c86a.py": "b0d0e61776d549e68c377558537896d2c48ca79cf405ef3f7d00c9aa3979ee56",
-    "referee22/cleanroom_e3_c10a.py": "2f69dcc79aee7990c68b35f948a26c3507bef8505a96d9234c40ae351107c0b5",
-    "referee22/referee22_receipt.json": "2abb290e6741b07760390bfc80c206297506ab4577c939c3b6798eded055790e",
-    "referee22/referee22_pass2_receipt.json": "bdb4041e6464edf6c171dee78a2e00787f1e2d8dd02333491089ebf07068f75e"
+  "wave18l_wr71_to_wr74_hunter_iota_bit_identical": {
+    "hunter_iota_manifest.json": "a6b7b5272e7f7bd26b7b5e29ede5ab52be78649957d7773e4d16d542291567dc",
+    "opencode_iota_receipts.jsonl": "bde55ea850849dc39986d6f7738a772ca010aef66d5603eeede67988246860fb",
+    "c7b_ub/c7b_ub_cert.json": "8c173f0ff4eae83732a09ea958f8fefd1481a2be90d29e041dd4ba34f299f2ab",
+    "c7b_ub/verify_c7b_ub_engine2.jl": "1c1d43925286ecafbbcdb83d68e42651096dc53ed954e6094d4f72e7d1ec600d",
+    "c7b_ub/verify_c7b_ub_independent.py": "1b4ea7b1342e09f3cbefc20f52658678bac3141d0a89ea45b7ffc72412be0f79",
+    "c102c_ub/c102c_ub_cert.json": "3cefe3e65d715987c012365141467813c2f754712146c3a118ef33aefbce28c6",
+    "c102c_ub/verify_c102c_ub_engine2.jl": "0153bee9c53f714cf08cafa790e7bba555d2d3049305cbf406517cd4c3955091",
+    "c102c_ub/verify_c102c_ub_independent.py": "7d42a99c119ba8b0a3733d1c461d6aa6af771db508a99e2857a10a030dc6f696",
+    "c33a_lb/c33a_lb_cert.json": "5bcc03a165d01b9e65bb11d11224fd02c4b14b9d4bfa7ad9a682b7882d673389",
+    "c33a_lb/verify_c33a_lb_engine2.jl": "8dd8a142242ba984b6e368c741ef5fc7136e427273b3254c7d67cbb29aacb693",
+    "c33a_lb/verify_c33a_lb_independent.py": "33f56d84f5a1b557bb543ab97c2cff3838b81be8f6fdb58012f0e6cd24ec2023",
+    "c84a_lb/c84a_lb_cert.json": "68c91550275de85053a7c35d8a7987f8014498dab0c044adcfd703b0ac015890",
+    "c84a_lb/verify_c84a_lb_engine2.jl": "08cdc8de58c6a69560ea8f58cfbaffb491187846246f70a0b5b866daa011266b",
+    "c84a_lb/verify_c84a_lb_independent.py": "1c213d0821489b1eab1d5203b6dc450ea97994ace75fb641cc6790081df1d9a2"
   },
-  "lean4_batches7_to_9_modules_175_to_189_bit_identical": {
-    "OeisA396889PrimePolyAsymptoticReduction.lean": "5c991e3b0344490fbf22476b413f775b398cf8b1b87574f47bce0c6f3914cd1e",
-    "OeisA394416GreedyRadicalPermutationReduction.lean": "15a80c104471194d107b38ff7fb74e6a25efd09146ee9a7fee1c81bb8fb9fc17",
-    "OeisA143106ExtremalPolyUniquenessReduction.lean": "3f1f67c831e0829e805a8414688e81ea626b8418d18f666027a1de2b05e1e4c9",
-    "Arxiv260603176PluriclosedFlowReduction.lean": "279c9812256666e05a214ec8c95a8cb253024f15028ce6f96d4a4713fbc24610",
-    "Arxiv190109443FriedlanderNadirashviliReduction.lean": "379fa179b344fa7e283268a6d44e99756b0ec0c4383915926767fa38cd47fa5e",
-    "Arxiv251217524BerryNodalTightnessReduction.lean": "b55dfef50bd4f1f438d45c1ae399a2d57d0561dfdb53fada5f97c1b0b79675bd",
-    "Arxiv250716984FourManifoldStableIsotopyReduction.lean": "e73cd93ac76840c44a0c5c837e34e7bc304683fd0020e9e900863dc2d1c0e672",
-    "OeisA396869LebesgueNagellReduction.lean": "8b481823d716482e249b4ce0192aaa0e21c9cb6ec9afc596fd9a39e0825d8293",
-    "OeisA377335CornerCenteredPolycubeReduction.lean": "7ae7f6a66da78e40d758e31b47533555cad980d09adbe54920ba8c5f9839d164",
-    "OeisA393217DisjointDigitPowersReduction.lean": "3bb4f10165b9616686ce9ec8fd72e26eba290e8131f97193823fb69605af8fd5",
-    "OeisA265196FirstBorweinConjectureReduction.lean": "07986a9dc4278f511b0677e0bdf551d6b5aca1a2db91971b2e6f745b9fd9edf9",
-    "OeisA278341TritClosePrimeDecompositionsReduction.lean": "4718d62d5493afb8b5600ee0d412e7568a5e369ee165709a78dc798eaae46220",
-    "OeisA398130GoldbachPrimeTreeReduction.lean": "75c492e2a05c8a18191193ff2ef6380cb69552d8cd788c6b0a90fdac3cb8d411",
-    "OeisA109411SemiprimeBlockPartitionReduction.lean": "bb6b814f3e9ab7f0a587b4cbc608458fb8f4f8dd3bb74abd9232e926f0a438ab",
-    "OeisA370502SopfrRuthAaronPermutationReduction.lean": "a9e0b4103abfc96c3cfdd17e35b57a4655e3fa61f72192403a22824b483ade04"
+  "wave18l_wr74_c84a_conditional_disclosure": {
+    "unconditional": false,
+    "marker": "*",
+    "upstream_dependency": "[SDP2026-84a-2]* ERH-port dedekindZeta_criticalLine"
+  },
+  "referee24_json_receipts_path_sanitization_ledger": {
+    "note": "Local workspace drive prefix stripped ONLY for R23-B1 zero-leak compliance; workspace originals untouched and all mathematical verdicts/hashes preserved verbatim.",
+    "referee24_receipt.json": {
+      "workspace_raw_sha256": "fb8adbd9c0a53392e97bbe330892f1bdec6c389fcd4179a8e5c228e35f1f4cf5",
+      "public_sanitized_sha256": "4294d9118cf92cdfa1e82acb32b4452cb8ad0c732ae049521b6183bdc2c8f587"
+    },
+    "referee24_pass2_receipt.json": {
+      "workspace_raw_sha256": "a12d7b6801c38223d0f28671837aced0895f0a295c75365cf891c6cd8b81ac3d",
+      "public_sanitized_sha256": "7e200dd83bdeccd3bc9477cc2b73fa3fb1d4f29c716ab5eacc73dac1aabfcbab"
+    }
+  },
+  "lean4_batch10_modules_190_to_194_bit_identical": {
+    "OeisA326408SquareMazeMinesweeperReduction.lean": "da7f6c803b02c2cce60e43d5d559f9f69e1bc758f026e9f3a66daf883c2a1400",
+    "OeisA322906ThreeFibonacciPisanoZerosReduction.lean": "12baa2114cf9d98b3bdb62eae3bd404445655e2c05002e96022310107b28f7f4",
+    "OeisA079404DoubleHarmonicTwoAdicReduction.lean": "8e6ef3a37ffad27f778dd600e513a2e60fdea408d42d3e14945c9fb39370b1c6",
+    "OeisA321136Base14PersistenceReduction.lean": "cd568673b1c0d1295f7b68abdd464383cafca88b1995898e3161478431d82aeb",
+    "OeisA369055BilinearPrimeFormReduction.lean": "16d9c12e1bd1ad237cfd5ee6a419d15692adc0776a5c5035b407f01a8f9c2e30"
   },
   "lefttosolve_submissions_bit_identical": {
     "PR_304537_oeis-a362006.R1": "26044b06e1c69926bd29721011530dc270821795d53e5231e7f484809383ec7d",
@@ -114,16 +117,22 @@
     "PR_308470_oeis-a109411.R1": "4e9e838fc79a3396fd9efcabeefc6d0a4ccff0686be7c633ef43e2f79dc67006",
     "PR_308475_oeis-a370502.R1": "7432f03cb7ff45537c202a6c891827702bdf285c0c2a734cf510470785018daf",
     "PR_308476_oeis-a278341.R1": "599f5669a8e327c2b38492debddda448ca6b1b3d858b9048d6aef9e5ecceb00f",
+    "PR_309111_oeis-a326408.R1": "f25b1a0e5f28582d6c048d18578afb6ec3446cae2821c9ca0e424eea7255f580",
+    "PR_309116_oeis-a322906.R1": "a75880e9ba3886f0ab9354c292d04abea8bbb3c742bd0ba0a215d5d34ad6cf8d",
+    "PR_309123_oeis-a079404.R1": "6ea4f0599d849d691165de996deb7ac384489054b273cab6b8f2f6b78601b74d",
+    "PR_309129_oeis-a321136.R1": "44b094fedf2b5fe9bb9de9a82f741fa8f1ba8a1ebccc3755a70573f86dded662",
+    "PR_309137_oeis-a369055.R1": "e0fdc593dcba02d5b57a6c0e67770757ac61ad7165bbf4422a47dc9ea89fe187",
     "QUEUED_PR6_oeis-a362006.R1.H1": "9e8c3ddae3eb1348d221b79e1b8c15bf65c92399da7a5f565e76b6cf7039a3bd"
   },
-  "blackhole_memgraph_waves18h_to_18k_receipts_bit_identical": {
-    "wave18h_memgraph_receipt.json": "c78263ff1341801422a99e2f94707a6ba8f1453c7f34ba2f1ead08804aecd892",
-    "wave18i_memgraph_receipt.json": "db8fa47eacae4e186ab1465dd1ee95f4bca7529e8726e5cd008798199878265a",
-    "wave18j_memgraph_receipt.json": "00855948b902e65df6025b765c0173b0aef41764ccb5a8b0c01aae9a15674d63",
-    "wave18k_crcmath_c609_receipt.json": "97aa9ca09167205da73d6f2f4a48c7ec0bcef654446cd89b920de7bf05fa9aca"
+  "lefttosolve_batch10_ci_runs_verified": {
+    "PR_309111_oeis-a326408.R1": "50157584717",
+    "PR_309116_oeis-a322906.R1": "50155253002",
+    "PR_309123_oeis-a079404.R1": "50155581197",
+    "PR_309129_oeis-a321136.R1": "50155591863",
+    "PR_309137_oeis-a369055.R1": "50157860078"
   },
-  "upgraded_papers_v1_9_bit_identical": {
-    "Paper09_AI_Math_Discovery_Methodologies_and_Sovereign_Workflow_v2.0.pdf": "3a51900dbbcd210908ac1a3ce03e957425965ecb5255caf467ef4b09c93d3cd3",
-    "Paper10_BlackHole_Math_Graph_Universe_Discovery_Engine_v1.9.pdf": "f7dee907d6031ac60d0ab3936f20bbda6e222f9f39b4edc6b83dedb65879259b"
+  "upgraded_papers_v2_0_bit_identical": {
+    "Paper09_AI_Math_Discovery_Methodologies_and_Sovereign_Workflow_v2.1.pdf": "640f94541e30a258789731c42816a20167e65dd30811109b8718389e85b73a56",
+    "Paper10_BlackHole_Math_Graph_Universe_Discovery_Engine_v2.0.pdf": "5ca3b51230bd2dbd6a522ecf00555bc806edef28e1131de67fd89a2db33fddb5"
   }
 }

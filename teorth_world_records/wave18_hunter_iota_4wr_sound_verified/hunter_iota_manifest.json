@@ -1,0 +1,318 @@
+{
+  "wave": "Wave-18",
+  "hunter": "OpenCode Chinese/Free Pure-Math Hunter Iota",
+  "wr_range": "WR #71 - WR #74",
+  "portfolio_progression": "70/70 across 58 constants -> 74/74 across 62 constants",
+  "live_upstream_reaudit": {
+    "repo": "https://github.com/teorth/optimizationproblems",
+    "main_commit": "965c866653906f1a4bf5373ff30e21528bca0b3c",
+    "main_date": "2026-12-17 09:02:30 -0800",
+    "open_prs_checked": 43,
+    "collisions_on_targets": {
+      "7b": [],
+      "102c": [],
+      "33a": [],
+      "84a": []
+    },
+    "zero_cc_by_nc_sa": true
+  },
+  "opencode_ideation_summary": {
+    "receipts_file": {
+      "path": "opencode_iota_receipts.jsonl",
+      "bytes": 746,
+      "sha256": "bde55ea850849dc39986d6f7738a772ca010aef66d5603eeede67988246860fb"
+    },
+    "models_called": [
+      "opencode-go/glm-5.3-flash",
+      "opencode-go/beam-contributor",
+      "opencode-go/kimi-k3.1-pro"
+    ],
+    "all_ok": true,
+    "total_overage_usd": "0.00",
+    "american_models_called": 0,
+    "codex_cli_calls": 0,
+    "browser_actions": 0
+  },
+  "hardening_audit": {
+    "pass_revision": "Pass-2 (Referee #24 DEF-IOTA-01..06 remediation complete)",
+    "static_issues": 0,
+    "zero_floats_everywhere": true,
+    "zero_assert_or_at_assert": true,
+    "zero_external_deps_e1_e2": true,
+    "zero_using_or_import_in_julia": true,
+    "builtin_ncs_per_wr_per_engine": {
+      "c7b_ub": 17,
+      "c102c_ub": 17,
+      "c33a_lb": 17,
+      "c84a_lb": 22
+    },
+    "builtin_ncs_total_rejected": 146,
+    "external_hostile_probes": 47,
+    "external_hostile_e1_rejected": 47,
+    "external_hostile_e2_rejected": 47,
+    "combined_adversarial_rejected": 240,
+    "peak_wsl_rss_kb": 539400,
+    "wsl_rss_cap_kb": 2097152
+  },
+  "world_records": [
+    {
+      "wr_number": 71,
+      "subdir": "c7b_ub",
+      "constant_id": "7b",
+      "name": "Irrationality measure of Gamma(1/4)",
+      "side": "upper_bound",
+      "unconditional": true,
+      "conditional_scope": "Unconditional (100% MIT [Bas2026] uniform clipped-disk framework + exact Z^2 R_cut=8 Voronoi integral remainders + verbatim concrete_conversion).",
+      "tier_classification": "Tier 2 (Certified Structural / Exact Finite-Precision Outward-Interval Witness instantiating MIT Lean 4 theorem architecture)",
+      "live_sota_ref": "Du2026-7b",
+      "live_sota_exact": "676192086804691384797",
+      "new_record_exact": "391008035231152448001",
+      "improvement_exact": "-285184051573538936796 (-42.18%)",
+      "upstream_provenance": {
+        "repo": "https://github.com/prajaybasu/gamma-measure",
+        "commit": "8ffad0435afe6242861db27f26575a1fe916c532",
+        "license": "MIT",
+        "pinned_table_sha256": "8c36347abd269b90d5de710e108cf8ce18d0736b8b7f40155297b353ecd2f3d4"
+      },
+      "files": {
+        "cert": {
+          "path": "c7b_ub/c7b_ub_cert.json",
+          "bytes": 3650,
+          "sha256": "8c173f0ff4eae83732a09ea958f8fefd1481a2be90d29e041dd4ba34f299f2ab"
+        },
+        "engine1_py": {
+          "path": "c7b_ub/verify_c7b_ub_independent.py",
+          "bytes": 35103,
+          "sha256": "1b4ea7b1342e09f3cbefc20f52658678bac3141d0a89ea45b7ffc72412be0f79"
+        },
+        "engine2_jl": {
+          "path": "c7b_ub/verify_c7b_ub_engine2.jl",
+          "bytes": 45818,
+          "sha256": "1c1d43925286ecafbbcdb83d68e42651096dc53ed954e6094d4f72e7d1ec600d"
+        }
+      },
+      "verification_3way": {
+        "bit_identical_3way": true,
+        "win_py_ms": 782,
+        "wsl_py_ms": 1033,
+        "wsl_jl_ms": 4877,
+        "wsl_py_rss_kb": 23072,
+        "wsl_jl_rss_kb": 457916,
+        "stdout_sha256": "3fd90265b74604dd142d3a5339778b0549c694169317bdaa041f5bc5407bdc97",
+        "stdout_lines": [
+          "CONSTANT=C_7b_UB",
+          "CERT_SHA256=8c173f0ff4eae83732a09ea958f8fefd1481a2be90d29e041dd4ba34f299f2ab",
+          "LATTICE_PIN_SHA256=8c36347abd269b90d5de710e108cf8ce18d0736b8b7f40155297b353ecd2f3d4",
+          "D=39550000000",
+          "K=2468834250",
+          "U=2468858939",
+          "M=29706800304",
+          "REGIME_1=[1,4000000] CON_LO=58.807826 SEP_LO=422.099581",
+          "REGIME_2=[4000001,625000000] CON_LO=19.892669 SEP_LO=1248.133619",
+          "REGIME_3=[625000001,39550000000] CON_LO=1.782645 SEP_LO=0.642578",
+          "CLAIMED_UB=391008035231152448001",
+          "LIVE_SOTA=676192086804691384797",
+          "REDUCTION=285184051573538936796",
+          "BUILTIN_NCS_REJECTED=17/17",
+          "VERIFIED: C_7b_UB PASS"
+        ]
+      }
+    },
+    {
+      "wr_number": 72,
+      "subdir": "c102c_ub",
+      "constant_id": "102c",
+      "name": "Congruent regular dodecahedron packing density in R^3",
+      "side": "upper_bound",
+      "unconditional": true,
+      "conditional_scope": "Unconditional (100% MIT [Xia2026b] SE(3) spin-5 harmonic-analysis framework + exact Markov-Lukacs [u_min, +inf) radial SOS-SDP on W_0 + 39/39 exact rational LDL^T pivots > 0).",
+      "tier_classification": "Tier 2 (Certified Exact Rational Algebraic / SDP Witness extending MIT [Xia2026b] global certificate)",
+      "live_sota_ref": "NW2026-102c",
+      "live_sota_exact": "974381684617/1000000000000",
+      "new_record_exact": "974381575659/1000000000000",
+      "improvement_exact": "-108958/1000000000000 (-1.08958e-7)",
+      "upstream_provenance": {
+        "repo": "https://github.com/xccElephant/dodecahedron-packing-bounds",
+        "commit": "8ee13e80c7379ed272e8237c00f8a4f1a500e9bd",
+        "license": "MIT",
+        "pinned_table_sha256": "0bd678c9e6095f94f9459fee61d067922a3f10a6770d34c5fbbd6eb15a2f2522"
+      },
+      "files": {
+        "cert": {
+          "path": "c102c_ub/c102c_ub_cert.json",
+          "bytes": 13474,
+          "sha256": "3cefe3e65d715987c012365141467813c2f754712146c3a118ef33aefbce28c6"
+        },
+        "engine1_py": {
+          "path": "c102c_ub/verify_c102c_ub_independent.py",
+          "bytes": 30182,
+          "sha256": "7d42a99c119ba8b0a3733d1c461d6aa6af771db508a99e2857a10a030dc6f696"
+        },
+        "engine2_jl": {
+          "path": "c102c_ub/verify_c102c_ub_engine2.jl",
+          "bytes": 42649,
+          "sha256": "0153bee9c53f714cf08cafa790e7bba555d2d3049305cbf406517cd4c3955091"
+        }
+      },
+      "verification_3way": {
+        "bit_identical_3way": true,
+        "win_py_ms": 1231,
+        "wsl_py_ms": 1441,
+        "wsl_jl_ms": 9235,
+        "wsl_py_rss_kb": 24124,
+        "wsl_jl_rss_kb": 539400,
+        "stdout_sha256": "30aea4f1f41f9fd7a9e325141586ba20fe8e914215847c61c500205fd29b1e34",
+        "stdout_lines": [
+          "CERT_SHA256=3cefe3e65d715987c012365141467813c2f754712146c3a118ef33aefbce28c6",
+          "BASE_PIN_SHA256=0bd678c9e6095f94f9459fee61d067922a3f10a6770d34c5fbbd6eb15a2f2522",
+          "LDLT_STRICT_PD_PIVOTS=39/39",
+          "U_MIN_EXACT=12299049/4000000",
+          "SOS_IDENTITY_DEGREE=10",
+          "ANGULAR_LEAK_TERMS=0",
+          "RAW_UB_CEIL12=0.968558593646",
+          "EFF_UB_CEIL12=0.974381575659",
+          "CLAIMED_EFF_UB=974381575659/1000000000000",
+          "LIVE_SOTA_BEATEN=974381684617/1000000000000",
+          "IMPROVEMENT_DEC12=0.000000108958",
+          "BUILTIN_NCS_REJECTED=17/17",
+          "VERIFIED: C_102c_UB PASS"
+        ]
+      }
+    },
+    {
+      "wr_number": 73,
+      "subdir": "c33a_lb",
+      "constant_id": "33a",
+      "name": "Binary Ihara constant A(2) over F_2",
+      "side": "lower_bound",
+      "unconditional": true,
+      "conditional_scope": "Unconditional (100% Apache-2.0 [SDP2026-33a] Golod-Shafarevich / PBW Eight-criterion framework with period-29 purely periodic cut [9,3,1,7,4,5], a=1609367004, b=2^29-1, t=43139/100000).",
+      "tier_classification": "Tier 2 (Certified Exact Rational Combinatorial / PBW Witness instantiating Apache-2.0 Lean 4 criterion)",
+      "live_sota_ref": "SDP2026-33a",
+      "live_sota_exact": "16382/45843",
+      "new_record_exact": "1073741822/3004733081",
+      "improvement_exact": "+9021810552/137745978632283 (+6.5432066e-8)",
+      "upstream_provenance": {
+        "repo": "https://github.com/spiderduckpig/binary-ihara",
+        "commit": "7e4ddc8ab6fab79b7819471c993e946e16a5ea4d",
+        "license": "Apache-2.0",
+        "pinned_table_sha256": "1246325021e78e53b2ec3e9b140604414e2ee03efa017a6f5a96e83a4a8dd9f3"
+      },
+      "files": {
+        "cert": {
+          "path": "c33a_lb/c33a_lb_cert.json",
+          "bytes": 6823,
+          "sha256": "5bcc03a165d01b9e65bb11d11224fd02c4b14b9d4bfa7ad9a682b7882d673389"
+        },
+        "engine1_py": {
+          "path": "c33a_lb/verify_c33a_lb_independent.py",
+          "bytes": 20056,
+          "sha256": "33f56d84f5a1b557bb543ab97c2cff3838b81be8f6fdb58012f0e6cd24ec2023"
+        },
+        "engine2_jl": {
+          "path": "c33a_lb/verify_c33a_lb_engine2.jl",
+          "bytes": 30391,
+          "sha256": "8dd8a142242ba984b6e368c741ef5fc7136e427273b3254c7d67cbb29aacb693"
+        }
+      },
+      "verification_3way": {
+        "bit_identical_3way": true,
+        "win_py_ms": 115,
+        "wsl_py_ms": 437,
+        "wsl_jl_ms": 3870,
+        "wsl_py_rss_kb": 21836,
+        "wsl_jl_rss_kb": 425996,
+        "stdout_sha256": "119aa233adb432d5b97295898e2a286f6b42d096aa0143a43cad2e74c693e5db",
+        "stdout_lines": [
+          "CERT_SHA256=5bcc03a165d01b9e65bb11d11224fd02c4b14b9d4bfa7ad9a682b7882d673389",
+          "PBW_PIN_SHA256=1246325021e78e53b2ec3e9b140604414e2ee03efa017a6f5a96e83a4a8dd9f3",
+          "CUT_A=1609367004",
+          "CUT_B=536870911",
+          "PERIOD_P=29",
+          "WEIGHT_W=23",
+          "J0_PERIODIC=11",
+          "TEST_T=43139/100000",
+          "MAX_COMPANION_P=9",
+          "CLASSIFIED_ROWS=47",
+          "SHIFT_IDENTITY_CHECKS=35",
+          "SIGN_TEST_NEG_FLOOR15=-0.000000000693162",
+          "CLAIMED_IHARA_LB=1073741822/3004733081",
+          "CLAIMED_IHARA_DEC15=0.357350151595711",
+          "LIVE_SOTA_BEATEN=16382/45843",
+          "GAIN_DEC15=0.000000065432066",
+          "BUILTIN_NCS_REJECTED=17/17",
+          "VERIFIED: C_33a_LB PASS"
+        ]
+      }
+    },
+    {
+      "wr_number": 74,
+      "subdir": "c84a_lb",
+      "constant_id": "84a",
+      "name": "Erdos planar unit distances exponent",
+      "side": "lower_bound",
+      "unconditional": false,
+      "conditional_scope": "Same ERH-port scope as live SOTA [SDP2026-84a-2]*: depends on the unrefereed openai/math ExtendedRiemannHypothesis Lean 4 port (dedekindZeta_criticalLine @ 0a7d702b; asterisk marker retained on teorth/optimizationproblems). Option-A complex-strip Fourier tube (w_tube=29/200, omega=1/6, loss=1/3, compact_delta=1/2000) and dynamic Fourier decay rate (studentFourierSigma>=94.518, compactRate>=119.747, fourier_gap>=+0.027911) fully certified in exact 128-bit FIv.",
+      "tier_classification": "Tier 2 (Certified Exact Outward-Interval Analytic / Profile + Complex-Tube Witness instantiating Apache-2.0 Lean 4 tower architecture; conditional on ERH-port *)",
+      "live_sota_ref": "SDP2026-84a-2",
+      "live_sota_exact": "1048048/1000000",
+      "new_record_exact": "262012009/250000000",
+      "improvement_exact": "+9/250000000 (+3.6e-8)",
+      "upstream_provenance": {
+        "repo": "https://github.com/spiderduckpig/planar-unit-distances-1048048",
+        "commit": "8c5d817589d5ce0c64b8577347da6f4b0590650c",
+        "license": "Apache-2.0",
+        "pinned_table_sha256": "fef706fe378649d8c6db294f041d302315564ac13dd3353da3fb95d80a1b83a5"
+      },
+      "files": {
+        "cert": {
+          "path": "c84a_lb/c84a_lb_cert.json",
+          "bytes": 2210,
+          "sha256": "68c91550275de85053a7c35d8a7987f8014498dab0c044adcfd703b0ac015890"
+        },
+        "engine1_py": {
+          "path": "c84a_lb/verify_c84a_lb_independent.py",
+          "bytes": 42637,
+          "sha256": "1c213d0821489b1eab1d5203b6dc450ea97994ace75fb641cc6790081df1d9a2"
+        },
+        "engine2_jl": {
+          "path": "c84a_lb/verify_c84a_lb_engine2.jl",
+          "bytes": 53095,
+          "sha256": "08cdc8de58c6a69560ea8f58cfbaffb491187846246f70a0b5b866daa011266b"
+        }
+      },
+      "verification_3way": {
+        "bit_identical_3way": true,
+        "win_py_ms": 2344,
+        "wsl_py_ms": 2415,
+        "wsl_jl_ms": 5602,
+        "wsl_py_rss_kb": 23456,
+        "wsl_jl_rss_kb": 448964,
+        "stdout_sha256": "48c4e83729d20b2950a1e1938ce0edb15737393772c695940b3a9ee4b7415dba",
+        "stdout_lines": [
+          "CONSTANT=C_84a_LB",
+          "CERT_SHA256=68c91550275de85053a7c35d8a7987f8014498dab0c044adcfd703b0ac015890",
+          "BASE_TOWER_PIN_SHA256=fef706fe378649d8c6db294f041d302315564ac13dd3353da3fb95d80a1b83a5",
+          "TUBE_DISCRIMINANT=1279/480000",
+          "TUBE_MAX_REL_LOSS=0.3164997741",
+          "FOURIER_TUBE_CONST_HI=1.900786298",
+          "STUDENT_FOURIER_SIGMA_LO=94.518003773",
+          "COMPACT_FOURIER_RATE_LO=119.747979762",
+          "FOURIER_GAP_LO=0.027911293",
+          "O_LO=491.778290977",
+          "M_HI=63.121068068",
+          "J_LO=1.224966204",
+          "CONS_TAIL_HI=0.0000013705",
+          "SHELL_ZERO_MIN_GAP=0.009076211",
+          "MARGIN_LO=0.000000017125",
+          "CLAIMED_LB=262012009/250000000",
+          "CLAIMED_LB_DEC=1.048048036",
+          "LIVE_SOTA=65503/62500",
+          "GAIN_DEC=0.000000036",
+          "BUILTIN_NCS_REJECTED=22/22",
+          "VERIFIED: C_84a_LB PASS"
+        ]
+      }
+    }
+  ]
+}

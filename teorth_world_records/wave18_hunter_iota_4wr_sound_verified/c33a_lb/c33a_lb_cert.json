@@ -1,0 +1,397 @@
+{
+  "schema_version": "c33a_ihara_lb_v1",
+  "constant_id": "33a",
+  "side": "lower_bound",
+  "provenance": {
+    "upstream_repo": "https://github.com/spiderduckpig/binary-ihara",
+    "upstream_commit": "7e4ddc8ab6fab79b7819471c993e946e16a5ea4d",
+    "upstream_license": "Apache-2.0",
+    "live_sota_ref": "SDP2026-33a",
+    "live_sota_exact": "16382/45843",
+    "pbw_slot_degrees_sha256": "1246325021e78e53b2ec3e9b140604414e2ee03efa017a6f5a96e83a4a8dd9f3",
+    "unconditional": true
+  },
+  "pbw_slot_degrees": [
+    1,
+    2,
+    2,
+    3,
+    4,
+    8,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    4,
+    5,
+    6,
+    7,
+    8,
+    8,
+    5,
+    6,
+    7,
+    8
+  ],
+  "cut": {
+    "period_P": 29,
+    "hamming_weight_W": 23,
+    "gap_sequence": [
+      9,
+      3,
+      1,
+      7,
+      4,
+      5
+    ],
+    "bits_msb_first": "11111111011001111110111011110",
+    "frac_int": "535625182",
+    "a": "1609367004",
+    "b": "536870911",
+    "j0_periodic_start": 11
+  },
+  "test_parameter_t": "43139/100000",
+  "claimed_ihara_lb": "1073741822/3004733081",
+  "claimed_ihara_decimal_floor_12": "357350151595/1000000000000",
+  "rows_initial": [
+    {
+      "j": 0,
+      "m": "4",
+      "kind": "companion",
+      "shift": 4,
+      "p": 9
+    },
+    {
+      "j": 1,
+      "m": "7",
+      "kind": "companion",
+      "shift": 5,
+      "p": 8
+    },
+    {
+      "j": 2,
+      "m": "13",
+      "kind": "companion",
+      "shift": 6,
+      "p": 7
+    },
+    {
+      "j": 3,
+      "m": "25",
+      "kind": "companion",
+      "shift": 7,
+      "p": 6
+    },
+    {
+      "j": 4,
+      "m": "49",
+      "kind": "companion",
+      "shift": 8,
+      "p": 5
+    },
+    {
+      "j": 5,
+      "m": "97",
+      "kind": "companion",
+      "shift": 9,
+      "p": 4
+    },
+    {
+      "j": 6,
+      "m": "193",
+      "kind": "companion",
+      "shift": 10,
+      "p": 3
+    },
+    {
+      "j": 7,
+      "m": "385",
+      "kind": "companion",
+      "shift": 11,
+      "p": 2
+    },
+    {
+      "j": 8,
+      "m": "769",
+      "kind": "companion",
+      "shift": 12,
+      "p": 1
+    },
+    {
+      "j": 9,
+      "m": "1535",
+      "kind": "anchor",
+      "shift": 11,
+      "p": 0
+    },
+    {
+      "j": 9,
+      "m": "1537",
+      "kind": "companion",
+      "shift": 13,
+      "p": 0
+    },
+    {
+      "j": 10,
+      "m": "3071",
+      "kind": "companion",
+      "shift": 13,
+      "p": 2
+    }
+  ],
+  "rows_periodic": [
+    {
+      "j": 11,
+      "m": "6141",
+      "kind": "companion",
+      "shift": 14,
+      "p": 1
+    },
+    {
+      "j": 12,
+      "m": "12279",
+      "kind": "anchor",
+      "shift": 13,
+      "p": 0
+    },
+    {
+      "j": 12,
+      "m": "12281",
+      "kind": "companion",
+      "shift": 15,
+      "p": 0
+    },
+    {
+      "j": 13,
+      "m": "24557",
+      "kind": "anchor",
+      "shift": 13,
+      "p": 0
+    },
+    {
+      "j": 13,
+      "m": "24559",
+      "kind": "companion",
+      "shift": 15,
+      "p": 0
+    },
+    {
+      "j": 14,
+      "m": "49115",
+      "kind": "companion",
+      "shift": 15,
+      "p": 6
+    },
+    {
+      "j": 15,
+      "m": "98229",
+      "kind": "companion",
+      "shift": 16,
+      "p": 5
+    },
+    {
+      "j": 16,
+      "m": "196457",
+      "kind": "companion",
+      "shift": 17,
+      "p": 4
+    },
+    {
+      "j": 17,
+      "m": "392913",
+      "kind": "companion",
+      "shift": 18,
+      "p": 3
+    },
+    {
+      "j": 18,
+      "m": "785825",
+      "kind": "companion",
+      "shift": 19,
+      "p": 2
+    },
+    {
+      "j": 19,
+      "m": "1571649",
+      "kind": "companion",
+      "shift": 20,
+      "p": 1
+    },
+    {
+      "j": 20,
+      "m": "3143295",
+      "kind": "anchor",
+      "shift": 19,
+      "p": 0
+    },
+    {
+      "j": 20,
+      "m": "3143297",
+      "kind": "companion",
+      "shift": 21,
+      "p": 0
+    },
+    {
+      "j": 21,
+      "m": "6286591",
+      "kind": "companion",
+      "shift": 21,
+      "p": 3
+    },
+    {
+      "j": 22,
+      "m": "12573181",
+      "kind": "companion",
+      "shift": 22,
+      "p": 2
+    },
+    {
+      "j": 23,
+      "m": "25146361",
+      "kind": "companion",
+      "shift": 23,
+      "p": 1
+    },
+    {
+      "j": 24,
+      "m": "50292719",
+      "kind": "anchor",
+      "shift": 22,
+      "p": 0
+    },
+    {
+      "j": 24,
+      "m": "50292721",
+      "kind": "companion",
+      "shift": 24,
+      "p": 0
+    },
+    {
+      "j": 25,
+      "m": "100585439",
+      "kind": "companion",
+      "shift": 24,
+      "p": 4
+    },
+    {
+      "j": 26,
+      "m": "201170877",
+      "kind": "companion",
+      "shift": 25,
+      "p": 3
+    },
+    {
+      "j": 27,
+      "m": "402341753",
+      "kind": "companion",
+      "shift": 26,
+      "p": 2
+    },
+    {
+      "j": 28,
+      "m": "804683505",
+      "kind": "companion",
+      "shift": 27,
+      "p": 1
+    },
+    {
+      "j": 29,
+      "m": "1609367007",
+      "kind": "anchor",
+      "shift": 26,
+      "p": 0
+    },
+    {
+      "j": 29,
+      "m": "1609367009",
+      "kind": "companion",
+      "shift": 28,
+      "p": 0
+    },
+    {
+      "j": 30,
+      "m": "3218734015",
+      "kind": "companion",
+      "shift": 28,
+      "p": 8
+    },
+    {
+      "j": 31,
+      "m": "6437468029",
+      "kind": "companion",
+      "shift": 29,
+      "p": 7
+    },
+    {
+      "j": 32,
+      "m": "12874936057",
+      "kind": "companion",
+      "shift": 30,
+      "p": 6
+    },
+    {
+      "j": 33,
+      "m": "25749872113",
+      "kind": "companion",
+      "shift": 31,
+      "p": 5
+    },
+    {
+      "j": 34,
+      "m": "51499744225",
+      "kind": "companion",
+      "shift": 32,
+      "p": 4
+    },
+    {
+      "j": 35,
+      "m": "102999488449",
+      "kind": "companion",
+      "shift": 33,
+      "p": 3
+    },
+    {
+      "j": 36,
+      "m": "205998976897",
+      "kind": "companion",
+      "shift": 34,
+      "p": 2
+    },
+    {
+      "j": 37,
+      "m": "411997953793",
+      "kind": "companion",
+      "shift": 35,
+      "p": 1
+    },
+    {
+      "j": 38,
+      "m": "823995907583",
+      "kind": "anchor",
+      "shift": 34,
+      "p": 0
+    },
+    {
+      "j": 38,
+      "m": "823995907585",
+      "kind": "companion",
+      "shift": 36,
+      "p": 0
+    },
+    {
+      "j": 39,
+      "m": "1647991815167",
+      "kind": "companion",
+      "shift": 36,
+      "p": 2
+    }
+  ],
+  "summary_exact": {
+    "slope_7_charge_over_2": "15023665405/1073741822",
+    "sign_test_negative": true,
+    "initial_row_count": 12,
+    "periodic_row_count": 35
+  }
+}

@@ -282,7 +282,7 @@
 
 | Source ID | Title | URL / Path | Wave | Commit / Ver | Items | Epistemic Tier | Memgraph Anchor | Status |
 | :--- | :--- | :--- | :--- | :--- | :---: | :--- | :--- | :--- |
-| `SRC-REG-DRIVE-S-Z` | Local Drive S & Drive Z Mathematical & Algorithm Archives (Metadata) | `local://private_ingest_scripts/drive_s_library.py` | Wave-1-10 | `drive-s-z` | 1 | Tier 2 | `SCRIPT:ingest_drive_s_library.py` | `INGESTED` |
+| `SRC-REG-DRIVE-S-Z` | Private Local Mathematical & Algorithm Archives (Metadata) | `local://private_ingest_scripts/drive_s_library.py` | Wave-1-10 | `drive-s-z` | 1 | Tier 2 | `SCRIPT:ingest_drive_s_library.py` | `INGESTED` |
 | `SRC-REG-LOCAL-PROFS` | Greek & International Mathematicians Corpus (incl. Thirios, Buckmaster, NTUA) | `local://private_ingest_scripts/local_professors.py` | Wave-1-10 | `local-profs` | 55 | Tier 2 | `CORPUS-NTUA-PROFESSORS` | `INGESTED` |
 | `SRC-CORPUS-ALGEBRA-TRIGONOMETRY` | Algebra & Trigonometry | `memgraph://Corpus/CORPUS-ALGEBRA-TRIGONOMETRY` | Wave-1-17 | `` | 0 | Tier 2 | `CORPUS-ALGEBRA-TRIGONOMETRY` | `INGESTED` |
 | `SRC-CORPUS-ALGORITHMS-OPTIMIZATION-GPU-CUDA-MACHINE-LEARNING-ARTIFICIAL-INTELLIGENCE-AI` | algorithms optimization gpu cuda machine learning artificial intelligence AI | `memgraph://Corpus/CORPUS-ALGORITHMS-OPTIMIZATION-GPU-CUDA-MACHINE` | Wave-1-17 | `` | 0 | Tier 2 | `CORPUS-ALGORITHMS-OPTIMIZATION-GPU-CUDA-MACHINE-LEARNING-ARTIFICIAL-INTELLIGENCE-AI` | `INGESTED` |
