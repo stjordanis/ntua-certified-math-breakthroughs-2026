@@ -1,0 +1,181 @@
+{
+  "referee_id": "Independent Hostile Soundness Referee #16",
+  "audit_pass": 3,
+  "date_utc": "2026-12-17",
+  "audited_package_root": "outputs/wave18_20261216/opencode_hunter_epsilon",
+  "audited_manifest_sha256": "b975124a0f03dbdd054b267b2291b8b5bd23f782e228c47bc2030676346fdad5",
+  "audited_manifest_bytes": 17514,
+  "read_only_integrity_verified_13_of_13": true,
+  "raw_4_certs_and_c13b_e1_bit_identical_to_pass1": true,
+  "twelve_other_deliverables_bit_identical_to_pass2": true,
+  "pass3_modified_deliverable_only": {
+    "rel_path": "c100a_ub/verify_c100a_ub_engine2.jl",
+    "bytes": 54693,
+    "sha256": "f148ec423351cdeafed42db8ff63e1cda482a567a7ea2031e103f781d67cf91e"
+  },
+  "live_teorth_check": {
+    "open_prs_scanned": 19,
+    "competing_open_prs_on_targets": 0,
+    "zero_collisions_vs_wr_1_to_54": true,
+    "all_4_strictly_beat_live_records": true
+  },
+  "static_and_cryptographic_audit_final": {
+    "manifest_sha256_match_13_of_13": true,
+    "json_floats_across_manifest_and_certs": 0,
+    "python_ast_asserts": 0,
+    "python_float_literals": 0,
+    "python_float_refs": 0,
+    "python_int_true_divisions": 0,
+    "python_forbidden_calls_eval_exec_pickle_shell": 0,
+    "python_non_stdlib_imports": 0,
+    "python_hardcoded_os_paths": 0,
+    "julia_asserts": 0,
+    "julia_float_types": 0,
+    "julia_float_literals": 0,
+    "julia_non_stdlib_packages": 0,
+    "julia_hardcoded_os_paths": 0,
+    "julia_setrounding_blocks_audited": 89,
+    "julia_setrounding_direction_inversions": 0,
+    "ip_firewall_hits": 0
+  },
+  "cross_os_execution_replays_final": {
+    "windows_python_O_passed": 4,
+    "wsl_python3_O_passed": 4,
+    "wsl_julia_passed": 4,
+    "win_vs_wsl_python_bit_identical": 4,
+    "builtin_ncs_rejected_python": "37/37",
+    "builtin_ncs_rejected_julia": "36/36",
+    "builtin_ncs_rejected_total": "73/73",
+    "max_wsl_rss_kbytes": 1647968,
+    "wsl_ram_le_2gb": true,
+    "pass3_c100a_julia_replay": {
+      "rc": 0,
+      "elapsed_ms_inner": 59138,
+      "rss_kbytes": 1647968,
+      "builtin_ncs_rejected": "10/10"
+    }
+  },
+  "clean_room_engine3_verifiers": {
+    "all_4_raw_certificates_mathematically_sound": true,
+    "raw_certs_unchanged_since_e3_run": true,
+    "pass1_hostile_probes_rejected_e3": "20/20",
+    "scripts": [
+      {
+        "constant_id": "C_10b",
+        "file": "verify_ref16_c10b.py",
+        "bytes": 18901,
+        "sha256": "6f8a838bcf8d682123a9c9ff54ed84805bb5c7776692a91ac19d5df557eb16a2",
+        "status": "PASS",
+        "elapsed_s": "258.58",
+        "tight_ub_rational": [1404897375689, 1000000000000]
+      },
+      {
+        "constant_id": "C_13b",
+        "file": "verify_ref16_c13b.py",
+        "bytes": 22221,
+        "sha256": "fa80966d77ad68541b2b9fd102d3f48b0329747153c75a4028c17de1c26b74af",
+        "status": "PASS",
+        "elapsed_s": "12.97",
+        "area_lo_20dp_rational": [84408225304715546099, 100000000000000000000],
+        "area_hi_20dp_rational": [84408225304715546100, 100000000000000000000]
+      },
+      {
+        "constant_id": "C_98a",
+        "file": "verify_ref16_c98a.py",
+        "bytes": 18834,
+        "sha256": "692b06390a132e9011b0e6c0f85d3a74a8795632dc060ebc1cf8e3f89438e226",
+        "status": "PASS",
+        "elapsed_s": "413.19",
+        "exact_mass_rational": [1183884457916490347489, 754974720000000000000]
+      },
+      {
+        "constant_id": "C_100a",
+        "file": "verify_ref16_c100a.py",
+        "bytes": 33748,
+        "sha256": "b5c851fafa75a85696528b2fd1327f40a84e9e1f0aaa457d93a318ad79ddfbac",
+        "status": "PASS",
+        "elapsed_s": "141.19",
+        "clearing_margin": 1037484663064834211813983,
+        "secant_intervals": 1578
+      }
+    ]
+  },
+  "remediation_history": {
+    "pass1_defects_found": 10,
+    "pass1_defects_closed": 10,
+    "pass2_new_defects_found": 1,
+    "pass2_defects_closed_in_pass3": 1,
+    "total_defects_found_and_closed": 11,
+    "pass3_c100a_e2_probes_rejected": "12/12",
+    "total_custom_hostile_probes_created": 36
+  },
+  "final_sound_verified_count": 4,
+  "final_rejected_count": 0,
+  "release_v1_6_cleared": true,
+  "per_constant_verdicts": [
+    {
+      "wr_slot": "WR #55",
+      "constant_id": "C_10b",
+      "side": "UB",
+      "claimed_bound_rational": [14048973759, 10000000000],
+      "raw_certificate_sha256": "52135ca009cb5bae",
+      "raw_certificate_soundness": "MATHEMATICALLY_SOUND",
+      "unconditional": true,
+      "defects_found_and_closed": ["C10b-D1", "C10b-D2", "C10b-D3"],
+      "engine1_verdict": "SOUND_VERIFIED",
+      "engine2_verdict": "SOUND_VERIFIED",
+      "engine3_verdict": "PASS",
+      "final_verdict": "SOUND_VERIFIED",
+      "remaining_blocking_defects": []
+    },
+    {
+      "wr_slot": "WR #56",
+      "constant_id": "C_13b",
+      "side": "UB",
+      "claimed_bound_rational": [844082253048, 1000000000000],
+      "raw_certificate_sha256": "0b99f6fc50fad359",
+      "raw_certificate_soundness": "MATHEMATICALLY_SOUND",
+      "unconditional": true,
+      "defects_found_and_closed": ["C13b-D1", "C13b-D2"],
+      "engine1_verdict": "SOUND_VERIFIED",
+      "engine2_verdict": "SOUND_VERIFIED",
+      "engine3_verdict": "PASS",
+      "final_verdict": "SOUND_VERIFIED",
+      "non_blocking_notes": [
+        "C_13b E1 Python (unchanged from Pass 1) uses stdlib json.loads without object_pairs_hook; it rejects P13b_P2_1 (0.5 second) and certifies only the true bound on P13b_P2_2 (0.5 first, valid second), while E2 Julia strictly rejects duplicate JSON keys in both orderings."
+      ],
+      "remaining_blocking_defects": []
+    },
+    {
+      "wr_slot": "WR #57",
+      "constant_id": "C_98a",
+      "side": "LB",
+      "claimed_bound_rational": [1568111390427, 1000000000000],
+      "raw_certificate_sha256": "196fa1679552ce5c",
+      "raw_certificate_soundness": "MATHEMATICALLY_SOUND",
+      "unconditional": false,
+      "conditional_scope": "Tier 2 Conditional on [Pre2026a] Theorem 2 + pinned Kawane v96 / Alswek123 tables and angular sweep transcripts (identical scope to live record [Pre2026c])",
+      "defects_found_and_closed": ["C98a-D1", "C98a-D2", "C98a-D3"],
+      "engine1_verdict": "SOUND_VERIFIED",
+      "engine2_verdict": "SOUND_VERIFIED",
+      "engine3_verdict": "PASS",
+      "final_verdict": "SOUND_VERIFIED",
+      "remaining_blocking_defects": []
+    },
+    {
+      "wr_slot": "WR #58",
+      "constant_id": "C_100a",
+      "side": "UB",
+      "claimed_bound_rational": [546523451501, 1000000000000],
+      "raw_certificate_sha256": "0ad08c3cb9140754",
+      "raw_certificate_soundness": "MATHEMATICALLY_SOUND",
+      "unconditional": true,
+      "defects_found_and_closed": ["C100a-D1", "C100a-D2", "C100a-D3"],
+      "engine1_verdict": "SOUND_VERIFIED",
+      "engine2_verdict": "SOUND_VERIFIED",
+      "engine3_verdict": "PASS",
+      "final_verdict": "SOUND_VERIFIED",
+      "remaining_blocking_defects": []
+    }
+  ]
+}

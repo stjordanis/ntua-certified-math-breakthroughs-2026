@@ -1,0 +1,29 @@
+{
+  "certificate_version": "1.0",
+  "constant_id": "C_13b",
+  "constant_name": "Lebesgue universal covering constant",
+  "direction": "UB",
+  "wr_index": 56,
+  "epistemic_tier": "Tier-2",
+  "unconditional": true,
+  "method": "Subdivided midpoint-tangent Chord Lemma (48x48 affine minorants on RU x RU) removing the single-endpoint linearization barrier of Gu (2026) and NW2026-13bB on the exact convex universal cover Omega.",
+  "parameters": {
+    "a": [6292211, 50000000],
+    "b0": [1752823, 50000000],
+    "c0": [12628827, 100000000],
+    "tan_delta_half": [5804101, 100000000],
+    "subdivision_Mx": 48,
+    "subdivision_My": 48,
+    "taylor_order": 24,
+    "scale_pow10": 55
+  },
+  "claimed_bound": [844082253048, 1000000000000],
+  "area_enclosure_20dp": {
+    "lo": [84408225304715546099, 100000000000000000000],
+    "hi": [84408225304715546100, 100000000000000000000]
+  },
+  "prior_live_wr": {
+    "reference": "NW2026-13bB",
+    "bound": [84408315331, 100000000000]
+  }
+}

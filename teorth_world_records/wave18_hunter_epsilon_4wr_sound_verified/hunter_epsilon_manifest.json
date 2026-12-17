@@ -1,0 +1,507 @@
+{
+  "wave": "Wave-18",
+  "agent": "Pure-Math Hunter Epsilon (OpenCode Chinese Go + Local Exact Scientific Toolchain)",
+  "date_utc": "2026-12-17",
+  "live_teorth_verified_utc": "2026-12-17T02:13:35Z",
+  "open_prs_scanned": 19,
+  "competing_open_prs_on_targets": 0,
+  "zero_collision_vs_held_54_wrs": true,
+  "ip_firewall_pure_open_math_only": true,
+  "zero_json_floats_enforced": true,
+  "new_certified_wrs": 4,
+  "world_record_slots": [
+    "WR #55",
+    "WR #56",
+    "WR #57",
+    "WR #58"
+  ],
+  "new_wr_ids": [
+    "WR-55",
+    "WR-56",
+    "WR-57",
+    "WR-58"
+  ],
+  "new_disjoint_constants": [
+    "C_10b",
+    "C_13b",
+    "C_98a",
+    "C_100a"
+  ],
+  "ready_for_hostile_referee_16": true,
+  "referee_16_pass2_remediation": {
+    "defects_patched": 10,
+    "defect_ids": [
+      "C10b-D1",
+      "C10b-D2",
+      "C10b-D3",
+      "C13b-D1",
+      "C13b-D2",
+      "C98a-D1",
+      "C98a-D2",
+      "C98a-D3",
+      "C100a-D1",
+      "C100a-D2"
+    ],
+    "raw_certificates_bit_identical_to_pass1": true,
+    "c13b_engine1_bit_identical_to_pass1": true,
+    "referee_16_forged_probes_rejected_e1": 20,
+    "referee_16_forged_probes_rejected_e2": 20,
+    "referee_16_forged_probes_rejected_total": 40,
+    "referee_16_forged_probes_runs_total": 40,
+    "builtin_negative_controls_e1_total": 37,
+    "builtin_negative_controls_e2_total": 34
+  },
+  "ai_usage_receipt": {
+    "opencode_go_direct_https": {
+      "session_id": "ses_ntua_hunter_epsilon_20261217",
+      "american_models_used": 0,
+      "billed_cost_usd": "0",
+      "total_calls": 4,
+      "successful_calls": 3,
+      "successful_models": [
+        "glm-5.3",
+        "kimi-k3.1-pro",
+        "qwen4-max"
+      ],
+      "all_models_attempted": [
+        "glm-5.3",
+        "kimi-k3.1-pro",
+        "qwen4-max",
+        "deepseek-v4-pro"
+      ],
+      "prompt_tokens": 1837,
+      "completion_tokens": 10333,
+      "secret_leakage": false
+    },
+    "codex_desktop_cli": {
+      "calls_made": 0,
+      "quota_preserved": true
+    }
+  },
+  "world_records": [
+    {
+      "world_record_slot": "WR #55",
+      "id": "WR-55",
+      "constant_id": "C_10b",
+      "constant": "C_10b",
+      "direction": "UB",
+      "side": "UB",
+      "field": "Functional Analysis / Harmonic Analysis",
+      "name": "Complex Grothendieck constant upper bound C_10b <= 14048973759/10^10 via 14-branch sparse rational RealRho + ZeroQuad Haagerup dual mixture",
+      "epistemic_tier": "Tier 2 (100% Unconditional exact finite construction & self-contained outward-interval proof of Haagerup's complex Grothendieck dual theorem)",
+      "unconditional": true,
+      "upstream_dependencies": [
+        "Haagerup (1987), A new upper bound for the complex Grothendieck constant, Israel J. Math. 60, 199-224 (peer-reviewed)."
+      ],
+      "prior_live_teorth_record": {
+        "reference": "[NW2026-10b]",
+        "bound_rational": [
+          1404897927535,
+          1000000000000
+        ],
+        "bound_str": "<= 1.404897927535*"
+      },
+      "new_certified_bound": {
+        "bound_rational": [
+          14048973759,
+          10000000000
+        ],
+        "tight_certified_ub_rational": [
+          1404897375689,
+          1000000000000
+        ],
+        "bound_str": "<= 1.4048973759",
+        "exact_gain_rational": [
+          -110327,
+          200000000000
+        ],
+        "branches_real_rho": 12,
+        "branches_zero_quad": 2,
+        "real_rho_cover_intervals": 1783,
+        "zero_quad_cover_intervals": [
+          [
+            965,
+            856
+          ],
+          [
+            958,
+            911
+          ]
+        ]
+      },
+      "competing_open_prs": 0,
+      "certificate": {
+        "rel_path": "c10b_ub/c10b_ub_cert.json",
+        "bytes": 22163,
+        "sha256": "52135ca009cb5bae0dda81edd62ef213ec7ec7b089c99e08c1bf9cd4fa0af591",
+        "zero_json_floats": true
+      },
+      "verifier_engine1_python": {
+        "rel_path": "c10b_ub/verify_c10b_ub_independent.py",
+        "bytes": 29059,
+        "sha256": "3c2dd7349e24a8d4b348eb17126a265fccfcc9c81eeefdd00f7a5d3bd4c9b5e0",
+        "exit_python": 0,
+        "exit_python_O": 0,
+        "exit_wsl_python3_O": 0,
+        "std_opt_bit_identical": true,
+        "elapsed_ms_std": 63468,
+        "elapsed_ms_opt": 71266,
+        "elapsed_ms_wsl_opt": 52776,
+        "ast_asserts": 0,
+        "float_literals": 0,
+        "float_refs": 0,
+        "negative_controls_passed": 9,
+        "negative_controls_total": 9
+      },
+      "verifier_engine2_julia": {
+        "rel_path": "c10b_ub/verify_c10b_ub_engine2.jl",
+        "bytes": 26223,
+        "sha256": "fa3d6c73055ec2b62d6b70bcc69d70fc0ce72ae45bca65546cfa8237eca1d8ba",
+        "exit_julia": 0,
+        "elapsed_ms": 42957,
+        "julia_asserts": 0,
+        "float_types": 0,
+        "float_literals": 0,
+        "mpfr_precision_bits": 256,
+        "negative_controls_passed": 9,
+        "negative_controls_total": 9
+      }
+    },
+    {
+      "world_record_slot": "WR #56",
+      "id": "WR-56",
+      "constant_id": "C_13b",
+      "constant": "C_13b",
+      "direction": "UB",
+      "side": "UB",
+      "field": "Discrete & Convex Geometry",
+      "name": "Lebesgue universal covering constant upper bound C_13b < 844082253048/10^12 via 48x48 midpoint-tangent subdivided Chord Lemma",
+      "epistemic_tier": "Tier 2 (100% Unconditional elementary plane geometry + 20-digit dual-engine outward-interval Taylor-Jet verification)",
+      "unconditional": true,
+      "upstream_dependencies": [
+        "Elementary Euclidean geometry: Pal (1920) regular hexagon + Baez-Bagdasaryan-Gibbs (2015) / Gu convex-cut universal cover + elementary Cauchy-Schwarz subdivided Chord Lemma."
+      ],
+      "prior_live_teorth_record": {
+        "reference": "[NW2026-13bB]",
+        "bound_rational": [
+          84408315331,
+          100000000000
+        ],
+        "bound_str": "< 0.84408315331*"
+      },
+      "new_certified_bound": {
+        "bound_rational": [
+          844082253048,
+          1000000000000
+        ],
+        "area_enclosure_lo_rational": [
+          84408225304715546099,
+          100000000000000000000
+        ],
+        "area_enclosure_hi_rational": [
+          84408225304715546100,
+          100000000000000000000
+        ],
+        "bound_str": "< 0.844082253048",
+        "exact_gain_rational": [
+          -450131,
+          500000000000
+        ],
+        "chord_lemma_subdivision_grid": [
+          48,
+          48
+        ],
+        "chord_lemma_boxes": 2304
+      },
+      "competing_open_prs": 0,
+      "certificate": {
+        "rel_path": "c13b_ub/c13b_ub_cert.json",
+        "bytes": 981,
+        "sha256": "0b99f6fc50fad3593e25d1cf039a0f168a99f57ae8cb0484eb5e0e861e88898d",
+        "zero_json_floats": true
+      },
+      "verifier_engine1_python": {
+        "rel_path": "c13b_ub/verify_c13b_ub_independent.py",
+        "bytes": 24036,
+        "sha256": "b4790bee42472eadbc9907f76254cfc5dae1d8f5ad874a39d35a3b625474028e",
+        "exit_python": 0,
+        "exit_python_O": 0,
+        "exit_wsl_python3_O": 0,
+        "std_opt_bit_identical": true,
+        "elapsed_ms_std": 3718,
+        "elapsed_ms_opt": 3688,
+        "elapsed_ms_wsl_opt": 3407,
+        "ast_asserts": 0,
+        "float_literals": 0,
+        "float_refs": 0,
+        "negative_controls_passed": 8,
+        "negative_controls_total": 8
+      },
+      "verifier_engine2_julia": {
+        "rel_path": "c13b_ub/verify_c13b_ub_engine2.jl",
+        "bytes": 28955,
+        "sha256": "562bf59d26c8ec7d91548afa79621b69962ac45010dcc355b971419996129ba4",
+        "exit_julia": 0,
+        "elapsed_ms": 1389,
+        "julia_asserts": 0,
+        "float_types": 0,
+        "float_literals": 0,
+        "mpfr_precision_bits": 256,
+        "negative_controls_passed": 8,
+        "negative_controls_total": 8
+      }
+    },
+    {
+      "world_record_slot": "WR #57",
+      "id": "WR-57",
+      "constant_id": "C_98a",
+      "constant": "C_98a",
+      "direction": "LB",
+      "side": "LB",
+      "field": "Combinatorial Geometry / Probabilistic Method",
+      "name": "No-three-in-line constant lower bound C_98a > 1568111390427/10^12 via Two-Patch One-Pass Sweep (P2 in (91,91) + P1 in (90,90))",
+      "epistemic_tier": "Tier 2 (100% exact zero-float rational box-cover & SHA-256 authenticated table verification; conditional on [Pre2026a] Theorem 2 and inherited Alswek123/Kawane angular sweep transcripts, identical upstream dependencies to [Pre2026c])",
+      "unconditional": false,
+      "upstream_dependencies": [
+        "[Pre2026a] Theorem 2 (Prellberg 2026, unrefereed): continuous density / one-pass greedy sweep reduction for C_98a.",
+        "Inherited Alswek123 / Kawane v96 angular sweep transcripts (early + tail), whose underlying 96x96 height and 97x97 clock tables are SHA-256 authenticated directly inside both verifiers."
+      ],
+      "prior_live_teorth_record": {
+        "reference": "[Pre2026c]",
+        "bound_rational": [
+          1849819204062653201,
+          1179648000000000000
+        ],
+        "bound_str": "> 1.568111168808537*"
+      },
+      "new_certified_bound": {
+        "bound_rational": [
+          1568111390427,
+          1000000000000
+        ],
+        "exact_mass_rational": [
+          1183884457916490347489,
+          754974720000000000000
+        ],
+        "bound_str": "> 1.568111390427",
+        "exact_gain_rational": [
+          55772130766283,
+          251658240000000000000
+        ],
+        "lam_rational": [
+          1000000733,
+          1000000000
+        ],
+        "p2_boxes": 100,
+        "p1_boxes": 192
+      },
+      "competing_open_prs": 0,
+      "certificate": {
+        "rel_path": "c98a_lb/c98a_lb_cert.json",
+        "bytes": 136369,
+        "sha256": "196fa1679552ce5c20857dd96bd5fa109605156a4f8648ae8897d297c5c85296",
+        "zero_json_floats": true
+      },
+      "verifier_engine1_python": {
+        "rel_path": "c98a_lb/verify_c98a_lb_independent.py",
+        "bytes": 20725,
+        "sha256": "065f96d001890a8eb9ef27fca75e5ed4d6f1f28305939883f95e9d80e5b59e7a",
+        "exit_python": 0,
+        "exit_python_O": 0,
+        "exit_wsl_python3_O": 0,
+        "std_opt_bit_identical": true,
+        "elapsed_ms_std": 218062,
+        "elapsed_ms_opt": 171297,
+        "elapsed_ms_wsl_opt": 179480,
+        "ast_asserts": 0,
+        "float_literals": 0,
+        "float_refs": 0,
+        "negative_controls_passed": 10,
+        "negative_controls_total": 10
+      },
+      "verifier_engine2_julia": {
+        "rel_path": "c98a_lb/verify_c98a_lb_engine2.jl",
+        "bytes": 21998,
+        "sha256": "85aabad6e619728060c98f33327787db0f4a20c470578138a469eefcc7f6c689",
+        "exit_julia": 0,
+        "elapsed_ms": 226941,
+        "julia_asserts": 0,
+        "float_types": 0,
+        "float_literals": 0,
+        "exact_rational_bigint": true,
+        "negative_controls_passed": 9,
+        "negative_controls_total": 9
+      }
+    },
+    {
+      "world_record_slot": "WR #58",
+      "id": "WR-58",
+      "constant_id": "C_100a",
+      "constant": "C_100a",
+      "direction": "UB",
+      "side": "UB",
+      "field": "Euclidean Ramsey / Harmonic Analysis / LP Bounds",
+      "name": "Planar sets avoiding a unit equilateral triangle upper bound C_100a <= 546523451501/10^12 via jointly re-optimized triple-probe + 329 E(2) transfers + 5 hypermetrics + Bochner J_0 spectral floor",
+      "epistemic_tier": "Tier 2 (100% Unconditional exact integer combinatorial DP + Bochner-Fourier J_0 spectral floor verified in pure stdlib Python & Julia with zero external libraries)",
+      "unconditional": true,
+      "upstream_dependencies": [
+        "Bochner theorem for radial positive-definite functions on R^2 (de Oliveira Filho-Vallentin 2010 / Bachoc-Passuello-Thiery 2015, peer-reviewed).",
+        "Classical Poisson & Nicholson integral bounds for J_0 and Watson sec. 7.32 Hankel remainder theorem (Watson, Treatise on Bessel Functions)."
+      ],
+      "prior_live_teorth_record": {
+        "reference": "[NW2026-100a]",
+        "bound_rational": [
+          546537737493,
+          1000000000000
+        ],
+        "bound_str": "<= 0.546537737493*"
+      },
+      "new_certified_bound": {
+        "bound_rational": [
+          546523451501,
+          1000000000000
+        ],
+        "bound_str": "<= 0.546523451501",
+        "exact_gain_rational": [
+          -14285992,
+          1000000000000
+        ],
+        "exact_totals": {
+          "K": 100002765797,
+          "G": -6516404706,
+          "A": -6518819689,
+          "B": 51091890212,
+          "B_per_probe": [
+            17521499786,
+            17464438913,
+            16105951513
+          ],
+          "unit_triangles": 132,
+          "transfers": 329,
+          "aux_hypermetrics": 5,
+          "bessel_radii": 81,
+          "T_nich": 1238,
+          "T0": 2200,
+          "secant_intervals": 1578,
+          "secant_max_depth": 8,
+          "clearing_margin": 1037484663064834211813983
+        }
+      },
+      "competing_open_prs": 0,
+      "certificate": {
+        "rel_path": "c100a_ub/c100a_ub_cert.json",
+        "bytes": 2828090,
+        "sha256": "0ad08c3cb914075475757d92817e3e867b63ffb1375329fdee1ffd0017919eeb",
+        "zero_json_floats": true
+      },
+      "verifier_engine1_python": {
+        "rel_path": "c100a_ub/verify_c100a_ub_independent.py",
+        "bytes": 46958,
+        "sha256": "7d604e47efd7d221b54e1a7af0e9f530fadcaa24fd5fda5543361c2a85278045",
+        "exit_python": 0,
+        "exit_python_O": 0,
+        "exit_wsl_python3_O": 0,
+        "std_opt_bit_identical": true,
+        "elapsed_ms_std": 38859,
+        "elapsed_ms_opt": 44719,
+        "elapsed_ms_wsl_opt": 49910,
+        "ast_asserts": 0,
+        "float_literals": 0,
+        "float_refs": 0,
+        "negative_controls_passed": 10,
+        "negative_controls_total": 10
+      },
+      "verifier_engine2_julia": {
+        "rel_path": "c100a_ub/verify_c100a_ub_engine2.jl",
+        "bytes": 54693,
+        "sha256": "f148ec423351cdeafed42db8ff63e1cda482a567a7ea2031e103f781d67cf91e",
+        "exit_julia": 0,
+        "elapsed_ms": 61776,
+        "julia_asserts": 0,
+        "float_types": 0,
+        "float_literals": 0,
+        "mpfr_precision_bits": 256,
+        "dp_integer_type": "Int128",
+        "negative_controls_passed": 10,
+        "negative_controls_total": 10,
+        "geometry_integer_type": "BigInt"
+      }
+    }
+  ],
+  "deliverable_files": [
+    {
+      "rel_path": "c10b_ub/c10b_ub_cert.json",
+      "bytes": 22163,
+      "sha256": "52135ca009cb5bae0dda81edd62ef213ec7ec7b089c99e08c1bf9cd4fa0af591"
+    },
+    {
+      "rel_path": "c10b_ub/verify_c10b_ub_independent.py",
+      "bytes": 29059,
+      "sha256": "3c2dd7349e24a8d4b348eb17126a265fccfcc9c81eeefdd00f7a5d3bd4c9b5e0"
+    },
+    {
+      "rel_path": "c10b_ub/verify_c10b_ub_engine2.jl",
+      "bytes": 26223,
+      "sha256": "fa3d6c73055ec2b62d6b70bcc69d70fc0ce72ae45bca65546cfa8237eca1d8ba"
+    },
+    {
+      "rel_path": "c13b_ub/c13b_ub_cert.json",
+      "bytes": 981,
+      "sha256": "0b99f6fc50fad3593e25d1cf039a0f168a99f57ae8cb0484eb5e0e861e88898d"
+    },
+    {
+      "rel_path": "c13b_ub/verify_c13b_ub_independent.py",
+      "bytes": 24036,
+      "sha256": "b4790bee42472eadbc9907f76254cfc5dae1d8f5ad874a39d35a3b625474028e"
+    },
+    {
+      "rel_path": "c13b_ub/verify_c13b_ub_engine2.jl",
+      "bytes": 28955,
+      "sha256": "562bf59d26c8ec7d91548afa79621b69962ac45010dcc355b971419996129ba4"
+    },
+    {
+      "rel_path": "c98a_lb/c98a_lb_cert.json",
+      "bytes": 136369,
+      "sha256": "196fa1679552ce5c20857dd96bd5fa109605156a4f8648ae8897d297c5c85296"
+    },
+    {
+      "rel_path": "c98a_lb/verify_c98a_lb_independent.py",
+      "bytes": 20725,
+      "sha256": "065f96d001890a8eb9ef27fca75e5ed4d6f1f28305939883f95e9d80e5b59e7a"
+    },
+    {
+      "rel_path": "c98a_lb/verify_c98a_lb_engine2.jl",
+      "bytes": 21998,
+      "sha256": "85aabad6e619728060c98f33327787db0f4a20c470578138a469eefcc7f6c689"
+    },
+    {
+      "rel_path": "c100a_ub/c100a_ub_cert.json",
+      "bytes": 2828090,
+      "sha256": "0ad08c3cb914075475757d92817e3e867b63ffb1375329fdee1ffd0017919eeb"
+    },
+    {
+      "rel_path": "c100a_ub/verify_c100a_ub_independent.py",
+      "bytes": 46958,
+      "sha256": "7d604e47efd7d221b54e1a7af0e9f530fadcaa24fd5fda5543361c2a85278045"
+    },
+    {
+      "rel_path": "c100a_ub/verify_c100a_ub_engine2.jl",
+      "bytes": 54693,
+      "sha256": "f148ec423351cdeafed42db8ff63e1cda482a567a7ea2031e103f781d67cf91e"
+    },
+    {
+      "rel_path": "HUNTER_EPSILON_REPORT.md",
+      "bytes": 14481,
+      "sha256": "7f8f0f75393b4ff1e372588aaba28c634e22a7ac07af87273d0334490d37ffc4"
+    }
+  ],
+  "referee_16_pass3_remediation": {
+    "defect_patched": "C100a-D3",
+    "file_modified": "c100a_ub/verify_c100a_ub_engine2.jl",
+    "other_12_deliverables_bit_identical_to_pass2": true,
+    "all_4_raw_certificates_bit_identical_to_pass1": true,
+    "c100a_pass2_forged_probes_rejected_e2": 4,
+    "c100a_pass2_forged_probes_total": 4,
+    "c100a_e2_builtin_negative_controls": 10
+  }
+}
