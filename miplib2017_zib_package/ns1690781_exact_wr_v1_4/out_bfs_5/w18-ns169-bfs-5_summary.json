@@ -1,0 +1,101 @@
+{
+  "kernel": "w18-ns169-bfs-5",
+  "mode": "pure_bfs",
+  "splits": [
+    "s03_c0_d0",
+    "s03_c0_d1",
+    "s03_c1_d0",
+    "s03_c1_d1"
+  ],
+  "target_db": -932.68,
+  "wall_seconds": 14447.34,
+  "min_dual": -932.753513543111,
+  "infeasible_count": 0,
+  "target_hit_count": 3,
+  "results": [
+    {
+      "tag": "s03_c0_d0",
+      "mode": "pure_bfs",
+      "mps": "ns169_s03_c0_d0_rcf_up_cut.mps.gz",
+      "status": "timelimit",
+      "dual": -932.753513543111,
+      "primal": 1e+20,
+      "nsols": 0,
+      "nodes": 103810,
+      "time_s": 14400.01,
+      "target_db": -932.68,
+      "bfs_params": {
+        "heuristics": "OFF",
+        "nodeselection/bfs/stdpriority": 1000000,
+        "nodeselection/bfs/minplungedepth": 0,
+        "nodeselection/bfs/maxplungedepth": 0,
+        "nodeselection/bfs/maxplungequot": 0.0
+      },
+      "eventhdlr_active": true,
+      "target_hit": false
+    },
+    {
+      "tag": "s03_c0_d1",
+      "mode": "pure_bfs",
+      "mps": "ns169_s03_c0_d1_rcf_up_cut.mps.gz",
+      "status": "userinterrupt",
+      "dual": -932.6799433477045,
+      "primal": 1e+20,
+      "nsols": 0,
+      "nodes": 38350,
+      "time_s": 5146.34,
+      "target_db": -932.68,
+      "bfs_params": {
+        "heuristics": "OFF",
+        "nodeselection/bfs/stdpriority": 1000000,
+        "nodeselection/bfs/minplungedepth": 0,
+        "nodeselection/bfs/maxplungedepth": 0,
+        "nodeselection/bfs/maxplungequot": 0.0
+      },
+      "eventhdlr_active": true,
+      "target_hit": true
+    },
+    {
+      "tag": "s03_c1_d0",
+      "mode": "pure_bfs",
+      "mps": "ns169_s03_c1_d0_rcf_up_cut.mps.gz",
+      "status": "userinterrupt",
+      "dual": -932.679910052745,
+      "primal": 1e+20,
+      "nsols": 0,
+      "nodes": 35375,
+      "time_s": 5148.55,
+      "target_db": -932.68,
+      "bfs_params": {
+        "heuristics": "OFF",
+        "nodeselection/bfs/stdpriority": 1000000,
+        "nodeselection/bfs/minplungedepth": 0,
+        "nodeselection/bfs/maxplungedepth": 0,
+        "nodeselection/bfs/maxplungequot": 0.0
+      },
+      "eventhdlr_active": true,
+      "target_hit": true
+    },
+    {
+      "tag": "s03_c1_d1",
+      "mode": "pure_bfs",
+      "mps": "ns169_s03_c1_d1_rcf_up_cut.mps.gz",
+      "status": "userinterrupt",
+      "dual": -932.6799520107054,
+      "primal": 1e+20,
+      "nsols": 0,
+      "nodes": 25950,
+      "time_s": 4093.69,
+      "target_db": -932.68,
+      "bfs_params": {
+        "heuristics": "OFF",
+        "nodeselection/bfs/stdpriority": 1000000,
+        "nodeselection/bfs/minplungedepth": 0,
+        "nodeselection/bfs/maxplungedepth": 0,
+        "nodeselection/bfs/maxplungequot": 0.0
+      },
+      "eventhdlr_active": true,
+      "target_hit": true
+    }
+  ]
+}

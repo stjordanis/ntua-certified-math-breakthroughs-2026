@@ -1,0 +1,81 @@
+=== b16_q0_r3_vipr | MPS=ns169_b16_q0_r3_rcf_up_cut.mps.gz | TL=2400s | presolve_off=True | viprcomp+viprchk ===
+original problem has 4532 variables (2224 bin, 0 int, 2308 cont) and 2943 constraints
+presolving (in exact solving mode):
+   (0.1s) symmetry computation started: requiring (bin +, int +, cont +), (fixed: bin -, int -, cont -)
+   Symmetry detection interrupted: constraints of type exactlinear do not provide symmetry information.
+   If symmetries shall be detected, implement the CONSGETPERMSYMGRAPH callback.
+   (0.1s) could not compute symmetry
+presolving (0 rounds: 0 fast, 0 medium, 0 exhaustive):
+ 0 deleted vars, 0 deleted constraints, 0 added constraints, 0 tightened bounds, 0 added holes, 0 changed sides, 0 changed coefficients
+ 0 implications, 0 cliques, 0 implied integral variables (0 bin, 0 int, 0 cont)
+presolved problem has 4532 variables (2224 bin, 0 int, 2308 cont) and 2943 constraints
+   2943 constraints of type <exactlinear>
+Presolving Time: 0.01
+storing certificate information in file </tmp/w18_b16_v6/run_b16_q0_r3/b16_q0_r3_vipr.vipr>
+
+solving problem in exact solving mode
+
+ time | node  | left  |LP iter|LP it/n|mem/heur|mdpt |vars |cons |rows |cuts |sepa|confs|strbr|  dualbound   | primalbound  |  gap   | compl. 
+  0.3s|     1 |     0 |     0 |     - |    49M |   0 |4532 |2903 |2943 |   0 |  0 |   0 |   0 |    cutoff    |      --      |   0.00%| unknown
+
+SCIP Status        : problem is solved [infeasible]
+Solving Time (sec) : 0.30
+Solving Nodes      : 1
+Primal Bound       : +1.00000000000000e+20 (0 solutions)
+Dual Bound         : +1.00000000000000e+20
+Gap                : 0.00 %
+closing certificate file (wrote approx. 1.4 MB)
+[b16_q0_r3_vipr] Running viprcomp --soplex=off on b16_q0_r3_vipr.vipr (0.7 MB)...
+[b16_q0_r3_vipr] viprcomp rc=0 (0.12s): e: [debug] [completion]
+
+Processing VAR section...
+
+Processing INT section...
+
+Processing OBJ section...
+
+Processing CON section...
+
+Processing RTP section...
+
+Processing SOL section... 
+
+reading took 0.078531 seconds (Wall Clock)
+
+Processing DER section... 
+Number of Derivations is 3
+Available threads: 4
+
+processing file into memory took 4.1e-05 seconds (Wall Clock)
+
+processing completion pipeline took 0.000824 seconds (Wall Clock)
+
+writing to file took 3.4e-05 seconds (Wall Clock)
+
+Completed 0 out of 3
+Completion of File successful!
+
+completing and printing took 0.001242 seconds (Wall Clock)
+[b16_q0_r3_vipr] Running viprchk on b16_q0_r3_vipr_complete.vipr (0.8 MB)...
+[b16_q0_r3_vipr] viprchk rc=0 (0.06s): Certificate format version 1.0 mode: [optimized]
+
+Processing VAR section...
+
+Processing INT section...
+
+Processing OBJ section...
+
+Processing CON section...
+
+Processing RTP section...
+
+Need to verify infeasibility. 
+
+Processing SOL section...
+
+Processing DER section...
+numberOfDerivations = 3
+Successfully verified infeasibility.
+
+Completed in 0.047206 seconds (CPU)
+=== b16_q0_r3_vipr DONE: status=infeasible nodes=1 solve=0.3s viprcomp=0 viprchk=0 ===

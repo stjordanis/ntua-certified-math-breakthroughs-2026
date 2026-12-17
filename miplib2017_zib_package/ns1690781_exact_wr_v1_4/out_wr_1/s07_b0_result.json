@@ -1,0 +1,13 @@
+{
+  "tag": "s07_b0",
+  "mps": "ns169_s07_b0_rcf_up_cut.mps.gz",
+  "status": "timelimit",
+  "dual": -933.0943412037647,
+  "primal": 1e+20,
+  "nsols": 0,
+  "nodes": 224106,
+  "time_s": 21600.02,
+  "target_db": -932.59,
+  "eventhdlr_active": true,
+  "target_hit": false
+}

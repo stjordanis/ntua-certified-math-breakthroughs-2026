@@ -42,3 +42,9 @@ teorth_world_records/wave18_hunter_iota_4wr_sound_verified/**/*.py -text
 teorth_world_records/wave18_hunter_iota_4wr_sound_verified/**/*.jsonl -text
 audits_and_manifests/Referee24_referee24_receipt.json -text
 audits_and_manifests/Referee24_referee24_pass2_receipt.json -text
+miplib2017_zib_package/ns1690781_exact_wr_v1_4/**/*.json -text
+miplib2017_zib_package/ns1690781_exact_wr_v1_4/**/*.py -text
+miplib2017_zib_package/ns1690781_exact_wr_v1_4/**/*.log -text
+miplib2017_zib_package/ns1690781_exact_wr_v1_4/**/*.md -text
+miplib2017_zib_package/audits/referee26_receipt.json -text
+audits_and_manifests/Referee26_referee_26_receipt.json -text

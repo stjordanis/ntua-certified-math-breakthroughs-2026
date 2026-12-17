@@ -1,0 +1,94 @@
+{
+  "repository": "ntua-certified-math-breakthroughs-2026",
+  "version": "2.1",
+  "release_type": "priority_github_release_fast_track",
+  "staging_status": "STAGED_LOCALLY_PENDING_REFEREE_27_ACCEPT",
+  "author": "Stylianos Iordanis",
+  "affiliation": "National Technical University of Athens (NTUA)",
+  "orcid": "0000-0002-1217-5591",
+  "github_v2_0_live_commit": "bc4bc257235ad823aa9e34512ea8e075940266d3",
+  "github_v2_0_live_tag_sha": "9d7b759766ff3238e0351ab07ccb1d2977dd3b5a",
+  "github_v1_9_live_commit": "3688bb77a52db441d4d18d7a3b85374b80c60c49",
+  "github_v1_9_live_tag_sha": "6423aae7c451da1e5a5233d35ddfe51431aad177",
+  "zenodo_v1_7_doi": "10.5281/zenodo.25316224",
+  "zenodo_concept_doi": "10.5281/zenodo.25161966",
+  "generated_utc": "2026-12-17T23:42:55.458463+00:00",
+  "companion_archives": {
+    "zib_package_v1_4_email_supplement": {
+      "file": "zib_miplib2017_submission_v1_4_2026_12_18.zip",
+      "bytes": 14116547,
+      "md5": "368cb8949f5cf84f82fa43b781cb43b3",
+      "sha256": "bb387cdd5b119bb026ef45e9a7c731c5ff9d881f327c573806004dfc480667ce"
+    },
+    "zib_package_v1_3_unchanged": {
+      "file": "zib_miplib2017_submission_v1_3_2026_12_16.zip",
+      "bytes": 2971114,
+      "md5": "a4a48e53cfb5d839131b278a254dbd5a",
+      "sha256": "4552986946c57efd65358385830393c9cdba9fba74606bd48a56afb763749761"
+    }
+  },
+  "ns1690781_exact_wr_v1_4": {
+    "directory": "miplib2017_zib_package/ns1690781_exact_wr_v1_4",
+    "manifest_artifacts_count": 295,
+    "manifest_lf_sha256": "ac4bed9aa63e5302db61bc57478743746a3444e4a73bc52442b05f4f530d82d0",
+    "global_exact_dual_rational": "-512749152876815431/549755813888000",
+    "global_exact_dual_float": -932.6852757600417,
+    "global_optimality_status": "STRICTLY_OPEN",
+    "opening_boxes_machine_checked_refuted": "1403/1404",
+    "archived_vipr_gz_count": 5,
+    "archived_vipr_gz_files": {
+      "out_b16_r0/b16_r0_a2_vipr_complete_verified.vipr.gz": {
+        "bytes": 21695132,
+        "sha256": "b50b287473127a014ae57349e1cb3a7816408655bc1024eedb26b8048e53ac6d"
+      },
+      "out_b16_r0/b16_r0_a3_vipr_complete_verified.vipr.gz": {
+        "bytes": 6626440,
+        "sha256": "01a4da016f21b7412a5f164a042d3471b85aeca53db51c6dd747a8ca4eb05106"
+      },
+      "out_b16_r1/b16_r1_a1_vipr_complete_verified.vipr.gz": {
+        "bytes": 11336301,
+        "sha256": "c609632ded7ea8e7cc9b0614ae51fe094fdba9d73af5d1c7b083b493cf479e3d"
+      },
+      "out_b16_r1/b16_r1_a3_vipr_complete_verified.vipr.gz": {
+        "bytes": 100589,
+        "sha256": "ad265ff27814730887edcd06cb85016d47b186dc73022902cf30948002137262"
+      },
+      "out_b16_vipr_v6/b16_q0_r3_vipr_complete_verified.vipr.gz": {
+        "bytes": 179536,
+        "sha256": "bb4dc676b13630ba5bf9dc2a9ae7d1b9978c8587025653778faa3e1834971ce1"
+      }
+    }
+  },
+  "referee26_json_receipt_path_sanitization_ledger": {
+    "note": "Local workspace file-URI token stripped ONLY for R23-B1 zero-leak compliance; workspace original untouched and all mathematical verdicts/hashes preserved verbatim.",
+    "referee_26_receipt.json": {
+      "workspace_raw_sha256": "b1d3102f5685f37fb45959be02246352b0e12ae3c7794ead354ea00106099b5c",
+      "public_sanitized_sha256": "c298bde8834948e4e82001232b9c2d7ab9cbc513fa676f4682506adc7b0ed6b1"
+    }
+  },
+  "lean4_batch11_modules_195_to_199_bit_identical": {
+    "Mo437309LegendreSymbolRunsReduction.lean": "888e6d1fbd3424b95ffbcf9aca3c8ed62261c39aeffd7caacce8bc20f017504c",
+    "OeisA321217GenocchiIrregularPrimesReduction.lean": "4c70cedda12eff1686e2f13f2c0bd2d70d70228b659a27db26d8ef59ff99f289",
+    "OeisA143586KolakoskiFanRatioReduction.lean": "b3da8ef6faf0f6b491da0dc3d9bbf03c428d4147c59478a742408b6a1bb89f94",
+    "OeisA124168NStepFibonacciIntersectionsReduction.lean": "fa60aa7365d08d54a24409fe22faea9aaa99bb2d29412850e871ce0b0bb4d77f",
+    "OeisA358315MirimanoffS3OrbitsReduction.lean": "033fd52e0e0a17501a997d26da71d031af8aea82281c3991337d41278535e86e"
+  },
+  "lefttosolve_batch11_prs_bit_identical": {
+    "PR_310087_mo-437309.R1": "e95211972ed93898316c555170807985586fcc31abd98cb1ed948f60825638cb",
+    "PR_310089_oeis-a321217.R1": "c1ad012248e4dea122db5c19d81f3b08d4d465fa58b68e4638b2c68e4cd07ad7",
+    "PR_310152_oeis-a143586.R1": "e85ac38344ce1823e43a0f6af957b4231f511da980e6f80aa81e9219a0db005b",
+    "PR_310229_oeis-a124168.R1": "2c834a368f4050ca5da0744dcc0db2f73b9acb4b2b7d59081b08fd5ece83ede6",
+    "PR_310223_oeis-a358315.R1": "7cf66adc446c8f1ff52e56eae222df6a5370d7e99d62036b4673e328073311fd"
+  },
+  "lefttosolve_batch11_ci_runs_verified": {
+    "PR_310087_mo-437309.R1": "50179380427",
+    "PR_310089_oeis-a321217.R1": "50178703858",
+    "PR_310152_oeis-a143586.R1": "50178571786",
+    "PR_310229_oeis-a124168.R1": "50179278838",
+    "PR_310223_oeis-a358315.R1": "50179341088"
+  },
+  "papers_unchanged_in_v2_1": {
+    "Paper09_AI_Math_Discovery_Methodologies_and_Sovereign_Workflow_v2.1.pdf": "640f94541e30a258789731c42816a20167e65dd30811109b8718389e85b73a56",
+    "Paper10_BlackHole_Math_Graph_Universe_Discovery_Engine_v2.0.pdf": "5ca3b51230bd2dbd6a522ecf00555bc806edef28e1131de67fd89a2db33fddb5"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "tag": "s12_b0",
+  "mps": "ns169_s12_b0_rcf_up_cut.mps.gz",
+  "status": "userinterrupt",
+  "dual": -932.5899518662883,
+  "primal": 1e+20,
+  "nsols": 0,
+  "nodes": 147500,
+  "time_s": 13775.14,
+  "target_db": -932.59,
+  "eventhdlr_active": true,
+  "target_hit": true
+}

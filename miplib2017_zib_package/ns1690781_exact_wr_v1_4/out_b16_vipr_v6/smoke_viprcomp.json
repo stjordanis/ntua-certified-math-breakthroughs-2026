@@ -1,0 +1,6 @@
+{
+  "viprcomp_rc": 0,
+  "viprcomp_out": ".000127 seconds (Wall Clock)\n\nProcessing DER section... \nNumber of Derivations is 11\nAvailable threads: 4\n\nprocessing file into memory took 6.8e-05 seconds (Wall Clock)\n\nprocessing completion pipeline took 0.001679 seconds (Wall Clock)\n\nwriting to file took 8.7e-05 seconds (Wall Clock)\n\nCompleted 3 out of 11\nCompletion of File successful!\n\ncompleting and printing took 0.002439 seconds (Wall Clock)",
+  "viprchk_rc": 0,
+  "viprchk_out": "ection...\n\nProcessing INT section...\n\nProcessing OBJ section...\n\nProcessing CON section...\n\nProcessing RTP section...\n\nNeed to verify infeasibility. \n\nProcessing SOL section...\n\nProcessing DER section...\nnumberOfDerivations = 11\nSuccessfully verified infeasibility.\n\nCompleted in 0.00022 seconds (CPU)\n\nWarning: non-ascending indices for A1. This may be intentional, but could also indicate an error."
+}

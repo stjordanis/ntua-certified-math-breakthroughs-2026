@@ -1,0 +1,123 @@
+[{"stream_name":"stdout","time":1.220431796,"data":"Found dataset dir: /kaggle/input/datasets/stjordanis/w18-ns169-data, CPUs=4, SHARDS=[4, 5, 6, 7]\n"}
+,{"stream_name":"stderr","time":1.445888292,"data":"/kaggle/src/script.py:66: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.\n"}
+,{"stream_name":"stderr","time":1.4459716280000001,"data":"  tf.extractall(MPS_ROOT)\n"}
+,{"stream_name":"stdout","time":1.506691328,"data":"[   0.3s] RUN: bash -lc curl -Ls https://micro.mamba.pm/api/micromamba/linux-64/latest | tar -xvj -C /tmp/mm bin/micromamba\n"}
+,{"stream_name":"stdout","time":2.247755541,"data":"bin/micromamba\n"}
+,{"stream_name":"stdout","time":3.5150774030000003,"data":"[   2.3s] RUN: /tmp/mm/bin/micromamba create -y -p /tmp/scip10 -c conda-forge --override-channels python=3.11 scip=10.0.* pyscipopt\u003e=6.0 soplex gmp mpfr zlib libboost-headers\n"}
+,{"stream_name":"stdout","time":19.323542088,"data":"[  18.1s] RUN: git clone --depth 1 https://github.com/scipopt/vipr.git /tmp/w18_w18-ns169-b15-k1/vipr_src\n"}
+,{"stream_name":"stderr","time":19.350007432,"data":"Cloning into '/tmp/w18_w18-ns169-b15-k1/vipr_src'...\n"}
+,{"stream_name":"stdout","time":20.034585643,"data":"[  18.8s] RUN: cmake /tmp/w18_w18-ns169-b15-k1/vipr_src/code -DCMAKE_PREFIX_PATH=/tmp/scip10 -DCMAKE_EXE_LINKER_FLAGS=-L/tmp/scip10/lib -Wl,-rpath,/tmp/scip10/lib -DVIPRCOMP=off -DCMAKE_BUILD_TYPE=Release\n"}
+,{"stream_name":"stdout","time":21.682676375,"data":"[  20.5s] RUN: make -j4\n"}
+,{"stream_name":"stdout","time":28.57589264,"data":"viprchk=/tmp/w18_w18-ns169-b15-k1/vipr_bld_chk/viprchk\n"}
+,{"stream_name":"stdout","time":28.576107052,"data":"\n"}
+,{"stream_name":"stdout","time":28.576121812,"data":"=== LAUNCHING 4 PARALLEL SCIP 10.0.3 EXACT SHARD WORKERS: [4, 5, 6, 7] ===\n"}
+,{"stream_name":"stdout","time":28.577453345,"data":"[  27.4s] RUN: /tmp/scip10/bin/python -u /tmp/w18_w18-ns169-b15-k1/worker_b15.py {\"tag\": \"b15_s04_exact\", \"mps\": \"/tmp/w18_w18-ns169-b15-k1/data/mps_rcf_up_cut/ns169_b15_s04_rcf_up_cut.mps.gz\", \"tl\": 34200.0, \"out_dir\": \"/tmp/w18_w18-ns169-b15-k1/run_b15_s04\", \"presolve_off\": false, \"write_vipr\": false, \"viprchk_bin\": \"/tmp/w18_w18-ns169-b15-k1/vipr_bld_chk/viprchk\", \"is_s03\": false, \"primal_json\": null}\n"}
+,{"stream_name":"stdout","time":28.578033758,"data":"[  27.4s] RUN: /tmp/scip10/bin/python -u /tmp/w18_w18-ns169-b15-k1/worker_b15.py {\"tag\": \"b15_s05_exact\", \"mps\": \"/tmp/w18_w18-ns169-b15-k1/data/mps_rcf_up_cut/ns169_b15_s05_rcf_up_cut.mps.gz\", \"tl\": 34200.0, \"out_dir\": \"/tmp/w18_w18-ns169-b15-k1/run_b15_s05\", \"presolve_off\": false, \"write_vipr\": false, \"viprchk_bin\": \"/tmp/w18_w18-ns169-b15-k1/vipr_bld_chk/viprchk\", \"is_s03\": false, \"primal_json\": null}\n"}
+,{"stream_name":"stdout","time":28.580473529,"data":"[  27.4s] RUN: /tmp/scip10/bin/python -u /tmp/w18_w18-ns169-b15-k1/worker_b15.py {\"tag\": \"b15_s07_exact\", \"mps\": \"/tmp/w18_w18-ns169-b15-k1/data/mps_rcf_up_cut/ns169_b15_s07_rcf_up_cut.mps.gz\", \"tl\": 34200.0, \"out_dir\": \"/tmp/w18_w18-ns169-b15-k1/run_b15_s07\", \"presolve_off\": false, \"write_vipr\": false, \"viprchk_bin\": \"/tmp/w18_w18-ns169-b15-k1/vipr_bld_chk/viprchk\", \"is_s03\": false, \"primal_json\": null}\n"}
+,{"stream_name":"stdout","time":28.580723819,"data":"[  27.4s] RUN: /tmp/scip10/bin/python -u /tmp/w18_w18-ns169-b15-k1/worker_b15.py {\"tag\": \"b15_s06_exact\", \"mps\": \"/tmp/w18_w18-ns169-b15-k1/data/mps_rcf_up_cut/ns169_b15_s06_rcf_up_cut.mps.gz\", \"tl\": 34200.0, \"out_dir\": \"/tmp/w18_w18-ns169-b15-k1/run_b15_s06\", \"presolve_off\": false, \"write_vipr\": false, \"viprchk_bin\": \"/tmp/w18_w18-ns169-b15-k1/vipr_bld_chk/viprchk\", \"is_s03\": false, \"primal_json\": null}\n"}
+,{"stream_name":"stdout","time":34367.197676819,"data":"\n"}
+,{"stream_name":"stdout","time":34367.198041048,"data":"=== w18-ns169-b15-k1 COMPLETE ===\n"}
+,{"stream_name":"stdout","time":34367.198052728,"data":"{\n"}
+,{"stream_name":"stdout","time":34367.198057909,"data":"  \"kernel\": \"w18-ns169-b15-k1\",\n"}
+,{"stream_name":"stdout","time":34367.198062989,"data":"  \"shards\": [\n"}
+,{"stream_name":"stdout","time":34367.198066915,"data":"    4,\n"}
+,{"stream_name":"stdout","time":34367.19807081,"data":"    5,\n"}
+,{"stream_name":"stdout","time":34367.198074629,"data":"    6,\n"}
+,{"stream_name":"stdout","time":34367.198078829,"data":"    7\n"}
+,{"stream_name":"stdout","time":34367.198082806,"data":"  ],\n"}
+,{"stream_name":"stdout","time":34367.198086758,"data":"  \"wall_seconds\": 34365.98,\n"}
+,{"stream_name":"stdout","time":34367.198090796,"data":"  \"closed_count\": 0,\n"}
+,{"stream_name":"stdout","time":34367.198094847,"data":"  \"results\": [\n"}
+,{"stream_name":"stdout","time":34367.198098782,"data":"    {\n"}
+,{"stream_name":"stdout","time":34367.198102534,"data":"      \"tag\": \"b15_s04_exact\",\n"}
+,{"stream_name":"stdout","time":34367.198111091,"data":"      \"mps\": \"ns169_b15_s04_rcf_up_cut.mps.gz\",\n"}
+,{"stream_name":"stdout","time":34367.198115588,"data":"      \"is_s03\": false,\n"}
+,{"stream_name":"stdout","time":34367.198121555,"data":"      \"ws_ok\": null,\n"}
+,{"stream_name":"stdout","time":34367.198173504,"data":"      \"presolve_off\": false,\n"}
+,{"stream_name":"stdout","time":34367.198179171,"data":"      \"write_vipr\": false,\n"}
+,{"stream_name":"stdout","time":34367.198183841,"data":"      \"status\": \"timelimit\",\n"}
+,{"stream_name":"stdout","time":34367.198188633,"data":"      \"dual\": -932.5119145264313,\n"}
+,{"stream_name":"stdout","time":34367.198193533,"data":"      \"primal\": 1e+20,\n"}
+,{"stream_name":"stdout","time":34367.198198079,"data":"      \"nsols\": 0,\n"}
+,{"stream_name":"stdout","time":34367.198202263,"data":"      \"nodes\": 442192,\n"}
+,{"stream_name":"stdout","time":34367.198206219,"data":"      \"time_s\": 34200.02,\n"}
+,{"stream_name":"stdout","time":34367.198210346,"data":"      \"raw_vipr_bytes\": 0,\n"}
+,{"stream_name":"stdout","time":34367.1982143,"data":"      \"best_sol_path\": null,\n"}
+,{"stream_name":"stdout","time":34367.198218395,"data":"      \"viprchk_rc\": null,\n"}
+,{"stream_name":"stdout","time":34367.19822229,"data":"      \"viprchk_out\": null,\n"}
+,{"stream_name":"stdout","time":34367.198226292,"data":"      \"verified_vipr_gz\": null,\n"}
+,{"stream_name":"stdout","time":34367.198230382,"data":"      \"verified_vipr_gz_bytes\": null,\n"}
+,{"stream_name":"stdout","time":34367.198234592,"data":"      \"verified_vipr_gz_sha256\": null\n"}
+,{"stream_name":"stdout","time":34367.198238665,"data":"    },\n"}
+,{"stream_name":"stdout","time":34367.198242637,"data":"    {\n"}
+,{"stream_name":"stdout","time":34367.198246383,"data":"      \"tag\": \"b15_s05_exact\",\n"}
+,{"stream_name":"stdout","time":34367.198250678,"data":"      \"mps\": \"ns169_b15_s05_rcf_up_cut.mps.gz\",\n"}
+,{"stream_name":"stdout","time":34367.198256901,"data":"      \"is_s03\": false,\n"}
+,{"stream_name":"stdout","time":34367.198261212,"data":"      \"ws_ok\": null,\n"}
+,{"stream_name":"stdout","time":34367.198267196,"data":"      \"presolve_off\": false,\n"}
+,{"stream_name":"stdout","time":34367.198271176,"data":"      \"write_vipr\": false,\n"}
+,{"stream_name":"stdout","time":34367.198275876,"data":"      \"status\": \"timelimit\",\n"}
+,{"stream_name":"stdout","time":34367.198280704,"data":"      \"dual\": -932.5553915805417,\n"}
+,{"stream_name":"stdout","time":34367.198285796,"data":"      \"primal\": 1e+20,\n"}
+,{"stream_name":"stdout","time":34367.19830647,"data":"      \"nsols\": 0,\n"}
+,{"stream_name":"stdout","time":34367.19831078,"data":"      \"nodes\": 413255,\n"}
+,{"stream_name":"stdout","time":34367.198314726,"data":"      \"time_s\": 34200.02,\n"}
+,{"stream_name":"stdout","time":34367.198318757,"data":"      \"raw_vipr_bytes\": 0,\n"}
+,{"stream_name":"stdout","time":34367.198322693,"data":"      \"best_sol_path\": null,\n"}
+,{"stream_name":"stdout","time":34367.198326704,"data":"      \"viprchk_rc\": null,\n"}
+,{"stream_name":"stdout","time":34367.19833103,"data":"      \"viprchk_out\": null,\n"}
+,{"stream_name":"stdout","time":34367.198334927,"data":"      \"verified_vipr_gz\": null,\n"}
+,{"stream_name":"stdout","time":34367.198338934,"data":"      \"verified_vipr_gz_bytes\": null,\n"}
+,{"stream_name":"stdout","time":34367.198342993,"data":"      \"verified_vipr_gz_sha256\": null\n"}
+,{"stream_name":"stdout","time":34367.198347278,"data":"    },\n"}
+,{"stream_name":"stdout","time":34367.198359641,"data":"    {\n"}
+,{"stream_name":"stdout","time":34367.198379289,"data":"      \"tag\": \"b15_s06_exact\",\n"}
+,{"stream_name":"stdout","time":34367.19838407,"data":"      \"mps\": \"ns169_b15_s06_rcf_up_cut.mps.gz\",\n"}
+,{"stream_name":"stdout","time":34367.198388758,"data":"      \"is_s03\": false,\n"}
+,{"stream_name":"stdout","time":34367.198393343,"data":"      \"ws_ok\": null,\n"}
+,{"stream_name":"stdout","time":34367.198398078,"data":"      \"presolve_off\": false,\n"}
+,{"stream_name":"stdout","time":34367.198402617,"data":"      \"write_vipr\": false,\n"}
+,{"stream_name":"stdout","time":34367.198407106,"data":"      \"status\": \"timelimit\",\n"}
+,{"stream_name":"stdout","time":34367.198411264,"data":"      \"dual\": -932.7567656470452,\n"}
+,{"stream_name":"stdout","time":34367.198415264,"data":"      \"primal\": 1e+20,\n"}
+,{"stream_name":"stdout","time":34367.198419159,"data":"      \"nsols\": 0,\n"}
+,{"stream_name":"stdout","time":34367.198423055,"data":"      \"nodes\": 400197,\n"}
+,{"stream_name":"stdout","time":34367.198426983,"data":"      \"time_s\": 34200.02,\n"}
+,{"stream_name":"stdout","time":34367.198430976,"data":"      \"raw_vipr_bytes\": 0,\n"}
+,{"stream_name":"stdout","time":34367.198434956,"data":"      \"best_sol_path\": null,\n"}
+,{"stream_name":"stdout","time":34367.198438907,"data":"      \"viprchk_rc\": null,\n"}
+,{"stream_name":"stdout","time":34367.19844281,"data":"      \"viprchk_out\": null,\n"}
+,{"stream_name":"stdout","time":34367.19844671,"data":"      \"verified_vipr_gz\": null,\n"}
+,{"stream_name":"stdout","time":34367.198451025,"data":"      \"verified_vipr_gz_bytes\": null,\n"}
+,{"stream_name":"stdout","time":34367.198454964,"data":"      \"verified_vipr_gz_sha256\": null\n"}
+,{"stream_name":"stdout","time":34367.198459041,"data":"    },\n"}
+,{"stream_name":"stdout","time":34367.198464778,"data":"    {\n"}
+,{"stream_name":"stdout","time":34367.198484211,"data":"      \"tag\": \"b15_s07_exact\",\n"}
+,{"stream_name":"stdout","time":34367.198489098,"data":"      \"mps\": \"ns169_b15_s07_rcf_up_cut.mps.gz\",\n"}
+,{"stream_name":"stdout","time":34367.198494184,"data":"      \"is_s03\": false,\n"}
+,{"stream_name":"stdout","time":34367.198498714,"data":"      \"ws_ok\": null,\n"}
+,{"stream_name":"stdout","time":34367.198503768,"data":"      \"presolve_off\": false,\n"}
+,{"stream_name":"stdout","time":34367.198508526,"data":"      \"write_vipr\": false,\n"}
+,{"stream_name":"stdout","time":34367.198554783,"data":"      \"status\": \"timelimit\",\n"}
+,{"stream_name":"stdout","time":34367.198559863,"data":"      \"dual\": -933.0548239958605,\n"}
+,{"stream_name":"stdout","time":34367.198572374,"data":"      \"primal\": 1e+20,\n"}
+,{"stream_name":"stdout","time":34367.198576665,"data":"      \"nsols\": 0,\n"}
+,{"stream_name":"stdout","time":34367.198582508,"data":"      \"nodes\": 366164,\n"}
+,{"stream_name":"stdout","time":34367.198587247,"data":"      \"time_s\": 34200.05,\n"}
+,{"stream_name":"stdout","time":34367.198591678,"data":"      \"raw_vipr_bytes\": 0,\n"}
+,{"stream_name":"stdout","time":34367.198596447,"data":"      \"best_sol_path\": null,\n"}
+,{"stream_name":"stdout","time":34367.198600853,"data":"      \"viprchk_rc\": null,\n"}
+,{"stream_name":"stdout","time":34367.198605825,"data":"      \"viprchk_out\": null,\n"}
+,{"stream_name":"stdout","time":34367.198609955,"data":"      \"verified_vipr_gz\": null,\n"}
+,{"stream_name":"stdout","time":34367.198613881,"data":"      \"verified_vipr_gz_bytes\": null,\n"}
+,{"stream_name":"stdout","time":34367.19861791,"data":"      \"verified_vipr_gz_sha256\": null\n"}
+,{"stream_name":"stdout","time":34367.198621931,"data":"    }\n"}
+,{"stream_name":"stdout","time":34367.198625757,"data":"  ]\n"}
+,{"stream_name":"stdout","time":34367.198629541,"data":"}\n"}
+,{"stream_name":"stderr","time":34370.909217888,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":34370.909281316,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":34371.456699543,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":34371.456738942,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":34373.851288322,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":34375.50956251,"data":"[NbConvertApp] Writing 319013 bytes to __results__.html\n"}
+]

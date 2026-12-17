@@ -1,0 +1,13 @@
+{
+  "tag": "s08_q1",
+  "mps": "ns169_s08_q1_rcf_up_cut.mps.gz",
+  "status": "timelimit",
+  "dual": -932.6342668394225,
+  "primal": 1e+20,
+  "nsols": 0,
+  "nodes": 249619,
+  "time_s": 21600.08,
+  "target_db": -932.59,
+  "eventhdlr_active": true,
+  "target_hit": false
+}

@@ -1,0 +1,13 @@
+{
+  "tag": "s08_q3",
+  "mps": "ns169_s08_q3_rcf_up_cut.mps.gz",
+  "status": "userinterrupt",
+  "dual": -932.5899852342826,
+  "primal": 1e+20,
+  "nsols": 0,
+  "nodes": 244800,
+  "time_s": 18481.17,
+  "target_db": -932.59,
+  "eventhdlr_active": true,
+  "target_hit": true
+}

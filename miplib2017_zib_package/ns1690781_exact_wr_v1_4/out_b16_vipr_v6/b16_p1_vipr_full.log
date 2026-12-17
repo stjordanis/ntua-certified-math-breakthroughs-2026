@@ -1,0 +1,135 @@
+=== b16_p1_vipr | MPS=ns169_b16_p1_rcf_up_cut.mps.gz | TL=2400s | presolve_off=True | viprcomp+viprchk ===
+original problem has 2988 variables (1452 bin, 0 int, 1536 cont) and 2101 constraints
+presolving (in exact solving mode):
+   (0.1s) symmetry computation started: requiring (bin +, int +, cont +), (fixed: bin -, int -, cont -)
+   Symmetry detection interrupted: constraints of type exactlinear do not provide symmetry information.
+   If symmetries shall be detected, implement the CONSGETPERMSYMGRAPH callback.
+   (0.1s) could not compute symmetry
+presolving (0 rounds: 0 fast, 0 medium, 0 exhaustive):
+ 0 deleted vars, 0 deleted constraints, 0 added constraints, 0 tightened bounds, 0 added holes, 0 changed sides, 0 changed coefficients
+ 0 implications, 0 cliques, 0 implied integral variables (0 bin, 0 int, 0 cont)
+presolved problem has 2988 variables (1452 bin, 0 int, 1536 cont) and 2101 constraints
+   2101 constraints of type <exactlinear>
+Presolving Time: 0.01
+storing certificate information in file </tmp/w18_b16_v6/run_b16_p1/b16_p1_vipr.vipr>
+
+solving problem in exact solving mode
+
+ time | node  | left  |LP iter|LP it/n|mem/heur|mdpt |vars |cons |rows |cuts |sepa|confs|strbr|  dualbound   | primalbound  |  gap   | compl. 
+  1.6s|     1 |     0 |  8000 |     - |    57M |   0 |2988 |2042 |2101 |   0 |  0 |   1 |   0 |-9.314834e+02 |      --      |    Inf | unknown
+  2.1s|     1 |     0 | 13166 |     - |    58M |   0 |2988 |2042 |2104 |   3 |  1 |   1 |   0 |-9.313214e+02 |      --      |    Inf | unknown
+  2.2s|     1 |     0 | 13198 |     - |    59M |   0 |2988 |2042 |2106 |   5 |  2 |   1 |   0 |-9.312869e+02 |      --      |    Inf | unknown
+  2.6s|     1 |     0 | 13230 |     - |    62M |   0 |2988 |2042 |2111 |  10 |  3 |   1 |   0 |-9.312615e+02 |      --      |    Inf | unknown
+  2.8s|     1 |     0 | 13305 |     - |    63M |   0 |2988 |2042 |2114 |  13 |  4 |   1 |   0 |-9.311773e+02 |      --      |    Inf | unknown
+  2.9s|     1 |     0 | 13394 |     - |    64M |   0 |2988 |2042 |2117 |  16 |  5 |   1 |   0 |-9.311656e+02 |      --      |    Inf | unknown
+  3.1s|     1 |     0 | 13418 |     - |    65M |   0 |2988 |2042 |2119 |  18 |  6 |   1 |   0 |-9.311591e+02 |      --      |    Inf | unknown
+  3.2s|     1 |     0 | 13427 |     - |    65M |   0 |2988 |2042 |2122 |  21 |  7 |   1 |   0 |-9.311566e+02 |      --      |    Inf | unknown
+  3.3s|     1 |     0 | 13432 |     - |    65M |   0 |2988 |2042 |2124 |  23 |  8 |   1 |   0 |-9.311559e+02 |      --      |    Inf | unknown
+  3.4s|     1 |     0 | 13435 |     - |    65M |   0 |2988 |2042 |2126 |  25 |  9 |   1 |   0 |-9.311556e+02 |      --      |    Inf | unknown
+  3.5s|     1 |     0 | 13459 |     - |    65M |   0 |2988 |2042 |2128 |  27 | 10 |   1 |   0 |-9.311548e+02 |      --      |    Inf | unknown
+  3.5s|     1 |     0 | 13466 |     - |    65M |   0 |2988 |2042 |2130 |  29 | 11 |   1 |   0 |-9.311517e+02 |      --      |    Inf | unknown
+  6.6s|     1 |     2 | 15227 |     - |    65M |   0 |2988 |2043 |2130 |  29 | 11 |   2 |  21 |-9.311517e+02 |      --      |    Inf | unknown
+ 42.7s|   200 |    37 | 29476 |  80.6 |    91M |  22 |2988 |2043 |2135 | 113 |  1 |   2 | 941 |-9.309379e+02 |      --      |    Inf | unknown
+ 71.0s|   400 |    71 | 44256 |  77.3 |    92M |  31 |2988 |2043 |2155 | 166 |  0 |   2 |1320 |-9.308449e+02 |      --      |    Inf | unknown
+ time | node  | left  |LP iter|LP it/n|mem/heur|mdpt |vars |cons |rows |cuts |sepa|confs|strbr|  dualbound   | primalbound  |  gap   | compl. 
+ 94.8s|   600 |    93 | 63956 |  84.4 |    96M |  35 |2988 |2043 |2151 | 226 |  0 |   2 |1474 |-9.306864e+02 |      --      |    Inf | unknown
+  121s|   800 |   111 | 80632 |  84.1 |    96M |  35 |2988 |2043 |2156 | 290 |  2 |   2 |1592 |-9.306656e+02 |      --      |    Inf | unknown
+  148s|  1000 |   121 | 94658 |  81.3 |   100M |  39 |2988 |2043 |2135 | 340 |  0 |   2 |1737 |-9.306092e+02 |      --      |    Inf | unknown
+  171s|  1200 |   133 |108137 |  79.0 |   101M |  42 |2988 |2043 |2158 | 394 |  1 |   2 |1783 |-9.306092e+02 |      --      |    Inf | unknown
+  195s|  1400 |   145 |126386 |  80.7 |   102M |  42 |2988 |2043 |2153 | 462 |  2 |   2 |1812 |-9.305807e+02 |      --      |    Inf | unknown
+  218s|  1600 |   155 |140085 |  79.2 |   102M |  42 |2988 |2043 |2157 | 504 |  0 |   2 |1892 |-9.305497e+02 |      --      |    Inf | unknown
+  242s|  1800 |   169 |149230 |  75.5 |   102M |  47 |2988 |2043 |2156 | 562 |  2 |   2 |1969 |-9.305439e+02 |      --      |    Inf | unknown
+  267s|  2000 |   181 |161794 |  74.2 |   104M |  47 |2988 |2043 |2143 | 624 |  0 |   2 |2096 |-9.305190e+02 |      --      |    Inf | unknown
+  294s|  2200 |   193 |177762 |  74.7 |   116M |  47 |2988 |2043 |2149 | 746 |  1 |   2 |2215 |-9.304579e+02 |      --      |    Inf | unknown
+  319s|  2400 |   203 |190212 |  73.7 |   121M |  47 |2988 |2043 |2139 | 826 |  0 |   2 |2333 |-9.304462e+02 |      --      |    Inf | unknown
+  345s|  2600 |   215 |202916 |  72.9 |   127M |  50 |2988 |2043 |2166 | 921 |  0 |   2 |2463 |-9.303823e+02 |      --      |    Inf | unknown
+  371s|  2800 |   227 |216068 |  72.4 |   128M |  50 |2988 |2043 |2145 |1025 |  0 |   2 |2554 |-9.303651e+02 |      --      |    Inf | unknown
+  397s|  3000 |   229 |227641 |  71.4 |   129M |  50 |2988 |2043 |2171 |1112 |  0 |   2 |2663 |-9.303280e+02 |      --      |    Inf | unknown
+  430s|  3200 |   223 |240591 |  71.0 |   129M |  50 |2988 |2043 |2146 |1221 |  0 |   2 |2801 |-9.303120e+02 |      --      |    Inf | unknown
+  464s|  3400 |   211 |249858 |  69.6 |   129M |  50 |2988 |2043 |2161 |1298 |  0 |   2 |2874 |-9.303120e+02 |      --      |    Inf | unknown
+ time | node  | left  |LP iter|LP it/n|mem/heur|mdpt |vars |cons |rows |cuts |sepa|confs|strbr|  dualbound   | primalbound  |  gap   | compl. 
+  496s|  3600 |   207 |260024 |  68.5 |   129M |  50 |2988 |2043 |2159 |1393 |  1 |   2 |2956 |-9.302590e+02 |      --      |    Inf | unknown
+  530s|  3800 |   207 |271129 |  67.8 |   129M |  50 |2988 |2043 |2165 |1521 |  0 |   2 |3036 |-9.302181e+02 |      --      |    Inf | unknown
+  555s|  4000 |   193 |282547 |  67.3 |   129M |  50 |2988 |2043 |2158 |1621 |  0 |   2 |3104 |-9.302023e+02 |      --      |    Inf | unknown
+  579s|  4200 |   179 |292650 |  66.5 |   130M |  50 |2988 |2043 |2150 |1727 |  0 |   2 |3146 |-9.301616e+02 |      --      |    Inf | unknown
+  608s|  4400 |   171 |301486 |  65.5 |   131M |  50 |2988 |2043 |2161 |1856 |  0 |   2 |3230 |-9.301386e+02 |      --      |    Inf | unknown
+  645s|  4600 |   161 |309136 |  64.3 |   131M |  50 |2988 |2042 |2146 |1960 |  0 |   2 |3367 |-9.301245e+02 |      --      |    Inf | unknown
+  673s|  4800 |   155 |318357 |  63.5 |   131M |  50 |2988 |2042 |2166 |2086 |  2 |   2 |3467 |-9.301065e+02 |      --      |    Inf | unknown
+  701s|  5000 |   129 |327764 |  62.9 |   131M |  50 |2988 |2042 |2158 |2226 |  1 |   2 |3519 |-9.300980e+02 |      --      |    Inf | unknown
+  728s|  5200 |   127 |336711 |  62.2 |   131M |  50 |2988 |2042 |2172 |2290 |  1 |   2 |3631 |-9.300596e+02 |      --      |    Inf | unknown
+  754s|  5400 |   107 |344559 |  61.3 |   131M |  50 |2988 |2042 |2157 |2405 |  1 |   2 |3688 |-9.300330e+02 |      --      |    Inf | unknown
+  780s|  5600 |    93 |352827 |  60.6 |   131M |  50 |2988 |2042 |2180 |2481 |  0 |   2 |3755 |-9.300191e+02 |      --      |    Inf | unknown
+  808s|  5800 |    87 |360237 |  59.8 |   131M |  50 |2988 |2042 |2166 |2554 |  1 |   2 |3854 |-9.300183e+02 |      --      |    Inf | unknown
+  837s|  6000 |    75 |368985 |  59.3 |   131M |  50 |2988 |2042 |2167 |2648 |  0 |   2 |3968 |-9.300153e+02 |      --      |    Inf | unknown
+  863s|  6200 |    73 |376431 |  58.6 |   131M |  50 |2988 |2042 |2172 |2702 |  1 |   2 |4057 |-9.300128e+02 |      --      |    Inf | unknown
+  889s|  6400 |    71 |382675 |  57.7 |   131M |  50 |2988 |2042 |2172 |2723 |  1 |   2 |4182 |-9.299913e+02 |      --      |    Inf | unknown
+ time | node  | left  |LP iter|LP it/n|mem/heur|mdpt |vars |cons |rows |cuts |sepa|confs|strbr|  dualbound   | primalbound  |  gap   | compl. 
+  915s|  6600 |    65 |387582 |  56.7 |   131M |  50 |2988 |2042 |2175 |2766 |  0 |   2 |4290 |-9.299913e+02 |      --      |    Inf | unknown
+  939s|  6800 |    61 |393470 |  55.9 |   131M |  50 |2988 |2042 |2163 |2807 |  1 |   2 |4338 |-9.299899e+02 |      --      |    Inf | unknown
+  963s|  7000 |    61 |398137 |  55.0 |   131M |  50 |2988 |2042 |2173 |2836 |  1 |   2 |4399 |-9.299753e+02 |      --      |    Inf | unknown
+  991s|  7200 |    55 |405628 |  54.5 |   131M |  50 |2988 |2042 |2176 |2882 |  1 |   2 |4462 |-9.299602e+02 |      --      |    Inf | unknown
+ 1017s|  7400 |    23 |411873 |  53.9 |   131M |  50 |2988 |2042 |2167 |2931 |  0 |   2 |4500 |-9.298732e+02 |      --      |    Inf | unknown
+
+SCIP Status        : problem is solved [infeasible]
+Solving Time (sec) : 1026.32
+Solving Nodes      : 7463
+Primal Bound       : +1.00000000000000e+20 (0 solutions)
+Dual Bound         : +1.00000000000000e+20
+Gap                : 0.00 %
+closing certificate file (wrote approx. 4441.8 MB)
+[b16_p1_vipr] Running viprcomp --soplex=off on b16_p1_vipr.vipr (4657.1 MB)...
+[b16_p1_vipr] viprcomp rc=0 (143.9s): [completion]
+
+Processing VAR section...
+
+Processing INT section...
+
+Processing OBJ section...
+
+Processing CON section...
+
+Processing RTP section...
+
+Processing SOL section... 
+
+reading took 0.053807 seconds (Wall Clock)
+
+Processing DER section... 
+Number of Derivations is 500202
+Available threads: 4
+
+processing file into memory took 28.493 seconds (Wall Clock)
+
+processing completion pipeline took 92.6471 seconds (Wall Clock)
+
+writing to file took 20.1449 seconds (Wall Clock)
+
+Completed 10974 out of 500202
+Completion of File successful!
+
+completing and printing took 141.326 seconds (Wall Clock)
+[b16_p1_vipr] Running viprchk on b16_p1_vipr_complete.vipr (5791.5 MB)...
+[b16_p1_vipr] viprchk rc=0 (756.48s): Certificate format version 1.0 mode: [optimized]
+
+Processing VAR section...
+
+Processing INT section...
+
+Processing OBJ section...
+
+Processing CON section...
+
+Processing RTP section...
+
+Need to verify infeasibility. 
+
+Processing SOL section...
+
+Processing DER section...
+numberOfDerivations = 500202
+Successfully verified infeasibility.
+
+Completed in 748.577 seconds (CPU)
+
+Warning: non-ascending indices for UnsplitNode44_11681. This may be intentional, but could also indicate an error.
+=== b16_p1_vipr DONE: status=infeasible nodes=7463 solve=1026.3s viprcomp=0 viprchk=0 ===

@@ -1,0 +1,340 @@
+=== s03_d0_e3 [PURE-BFS] | MPS=ns169_s03_d0_e3_rcf_up_cut.mps.gz | TL=14400s | target=-932.680000 ===
+BFS params applied: {'heuristics': 'OFF', 'nodeselection/bfs/stdpriority': 1000000, 'nodeselection/bfs/minplungedepth': 0, 'nodeselection/bfs/maxplungedepth': 0, 'nodeselection/bfs/maxplungequot': 0.0}
+original problem has 4222 variables (2069 bin, 0 int, 2153 cont) and 2782 constraints
+presolving (in exact solving mode):
+   (0.4s) running MILP presolver
+   (4.7s) MILP presolver (4 rounds): 0 aggregations, 290 fixings, 68 bound changes
+(round 1, medium)     290 del vars, 2782 del conss, 2590 add conss, 68 chg bounds, 0 chg sides, 0 chg coeffs, 0 upgd conss, 0 impls, 0 clqs, 0 implints
+   (4.8s) symmetry computation started: requiring (bin +, int +, cont +), (fixed: bin -, int -, cont -)
+   Symmetry detection interrupted: constraints of type exactlinear do not provide symmetry information.
+   If symmetries shall be detected, implement the CONSGETPERMSYMGRAPH callback.
+   (4.8s) could not compute symmetry
+presolving (2 rounds: 2 fast, 2 medium, 1 exhaustive):
+ 290 deleted vars, 2782 deleted constraints, 2590 added constraints, 68 tightened bounds, 0 added holes, 0 changed sides, 0 changed coefficients
+ 0 implications, 0 cliques, 0 implied integral variables (0 bin, 0 int, 0 cont)
+presolved problem has 3932 variables (1930 bin, 0 int, 2002 cont) and 2590 constraints
+   2590 constraints of type <exactlinear>
+Presolving Time: 4.64
+
+solving problem in exact solving mode
+
+ time | node  | left  |LP iter|LP it/n|mem/heur|mdpt |vars |cons |rows |cuts |sepa|confs|strbr|  dualbound   | primalbound  |  gap   | compl. 
+  7.6s|     1 |     0 | 10698 |     - |    70M |   0 |3932 |2590 |2590 |   0 |  0 |   0 |   0 |-9.347090e+02 |      --      |    Inf | unknown
+  7.8s|     1 |     0 | 10757 |     - |    71M |   0 |3932 |2590 |2592 |   2 |  1 |   0 |   0 |-9.345571e+02 |      --      |    Inf | unknown
+  8.0s|     1 |     0 | 10838 |     - |    74M |   0 |3932 |2590 |2595 |   5 |  2 |   0 |   0 |-9.344538e+02 |      --      |    Inf | unknown
+  8.2s|     1 |     0 | 10874 |     - |    76M |   0 |3932 |2590 |2597 |   7 |  3 |   0 |   0 |-9.344484e+02 |      --      |    Inf | unknown
+  8.3s|     1 |     0 | 10916 |     - |    77M |   0 |3932 |2590 |2601 |  11 |  4 |   0 |   0 |-9.343410e+02 |      --      |    Inf | unknown
+  8.6s|     1 |     0 | 10968 |     - |    86M |   0 |3932 |2590 |2605 |  15 |  5 |   0 |   0 |-9.343158e+02 |      --      |    Inf | unknown
+  8.8s|     1 |     0 | 10991 |     - |    88M |   0 |3932 |2590 |2608 |  18 |  6 |   0 |   0 |-9.343050e+02 |      --      |    Inf | unknown
+  9.2s|     1 |     0 | 11012 |     - |    95M |   0 |3932 |2590 |2610 |  20 |  7 |   0 |   0 |-9.342976e+02 |      --      |    Inf | unknown
+  9.5s|     1 |     0 | 11058 |     - |    98M |   0 |3932 |2590 |2612 |  22 |  8 |   0 |   0 |-9.342897e+02 |      --      |    Inf | unknown
+  9.6s|     1 |     0 | 11086 |     - |    99M |   0 |3932 |2590 |2614 |  24 |  9 |   0 |   0 |-9.342845e+02 |      --      |    Inf | unknown
+  9.9s|     1 |     0 | 11100 |     - |   104M |   0 |3932 |2590 |2617 |  27 | 10 |   0 |   0 |-9.342794e+02 |      --      |    Inf | unknown
+  9.9s|     1 |     0 | 11111 |     - |   105M |   0 |3932 |2590 |2620 |  30 | 11 |   0 |   0 |-9.342778e+02 |      --      |    Inf | unknown
+ 10.0s|     1 |     0 | 11116 |     - |   105M |   0 |3932 |2590 |2622 |  32 | 12 |   0 |   0 |-9.342772e+02 |      --      |    Inf | unknown
+ 10.0s|     1 |     0 | 11139 |     - |   105M |   0 |3932 |2590 |2625 |  35 | 13 |   0 |   0 |-9.342764e+02 |      --      |    Inf | unknown
+ 10.0s|     1 |     0 | 11145 |     - |   105M |   0 |3932 |2590 |2626 |  36 | 14 |   0 |   0 |-9.342760e+02 |      --      |    Inf | unknown
+ time | node  | left  |LP iter|LP it/n|mem/heur|mdpt |vars |cons |rows |cuts |sepa|confs|strbr|  dualbound   | primalbound  |  gap   | compl. 
+ 15.2s|     1 |     2 | 11145 |     - |   106M |   0 |3932 |2590 |2626 |  36 | 14 |   0 |  36 |-9.342760e+02 |      --      |    Inf | unknown
+ 74.2s|   200 |   137 | 43332 | 161.7 |   140M |  40 |3932 |2590 |2628 | 134 |  1 |   0 | 826 |-9.337764e+02 |      --      |    Inf | unknown
+  104s|   400 |   265 | 75072 | 160.2 |   146M |  43 |3932 |2590 |2627 | 227 |  1 |   0 | 987 |-9.334256e+02 |      --      |    Inf | unknown
+  138s|   600 |   385 |112452 | 169.1 |   154M |  44 |3932 |2590 |2645 | 391 |  1 |   0 |1110 |-9.332092e+02 |      --      |    Inf | unknown
+  158s|   800 |   537 |148545 | 172.0 |   159M |  46 |3932 |2590 |2640 | 452 |  1 |   0 |1181 |-9.330583e+02 |      --      |    Inf | unknown
+  181s|  1000 |   695 |176909 | 165.9 |   170M |  46 |3932 |2590 |2636 | 654 |  1 |   0 |1242 |-9.329846e+02 |      --      |    Inf | unknown
+  202s|  1200 |   839 |206014 | 162.5 |   172M |  50 |3932 |2590 |2653 | 813 |  1 |   0 |1298 |-9.329322e+02 |      --      |    Inf | unknown
+  225s|  1400 |   987 |230708 | 156.9 |   176M |  50 |3932 |2590 |2647 |1018 |  1 |   0 |1355 |-9.328957e+02 |      --      |    Inf | unknown
+  252s|  1600 |  1149 |261032 | 156.3 |   177M |  50 |3932 |2590 |2652 |1239 |  1 |   0 |1466 |-9.328644e+02 |      --      |    Inf | unknown
+  293s|  1800 |  1309 |306351 | 164.1 |   181M |  50 |3932 |2590 |2665 |1546 |  4 |   0 |1642 |-9.328340e+02 |      --      |    Inf | unknown
+  325s|  2000 |  1459 |348186 | 168.6 |   185M |  50 |3932 |2590 |2665 |1824 |  1 |   0 |1782 |-9.327896e+02 |      --      |    Inf | unknown
+  361s|  2200 |  1589 |388694 | 171.7 |   190M |  50 |3932 |2590 |2642 |2021 |  1 |   0 |1935 |-9.327571e+02 |      --      |    Inf | unknown
+  387s|  2400 |  1749 |422903 | 171.6 |   191M |  50 |3932 |2590 |2649 |2171 |  1 |   0 |2047 |-9.327298e+02 |      --      |    Inf | unknown
+  409s|  2600 |  1919 |449487 | 168.7 |   192M |  51 |3932 |2590 |2663 |2284 |  1 |   0 |2126 |-9.327001e+02 |      --      |    Inf | unknown
+[EVENT] s03_d0_e3 reached exact dual=-932.67817782 > -932.680000 at node 2775 -> clean interrupt!
+
+SCIP Status        : solving was interrupted [user interrupt]
+Solving Time (sec) : 431.90
+Solving Nodes      : 2775
+Primal Bound       : +1.00000000000000e+20 (0 solutions)
+Dual Bound         : -9.32678177820481e+02
+Gap                : infinite
+SCIP Status        : solving was interrupted [user interrupt]
+Total Time         :     432.29
+  solving          :     431.90
+  presolving       :       4.64 (included in solving)
+  reading          :       0.40
+  copying          :       0.00 (0 times copied the problem)
+Original Problem   :
+  Problem name     : NS169_S03_D0_E3
+  Variables        : 4222 (2069 binary, 0 integer, 2153 continuous)
+  Implied int vars : 0 (0 binary, 0 integer, 0 continuous)
+  Constraints      : 2782 initial, 2782 maximal
+  Objective        : minimize, 2068 non-zeros (abs.min = 0.005, abs.max = 72.529)
+Presolved Problem  :
+  Problem name     : t_NS169_S03_D0_E3
+  Variables        : 3932 (1930 binary, 0 integer, 2002 continuous)
+  Implied int vars : 0 (0 binary, 0 integer, 0 continuous)
+  Constraints      : 2590 initial, 2590 maximal
+  Objective        : minimize, 1934 non-zeros (abs.min = 0.005, abs.max = 72.529)
+  Nonzeros         : 24698 constraint, 0 clique table
+Presolvers         :   ExecTime  SetupTime  Calls  FixedVars   AggrVars   ChgTypes  ChgBounds   AddHoles    DelCons    AddCons   ChgSides   ChgCoefs
+  boundshift       :       0.00       0.00      0          0          0          0          0          0          0          0          0          0
+  convertinttobin  :       0.00       0.00      0          0          0          0          0          0          0          0          0          0
+  domcol           :       0.00       0.00      0          0          0          0          0          0          0          0          0          0
+  dualagg          :       0.00       0.00      0          0          0          0          0          0          0          0          0          0
+  dualcomp         :       0.00       0.00      0          0          0          0          0          0          0          0          0          0
+  dualinfer        :       0.00       0.00      0          0          0          0          0          0          0          0          0          0
+  dualsparsify     :       0.00       0.00      0          0          0          0          0          0          0          0          0          0
+  gateextraction   :       0.00       0.00      0          0          0          0          0          0          0          0          0          0
+  implics          :       0.00       0.00      0          0          0          0          0          0          0          0          0          0
+  implint          :       0.00       0.00      0          0          0          0          0          0          0          0          0          0
+  inttobinary      :       0.00       0.00      0          0          0          0          0          0          0          0          0          0
+  milp             :       4.63       0.00      1        290          0          0         68          0       2782       2590          0          0
+  qpkktref         :       0.00       0.00      0          0          0          0          0          0          0          0          0          0
+  redvub           :       0.00       0.00      0          0          0          0          0          0          0          0          0          0
+  sparsify         :       0.00       0.00      0          0          0          0          0          0          0          0          0          0
+  stuffing         :       0.00       0.00      0          0          0          0          0          0          0          0          0          0
+  trivial          :       0.00       0.00      0          0          0          0          0          0          0          0          0          0
+  tworowbnd        :       0.00       0.00      0          0          0          0          0          0          0          0          0          0
+  dualfix          :       0.00       0.00      0          0          0          0          0          0          0          0          0          0
+  genvbounds       :       0.00       0.00      0          0          0          0          0          0          0          0          0          0
+  probing          :       0.00       0.00      0          0          0          0          0          0          0          0          0          0
+  pseudoobj        :       0.00       0.00      0          0          0          0          0          0          0          0          0          0
+  symmetry         :       0.00       0.00      0          0          0          0          0          0          0          0          0          0
+  vbounds          :       0.00       0.00      0          0          0          0          0          0          0          0          0          0
+  benders          :       0.00       0.00      0          0          0          0          0          0          0          0          0          0
+  components       :       0.00       0.00      0          0          0          0          0          0          0          0          0          0
+  root node        :          -          -      -          0          -          -          0          -          -          -          -          -
+Constraints        :     Number  MaxNumber  #Separate #Propagate    #EnfoLP    #EnfoRelax  #EnfoPS    #Check   #ResProp    Cutoffs    DomReds       Cuts    Applied      Conss   Children
+  benderslp        :          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0
+  integral         :          0          0          0          0       2422          0          0          0          0          0          0          0          0          0       4844
+  exactsol         :          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0
+  exactlinear      :       2590       2590         14       7134          0          0          0          0          0          0      89692          0          0          0          0
+  benders          :          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0
+  fixedvar         :          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0
+  countsols        :          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0
+  components       :          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0
+Constraint Timings :  TotalTime  SetupTime   Separate  Propagate     EnfoLP     EnfoPS     EnfoRelax   Check    ResProp    SB-Prop
+  benderslp        :       0.00       0.00       0.00       0.00       0.00       0.00       0.00       0.00       0.00       0.00
+  integral         :     125.18       0.00       0.00       0.00     125.18       0.00       0.00       0.00       0.00       0.00
+  exactsol         :       0.00       0.00       0.00       0.00       0.00       0.00       0.00       0.00       0.00       0.00
+  exactlinear      :       1.56       0.02       0.10       1.44       0.00       0.00       0.00       0.00       0.00       0.00
+  benders          :       0.00       0.00       0.00       0.00       0.00       0.00       0.00       0.00       0.00       0.00
+  fixedvar         :       0.00       0.00       0.00       0.00       0.00       0.00       0.00       0.00       0.00       0.00
+  countsols        :       0.00       0.00       0.00       0.00       0.00       0.00       0.00       0.00       0.00       0.00
+  components       :       0.00       0.00       0.00       0.00       0.00       0.00       0.00       0.00       0.00       0.00
+Propagators        : #Propagate   #ResProp    Cutoffs    DomReds
+  dualfix          :          0          0          0          0
+  genvbounds       :          0          0          0          0
+  nlobbt           :          0          0          0          0
+  obbt             :          0          0          0          0
+  probing          :          0          0          0          0
+  pseudoobj        :          0          0          0          0
+  redcost          :          0          0          0          0
+  rootredcost      :          0          0          0          0
+  symmetry         :          0          0          0          0
+  vbounds          :          0          0          0          0
+Propagator Timings :  TotalTime  SetupTime   Presolve  Propagate    ResProp    SB-Prop
+  dualfix          :       0.00       0.00       0.00       0.00       0.00       0.00
+  genvbounds       :       0.00       0.00       0.00       0.00       0.00       0.00
+  nlobbt           :       0.00       0.00       0.00       0.00       0.00       0.00
+  obbt             :       0.00       0.00       0.00       0.00       0.00       0.00
+  probing          :       0.00       0.00       0.00       0.00       0.00       0.00
+  pseudoobj        :       0.00       0.00       0.00       0.00       0.00       0.00
+  redcost          :       0.00       0.00       0.00       0.00       0.00       0.00
+  rootredcost      :       0.00       0.00       0.00       0.00       0.00       0.00
+  symmetry         :       0.00       0.00       0.00       0.00       0.00       0.00
+  vbounds          :       0.00       0.00       0.00       0.00       0.00       0.00
+Conflict Analysis  :       Time      Calls    Success    DomReds  Conflicts   Literals    Reconvs ReconvLits   Dualrays   Nonzeros   LP Iters   (pool size: [--,--])
+  propagation      :       0.00          0          0          -          0        0.0          0        0.0          -          -          -
+  infeasible LP    :       1.83        353          0          -          0        0.0          0        0.0          0        0.0          0
+  bound exceed. LP :       0.00          0          0          -          0        0.0          0        0.0          0        0.0          0
+  strong branching :      31.54        858          0          -          0        0.0          0        0.0          -          -      68782
+  pseudo solution  :       0.00          0          0          -          0        0.0          0        0.0          -          -          -
+  applied globally :       0.00          -          -          0          0        0.0          -          -          0          -          -
+  applied locally  :          -          -          -          0          0        0.0          -          -          0          -          -
+Gen. Resolution CA :       Time      Calls    Success  Conflicts  LargeCoef  LongConfs    Length
+  propagation      :       0.00          0          0          0          0          0       0.0
+Separators         :   ExecTime  SetupTime      Calls  RootCalls    Cutoffs    DomReds  FoundCuts ViaPoolAdd  DirectAdd    Applied ViaPoolApp  DirectApp      Conss
+  cut pool         :       1.31          -        823         22          -          -       3199      32943          -          -          -          -          -    (maximal pool size:       1024)
+  aggregation      :       0.00       0.00          0          0          0          0          0          0          0          0          0          0          0
+  > cmir           :          -          -          -          -          -          -          -          0          0          0          0          0          -
+  > flowcover      :          -          -          -          -          -          -          -          0          0          0          0          0          -
+  > knapsackcover  :          -          -          -          -          -          -          -          0          0          0          0          0          -
+  cgmip            :       0.00       0.00          0          0          0          0          0          0          0          0          0          0          0
+  clique           :       0.00       0.00          0          0          0          0          0          0          0          0          0          0          0
+  closecuts        :       0.00       0.00          0          0          0          0          0          0          0          0          0          0          0
+  convexproj       :       0.00       0.00          0          0          0          0          0          0          0          0          0          0          0
+  disjunctive      :       0.00       0.00          0          0          0          0          0          0          0          0          0          0          0
+  eccuts           :       0.00       0.00          0          0          0          0          0          0          0          0          0          0          0
+  flower           :       0.00       0.00          0          0          0          0          0          0          0          0          0          0          0
+  gauge            :       0.00       0.00          0          0          0          0          0          0          0          0          0          0          0
+  gomory           :      18.60       0.00        175         10          0          0       2751      32943          0       2482       2482          0          0
+  > gomorymi       :          -          -          -          -          -          -          -      32943          0       2482       2482          0          -
+  > strongcg       :          -          -          -          -          -          -          -          0          0          0          0          0          -
+  impliedbounds    :       0.00       0.00          0          0          0          0          0          0          0          0          0          0          0
+  interminor       :       0.00       0.00          0          0          0          0          0          0          0          0          0          0          0
+  intobj           :       0.00       0.00          0          0          0          0          0          0          0          0          0          0          0
+  lagromory        :       0.00       0.00          0          0          0          0          0          0          0          0          0          0          0
+  mcf              :       0.00       0.00          0          0          0          0          0          0          0          0          0          0          0
+  minor            :       0.00       0.00          0          0          0          0          0          0          0          0          0          0          0
+  mixing           :       0.00       0.00          0          0          0          0          0          0          0          0          0          0          0
+  oddcycle         :       0.00       0.00          0          0          0          0          0          0          0          0          0          0          0
+  rapidlearning    :       0.00       0.00          0          0          0          0          0          0          0          0          0          0          0
+  rlt              :       0.00       0.00          0          0          0          0          0          0          0          0          0          0          0
+  zerohalf         :       0.00       0.00          0          0          0          0          0          0          0          0          0          0          0
+Cutselectors       :   ExecTime  SetupTime      Calls  RootCalls   Selected     Forced   Filtered  RootSelec   RootForc   RootFilt 
+  hybrid           :       0.30       0.00        695         14       2482          0      30461         36          0        687
+  ensemble         :       0.00       0.00          0          0          0          0          0          0          0          0
+  dynamic          :       0.00       0.00          0          0          0          0          0          0          0          0
+Pricers            :   ExecTime  SetupTime      Calls       Vars
+  problem variables:       0.00          -          0          0
+Branching Rules    :   ExecTime  SetupTime   BranchLP  BranchExt   BranchPS    Cutoffs    DomReds       Cuts      Conss   Children
+  allfullstrong    :       0.00       0.00          0          0          0          0          0          0          0          0
+  cloud            :       0.00       0.00          0          0          0          0          0          0          0          0
+  distribution     :       0.00       0.00          0          0          0          0          0          0          0          0
+  fullstrong       :       0.00       0.00          0          0          0          0          0          0          0          0
+  gomory           :       0.00       0.00          0          0          0          0          0          0          0          0
+  inference        :       0.00       0.00          0          0          0          0          0          0          0          0
+  leastinf         :       0.00       0.00          0          0          0          0          0          0          0          0
+  lookahead        :       0.00       0.00          0          0          0          0          0          0          0          0
+  mostinf          :       0.00       0.00          0          0          0          0          0          0          0          0
+  multaggr         :       0.00       0.00          0          0          0          0          0          0          0          0
+  nodereopt        :       0.00       0.00          0          0          0          0          0          0          0          0
+  pscost           :       0.00       0.00          0          0          0          0          0          0          0          0
+  random           :       0.00       0.00          0          0          0          0          0          0          0          0
+  relpscost        :     125.17       0.00       2422          0          0          0          0          0          0       4844
+  vanillafullstrong:       0.00       0.00          0          0          0          0          0          0          0          0
+Primal Heuristics  :   ExecTime  SetupTime      Calls      Found       Best
+  LP solutions     :       0.00          -          -          0          0
+  relax solutions  :       0.00          -          -          0          0
+  pseudo solutions :       0.00          -          -          0          0
+  strong branching :       0.00          -          -          0          0
+  actconsdiving    :       0.00       0.00          0          0          0
+  adaptivediving   :       0.00       0.00          0          0          0
+  alns             :       0.00       0.00          0          0          0
+  bound            :       0.00       0.00          0          0          0
+  clique           :       0.00       0.00          0          0          0
+  coefdiving       :       0.00       0.00          0          0          0
+  completesol      :       0.00       0.00          0          0          0
+  conflictdiving   :       0.00       0.00          0          0          0
+  crossover        :       0.00       0.00          0          0          0
+  dins             :       0.00       0.00          0          0          0
+  distributiondivin:       0.00       0.00          0          0          0
+  dks              :       0.00       0.00          0          0          0
+  dps              :       0.00       0.00          0          0          0
+  dualval          :       0.00       0.00          0          0          0
+  farkasdiving     :       0.00       0.00          0          0          0
+  feaspump         :       0.00       0.00          0          0          0
+  fixandinfer      :       0.00       0.00          0          0          0
+  fracdiving       :       0.00       0.00          0          0          0
+  gins             :       0.00       0.00          0          0          0
+  guideddiving     :       0.00       0.00          0          0          0
+  indicator        :       0.00       0.00          0          0          0
+  indicatordiving  :       0.00       0.00          0          0          0
+  intdiving        :       0.00       0.00          0          0          0
+  intshifting      :       0.00       0.00          0          0          0
+  linesearchdiving :       0.00       0.00          0          0          0
+  localbranching   :       0.00       0.00          0          0          0
+  locks            :       0.00       0.00          0          0          0
+  lpface           :       0.00       0.00          0          0          0
+  mpec             :       0.00       0.00          0          0          0
+  multistart       :       0.00       0.00          0          0          0
+  mutation         :       0.00       0.00          0          0          0
+  nlpdiving        :       0.00       0.00          0          0          0
+  objpscostdiving  :       0.00       0.00          0          0          0
+  octane           :       0.00       0.00          0          0          0
+  ofins            :       0.00       0.00          0          0          0
+  oneopt           :       0.00       0.00          0          0          0
+  padm             :       0.00       0.00          0          0          0
+  proximity        :       0.00       0.00          0          0          0
+  pscostdiving     :       0.00       0.00          0          0          0
+  randrounding     :       0.00       0.00          0          0          0
+  rens             :       0.00       0.00          0          0          0
+  reoptsols        :       0.00       0.00          0          0          0
+  repair           :       0.00       0.00          0          0          0
+  rins             :       0.00       0.00          0          0          0
+  rootsoldiving    :       0.00       0.00          0          0          0
+  rounding         :       0.00       0.00          0          0          0
+  scheduler        :       0.00       0.00          0          0          0
+  shiftandpropagate:       0.00       0.00          0          0          0
+  shifting         :       0.00       0.00          0          0          0
+  simplerounding   :       0.00       0.00          0          0          0
+  subnlp           :       0.00       0.00          0          0          0
+  trivial          :       0.00       0.00          0          0          0
+  trivialnegation  :       0.00       0.00          0          0          0
+  trustregion      :       0.00       0.00          0          0          0
+  trysol           :       0.00       0.00          0          0          0
+  twoopt           :       0.00       0.00          0          0          0
+  undercover       :       0.00       0.00          0          0          0
+  vbounds          :       0.00       0.00          0          0          0
+  veclendiving     :       0.00       0.00          0          0          0
+  zeroobj          :       0.00       0.00          0          0          0
+  zirounding       :       0.00       0.00          0          0          0
+  other solutions  :          -          -          -          0          -
+LNS (Scheduler)    :      Calls  SetupTime  SolveTime SolveNodes       Sols       Best       Exp3    Exp3-IX  EpsGreedy        UCB TgtFixRate  Opt  Inf Node Stal  Sol  Usr Othr Actv
+  rens             :          0       0.00       0.00          0          0          0    0.00000    0.12500   -1.00000    1.00000      0.900    0    0    0    0    0    0    0    1
+  rins             :          0       0.00       0.00          0          0          0    0.00000    0.12500   -1.00000    1.00000      0.900    0    0    0    0    0    0    0    1
+  mutation         :          0       0.00       0.00          0          0          0    0.00000    0.12500   -1.00000    1.00000      0.900    0    0    0    0    0    0    0    1
+  localbranching   :          0       0.00       0.00          0          0          0    0.00000    0.12500   -1.00000    1.00000      0.900    0    0    0    0    0    0    0    1
+  crossover        :          0       0.00       0.00          0          0          0    0.00000    0.12500   -1.00000    1.00000      0.900    0    0    0    0    0    0    0    1
+  proximity        :          0       0.00       0.00          0          0          0    0.00000    0.12500   -1.00000    1.00000      0.900    0    0    0    0    0    0    0    1
+  zeroobjective    :          0       0.00       0.00          0          0          0    0.00000    0.12500   -1.00000    1.00000      0.900    0    0    0    0    0    0    0    1
+  dins             :          0       0.00       0.00          0          0          0    0.00000    0.12500   -1.00000    1.00000      0.900    0    0    0    0    0    0    0    1
+  trustregion      :          0       0.00       0.00          0          0          0    0.00000    0.00000   -1.00000    1.00000      0.900    0    0    0    0    0    0    0    0
+LP                 :       Time      Calls Iterations  Iter/call   Iter/sec  Time-0-It Calls-0-It
+  primal LP        :       6.11       1570          0       0.00       0.00       6.11       1570
+  dual LP          :     154.82       6245     482296     138.95    3115.15       3.06       2774
+  lex dual LP      :       0.00          0          0       0.00          -
+  barrier LP       :       0.00          0          0       0.00          -       0.00          0
+  resolve instable :       0.00          0          0       0.00          -
+  diving/probing LP:       0.00          0          0       0.00          -
+  strong branching :      92.31       2196     263562     120.02    2855.15          -          -          0
+    (at root node) :          -         36       4530     125.83          -
+  conflict analysis:      26.50        858      68782      80.17    2595.30
+Safe Bounding      :       Time      Calls Iterations  Iter/call   Iter/sec     Nfails   AvgError   NObjlim  NObjlimF 
+  exact lp feas    :       3.22          1          0       0.00       0.00          0 1.1369e-13
+  feas failed      :       0.00          0 
+  exact lp infeas  :       0.00          0          0       0.00          0          -          -
+  inf failed       :       0.00          0 
+  boundshift feas  :      84.17       7108          -          -          -          0 1.7028e-11          0          0
+  boundshift infeas:       6.09        706          -          -          -          0          -
+  projshift  feas  :       0.56          0          -          -          -          0 0.0000e+00          0          0
+  projshift  infeas:       0.00          0          -          -          -          0          -
+Relaxators         :       Time      Calls    Cutoffs ImprBounds   ImprTime ReducedDom  Separated AddedConss
+  benders          :       0.00          0          0          0       0.00          0          0          0
+B&B Tree           :
+  number of runs   :          1
+  nodes            :       2775 (2422 internal, 353 leaves)
+  feasible leaves  :          0
+  infeas. leaves   :        353
+  objective leaves :          0
+  nodes (total)    :       2775 (2422 internal, 353 leaves)
+  nodes left       :       2070
+  max depth        :         52
+  max depth (total):         52
+  backtracks       :       2768 (99.7%)
+  early backtracks :          0 (0.0%)
+  nodes exc. ref.  :          0 (0.0%)
+  delayed cutoffs  :          0
+  repropagations   :          0 (0 domain reductions, 0 cutoffs)
+  avg switch length:      19.52
+  switching time   :      28.25
+Root Node          :
+  First LP value   : -9.34708994039403e+02
+  First LP Iters   :      10698 (3947.74 Iter/sec)
+  First LP Time    :       2.71
+  Final Dual Bound : -9.34275978092387e+02
+  Final Root Iters :      11145
+  Root LP Estimate : -9.32416611119853e+02
+Solution           :
+  Solutions found  :          0 (0 improvements)
+  Primal Bound     :          -
+  Dual Bound       : -9.32678177820481e+02
+  Gap              :   infinite
+  Exact Prim. Bound: +infinity
+  Exact Dual Bound : -1025490501486550487/1099511627776000
+Integrals          :      Total       Avg%
+  primal-dual      :   43189.55     100.00
+  primal-ref       :          -          - (not evaluated)
+  dual-ref         :          -          - (not evaluated)
+=== s03_d0_e3 DONE: status=userinterrupt dual=-932.67817782 nodes=2775 time=431.9s target_hit=True ===

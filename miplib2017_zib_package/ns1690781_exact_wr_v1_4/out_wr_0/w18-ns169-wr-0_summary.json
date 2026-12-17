@@ -1,0 +1,68 @@
+{
+  "kernel": "w18-ns169-wr-0",
+  "splits": [
+    "s08_q0",
+    "s08_q1",
+    "s08_q2",
+    "s08_q3"
+  ],
+  "target_db": -932.59,
+  "wall_seconds": 21665.54,
+  "min_dual": -933.0193866918415,
+  "infeasible_count": 0,
+  "target_hit_count": 1,
+  "results": [
+    {
+      "tag": "s08_q0",
+      "mps": "ns169_s08_q0_rcf_up_cut.mps.gz",
+      "status": "timelimit",
+      "dual": -932.7590755659403,
+      "primal": 1e+20,
+      "nsols": 0,
+      "nodes": 266741,
+      "time_s": 21600.07,
+      "target_db": -932.59,
+      "eventhdlr_active": true,
+      "target_hit": false
+    },
+    {
+      "tag": "s08_q1",
+      "mps": "ns169_s08_q1_rcf_up_cut.mps.gz",
+      "status": "timelimit",
+      "dual": -932.6342668394225,
+      "primal": 1e+20,
+      "nsols": 0,
+      "nodes": 249619,
+      "time_s": 21600.08,
+      "target_db": -932.59,
+      "eventhdlr_active": true,
+      "target_hit": false
+    },
+    {
+      "tag": "s08_q2",
+      "mps": "ns169_s08_q2_rcf_up_cut.mps.gz",
+      "status": "timelimit",
+      "dual": -933.0193866918415,
+      "primal": 1e+20,
+      "nsols": 0,
+      "nodes": 257887,
+      "time_s": 21600.17,
+      "target_db": -932.59,
+      "eventhdlr_active": true,
+      "target_hit": false
+    },
+    {
+      "tag": "s08_q3",
+      "mps": "ns169_s08_q3_rcf_up_cut.mps.gz",
+      "status": "userinterrupt",
+      "dual": -932.5899852342826,
+      "primal": 1e+20,
+      "nsols": 0,
+      "nodes": 244800,
+      "time_s": 18481.17,
+      "target_db": -932.59,
+      "eventhdlr_active": true,
+      "target_hit": true
+    }
+  ]
+}

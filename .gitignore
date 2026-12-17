@@ -19,6 +19,7 @@ verify_*_c99
 *.so
 *.dylib
 *.log
+!miplib2017_zib_package/ns1690781_exact_wr_v1_4/**/*.log
 *.tmp
 .DS_Store
 Thumbs.db

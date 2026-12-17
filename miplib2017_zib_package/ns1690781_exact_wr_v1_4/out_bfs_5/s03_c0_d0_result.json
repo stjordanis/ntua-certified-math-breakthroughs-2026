@@ -1,0 +1,21 @@
+{
+  "tag": "s03_c0_d0",
+  "mode": "pure_bfs",
+  "mps": "ns169_s03_c0_d0_rcf_up_cut.mps.gz",
+  "status": "timelimit",
+  "dual": -932.753513543111,
+  "primal": 1e+20,
+  "nsols": 0,
+  "nodes": 103810,
+  "time_s": 14400.01,
+  "target_db": -932.68,
+  "bfs_params": {
+    "heuristics": "OFF",
+    "nodeselection/bfs/stdpriority": 1000000,
+    "nodeselection/bfs/minplungedepth": 0,
+    "nodeselection/bfs/maxplungedepth": 0,
+    "nodeselection/bfs/maxplungequot": 0.0
+  },
+  "eventhdlr_active": true,
+  "target_hit": false
+}

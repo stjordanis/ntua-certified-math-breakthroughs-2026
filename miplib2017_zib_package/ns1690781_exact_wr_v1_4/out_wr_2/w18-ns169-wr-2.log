@@ -1,0 +1,89 @@
+[{"stream_name":"stdout","time":1.079258544,"data":"Found dataset dir: /kaggle/input/datasets/stjordanis/w18-ns169-data, CPUs=4, SPLITS=['s02_b0', 's02_b1', 's11_b0', 's11_b1']\n"}
+,{"stream_name":"stderr","time":1.406096464,"data":"/kaggle/src/script.py:57: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.\n"}
+,{"stream_name":"stderr","time":1.406122394,"data":"  tf.extractall(MPS_ROOT)\n"}
+,{"stream_name":"stdout","time":1.466162521,"data":"[   0.4s] RUN: bash -lc curl -Ls https://micro.mamba.pm/api/micromamba/linux-64/latest | tar -xvj -C /tmp/mm bin/micromamba\n"}
+,{"stream_name":"stdout","time":3.016985545,"data":"bin/micromamba\n"}
+,{"stream_name":"stdout","time":3.863753238,"data":"[   2.8s] RUN: /tmp/mm/bin/micromamba create -y -p /tmp/scip10 -c conda-forge --override-channels python=3.11 scip=10.0.* pyscipopt\u003e=6.0 soplex gmp mpfr zlib\n"}
+,{"stream_name":"stdout","time":13.412650393,"data":"\n"}
+,{"stream_name":"stdout","time":13.412678423,"data":"=== LAUNCHING 4 PARALLEL SCIP 10.0.3 EXACT WORKERS FOR ['s02_b0', 's02_b1', 's11_b0', 's11_b1'] ===\n"}
+,{"stream_name":"stdout","time":13.413084133,"data":"[  12.3s] RUN: /tmp/scip10/bin/python -u /tmp/w18_w18-ns169-wr-2/worker_wr.py {\"tag\": \"s02_b0\", \"mps\": \"/tmp/w18_w18-ns169-wr-2/data/mps_wr_splits/ns169_s02_b0_rcf_up_cut.mps.gz\", \"tl\": 21600.0, \"target_db\": -932.59, \"out_json\": \"/kaggle/working/s02_b0_result.json\"}\n"}
+,{"stream_name":"stdout","time":13.414530293,"data":"[  12.3s] RUN: /tmp/scip10/bin/python -u /tmp/w18_w18-ns169-wr-2/worker_wr.py {\"tag\": \"s02_b1\", \"mps\": \"/tmp/w18_w18-ns169-wr-2/data/mps_wr_splits/ns169_s02_b1_rcf_up_cut.mps.gz\", \"tl\": 21600.0, \"target_db\": -932.59, \"out_json\": \"/kaggle/working/s02_b1_result.json\"}\n"}
+,{"stream_name":"stdout","time":13.416186414,"data":"[  12.3s] RUN: /tmp/scip10/bin/python -u /tmp/w18_w18-ns169-wr-2/worker_wr.py {\"tag\": \"s11_b0\", \"mps\": \"/tmp/w18_w18-ns169-wr-2/data/mps_wr_splits/ns169_s11_b0_rcf_up_cut.mps.gz\", \"tl\": 21600.0, \"target_db\": -932.59, \"out_json\": \"/kaggle/working/s11_b0_result.json\"}\n"}
+,{"stream_name":"stdout","time":13.416228514,"data":"[  12.3s] RUN: /tmp/scip10/bin/python -u /tmp/w18_w18-ns169-wr-2/worker_wr.py {\"tag\": \"s11_b1\", \"mps\": \"/tmp/w18_w18-ns169-wr-2/data/mps_wr_splits/ns169_s11_b1_rcf_up_cut.mps.gz\", \"tl\": 21600.0, \"target_db\": -932.59, \"out_json\": \"/kaggle/working/s11_b1_result.json\"}\n"}
+,{"stream_name":"stdout","time":21651.020402094,"data":"\n"}
+,{"stream_name":"stdout","time":21651.020668464,"data":"=== w18-ns169-wr-2 COMPLETE ===\n"}
+,{"stream_name":"stdout","time":21651.020675794,"data":"{\n"}
+,{"stream_name":"stdout","time":21651.020680124,"data":"  \"kernel\": \"w18-ns169-wr-2\",\n"}
+,{"stream_name":"stdout","time":21651.020684444,"data":"  \"splits\": [\n"}
+,{"stream_name":"stdout","time":21651.020688464,"data":"    \"s02_b0\",\n"}
+,{"stream_name":"stdout","time":21651.020692614,"data":"    \"s02_b1\",\n"}
+,{"stream_name":"stdout","time":21651.020696634,"data":"    \"s11_b0\",\n"}
+,{"stream_name":"stdout","time":21651.020704544,"data":"    \"s11_b1\"\n"}
+,{"stream_name":"stdout","time":21651.020709404,"data":"  ],\n"}
+,{"stream_name":"stdout","time":21651.020712784,"data":"  \"target_db\": -932.59,\n"}
+,{"stream_name":"stdout","time":21651.020718034,"data":"  \"wall_seconds\": 21649.95,\n"}
+,{"stream_name":"stdout","time":21651.020722654,"data":"  \"min_dual\": -932.9945384600753,\n"}
+,{"stream_name":"stdout","time":21651.020728544,"data":"  \"infeasible_count\": 0,\n"}
+,{"stream_name":"stdout","time":21651.020733234,"data":"  \"target_hit_count\": 0,\n"}
+,{"stream_name":"stdout","time":21651.020738064,"data":"  \"results\": [\n"}
+,{"stream_name":"stdout","time":21651.020765624,"data":"    {\n"}
+,{"stream_name":"stdout","time":21651.020769014,"data":"      \"tag\": \"s02_b0\",\n"}
+,{"stream_name":"stdout","time":21651.020772084,"data":"      \"mps\": \"ns169_s02_b0_rcf_up_cut.mps.gz\",\n"}
+,{"stream_name":"stdout","time":21651.020775004,"data":"      \"status\": \"timelimit\",\n"}
+,{"stream_name":"stdout","time":21651.020777944,"data":"      \"dual\": -932.8556511042767,\n"}
+,{"stream_name":"stdout","time":21651.020780804,"data":"      \"primal\": 1e+20,\n"}
+,{"stream_name":"stdout","time":21651.020783644,"data":"      \"nsols\": 0,\n"}
+,{"stream_name":"stdout","time":21651.020786454,"data":"      \"nodes\": 379917,\n"}
+,{"stream_name":"stdout","time":21651.020789324,"data":"      \"time_s\": 21600.01,\n"}
+,{"stream_name":"stdout","time":21651.020792264,"data":"      \"target_db\": -932.59,\n"}
+,{"stream_name":"stdout","time":21651.020795414,"data":"      \"eventhdlr_active\": true,\n"}
+,{"stream_name":"stdout","time":21651.020798654,"data":"      \"target_hit\": false\n"}
+,{"stream_name":"stdout","time":21651.020801644,"data":"    },\n"}
+,{"stream_name":"stdout","time":21651.020804564,"data":"    {\n"}
+,{"stream_name":"stdout","time":21651.020806474,"data":"      \"tag\": \"s02_b1\",\n"}
+,{"stream_name":"stdout","time":21651.020809364,"data":"      \"mps\": \"ns169_s02_b1_rcf_up_cut.mps.gz\",\n"}
+,{"stream_name":"stdout","time":21651.020812934,"data":"      \"status\": \"timelimit\",\n"}
+,{"stream_name":"stdout","time":21651.020816324,"data":"      \"dual\": -932.6189903962957,\n"}
+,{"stream_name":"stdout","time":21651.020819894,"data":"      \"primal\": 1e+20,\n"}
+,{"stream_name":"stdout","time":21651.020823144,"data":"      \"nsols\": 0,\n"}
+,{"stream_name":"stdout","time":21651.020826594,"data":"      \"nodes\": 349914,\n"}
+,{"stream_name":"stdout","time":21651.020829924,"data":"      \"time_s\": 21600.01,\n"}
+,{"stream_name":"stdout","time":21651.020833484,"data":"      \"target_db\": -932.59,\n"}
+,{"stream_name":"stdout","time":21651.020837014,"data":"      \"eventhdlr_active\": true,\n"}
+,{"stream_name":"stdout","time":21651.020839904,"data":"      \"target_hit\": false\n"}
+,{"stream_name":"stdout","time":21651.020842784,"data":"    },\n"}
+,{"stream_name":"stdout","time":21651.020845714,"data":"    {\n"}
+,{"stream_name":"stdout","time":21651.020848344,"data":"      \"tag\": \"s11_b0\",\n"}
+,{"stream_name":"stdout","time":21651.020851154,"data":"      \"mps\": \"ns169_s11_b0_rcf_up_cut.mps.gz\",\n"}
+,{"stream_name":"stdout","time":21651.020854064,"data":"      \"status\": \"timelimit\",\n"}
+,{"stream_name":"stdout","time":21651.020856854,"data":"      \"dual\": -932.9945384600753,\n"}
+,{"stream_name":"stdout","time":21651.020859664,"data":"      \"primal\": 1e+20,\n"}
+,{"stream_name":"stdout","time":21651.020862474,"data":"      \"nsols\": 0,\n"}
+,{"stream_name":"stdout","time":21651.020865204,"data":"      \"nodes\": 226968,\n"}
+,{"stream_name":"stdout","time":21651.020867954,"data":"      \"time_s\": 21600.31,\n"}
+,{"stream_name":"stdout","time":21651.020870734,"data":"      \"target_db\": -932.59,\n"}
+,{"stream_name":"stdout","time":21651.020873484,"data":"      \"eventhdlr_active\": true,\n"}
+,{"stream_name":"stdout","time":21651.020876234,"data":"      \"target_hit\": false\n"}
+,{"stream_name":"stdout","time":21651.020878974,"data":"    },\n"}
+,{"stream_name":"stdout","time":21651.020881644,"data":"    {\n"}
+,{"stream_name":"stdout","time":21651.020884304,"data":"      \"tag\": \"s11_b1\",\n"}
+,{"stream_name":"stdout","time":21651.020887054,"data":"      \"mps\": \"ns169_s11_b1_rcf_up_cut.mps.gz\",\n"}
+,{"stream_name":"stdout","time":21651.020894764,"data":"      \"status\": \"timelimit\",\n"}
+,{"stream_name":"stdout","time":21651.020905054,"data":"      \"dual\": -932.6813959146588,\n"}
+,{"stream_name":"stdout","time":21651.020908404,"data":"      \"primal\": 1e+20,\n"}
+,{"stream_name":"stdout","time":21651.020911594,"data":"      \"nsols\": 0,\n"}
+,{"stream_name":"stdout","time":21651.020914984,"data":"      \"nodes\": 488143,\n"}
+,{"stream_name":"stdout","time":21651.020918314,"data":"      \"time_s\": 21600.01,\n"}
+,{"stream_name":"stdout","time":21651.020921414,"data":"      \"target_db\": -932.59,\n"}
+,{"stream_name":"stdout","time":21651.020924694,"data":"      \"eventhdlr_active\": true,\n"}
+,{"stream_name":"stdout","time":21651.020928034,"data":"      \"target_hit\": false\n"}
+,{"stream_name":"stdout","time":21651.020931214,"data":"    }\n"}
+,{"stream_name":"stdout","time":21651.020933984,"data":"  ]\n"}
+,{"stream_name":"stdout","time":21651.020936664,"data":"}\n"}
+,{"stream_name":"stderr","time":21653.881072228,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":21653.881127038,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":21654.257012796,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":21654.257046736,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":21656.595008195,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":21657.850901537,"data":"[NbConvertApp] Writing 302052 bytes to __results__.html\n"}
+]

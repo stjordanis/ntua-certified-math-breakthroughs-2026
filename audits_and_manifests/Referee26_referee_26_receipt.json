@@ -1,0 +1,206 @@
+{
+  "generated_utc": "2026-12-17T22:54:11.917269+00:00",
+  "wave": "wave18_20261216",
+  "referee": "Wave-18 Independent Hostile Soundness Referee #26 (MIPLIB Referee #10C)",
+  "target_instance": "ns1690781 (MIPLIB 2017 open-v31)",
+  "target_dir": "outputs/wave18_20261216/miplib_closer_c/ns169_closure6_kaggle",
+  "verdict": "SOUND_VERIFIED",
+  "blocking_defects_count": 0,
+  "non_blocking_advisories_count": 5,
+  "isolation_and_hygiene": {
+    "closer_c_dir_read_only_verified": true,
+    "closer_c_manifest_sha256_post_audit": "68644ab22f7fcdd890711dc7f4503c366f8699e13a768d2d36fdce2be2e86289",
+    "closer_c_scripts_imported": 0,
+    "referee_scripts_assert_count": 0,
+    "referee_scripts_sec_violations": 0,
+    "python_optimize_O_verified": true,
+    "wsl_sequential_only": true,
+    "wsl_rss_cap_mb": 2048.0,
+    "peak_wsl_rss_mb_by_phase": {
+      "check_1_2_raw_primal_1404": 979.1,
+      "check_3_box16_and_live_pure_python_vipr": 230.9,
+      "check_4_box15_world_record": 86.7,
+      "check_5_closer_c_master_rerun_O": 987.2,
+      "check_6_41_hostile_probes_O": 1152.9
+    },
+    "max_wsl_rss_mb_overall": 1152.9,
+    "forbidden_resources_touched": false,
+    "probes_sandbox_cleaned": true
+  },
+  "checks_summary": {
+    "check_1_raw_mps_primal_cutoff": "PASS",
+    "check_2_global_1404_partition": "PASS",
+    "check_3_box16_vipr_16_of_16_plus_5_of_5_live_pure_python_vipr": "PASS",
+    "check_4_box15_exact_world_record_dual": "PASS",
+    "check_5_ast_manifest_42_of_42_and_live_O_rerun": "PASS",
+    "check_6_hostile_mutation_probes_41_of_41": "PASS",
+    "check_7_epistemic_honesty_zero_leak_cleanroom": "PASS",
+    "check_8_final_verdict_and_report": "PASS"
+  },
+  "verified_exact_mathematics": {
+    "raw_mps_sha256": "73491752fd5ef563322b8a26c4040b1925c80b56e8ef33f76c9c19e362b693e1",
+    "primal_exact_z_star": "-738552211289458219712349696281/794389343834921233334000000",
+    "primal_float": -929.7106224059996,
+    "primal_violations": {
+      "rows": 0,
+      "bounds": 0,
+      "integrality": 0
+    },
+    "cutoff_exact": "-9297106224059/10000000000",
+    "cutoff_minus_z_star_exact": "395499428974469613647/3971946719174606166670000000000",
+    "z_star_strictly_lt_cutoff_minimization": true,
+    "opening_boxes_total": 1404,
+    "opening_boxes_refuted_by_1402_archive": 1402,
+    "opening_boxes_refuted_total_viprchk_and_lp": 1403,
+    "box16_leaves_verified": 16,
+    "box16_truth_table": "512/512 (2^9, 0 gaps, 0 overlaps, verified from actual disk MPS)",
+    "box16_hierarchy_rcf_fixings_exact": 17878,
+    "box16_leaf_rcf_fixings_exact": 13853,
+    "box16_total_unpresolved_nodes": 128136,
+    "box16_total_vipr_derivations": 8133272,
+    "box16_total_complete_vipr_bytes": 99383168694,
+    "box16_live_pure_python_vipr_verified": "5/5 archived .vipr.gz (9,139/9,139 derivations, 100% verbatim MPS match)",
+    "box15_shard_truth_table": "510/510 (0 gaps, 0 overlaps, COV_T1 all-zero infeasibility proved from raw MPS)",
+    "box15_base_rcf_fixings_exact": 1650,
+    "box15_split_rcf_fixings_exact": 4081,
+    "box15_active_leaves": 37,
+    "box15_shards_exact_infeasible_below_cutoff": [
+      "S14",
+      "S15"
+    ],
+    "box15_shards_beating_llm4mip": "16/16",
+    "global_exact_dual_world_record": "-512749152876815431/549755813888000",
+    "global_exact_dual_float": -932.6852757600417,
+    "global_bottleneck": "S03/s03_b1",
+    "llm4mip_oct2026_float": "-932.721305",
+    "margin_over_llm4mip_exact": "495182103426321/13743895347200000",
+    "margin_over_llm4mip_float": 0.03602923995832105,
+    "global_gap_abs": 2.974653354042106,
+    "global_gap_rel_pct": 0.31995
+  },
+  "check_5_and_7_results": {
+    "verifiers_ast_audited": 10,
+    "verifier_asserts_total": 0,
+    "verifier_sec_violations_total": 0,
+    "manifest_artifacts_verified": "42/42",
+    "closer_c_master_live_rerun_rc": 0,
+    "closer_c_master_live_rerun_s": 72.1,
+    "closer_c_master_live_rerun_matches_archived_receipt": true,
+    "files_scanned_for_secrets": 322,
+    "secret_hits": 0,
+    "jl_files_in_c6": 0,
+    "dataset_pkg_is_private": true,
+    "manifest_contains_js_source": false
+  },
+  "check_6_hostile_probes": {
+    "clean_control_passed": true,
+    "total_probes": 41,
+    "referee26_rejected": 41,
+    "closer_c_unmodified_rejected_rc_nonzero": 35,
+    "closer_c_verdict_downgrade_probe": "P28",
+    "closer_c_blind_spot_probes": [
+      "P28",
+      "P37",
+      "P38",
+      "P39",
+      "P40",
+      "P41"
+    ]
+  },
+  "non_blocking_advisories": [
+    {
+      "id": "ADV-01",
+      "probes": [
+        "P38",
+        "P28"
+      ],
+      "file": "verify_ns169_closure6_all.py:L233-260",
+      "summary": "Bind Box 15 logs to exact MPS filename and original variable/constraint dimensions, and cross-check Exact Dual Bound against printed 15-digit Dual Bound."
+    },
+    {
+      "id": "ADV-02",
+      "probes": [
+        "P37"
+      ],
+      "file": "verify_ns169_closure6_all.py:L161-219",
+      "summary": "Parse raw Box 16 *_vipr_full.log files (not just summary JSON) to assert presolving (0 rounds) and 0 presolve deletions/modifications."
+    },
+    {
+      "id": "ADV-03",
+      "probes": [
+        "P41"
+      ],
+      "file": "verify_b16_{p0,q0,r0_r1}_4way.py, verify_wr_{splits,final4}.py, verify_s03_final4.py",
+      "summary": "Verify full row-matrix, objective, integrality, and UP-bound equivalence of emitted leaf .mps.gz files against raw ns1690781.mps.gz (not just SHA + R_CUTOFF), and enforce explicit .denominator == 1 checks instead of int(frac * D_A)."
+    },
+    {
+      "id": "ADV-04",
+      "probes": [
+        "P28",
+        "P39"
+      ],
+      "file": "verify_ns169_closure6_all.py:L453-511",
+      "summary": "Add --require-world-record and --check-manifest CLI flags so world-record regressions and manifest.json tampering exit non-zero."
+    },
+    {
+      "id": "ADV-05",
+      "probes": [],
+      "file": "verify_ns169_closure6_all.py:L9; NS169_CLOSURE6_REPORT.md; dataset_pkg/; build_*.py",
+      "summary": "Fix docstring typo (10/1024 -> 9/512); exclude private dataset_pkg/jordansolver_code.tgz, push_dataset.sh, and 5 local-path helper scripts from any public release; convert 7 internal [local-file-uri]/ links in report to relative paths prior to external publication."
+    }
+  ],
+  "referee_artifacts": {
+    "audit_01_02_raw_primal_1404.py": {
+      "bytes": 34824,
+      "sha256": "253c50230faaa795080eeeedf462bfe5117a7e72aedc528359774c8e3d8460a5"
+    },
+    "audit_01_02_result.json": {
+      "bytes": 2441,
+      "sha256": "549e3e1e4aad4dfd8d97d269ac5d1cea3001dbcbf7e58606766e77faace7ae60"
+    },
+    "audit_03_box16_vipr.py": {
+      "bytes": 46499,
+      "sha256": "fa6979a489d90344e5c483d08bf82b3ca2f13d151f5e31143a13d75a829ccaa2"
+    },
+    "audit_03_result.json": {
+      "bytes": 12367,
+      "sha256": "f881c4b890c08f77a5b8e3725eda597d9e781ec170152834d57155ac76374c06"
+    },
+    "audit_04_box15_world_record.py": {
+      "bytes": 25337,
+      "sha256": "24026d56a63c11ce41a49ac838e30b7bc89284d13510723cb7f9ca1a11a60641"
+    },
+    "audit_04_result.json": {
+      "bytes": 32352,
+      "sha256": "3235435499d1fdf8a9a6be2ce0d9ab47366f5ab887952438ae19bfc98aedc085"
+    },
+    "audit_05_07_ast_manifest_cleanroom.py": {
+      "bytes": 13056,
+      "sha256": "87d907ba5f79b9e224d23fb2eefc2e8e5bbc10a4731814c8391a65dc166a114a"
+    },
+    "audit_05_07_result.json": {
+      "bytes": 2863,
+      "sha256": "829c8f39b72dd610a9b3d09b8cd0de81b2f9463a9e942932267e070ce63d9a8c"
+    },
+    "audit_06_hostile_probes.py": {
+      "bytes": 39105,
+      "sha256": "f42af56c415879c939b489bf23cfa7631b8bd6e88be01ececc633c98245aeacb"
+    },
+    "audit_06_result.json": {
+      "bytes": 18042,
+      "sha256": "6af9d6323317da720ede89fc5af37c88028eec8f79fbff9743c349383bb2aeab"
+    },
+    "build_receipt.py": {
+      "bytes": 9053,
+      "sha256": "58716be1bf09646c3747fcda3915ce8e04542821992c89755831d8e1b7e95ac1"
+    },
+    "closer_c_master_rerun.json": {
+      "bytes": 38338,
+      "sha256": "dd9f57c1cfbb9fae6d354ea437d54bc8adf698b27e2153dfdf1e649924f0d6d6"
+    },
+    "REFEREE_26_NS169_AUDIT_REPORT.md": {
+      "bytes": 27043,
+      "sha256": "e60effd06bf6e2ff57f5c9b8797c7c86821852d91c45bb0df3f5f1fad44a6e7c"
+    }
+  }
+}

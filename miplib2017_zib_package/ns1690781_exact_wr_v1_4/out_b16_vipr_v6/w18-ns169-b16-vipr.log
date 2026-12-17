@@ -1,0 +1,244 @@
+[{"stream_name":"stderr","time":2.647621472,"data":"/kaggle/src/script.py:63: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.\n"}
+,{"stream_name":"stderr","time":2.647761818,"data":"  tf.extractall(MPS_ROOT)\n"}
+,{"stream_name":"stdout","time":3.197612027,"data":"[   1.3s] RUN: bash -lc curl -Ls https://micro.mamba.pm/api/micromamba/linux-64/latest | tar -xvj -C /tmp/mm bin/micromamba\n"}
+,{"stream_name":"stdout","time":4.21586682,"data":"bin/micromamba\n"}
+,{"stream_name":"stdout","time":6.001522557,"data":"[   4.1s] RUN: /tmp/mm/bin/micromamba create -y -p /tmp/scip10 -c conda-forge --override-channels python=3.11 scip=10.0.* pyscipopt\u003e=6.0 soplex tbb-devel gmp mpfr zlib libboost-headers\n"}
+,{"stream_name":"stdout","time":25.086514796,"data":"[  23.2s] RUN: git clone --depth 1 https://github.com/scipopt/vipr.git /tmp/w18_b16_v6/vipr_src\n"}
+,{"stream_name":"stderr","time":25.186980683,"data":"Cloning into '/tmp/w18_b16_v6/vipr_src'...\n"}
+,{"stream_name":"stdout","time":26.119637826,"data":"[  24.2s] RUN: cmake /tmp/w18_b16_v6/vipr_src/code -DCMAKE_PREFIX_PATH=/tmp/scip10 -DCMAKE_EXE_LINKER_FLAGS=-L/tmp/scip10/lib -Wl,-rpath,/tmp/scip10/lib -DVIPRCOMP=off -DCMAKE_BUILD_TYPE=Release\n"}
+,{"stream_name":"stdout","time":28.676335667,"data":"[  26.7s] RUN: make -j4\n"}
+,{"stream_name":"stdout","time":37.197465781,"data":"[  35.3s] RUN: g++ -O3 -std=c++14 -DSOPLEX_WITH_GMP -DVIPR_HAVE_SOPLEX=1 /tmp/w18_b16_v6/vipr_src/code/viprcomp.cpp -I/tmp/w18_b16_v6/vipr_bld_chk -I/tmp/scip10/include -L/tmp/scip10/lib -Wl,-rpath,/tmp/scip10/lib -lsoplexshared -lmpfr -lgmpxx -lgmp -lz -ltbb -lpthread -o /tmp/w18_b16_v6/vipr_bld_chk/viprcomp\n"}
+,{"stream_name":"stdout","time":241.388572792,"data":"BUILT BOTH: viprchk=/tmp/w18_b16_v6/vipr_bld_chk/viprchk AND viprcomp=/tmp/w18_b16_v6/vipr_bld_chk/viprcomp!\n"}
+,{"stream_name":"stdout","time":241.389288733,"data":"[ 239.5s] RUN: /tmp/w18_b16_v6/vipr_bld_chk/viprcomp --soplex=off /tmp/w18_b16_v6/smoke_weak.vipr\n"}
+,{"stream_name":"stdout","time":241.458222493,"data":"[ 239.5s] RUN: /tmp/w18_b16_v6/vipr_bld_chk/viprchk /tmp/w18_b16_v6/smoke_weak_complete.vipr\n"}
+,{"stream_name":"stdout","time":241.462329015,"data":"SMOKE viprcomp+viprchk PASSED: {\n"}
+,{"stream_name":"stdout","time":241.462355384,"data":"  \"viprcomp_rc\": 0,\n"}
+,{"stream_name":"stdout","time":241.462362992,"data":"  \"viprcomp_out\": \".000127 seconds (Wall Clock)\\n\\nProcessing DER section... \\nNumber of Derivations is 11\\nAvailable threads: 4\\n\\nprocessing file into memory took 6.8e-05 seconds (Wall Clock)\\n\\nprocessing completion pipeline took 0.001679 seconds (Wall Clock)\\n\\nwriting to file took 8.7e-05 seconds (Wall Clock)\\n\\nCompleted 3 out of 11\\nCompletion of File successful!\\n\\ncompleting and printing took 0.002439 seconds (Wall Clock)\",\n"}
+,{"stream_name":"stdout","time":241.462373462,"data":"  \"viprchk_rc\": 0,\n"}
+,{"stream_name":"stdout","time":241.46237867,"data":"  \"viprchk_out\": \"ection...\\n\\nProcessing INT section...\\n\\nProcessing OBJ section...\\n\\nProcessing CON section...\\n\\nProcessing RTP section...\\n\\nNeed to verify infeasibility. \\n\\nProcessing SOL section...\\n\\nProcessing DER section...\\nnumberOfDerivations = 11\\nSuccessfully verified infeasibility.\\n\\nCompleted in 0.00022 seconds (CPU)\\n\\nWarning: non-ascending indices for A1. This may be intentional, but could also indicate an error.\"\n"}
+,{"stream_name":"stdout","time":241.462469072,"data":"}\n"}
+,{"stream_name":"stdout","time":241.463131483,"data":"[ 239.5s] RUN: /tmp/scip10/bin/python -u /tmp/w18_b16_v6/worker_vipr_full.py {\"tag\": \"b16_p3_vipr\", \"mps\": \"/tmp/w18_b16_v6/data/mps_rcf_up_cut/ns169_b16_p3_rcf_up_cut.mps.gz\", \"tl\": 2400.0, \"out_dir\": \"/tmp/w18_b16_v6/run_b16_p3\", \"viprchk_bin\": \"/tmp/w18_b16_v6/vipr_bld_chk/viprchk\", \"viprcomp_bin\": \"/tmp/w18_b16_v6/vipr_bld_chk/viprcomp\", \"archive_gz_max_mb\": 400.0}\n"}
+,{"stream_name":"stdout","time":988.630225356,"data":"[ 986.7s] RUN: /tmp/scip10/bin/python -u /tmp/w18_b16_v6/worker_vipr_full.py {\"tag\": \"b16_q0_r3_vipr\", \"mps\": \"/tmp/w18_b16_v6/data/mps_b16_q0_4way/ns169_b16_q0_r3_rcf_up_cut.mps.gz\", \"tl\": 2400.0, \"out_dir\": \"/tmp/w18_b16_v6/run_b16_q0_r3\", \"viprchk_bin\": \"/tmp/w18_b16_v6/vipr_bld_chk/viprchk\", \"viprcomp_bin\": \"/tmp/w18_b16_v6/vipr_bld_chk/viprcomp\", \"archive_gz_max_mb\": 400.0}\n"}
+,{"stream_name":"stdout","time":989.801370504,"data":"[ 987.9s] RUN: /tmp/scip10/bin/python -u /tmp/w18_b16_v6/worker_vipr_full.py {\"tag\": \"b16_q0_r2_vipr\", \"mps\": \"/tmp/w18_b16_v6/data/mps_b16_q0_4way/ns169_b16_q0_r2_rcf_up_cut.mps.gz\", \"tl\": 2400.0, \"out_dir\": \"/tmp/w18_b16_v6/run_b16_q0_r2\", \"viprchk_bin\": \"/tmp/w18_b16_v6/vipr_bld_chk/viprchk\", \"viprcomp_bin\": \"/tmp/w18_b16_v6/vipr_bld_chk/viprcomp\", \"archive_gz_max_mb\": 400.0}\n"}
+,{"stream_name":"stdout","time":4841.640249683,"data":"[4839.7s] RUN: /tmp/scip10/bin/python -u /tmp/w18_b16_v6/worker_vipr_full.py {\"tag\": \"b16_q0_r1_vipr\", \"mps\": \"/tmp/w18_b16_v6/data/mps_b16_q0_4way/ns169_b16_q0_r1_rcf_up_cut.mps.gz\", \"tl\": 3600.0, \"out_dir\": \"/tmp/w18_b16_v6/run_b16_q0_r1\", \"viprchk_bin\": \"/tmp/w18_b16_v6/vipr_bld_chk/viprchk\", \"viprcomp_bin\": \"/tmp/w18_b16_v6/vipr_bld_chk/viprcomp\", \"archive_gz_max_mb\": 400.0}\n"}
+,{"stream_name":"stdout","time":8590.45386062,"data":"[8588.5s] RUN: /tmp/scip10/bin/python -u /tmp/w18_b16_v6/worker_vipr_full.py {\"tag\": \"b16_q0_r0_vipr\", \"mps\": \"/tmp/w18_b16_v6/data/mps_b16_q0_4way/ns169_b16_q0_r0_rcf_up_cut.mps.gz\", \"tl\": 3600.0, \"out_dir\": \"/tmp/w18_b16_v6/run_b16_q0_r0\", \"viprchk_bin\": \"/tmp/w18_b16_v6/vipr_bld_chk/viprchk\", \"viprcomp_bin\": \"/tmp/w18_b16_v6/vipr_bld_chk/viprcomp\", \"archive_gz_max_mb\": 400.0}\n"}
+,{"stream_name":"stdout","time":12314.296887556,"data":"[12312.4s] RUN: /tmp/scip10/bin/python -u /tmp/w18_b16_v6/worker_vipr_full.py {\"tag\": \"b16_p0_q3_vipr\", \"mps\": \"/tmp/w18_b16_v6/data/mps_b16_p0_4way/ns169_b16_p0_q3_rcf_up_cut.mps.gz\", \"tl\": 2400.0, \"out_dir\": \"/tmp/w18_b16_v6/run_b16_p0_q3\", \"viprchk_bin\": \"/tmp/w18_b16_v6/vipr_bld_chk/viprchk\", \"viprcomp_bin\": \"/tmp/w18_b16_v6/vipr_bld_chk/viprcomp\", \"archive_gz_max_mb\": 400.0}\n"}
+,{"stream_name":"stdout","time":14068.467511007,"data":"[14066.5s] RUN: /tmp/scip10/bin/python -u /tmp/w18_b16_v6/worker_vipr_full.py {\"tag\": \"b16_p1_vipr\", \"mps\": \"/tmp/w18_b16_v6/data/mps_rcf_up_cut/ns169_b16_p1_rcf_up_cut.mps.gz\", \"tl\": 2400.0, \"out_dir\": \"/tmp/w18_b16_v6/run_b16_p1\", \"viprchk_bin\": \"/tmp/w18_b16_v6/vipr_bld_chk/viprchk\", \"viprcomp_bin\": \"/tmp/w18_b16_v6/vipr_bld_chk/viprcomp\", \"archive_gz_max_mb\": 400.0}\n"}
+,{"stream_name":"stdout","time":16040.727093543,"data":"[16038.8s] RUN: /tmp/scip10/bin/python -u /tmp/w18_b16_v6/worker_vipr_full.py {\"tag\": \"b16_p0_q2_vipr\", \"mps\": \"/tmp/w18_b16_v6/data/mps_b16_p0_4way/ns169_b16_p0_q2_rcf_up_cut.mps.gz\", \"tl\": 3000.0, \"out_dir\": \"/tmp/w18_b16_v6/run_b16_p0_q2\", \"viprchk_bin\": \"/tmp/w18_b16_v6/vipr_bld_chk/viprchk\", \"viprcomp_bin\": \"/tmp/w18_b16_v6/vipr_bld_chk/viprcomp\", \"archive_gz_max_mb\": 400.0}\n"}
+,{"stream_name":"stdout","time":19699.227161748,"data":"[19697.3s] RUN: /tmp/scip10/bin/python -u /tmp/w18_b16_v6/worker_vipr_full.py {\"tag\": \"b16_p0_q1_vipr\", \"mps\": \"/tmp/w18_b16_v6/data/mps_b16_p0_4way/ns169_b16_p0_q1_rcf_up_cut.mps.gz\", \"tl\": 4200.0, \"out_dir\": \"/tmp/w18_b16_v6/run_b16_p0_q1\", \"viprchk_bin\": \"/tmp/w18_b16_v6/vipr_bld_chk/viprchk\", \"viprcomp_bin\": \"/tmp/w18_b16_v6/vipr_bld_chk/viprcomp\", \"archive_gz_max_mb\": 400.0}\n"}
+,{"stream_name":"stdout","time":25442.190911901,"data":"[25440.3s] RUN: /tmp/scip10/bin/python -u /tmp/w18_b16_v6/worker_vipr_full.py {\"tag\": \"b16_p2_vipr\", \"mps\": \"/tmp/w18_b16_v6/data/mps_rcf_up_cut/ns169_b16_p2_rcf_up_cut.mps.gz\", \"tl\": 4800.0, \"out_dir\": \"/tmp/w18_b16_v6/run_b16_p2\", \"viprchk_bin\": \"/tmp/w18_b16_v6/vipr_bld_chk/viprchk\", \"viprcomp_bin\": \"/tmp/w18_b16_v6/vipr_bld_chk/viprcomp\", \"archive_gz_max_mb\": 400.0}\n"}
+,{"stream_name":"stdout","time":31662.618829787,"data":"\n"}
+,{"stream_name":"stdout","time":31662.621164269,"data":"=== BOX (16, 10, 3) ALL-10 UNPRESOLVED VIPRCOMP+VIPRCHK COMPLETE ===\n"}
+,{"stream_name":"stdout","time":31662.621228016,"data":"{\n"}
+,{"stream_name":"stdout","time":31662.621233523,"data":"  \"wall_seconds\": 31660.68,\n"}
+,{"stream_name":"stdout","time":31662.621237287,"data":"  \"smoke_viprcomp\": {\n"}
+,{"stream_name":"stdout","time":31662.621240997,"data":"    \"viprcomp_rc\": 0,\n"}
+,{"stream_name":"stdout","time":31662.621270319,"data":"    \"viprcomp_out\": \".000127 seconds (Wall Clock)\\n\\nProcessing DER section... \\nNumber of Derivations is 11\\nAvailable threads: 4\\n\\nprocessing file into memory took 6.8e-05 seconds (Wall Clock)\\n\\nprocessing completion pipeline took 0.001679 seconds (Wall Clock)\\n\\nwriting to file took 8.7e-05 seconds (Wall Clock)\\n\\nCompleted 3 out of 11\\nCompletion of File successful!\\n\\ncompleting and printing took 0.002439 seconds (Wall Clock)\",\n"}
+,{"stream_name":"stdout","time":31662.62128044,"data":"    \"viprchk_rc\": 0,\n"}
+,{"stream_name":"stdout","time":31662.621285966,"data":"    \"viprchk_out\": \"ection...\\n\\nProcessing INT section...\\n\\nProcessing OBJ section...\\n\\nProcessing CON section...\\n\\nProcessing RTP section...\\n\\nNeed to verify infeasibility. \\n\\nProcessing SOL section...\\n\\nProcessing DER section...\\nnumberOfDerivations = 11\\nSuccessfully verified infeasibility.\\n\\nCompleted in 0.00022 seconds (CPU)\\n\\nWarning: non-ascending indices for A1. This may be intentional, but could also indicate an error.\"\n"}
+,{"stream_name":"stdout","time":31662.62129453,"data":"  },\n"}
+,{"stream_name":"stdout","time":31662.621299884,"data":"  \"leaves_viprchk_rc0\": 8,\n"}
+,{"stream_name":"stdout","time":31662.621305158,"data":"  \"leaves_total\": 10,\n"}
+,{"stream_name":"stdout","time":31662.621310078,"data":"  \"results\": [\n"}
+,{"stream_name":"stdout","time":31662.621315628,"data":"    {\n"}
+,{"stream_name":"stdout","time":31662.621321084,"data":"      \"tag\": \"b16_p3_vipr\",\n"}
+,{"stream_name":"stdout","time":31662.621326772,"data":"      \"mps\": \"ns169_b16_p3_rcf_up_cut.mps.gz\",\n"}
+,{"stream_name":"stdout","time":31662.621331971,"data":"      \"mps_sha256\": \"0abe651877109afd7f77444b16fcb069c4fec9a1784a119baa7fcb5738b88ed9\",\n"}
+,{"stream_name":"stdout","time":31662.62133717,"data":"      \"status\": \"infeasible\",\n"}
+,{"stream_name":"stdout","time":31662.621342156,"data":"      \"dual\": 1e+20,\n"}
+,{"stream_name":"stdout","time":31662.621346966,"data":"      \"nodes\": 2317,\n"}
+,{"stream_name":"stdout","time":31662.621351861,"data":"      \"solve_time_s\": 347.58,\n"}
+,{"stream_name":"stdout","time":31662.621356714,"data":"      \"raw_vipr_bytes\": 1756781225,\n"}
+,{"stream_name":"stdout","time":31662.621361733,"data":"      \"complete_vipr_bytes\": 2511728002,\n"}
+,{"stream_name":"stdout","time":31662.621366744,"data":"      \"complete_vipr_sha256\": \"f87cdb9e067490deb3ffc959519df95f899feeba24c8882b58a05addb28ebab1\",\n"}
+,{"stream_name":"stdout","time":31662.621371766,"data":"      \"viprcomp_s\": 84.38,\n"}
+,{"stream_name":"stdout","time":31662.621415228,"data":"      \"viprcomp_rc\": 0,\n"}
+,{"stream_name":"stdout","time":31662.621432122,"data":"      \"viprcomp_out\": \"] [completion]\\n\\nProcessing VAR section...\\n\\nProcessing INT section...\\n\\nProcessing OBJ section...\\n\\nProcessing CON section...\\n\\nProcessing RTP section...\\n\\nProcessing SOL section... \\n\\nreading took 0.04835 seconds (Wall Clock)\\n\\nProcessing DER section... \\nNumber of Derivations is 152399\\nAvailable threads: 4\\n\\nprocessing file into memory took 15.3533 seconds (Wall Clock)\\n\\nprocessing completion pipeline took 58.803 seconds (Wall Clock)\\n\\nwriting to file took 9.10647 seconds (Wall Clock)\\n\\nCompleted 7366 out of 152399\\nCompletion of File successful!\\n\\ncompleting and printing took 83.2692 seconds (Wall Clock)\",\n"}
+,{"stream_name":"stdout","time":31662.621457644,"data":"      \"viprchk_s\": 303.27,\n"}
+,{"stream_name":"stdout","time":31662.621461917,"data":"      \"viprchk_rc\": 0,\n"}
+,{"stream_name":"stdout","time":31662.621465883,"data":"      \"viprchk_out\": \"Certificate format version 1.0 mode: [optimized]\\n\\nProcessing VAR section...\\n\\nProcessing INT section...\\n\\nProcessing OBJ section...\\n\\nProcessing CON section...\\n\\nProcessing RTP section...\\n\\nNeed to verify infeasibility. \\n\\nProcessing SOL section...\\n\\nProcessing DER section...\\nnumberOfDerivations = 152399\\nSuccessfully verified infeasibility.\\n\\nCompleted in 301.589 seconds (CPU)\\n\\nWarning: non-ascending indices for UnsplitNode75_13874. This may be intentional, but could also indicate an error.\",\n"}
+,{"stream_name":"stdout","time":31662.621472403,"data":"      \"archived_gz\": null\n"}
+,{"stream_name":"stdout","time":31662.6214762,"data":"    },\n"}
+,{"stream_name":"stdout","time":31662.621480048,"data":"    {\n"}
+,{"stream_name":"stdout","time":31662.621484144,"data":"      \"tag\": \"b16_q0_r3_vipr\",\n"}
+,{"stream_name":"stdout","time":31662.621488278,"data":"      \"mps\": \"ns169_b16_q0_r3_rcf_up_cut.mps.gz\",\n"}
+,{"stream_name":"stdout","time":31662.62149255,"data":"      \"mps_sha256\": \"381e5532ed5000f0bcffbb5f1928f66629c177e415fbe7cf6fc4643afaaa778b\",\n"}
+,{"stream_name":"stdout","time":31662.621497478,"data":"      \"status\": \"infeasible\",\n"}
+,{"stream_name":"stdout","time":31662.621502251,"data":"      \"dual\": 1e+20,\n"}
+,{"stream_name":"stdout","time":31662.621507149,"data":"      \"nodes\": 1,\n"}
+,{"stream_name":"stdout","time":31662.621512275,"data":"      \"solve_time_s\": 0.3,\n"}
+,{"stream_name":"stdout","time":31662.621517179,"data":"      \"raw_vipr_bytes\": 743999,\n"}
+,{"stream_name":"stdout","time":31662.621521213,"data":"      \"complete_vipr_bytes\": 794260,\n"}
+,{"stream_name":"stdout","time":31662.621525439,"data":"      \"complete_vipr_sha256\": \"c85f7b09fbf8a91a2d7ace394064b100f8cb6bd5ce3fc3cd7936452b53d35e76\",\n"}
+,{"stream_name":"stdout","time":31662.621529704,"data":"      \"viprcomp_s\": 0.12,\n"}
+,{"stream_name":"stdout","time":31662.621533618,"data":"      \"viprcomp_rc\": 0,\n"}
+,{"stream_name":"stdout","time":31662.621537611,"data":"      \"viprcomp_out\": \"e: [debug] [completion]\\n\\nProcessing VAR section...\\n\\nProcessing INT section...\\n\\nProcessing OBJ section...\\n\\nProcessing CON section...\\n\\nProcessing RTP section...\\n\\nProcessing SOL section... \\n\\nreading took 0.078531 seconds (Wall Clock)\\n\\nProcessing DER section... \\nNumber of Derivations is 3\\nAvailable threads: 4\\n\\nprocessing file into memory took 4.1e-05 seconds (Wall Clock)\\n\\nprocessing completion pipeline took 0.000824 seconds (Wall Clock)\\n\\nwriting to file took 3.4e-05 seconds (Wall Clock)\\n\\nCompleted 0 out of 3\\nCompletion of File successful!\\n\\ncompleting and printing took 0.001242 seconds (Wall Clock)\",\n"}
+,{"stream_name":"stdout","time":31662.621544803,"data":"      \"viprchk_s\": 0.06,\n"}
+,{"stream_name":"stdout","time":31662.621548753,"data":"      \"viprchk_rc\": 0,\n"}
+,{"stream_name":"stdout","time":31662.621553319,"data":"      \"viprchk_out\": \"Certificate format version 1.0 mode: [optimized]\\n\\nProcessing VAR section...\\n\\nProcessing INT section...\\n\\nProcessing OBJ section...\\n\\nProcessing CON section...\\n\\nProcessing RTP section...\\n\\nNeed to verify infeasibility. \\n\\nProcessing SOL section...\\n\\nProcessing DER section...\\nnumberOfDerivations = 3\\nSuccessfully verified infeasibility.\\n\\nCompleted in 0.047206 seconds (CPU)\",\n"}
+,{"stream_name":"stdout","time":31662.621565373,"data":"      \"archived_gz\": \"b16_q0_r3_vipr_complete_verified.vipr.gz\",\n"}
+,{"stream_name":"stdout","time":31662.621569907,"data":"      \"archived_gz_bytes\": 179536,\n"}
+,{"stream_name":"stdout","time":31662.621573884,"data":"      \"archived_gz_sha256\": \"bb4dc676b13630ba5bf9dc2a9ae7d1b9978c8587025653778faa3e1834971ce1\"\n"}
+,{"stream_name":"stdout","time":31662.621578084,"data":"    },\n"}
+,{"stream_name":"stdout","time":31662.621582201,"data":"    {\n"}
+,{"stream_name":"stdout","time":31662.621585973,"data":"      \"tag\": \"b16_q0_r2_vipr\",\n"}
+,{"stream_name":"stdout","time":31662.621589945,"data":"      \"mps\": \"ns169_b16_q0_r2_rcf_up_cut.mps.gz\",\n"}
+,{"stream_name":"stdout","time":31662.621594069,"data":"      \"mps_sha256\": \"f9522474c86712a7403b70a2fc23cf24e19a2caad376ed5ef6e4adc613786106\",\n"}
+,{"stream_name":"stdout","time":31662.621598714,"data":"      \"status\": \"infeasible\",\n"}
+,{"stream_name":"stdout","time":31662.621603294,"data":"      \"dual\": 1e+20,\n"}
+,{"stream_name":"stdout","time":31662.621607644,"data":"      \"nodes\": 14409,\n"}
+,{"stream_name":"stdout","time":31662.621611461,"data":"      \"solve_time_s\": 1937.8,\n"}
+,{"stream_name":"stdout","time":31662.62161519,"data":"      \"raw_vipr_bytes\": 9389038175,\n"}
+,{"stream_name":"stdout","time":31662.621618854,"data":"      \"complete_vipr_bytes\": 11658940388,\n"}
+,{"stream_name":"stdout","time":31662.62162313,"data":"      \"complete_vipr_sha256\": \"1abe249290c95809a8fc0746625930067279d88270526935885e5aa72302a49d\",\n"}
+,{"stream_name":"stdout","time":31662.621627221,"data":"      \"viprcomp_s\": 297.81,\n"}
+,{"stream_name":"stdout","time":31662.62163086,"data":"      \"viprcomp_rc\": 0,\n"}
+,{"stream_name":"stdout","time":31662.621635204,"data":"      \"viprcomp_out\": \"completion]\\n\\nProcessing VAR section...\\n\\nProcessing INT section...\\n\\nProcessing OBJ section...\\n\\nProcessing CON section...\\n\\nProcessing RTP section...\\n\\nProcessing SOL section... \\n\\nreading took 0.049713 seconds (Wall Clock)\\n\\nProcessing DER section... \\nNumber of Derivations is 885367\\nAvailable threads: 4\\n\\nprocessing file into memory took 46.7157 seconds (Wall Clock)\\n\\nprocessing completion pipeline took 202.422 seconds (Wall Clock)\\n\\nwriting to file took 44.4689 seconds (Wall Clock)\\n\\nCompleted 19650 out of 885367\\nCompletion of File successful!\\n\\ncompleting and printing took 293.651 seconds (Wall Clock)\",\n"}
+,{"stream_name":"stdout","time":31662.621641804,"data":"      \"viprchk_s\": 1508.37,\n"}
+,{"stream_name":"stdout","time":31662.62164574,"data":"      \"viprchk_rc\": 0,\n"}
+,{"stream_name":"stdout","time":31662.621651344,"data":"      \"viprchk_out\": \"Certificate format version 1.0 mode: [optimized]\\n\\nProcessing VAR section...\\n\\nProcessing INT section...\\n\\nProcessing OBJ section...\\n\\nProcessing CON section...\\n\\nProcessing RTP section...\\n\\nNeed to verify infeasibility. \\n\\nProcessing SOL section...\\n\\nProcessing DER section...\\nnumberOfDerivations = 885367\\nSuccessfully verified infeasibility.\\n\\nCompleted in 1500.17 seconds (CPU)\\n\\nWarning: non-ascending indices for UnsplitNode88_15043. This may be intentional, but could also indicate an error.\",\n"}
+,{"stream_name":"stdout","time":31662.621667502,"data":"      \"archived_gz\": null\n"}
+,{"stream_name":"stdout","time":31662.621671828,"data":"    },\n"}
+,{"stream_name":"stdout","time":31662.621675436,"data":"    {\n"}
+,{"stream_name":"stdout","time":31662.621759142,"data":"      \"tag\": \"b16_q0_r1_vipr\",\n"}
+,{"stream_name":"stdout","time":31662.621765842,"data":"      \"mps\": \"ns169_b16_q0_r1_rcf_up_cut.mps.gz\",\n"}
+,{"stream_name":"stdout","time":31662.621770643,"data":"      \"mps_sha256\": \"4e76ec75de8bad21c378a7805e395af9d424d6c32d99cb79e4763604d98d07c8\",\n"}
+,{"stream_name":"stdout","time":31662.621775693,"data":"      \"status\": \"timelimit\",\n"}
+,{"stream_name":"stdout","time":31662.621780333,"data":"      \"dual\": -929.9819903882837,\n"}
+,{"stream_name":"stdout","time":31662.621785016,"data":"      \"nodes\": 26924,\n"}
+,{"stream_name":"stdout","time":31662.62178938,"data":"      \"solve_time_s\": 3600.02,\n"}
+,{"stream_name":"stdout","time":31662.621793277,"data":"      \"raw_vipr_bytes\": 15264481022,\n"}
+,{"stream_name":"stdout","time":31662.62180459,"data":"      \"complete_vipr_bytes\": null,\n"}
+,{"stream_name":"stdout","time":31662.621808982,"data":"      \"complete_vipr_sha256\": null,\n"}
+,{"stream_name":"stdout","time":31662.621813873,"data":"      \"viprcomp_s\": null,\n"}
+,{"stream_name":"stdout","time":31662.621817981,"data":"      \"viprcomp_rc\": null,\n"}
+,{"stream_name":"stdout","time":31662.621821858,"data":"      \"viprcomp_out\": null,\n"}
+,{"stream_name":"stdout","time":31662.621826261,"data":"      \"viprchk_s\": null,\n"}
+,{"stream_name":"stdout","time":31662.621830853,"data":"      \"viprchk_rc\": null,\n"}
+,{"stream_name":"stdout","time":31662.621835372,"data":"      \"viprchk_out\": null,\n"}
+,{"stream_name":"stdout","time":31662.621839553,"data":"      \"archived_gz\": null\n"}
+,{"stream_name":"stdout","time":31662.621843356,"data":"    },\n"}
+,{"stream_name":"stdout","time":31662.621846998,"data":"    {\n"}
+,{"stream_name":"stdout","time":31662.621850716,"data":"      \"tag\": \"b16_q0_r0_vipr\",\n"}
+,{"stream_name":"stdout","time":31662.621854843,"data":"      \"mps\": \"ns169_b16_q0_r0_rcf_up_cut.mps.gz\",\n"}
+,{"stream_name":"stdout","time":31662.621859235,"data":"      \"mps_sha256\": \"d91c0244be39b4940eef13a9f0b37d4fe1cafa1f93513d1806a69601c3eda226\",\n"}
+,{"stream_name":"stdout","time":31662.62186329,"data":"      \"status\": \"timelimit\",\n"}
+,{"stream_name":"stdout","time":31662.621867273,"data":"      \"dual\": -930.1236232891674,\n"}
+,{"stream_name":"stdout","time":31662.621871218,"data":"      \"nodes\": 23468,\n"}
+,{"stream_name":"stdout","time":31662.6218753,"data":"      \"solve_time_s\": 3600.05,\n"}
+,{"stream_name":"stdout","time":31662.621879175,"data":"      \"raw_vipr_bytes\": 14288043042,\n"}
+,{"stream_name":"stdout","time":31662.62188316,"data":"      \"complete_vipr_bytes\": null,\n"}
+,{"stream_name":"stdout","time":31662.621887384,"data":"      \"complete_vipr_sha256\": null,\n"}
+,{"stream_name":"stdout","time":31662.621891481,"data":"      \"viprcomp_s\": null,\n"}
+,{"stream_name":"stdout","time":31662.62189511,"data":"      \"viprcomp_rc\": null,\n"}
+,{"stream_name":"stdout","time":31662.621901001,"data":"      \"viprcomp_out\": null,\n"}
+,{"stream_name":"stdout","time":31662.62190468,"data":"      \"viprchk_s\": null,\n"}
+,{"stream_name":"stdout","time":31662.621908592,"data":"      \"viprchk_rc\": null,\n"}
+,{"stream_name":"stdout","time":31662.621914676,"data":"      \"viprchk_out\": null,\n"}
+,{"stream_name":"stdout","time":31662.621918736,"data":"      \"archived_gz\": null\n"}
+,{"stream_name":"stdout","time":31662.621922501,"data":"    },\n"}
+,{"stream_name":"stdout","time":31662.621926713,"data":"    {\n"}
+,{"stream_name":"stdout","time":31662.621930862,"data":"      \"tag\": \"b16_p0_q3_vipr\",\n"}
+,{"stream_name":"stdout","time":31662.621935159,"data":"      \"mps\": \"ns169_b16_p0_q3_rcf_up_cut.mps.gz\",\n"}
+,{"stream_name":"stdout","time":31662.621991126,"data":"      \"mps_sha256\": \"e9f26a619d197ed06875cfaccf52bde3ae876b16bfd5edc51886c25d316af1ef\",\n"}
+,{"stream_name":"stdout","time":31662.621997143,"data":"      \"status\": \"infeasible\",\n"}
+,{"stream_name":"stdout","time":31662.622001409,"data":"      \"dual\": 1e+20,\n"}
+,{"stream_name":"stdout","time":31662.622005258,"data":"      \"nodes\": 6327,\n"}
+,{"stream_name":"stdout","time":31662.622009113,"data":"      \"solve_time_s\": 813.31,\n"}
+,{"stream_name":"stdout","time":31662.622013056,"data":"      \"raw_vipr_bytes\": 3974584634,\n"}
+,{"stream_name":"stdout","time":31662.62201709,"data":"      \"complete_vipr_bytes\": 5002713262,\n"}
+,{"stream_name":"stdout","time":31662.622021198,"data":"      \"complete_vipr_sha256\": \"aa76602751c6a1043bed89986b4193bc052bfe4c2a7424eae51f46ef2d2112d4\",\n"}
+,{"stream_name":"stdout","time":31662.622027304,"data":"      \"viprcomp_s\": 160.69,\n"}
+,{"stream_name":"stdout","time":31662.622031221,"data":"      \"viprcomp_rc\": 0,\n"}
+,{"stream_name":"stdout","time":31662.622039078,"data":"      \"viprcomp_out\": \" [completion]\\n\\nProcessing VAR section...\\n\\nProcessing INT section...\\n\\nProcessing OBJ section...\\n\\nProcessing CON section...\\n\\nProcessing RTP section...\\n\\nProcessing SOL section... \\n\\nreading took 0.150372 seconds (Wall Clock)\\n\\nProcessing DER section... \\nNumber of Derivations is 395556\\nAvailable threads: 4\\n\\nprocessing file into memory took 50.9578 seconds (Wall Clock)\\n\\nprocessing completion pipeline took 79.6494 seconds (Wall Clock)\\n\\nwriting to file took 27.9166 seconds (Wall Clock)\\n\\nCompleted 9747 out of 395556\\nCompletion of File successful!\\n\\ncompleting and printing took 158.55 seconds (Wall Clock)\",\n"}
+,{"stream_name":"stdout","time":31662.622046861,"data":"      \"viprchk_s\": 743.96,\n"}
+,{"stream_name":"stdout","time":31662.622051295,"data":"      \"viprchk_rc\": 0,\n"}
+,{"stream_name":"stdout","time":31662.622056009,"data":"      \"viprchk_out\": \"Certificate format version 1.0 mode: [optimized]\\n\\nProcessing VAR section...\\n\\nProcessing INT section...\\n\\nProcessing OBJ section...\\n\\nProcessing CON section...\\n\\nProcessing RTP section...\\n\\nNeed to verify infeasibility. \\n\\nProcessing SOL section...\\n\\nProcessing DER section...\\nnumberOfDerivations = 395556\\nSuccessfully verified infeasibility.\\n\\nCompleted in 730.283 seconds (CPU)\\n\\nWarning: non-ascending indices for UnsplitNode18_14316. This may be intentional, but could also indicate an error.\",\n"}
+,{"stream_name":"stdout","time":31662.62206382,"data":"      \"archived_gz\": null\n"}
+,{"stream_name":"stdout","time":31662.622068543,"data":"    },\n"}
+,{"stream_name":"stdout","time":31662.622073145,"data":"    {\n"}
+,{"stream_name":"stdout","time":31662.622076977,"data":"      \"tag\": \"b16_p1_vipr\",\n"}
+,{"stream_name":"stdout","time":31662.62208087,"data":"      \"mps\": \"ns169_b16_p1_rcf_up_cut.mps.gz\",\n"}
+,{"stream_name":"stdout","time":31662.622085118,"data":"      \"mps_sha256\": \"f8e00661f66a81b1d7910ca09ba8b1b48e9194bde687c294881fbf2b23fb8579\",\n"}
+,{"stream_name":"stdout","time":31662.622089547,"data":"      \"status\": \"infeasible\",\n"}
+,{"stream_name":"stdout","time":31662.622093554,"data":"      \"dual\": 1e+20,\n"}
+,{"stream_name":"stdout","time":31662.622097388,"data":"      \"nodes\": 7463,\n"}
+,{"stream_name":"stdout","time":31662.622101241,"data":"      \"solve_time_s\": 1026.32,\n"}
+,{"stream_name":"stdout","time":31662.62210507,"data":"      \"raw_vipr_bytes\": 4657128472,\n"}
+,{"stream_name":"stdout","time":31662.62211795,"data":"      \"complete_vipr_bytes\": 5791456241,\n"}
+,{"stream_name":"stdout","time":31662.622121975,"data":"      \"complete_vipr_sha256\": \"b524a7730b53e8d271f217bd8ec7fd76394e978e84b1b71161fca9c347caa5cf\",\n"}
+,{"stream_name":"stdout","time":31662.622171462,"data":"      \"viprcomp_s\": 143.9,\n"}
+,{"stream_name":"stdout","time":31662.622178014,"data":"      \"viprcomp_rc\": 0,\n"}
+,{"stream_name":"stdout","time":31662.622183659,"data":"      \"viprcomp_out\": \"[completion]\\n\\nProcessing VAR section...\\n\\nProcessing INT section...\\n\\nProcessing OBJ section...\\n\\nProcessing CON section...\\n\\nProcessing RTP section...\\n\\nProcessing SOL section... \\n\\nreading took 0.053807 seconds (Wall Clock)\\n\\nProcessing DER section... \\nNumber of Derivations is 500202\\nAvailable threads: 4\\n\\nprocessing file into memory took 28.493 seconds (Wall Clock)\\n\\nprocessing completion pipeline took 92.6471 seconds (Wall Clock)\\n\\nwriting to file took 20.1449 seconds (Wall Clock)\\n\\nCompleted 10974 out of 500202\\nCompletion of File successful!\\n\\ncompleting and printing took 141.326 seconds (Wall Clock)\",\n"}
+,{"stream_name":"stdout","time":31662.622192473,"data":"      \"viprchk_s\": 756.48,\n"}
+,{"stream_name":"stdout","time":31662.622196919,"data":"      \"viprchk_rc\": 0,\n"}
+,{"stream_name":"stdout","time":31662.622200941,"data":"      \"viprchk_out\": \"Certificate format version 1.0 mode: [optimized]\\n\\nProcessing VAR section...\\n\\nProcessing INT section...\\n\\nProcessing OBJ section...\\n\\nProcessing CON section...\\n\\nProcessing RTP section...\\n\\nNeed to verify infeasibility. \\n\\nProcessing SOL section...\\n\\nProcessing DER section...\\nnumberOfDerivations = 500202\\nSuccessfully verified infeasibility.\\n\\nCompleted in 748.577 seconds (CPU)\\n\\nWarning: non-ascending indices for UnsplitNode44_11681. This may be intentional, but could also indicate an error.\",\n"}
+,{"stream_name":"stdout","time":31662.622207581,"data":"      \"archived_gz\": null\n"}
+,{"stream_name":"stdout","time":31662.622211407,"data":"    },\n"}
+,{"stream_name":"stdout","time":31662.6222152,"data":"    {\n"}
+,{"stream_name":"stdout","time":31662.622218899,"data":"      \"tag\": \"b16_p0_q2_vipr\",\n"}
+,{"stream_name":"stdout","time":31662.622222919,"data":"      \"mps\": \"ns169_b16_p0_q2_rcf_up_cut.mps.gz\",\n"}
+,{"stream_name":"stdout","time":31662.622226901,"data":"      \"mps_sha256\": \"5ebff12840c75e6081812998108226f585909dd3e0d817b99ac45fdc4375304a\",\n"}
+,{"stream_name":"stdout","time":31662.622231106,"data":"      \"status\": \"infeasible\",\n"}
+,{"stream_name":"stdout","time":31662.622234957,"data":"      \"dual\": 1e+20,\n"}
+,{"stream_name":"stdout","time":31662.622238786,"data":"      \"nodes\": 13213,\n"}
+,{"stream_name":"stdout","time":31662.622242601,"data":"      \"solve_time_s\": 1856.81,\n"}
+,{"stream_name":"stdout","time":31662.622246561,"data":"      \"raw_vipr_bytes\": 8513683575,\n"}
+,{"stream_name":"stdout","time":31662.622250596,"data":"      \"complete_vipr_bytes\": 10649746440,\n"}
+,{"stream_name":"stdout","time":31662.622280949,"data":"      \"complete_vipr_sha256\": \"cd4b22e5b731b9aad664ec77cbe0fbaa12a35308ddf85b0fc11cf11870d17f53\",\n"}
+,{"stream_name":"stdout","time":31662.62228679,"data":"      \"viprcomp_s\": 262.05,\n"}
+,{"stream_name":"stdout","time":31662.622291832,"data":"      \"viprcomp_rc\": 0,\n"}
+,{"stream_name":"stdout","time":31662.622296707,"data":"      \"viprcomp_out\": \"completion]\\n\\nProcessing VAR section...\\n\\nProcessing INT section...\\n\\nProcessing OBJ section...\\n\\nProcessing CON section...\\n\\nProcessing RTP section...\\n\\nProcessing SOL section... \\n\\nreading took 0.053269 seconds (Wall Clock)\\n\\nProcessing DER section... \\nNumber of Derivations is 807149\\nAvailable threads: 4\\n\\nprocessing file into memory took 51.2852 seconds (Wall Clock)\\n\\nprocessing completion pipeline took 167.506 seconds (Wall Clock)\\n\\nwriting to file took 38.2571 seconds (Wall Clock)\\n\\nCompleted 19025 out of 807149\\nCompletion of File successful!\\n\\ncompleting and printing took 257.093 seconds (Wall Clock)\",\n"}
+,{"stream_name":"stdout","time":31662.622337754,"data":"      \"viprchk_s\": 1427.25,\n"}
+,{"stream_name":"stdout","time":31662.622342232,"data":"      \"viprchk_rc\": 0,\n"}
+,{"stream_name":"stdout","time":31662.622346263,"data":"      \"viprchk_out\": \"Certificate format version 1.0 mode: [optimized]\\n\\nProcessing VAR section...\\n\\nProcessing INT section...\\n\\nProcessing OBJ section...\\n\\nProcessing CON section...\\n\\nProcessing RTP section...\\n\\nNeed to verify infeasibility. \\n\\nProcessing SOL section...\\n\\nProcessing DER section...\\nnumberOfDerivations = 807149\\nSuccessfully verified infeasibility.\\n\\nCompleted in 1417.38 seconds (CPU)\\n\\nWarning: non-ascending indices for UnsplitNode54_13617. This may be intentional, but could also indicate an error.\",\n"}
+,{"stream_name":"stdout","time":31662.622352853,"data":"      \"archived_gz\": null\n"}
+,{"stream_name":"stdout","time":31662.62237549,"data":"    },\n"}
+,{"stream_name":"stdout","time":31662.622380422,"data":"    {\n"}
+,{"stream_name":"stdout","time":31662.622385516,"data":"      \"tag\": \"b16_p0_q1_vipr\",\n"}
+,{"stream_name":"stdout","time":31662.622390097,"data":"      \"mps\": \"ns169_b16_p0_q1_rcf_up_cut.mps.gz\",\n"}
+,{"stream_name":"stdout","time":31662.622419712,"data":"      \"mps_sha256\": \"6dda9be0b015684f720c3e9d2852be0e9b6a154de7466227a1f959a6ed94a92d\",\n"}
+,{"stream_name":"stdout","time":31662.622431159,"data":"      \"status\": \"infeasible\",\n"}
+,{"stream_name":"stdout","time":31662.622435365,"data":"      \"dual\": 1e+20,\n"}
+,{"stream_name":"stdout","time":31662.622439364,"data":"      \"nodes\": 24929,\n"}
+,{"stream_name":"stdout","time":31662.622448413,"data":"      \"solve_time_s\": 3021.53,\n"}
+,{"stream_name":"stdout","time":31662.62245234,"data":"      \"raw_vipr_bytes\": 13808634879,\n"}
+,{"stream_name":"stdout","time":31662.62245627,"data":"      \"complete_vipr_bytes\": 16500079852,\n"}
+,{"stream_name":"stdout","time":31662.622460357,"data":"      \"complete_vipr_sha256\": \"caae825477412c4a684c368e372e540ce47591e331a683b4d310bb73b78cecc5\",\n"}
+,{"stream_name":"stdout","time":31662.622465175,"data":"      \"viprcomp_s\": 418.38,\n"}
+,{"stream_name":"stdout","time":31662.622476059,"data":"      \"viprcomp_rc\": 0,\n"}
+,{"stream_name":"stdout","time":31662.622480001,"data":"      \"viprcomp_out\": \"ompletion]\\n\\nProcessing VAR section...\\n\\nProcessing INT section...\\n\\nProcessing OBJ section...\\n\\nProcessing CON section...\\n\\nProcessing RTP section...\\n\\nProcessing SOL section... \\n\\nreading took 0.093003 seconds (Wall Clock)\\n\\nProcessing DER section... \\nNumber of Derivations is 1632747\\nAvailable threads: 4\\n\\nprocessing file into memory took 123.87 seconds (Wall Clock)\\n\\nprocessing completion pipeline took 219.144 seconds (Wall Clock)\\n\\nwriting to file took 63.8945 seconds (Wall Clock)\\n\\nCompleted 26626 out of 1632747\\nCompletion of File successful!\\n\\ncompleting and printing took 411.475 seconds (Wall Clock)\",\n"}
+,{"stream_name":"stdout","time":31662.622502539,"data":"      \"viprchk_s\": 2114.78,\n"}
+,{"stream_name":"stdout","time":31662.622507464,"data":"      \"viprchk_rc\": 0,\n"}
+,{"stream_name":"stdout","time":31662.622514717,"data":"      \"viprchk_out\": \"Certificate format version 1.0 mode: [optimized]\\n\\nProcessing VAR section...\\n\\nProcessing INT section...\\n\\nProcessing OBJ section...\\n\\nProcessing CON section...\\n\\nProcessing RTP section...\\n\\nNeed to verify infeasibility. \\n\\nProcessing SOL section...\\n\\nProcessing DER section...\\nnumberOfDerivations = 1632747\\nSuccessfully verified infeasibility.\\n\\nCompleted in 2102.77 seconds (CPU)\\n\\nWarning: non-ascending indices for UnsplitNode28_9768. This may be intentional, but could also indicate an error.\",\n"}
+,{"stream_name":"stdout","time":31662.622560394,"data":"      \"archived_gz\": null\n"}
+,{"stream_name":"stdout","time":31662.62256502,"data":"    },\n"}
+,{"stream_name":"stdout","time":31662.62256881,"data":"    {\n"}
+,{"stream_name":"stdout","time":31662.622572456,"data":"      \"tag\": \"b16_p2_vipr\",\n"}
+,{"stream_name":"stdout","time":31662.62257659,"data":"      \"mps\": \"ns169_b16_p2_rcf_up_cut.mps.gz\",\n"}
+,{"stream_name":"stdout","time":31662.62258293,"data":"      \"mps_sha256\": \"94f552ea19fa3cdf39d9c45865ae6d8a67e253e77394266c0666fa2774e0bf2e\",\n"}
+,{"stream_name":"stdout","time":31662.622587605,"data":"      \"status\": \"infeasible\",\n"}
+,{"stream_name":"stdout","time":31662.622593697,"data":"      \"dual\": 1e+20,\n"}
+,{"stream_name":"stdout","time":31662.622598178,"data":"      \"nodes\": 21285,\n"}
+,{"stream_name":"stdout","time":31662.622602524,"data":"      \"solve_time_s\": 2913.97,\n"}
+,{"stream_name":"stdout","time":31662.622607125,"data":"      \"raw_vipr_bytes\": 14798380807,\n"}
+,{"stream_name":"stdout","time":31662.622611257,"data":"      \"complete_vipr_bytes\": 18370087379,\n"}
+,{"stream_name":"stdout","time":31662.62261626,"data":"      \"complete_vipr_sha256\": \"579e529eca02d1b873dd0e0932ca351e23eaec1a2ddc84a3da690ade13aecf13\",\n"}
+,{"stream_name":"stdout","time":31662.622620726,"data":"      \"viprcomp_s\": 460.94,\n"}
+,{"stream_name":"stdout","time":31662.622624984,"data":"      \"viprcomp_rc\": 0,\n"}
+,{"stream_name":"stdout","time":31662.622629914,"data":"      \"viprcomp_out\": \"mpletion]\\n\\nProcessing VAR section...\\n\\nProcessing INT section...\\n\\nProcessing OBJ section...\\n\\nProcessing CON section...\\n\\nProcessing RTP section...\\n\\nProcessing SOL section... \\n\\nreading took 0.051781 seconds (Wall Clock)\\n\\nProcessing DER section... \\nNumber of Derivations is 1339102\\nAvailable threads: 4\\n\\nprocessing file into memory took 111.487 seconds (Wall Clock)\\n\\nprocessing completion pipeline took 269.278 seconds (Wall Clock)\\n\\nwriting to file took 72.3273 seconds (Wall Clock)\\n\\nCompleted 24489 out of 1339102\\nCompletion of File successful!\\n\\ncompleting and printing took 454.436 seconds (Wall Clock)\",\n"}
+,{"stream_name":"stdout","time":31662.622640323,"data":"      \"viprchk_s\": 2622.26,\n"}
+,{"stream_name":"stdout","time":31662.622644545,"data":"      \"viprchk_rc\": 0,\n"}
+,{"stream_name":"stdout","time":31662.622650827,"data":"      \"viprchk_out\": \"Certificate format version 1.0 mode: [optimized]\\n\\nProcessing VAR section...\\n\\nProcessing INT section...\\n\\nProcessing OBJ section...\\n\\nProcessing CON section...\\n\\nProcessing RTP section...\\n\\nNeed to verify infeasibility. \\n\\nProcessing SOL section...\\n\\nProcessing DER section...\\nnumberOfDerivations = 1339102\\nSuccessfully verified infeasibility.\\n\\nCompleted in 2605 seconds (CPU)\\n\\nWarning: non-ascending indices for UnsplitNode44_12632. This may be intentional, but could also indicate an error.\",\n"}
+,{"stream_name":"stdout","time":31662.622657801,"data":"      \"archived_gz\": null\n"}
+,{"stream_name":"stdout","time":31662.6226618,"data":"    }\n"}
+,{"stream_name":"stdout","time":31662.622665567,"data":"  ]\n"}
+,{"stream_name":"stdout","time":31662.622669327,"data":"}\n"}
+,{"stream_name":"stdout","time":31662.622673271,"data":"\n"}
+,{"stream_name":"stderr","time":31670.547644185,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":31670.547683716,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":31671.170874462,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":31671.17101355,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":31675.386790562,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":31677.404978528,"data":"[NbConvertApp] Writing 321854 bytes to __results__.html\n"}
+]

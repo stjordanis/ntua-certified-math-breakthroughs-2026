@@ -1,0 +1,21 @@
+{
+  "tag": "s12_b1",
+  "mode": "pure_bfs",
+  "mps": "ns169_s12_b1_rcf_up_cut.mps.gz",
+  "status": "userinterrupt",
+  "dual": -932.6193938083304,
+  "primal": 1e+20,
+  "nsols": 0,
+  "nodes": 7300,
+  "time_s": 1092.39,
+  "target_db": -932.62,
+  "bfs_params": {
+    "heuristics": "OFF",
+    "nodeselection/bfs/stdpriority": 1000000,
+    "nodeselection/bfs/minplungedepth": 0,
+    "nodeselection/bfs/maxplungedepth": 0,
+    "nodeselection/bfs/maxplungequot": 0.0
+  },
+  "eventhdlr_active": true,
+  "target_hit": true
+}
