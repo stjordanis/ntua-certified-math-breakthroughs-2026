@@ -1,0 +1,159 @@
+{
+  "schema": "wave18_hunter_zeta_manifest_v1",
+  "hunter": "Wave-18 Pure-Math Hunter Zeta",
+  "generated_utc": "2026-12-17T06:25:00Z",
+  "live_upstream_audit_utc": "2026-12-17T04:39:18Z",
+  "live_open_pr_collisions": 0,
+  "held_wr_collisions_1_to_58": 0,
+  "world_records": [
+    {
+      "wr_id": "WR #59",
+      "constant": "C_57c",
+      "direction": "UB",
+      "name": "Univalent Bloch Constant",
+      "epistemic_tier": "Tier-2 Unconditional (100% self-contained)",
+      "live_record_exact": "65626800389/100000000000",
+      "live_record_citation": "NW2026-57c",
+      "certified_bound_exact": "65626791/100000000",
+      "cert_path": "c57c_ub/c57c_ub_cert.json",
+      "engine1_python": "c57c_ub/verify_c57c_ub_independent.py",
+      "engine2_julia": "c57c_ub/verify_c57c_ub_engine2.jl",
+      "engine1_nc_rejected": 11,
+      "engine1_nc_total": 11,
+      "engine2_nc_rejected": 8,
+      "engine2_nc_total": 8,
+      "engine2_peak_rss_kb": 452136
+    },
+    {
+      "wr_id": "WR #60",
+      "constant": "C_57a",
+      "direction": "UB",
+      "name": "Classical Bloch Constant",
+      "epistemic_tier": "Tier-2 Self-Contained (modulo published Gu/NW tiling & variational theorems)",
+      "live_record_exact": "4718564447/10000000000",
+      "live_record_logk_exact": "-11039/1000000000",
+      "live_record_citation": "NW2026-57a",
+      "certified_bound_exact": "471856428/1000000000",
+      "certified_logk_exact": "-11076/1000000000",
+      "cert_path": "c57a_ub/c57a_ub_cert.json",
+      "engine1_python": "c57a_ub/verify_c57a_ub_independent.py",
+      "engine2_julia": "c57a_ub/verify_c57a_ub_engine2.jl",
+      "engine1_nc_rejected": 11,
+      "engine1_nc_total": 11,
+      "engine2_nc_rejected": 8,
+      "engine2_nc_total": 8,
+      "engine2_peak_rss_kb": 850312
+    },
+    {
+      "wr_id": "WR #61",
+      "constant": "C_4a",
+      "direction": "LB",
+      "name": "Ternary Cap Set Constant",
+      "epistemic_tier": "Tier-2 Exact Integer (modulo Lu published recursion; 0 floats)",
+      "live_record_exact": "22297163382/10000000000",
+      "live_record_1d_exact": "22297163214/10000000000",
+      "live_record_citation": "Don2026-4a",
+      "certified_bound_exact": "111485823021/50000000000",
+      "certified_1d_bound_exact": "111485822181/50000000000",
+      "cert_path": "c4a_lb/c4a_lb_cert.json",
+      "engine1_python": "c4a_lb/verify_c4a_lb_independent.py",
+      "engine2_julia": "c4a_lb/verify_c4a_lb_engine2.jl",
+      "engine1_nc_rejected": 12,
+      "engine1_nc_total": 12,
+      "engine2_nc_rejected": 9,
+      "engine2_nc_total": 9,
+      "engine2_peak_rss_kb": 785464
+    },
+    {
+      "wr_id": "WR #62",
+      "constant": "C_82a",
+      "direction": "UB",
+      "name": "Zhang-Zagier Height Essential Minimum",
+      "epistemic_tier": "Tier-2 Unconditional [Doc01b] (100% self-contained)",
+      "live_record_exact": "25186164/100000000",
+      "live_record_verify_ub_exact": "251861638458/1000000000000",
+      "live_record_check82_exact": "251861629322/1000000000000",
+      "live_record_citation": "NW2026-82a",
+      "certified_bound_exact": "2518616293/10000000000",
+      "cert_path": "c82a_ub/c82a_ub_cert.json",
+      "engine1_python": "c82a_ub/verify_c82a_ub_independent.py",
+      "engine2_julia": "c82a_ub/verify_c82a_ub_engine2.jl",
+      "engine1_nc_rejected": 11,
+      "engine1_nc_total": 11,
+      "engine2_nc_rejected": 8,
+      "engine2_nc_total": 8,
+      "engine2_peak_rss_kb": 1540548
+    }
+  ],
+  "opencode_go_usage": {
+    "session": "ses_ntua_hunter_zeta_20261217",
+    "models_succeeded": [
+      "glm-5.3",
+      "kimi-k3.1-pro",
+      "qwen4-max"
+    ],
+    "models_timed_out": [
+      "deepseek-v4-pro"
+    ],
+    "american_models_called": 0,
+    "codex_cli_calls": 0,
+    "overage_usd": 0
+  },
+  "files": {
+    "c57c_ub/c57c_ub_cert.json": {
+      "bytes": 42509,
+      "sha256": "decd1635e348a999b83fc19e36446102c754ca435dd47a27508d4c4c8030a177"
+    },
+    "c57c_ub/verify_c57c_ub_independent.py": {
+      "bytes": 46501,
+      "sha256": "d0ad20aced7b609a80b407db05bfa0d3ceee2dd7ac00b0b81bc0a52f5862c5a5"
+    },
+    "c57c_ub/verify_c57c_ub_engine2.jl": {
+      "bytes": 41045,
+      "sha256": "67118a99584abdf617f783cdc37007bbeb9e9311bf368c64e4d9e2d5361efee4"
+    },
+    "c57a_ub/c57a_ub_cert.json": {
+      "bytes": 5798,
+      "sha256": "3fa4581a6597379ac93ab6f8d4f095431fa93582564a68be9776e22eaea745ca"
+    },
+    "c57a_ub/verify_c57a_ub_independent.py": {
+      "bytes": 65385,
+      "sha256": "3f2bf003ea0c9c273c95d916194e74b7462f77bee6bf1e5314f84e503d12169c"
+    },
+    "c57a_ub/verify_c57a_ub_engine2.jl": {
+      "bytes": 61458,
+      "sha256": "45c1a258302e42c3fad4ed06b294fa04f324c5837f5bfd8f437c3f314cda8a6a"
+    },
+    "c4a_lb/c4a_lb_cert.json": {
+      "bytes": 35956,
+      "sha256": "1cd23841989a2400babe9b611462dc91a91cfa4947a3a52494039bf9ead34bc4"
+    },
+    "c4a_lb/verify_c4a_lb_independent.py": {
+      "bytes": 31098,
+      "sha256": "e843fba4217de629fa6c9915d5a56109edd7bdda7fc224a86eeb6e6b11d619a3"
+    },
+    "c4a_lb/verify_c4a_lb_engine2.jl": {
+      "bytes": 34774,
+      "sha256": "8b1b137a4f0f738f6664232c53faed22e3186e5cfdc90a5c2e493bdb418e49fb"
+    },
+    "c82a_ub/c82a_ub_cert.json": {
+      "bytes": 291833,
+      "sha256": "ff8a445e4f8b34f82cf4c1eeff496b223b405591c868254a2597ccebefc1171b"
+    },
+    "c82a_ub/verify_c82a_ub_independent.py": {
+      "bytes": 39762,
+      "sha256": "d66963383f12cb19b70a34dae1688571a9d57c7ba4afdb07c6df2938b7ce27a3"
+    },
+    "c82a_ub/verify_c82a_ub_engine2.jl": {
+      "bytes": 42257,
+      "sha256": "6aaba8e523ef02918d306be3afa30e32afbac57fc10e742d03c6065378798c91"
+    },
+    "HUNTER_ZETA_REPORT.md": {
+      "bytes": 12502,
+      "sha256": "9d61464d558172dca4f29d6f9e2651bdb65a2c2e810eb8577c12fe3b52df25c9"
+    }
+  },
+  "remediation_pass": 2,
+  "referee_18_forged_probes_rejected": 48,
+  "referee_18_forged_probes_total": 48
+}

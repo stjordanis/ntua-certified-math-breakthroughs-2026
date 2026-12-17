@@ -1,0 +1,42 @@
+{
+  "status": "CLEAN_ZERO_LEAK",
+  "violations_count": 0,
+  "violations": [],
+  "total_files": 887,
+  "sha256sums_entries": 886,
+  "total_bytes_pre_receipt_and_manifest": 143187698,
+  "largest_file": {
+    "path": "teorth_world_records/wave15_c1a_1403_wr_sound_verified/c1a_1403_super_certs.json.gz",
+    "bytes": 22672273
+  },
+  "largest_file_mib": 21.622,
+  "text_files_scanned": 851,
+  "jl_whitelisted_verifiers_checked": 30,
+  "json_files_validated": 296,
+  "pdfs_scanned_via_pdftotext": 11,
+  "audit_utc": "2026-12-17T08:41:59.411853+00:00",
+  "version": "1.7",
+  "all_files_under_50_mib": true,
+  "wave18_wr59_to_wr62_certs_bit_identical": true,
+  "lean4_audit": {
+    "modules_count": 159,
+    "total_lines": 108148,
+    "proved_declarations": 3319,
+    "print_axioms_inline_files": 1540,
+    "print_axioms_external_swarm_beta_receipt": 86,
+    "print_axioms_total": 1626,
+    "batch3_main_theorems_standard_axioms_verified": 5,
+    "sorry_admit_native_decide_count": 0,
+    "lefttosolve_pr_files_count": 11
+  },
+  "hardened_verifiers_ast_audit": {
+    "python_files_checked": 70,
+    "assert_statements_found": 0
+  },
+  "zenodo_v1_7_giga_dump_sha256": "6338c78abbd05cfe0545ae03dfd4fae5f1dd7d328bc465fccb78972eff877b3d",
+  "zenodo_v1_7_giga_dump_md5": "ff08e22a9487c6beee13634b0d7f756a",
+  "zenodo_v1_7_giga_dump_bytes": 145194197,
+  "github_v1_6_live_commit": "f884f13ff493e3cf82d251524930f4e364f5844d",
+  "zenodo_v1_4_doi": "10.5281/zenodo.25310143",
+  "zenodo_concept_doi": "10.5281/zenodo.25161966"
+}

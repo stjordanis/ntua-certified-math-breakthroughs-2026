@@ -1,0 +1,886 @@
+{
+  "schema": "soundness_referee_18_receipt_v2_pass2_final",
+  "audit_date_utc": "2026-12-17",
+  "referee": "Independent Hostile Soundness Referee #18",
+  "audited_package_root": "outputs/wave18_20261216/opencode_hunter_zeta",
+  "overall_verdict": "SOUND_VERIFIED_4_OF_4",
+  "pass1_verdict_history": "REJECTED_4_OF_4_VERIFIER_DEFECTS_FIXED_IN_PASS2",
+  "pass2_manifest_gate": {
+    "manifest_bytes": 6029,
+    "manifest_sha256": "5d2fe5bd70ea7e60a623970f8d8d289a62df516bafd58ae15a6f48a3612108a2",
+    "manifest_files_checked": 13,
+    "manifest_mismatches": 0,
+    "audited_package_json_floats": 0,
+    "audited_package_json_dup_keys": 0,
+    "live_teorth_open_pr_collisions": 0,
+    "held_wr_1_to_58_collisions": 0
+  },
+  "immutability_gate": {
+    "total_files_hashed": 236,
+    "pass2_pre_vs_post_added": 0,
+    "pass2_pre_vs_post_deleted": 0,
+    "pass2_pre_vs_post_modified": 0,
+    "pass1_binding_5_of_5_bit_identical": true,
+    "pass1_bound_files_sha256": {
+      "c57c_ub/c57c_ub_cert.json": "decd1635e348a999b83fc19e36446102c754ca435dd47a27508d4c4c8030a177",
+      "c57a_ub/c57a_ub_cert.json": "3fa4581a6597379ac93ab6f8d4f095431fa93582564a68be9776e22eaea745ca",
+      "c4a_lb/c4a_lb_cert.json": "1cd23841989a2400babe9b611462dc91a91cfa4947a3a52494039bf9ead34bc4",
+      "c82a_ub/c82a_ub_cert.json": "ff8a445e4f8b34f82cf4c1eeff496b223b405591c868254a2597ccebefc1171b",
+      "c57c_ub/verify_c57c_ub_engine2.jl": "67118a99584abdf617f783cdc37007bbeb9e9311bf368c64e4d9e2d5361efee4"
+    }
+  },
+  "static_security_rounding_audit": {
+    "verifiers_audited": 8,
+    "ast_assert_or_at_assert_hits": 0,
+    "float_literal_or_float_type_hits": 0,
+    "non_stdlib_import_hits": 0,
+    "forbidden_exec_eval_pickle_shell_hits": 0,
+    "hardcoded_os_path_or_ip_firewall_hits": 0,
+    "e1_strict_json_loaders_verified": 4,
+    "e2_mpfr_setrounding_blocks_audited": 218,
+    "e2_mpfr_setrounding_inversions": 0,
+    "e2_int64_overflow_vectors_remaining": 0,
+    "e2_uncaught_inexact_errors": 0
+  },
+  "hostile_probe_summary": {
+    "pass1_probes_count": 24,
+    "pass2_new_probes_count": 12,
+    "total_unique_probes": 36,
+    "total_executions_e1_plus_e2": 72,
+    "e1_clean_cert_reject": 36,
+    "e1_escaped_exit_0": 0,
+    "e2_clean_cert_reject": 36,
+    "e2_escaped_exit_0": 0,
+    "e2_uncaught_inexact_error": 0
+  },
+  "world_records": {
+    "WR59_C57c": {
+      "wr_id": "WR #59",
+      "constant": "C_57c",
+      "direction": "UB",
+      "verdict": "SOUND_VERIFIED",
+      "epistemic_tier": "Tier-2 Unconditional (100% self-contained modulo classical Ahlfors-Grunsky/Wikstrom capacity theorem)",
+      "certified_bound_exact": "65626791/100000000",
+      "live_record_exact": "65626800389/100000000000",
+      "live_record_citation": "NW2026-57c",
+      "cert_sha256": "decd1635e348a999b83fc19e36446102c754ca435dd47a27508d4c4c8030a177",
+      "e1_sha256": "d0ad20aced7b609a80b407db05bfa0d3ceee2dd7ac00b0b81bc0a52f5862c5a5",
+      "e2_sha256": "67118a99584abdf617f783cdc37007bbeb9e9311bf368c64e4d9e2d5361efee4",
+      "cleanroom_e3": {
+        "verdict": "PASS",
+        "bound_to_12_digits": "0.656267907048",
+        "margin_below_target": "2952/1000000000000",
+        "wall_ms": 257980,
+        "bound_to_pass2_cert_via_sha256": true
+      },
+      "e1_replay": {
+        "win_rc": 0,
+        "wsl_rc": 0,
+        "win_wall_ms": 118319,
+        "wsl_wall_ms": 110886,
+        "wsl_peak_rss_kb": 20108,
+        "cross_os_bit_identical": true,
+        "builtin_nc_rejected": 11,
+        "builtin_nc_total": 11
+      },
+      "e2_replay": {
+        "rc": 0,
+        "wall_ms": 210100,
+        "peak_rss_kb": 450336,
+        "rss_under_2gb": true,
+        "builtin_nc_rejected": 8,
+        "builtin_nc_total": 8,
+        "note": "Immutable Pass-1 binary verified bit-identical by SHA-256 67118a99..."
+      },
+      "probes_rejected_e1": "9/9",
+      "probes_rejected_e2": "9/9"
+    },
+    "WR60_C57a": {
+      "wr_id": "WR #60",
+      "constant": "C_57a",
+      "direction": "UB",
+      "verdict": "SOUND_VERIFIED",
+      "epistemic_tier": "Tier-2 Self-Contained (modulo published Gu/NW 27-orbit tiling disjointness and variational theorems)",
+      "certified_logk_exact": "-2769/250000000",
+      "certified_bound_exact": "117964107/250000000",
+      "live_record_exact": "4718564447/10000000000",
+      "live_record_logk_exact": "-11039/1000000000",
+      "live_record_citation": "NW2026-57a",
+      "cert_sha256": "3fa4581a6597379ac93ab6f8d4f095431fa93582564a68be9776e22eaea745ca",
+      "e1_sha256": "3f2bf003ea0c9c273c95d916194e74b7462f77bee6bf1e5314f84e503d12169c",
+      "e2_sha256": "45c1a258302e42c3fad4ed06b294fa04f324c5837f5bfd8f437c3f314cda8a6a",
+      "trefethen_4x_verified": true,
+      "trefethen_gl_err_prefac_exact": "1024/193273528320",
+      "cleanroom_e3": {
+        "verdict": "PASS",
+        "logk_hi_per_1e9": "-11076.168",
+        "B_hi_to_12_digits": "0.471856427063",
+        "wall_ms": 481710,
+        "bound_to_pass2_cert_via_sha256": true
+      },
+      "e1_replay": {
+        "win_rc": 0,
+        "wsl_rc": 0,
+        "win_wall_ms": 219332,
+        "wsl_wall_ms": 208641,
+        "wsl_peak_rss_kb": 22552,
+        "cross_os_bit_identical": true,
+        "builtin_nc_rejected": 11,
+        "builtin_nc_total": 11,
+        "logk_hi_e12": -11076168,
+        "B_hi_e12": 471856427062
+      },
+      "e2_replay": {
+        "rc": 0,
+        "wall_ms": 591936,
+        "peak_rss_kb": 841972,
+        "rss_under_2gb": true,
+        "builtin_nc_rejected": 8,
+        "builtin_nc_total": 8,
+        "diag_logk_hi_per_1e9": "-11076.201458",
+        "diag_B_hi_to_12_digits": "0.471856427047",
+        "tighter_than_e1_reason": "Exact monotone MPFR iv_cosh/iv_sinh eliminates (exp(y)+exp(-y))/2 dependency bloat on Bernstein boxes (verified in 160-bit mpmath.iv)"
+      },
+      "probes_rejected_e1": "9/9",
+      "probes_rejected_e2": "9/9"
+    },
+    "WR61_C4a": {
+      "wr_id": "WR #61",
+      "constant": "C_4a",
+      "direction": "LB",
+      "verdict": "SOUND_VERIFIED",
+      "epistemic_tier": "Tier-2 Exact Integer (modulo Lu's published recursion and 1D/2D transfer-matrix theorem)",
+      "certified_1d_exact": "111485822181/50000000000",
+      "certified_2d_exact": "111485823021/50000000000",
+      "live_record_2d_exact": "22297163382/10000000000",
+      "live_record_1d_exact": "22297163214/10000000000",
+      "live_record_citation": "Don2026-4a",
+      "cert_sha256": "1cd23841989a2400babe9b611462dc91a91cfa4947a3a52494039bf9ead34bc4",
+      "e1_sha256": "e843fba4217de629fa6c9915d5a56109edd7bdda7fc224a86eeb6e6b11d619a3",
+      "e2_sha256": "8b1b137a4f0f738f6664232c53faed22e3186e5cfdc90a5c2e493bdb418e49fb",
+      "cleanroom_e3": {
+        "verdict": "PASS",
+        "flag_table_edges": 1312,
+        "pivot_codewords": 2032,
+        "pivot_pairs_bruteforce_checked": 2063496,
+        "sync27_triples": 19683,
+        "wall_ms": 15500,
+        "bound_to_pass2_cert_via_sha256": true
+      },
+      "e1_replay": {
+        "win_rc": 0,
+        "wsl_rc": 0,
+        "win_wall_ms": 28318,
+        "wsl_wall_ms": 27147,
+        "wsl_peak_rss_kb": 66848,
+        "cross_os_bit_identical": true,
+        "builtin_nc_rejected": 12,
+        "builtin_nc_total": 12
+      },
+      "e2_replay": {
+        "rc": 0,
+        "wall_ms": 28966,
+        "peak_rss_kb": 781248,
+        "rss_under_2gb": true,
+        "builtin_nc_rejected": 9,
+        "builtin_nc_total": 9
+      },
+      "probes_rejected_e1": "9/9",
+      "probes_rejected_e2": "9/9"
+    },
+    "WR62_C82a": {
+      "wr_id": "WR #62",
+      "constant": "C_82a",
+      "direction": "UB",
+      "verdict": "SOUND_VERIFIED",
+      "epistemic_tier": "Tier-2 Unconditional (100% self-contained modulo Doche [Doc01b])",
+      "certified_bound_exact": "2518616293/10000000000",
+      "live_record_exact": "25186164/100000000",
+      "live_record_citation": "NW2026-82a",
+      "cert_sha256": "ff8a445e4f8b34f82cf4c1eeff496b223b405591c868254a2597ccebefc1171b",
+      "e1_sha256": "d66963383f12cb19b70a34dae1688571a9d57c7ba4afdb07c6df2938b7ce27a3",
+      "e2_sha256": "6aaba8e523ef02918d306be3afa30e32afbac57fc10e742d03c6065378798c91",
+      "cleanroom_e3": {
+        "verdict": "PASS",
+        "mahler_ub_to_12_digits": "0.251858001853",
+        "integral_ub_to_12_digits": "0.000003627390",
+        "total_ub_to_12_digits": "0.251861629243",
+        "wall_ms": 173980,
+        "bound_to_pass2_cert_via_sha256": true
+      },
+      "e1_replay": {
+        "win_rc": 0,
+        "wsl_rc": 0,
+        "win_wall_ms": 186362,
+        "wsl_wall_ms": 181100,
+        "wsl_peak_rss_kb": 22348,
+        "cross_os_bit_identical": true,
+        "builtin_nc_rejected": 11,
+        "builtin_nc_total": 11,
+        "total_ub_e12": 251861629242
+      },
+      "e2_replay": {
+        "rc": 0,
+        "wall_ms": 87396,
+        "peak_rss_kb": 1513488,
+        "rss_under_2gb": true,
+        "builtin_nc_rejected": 8,
+        "builtin_nc_total": 8
+      },
+      "probes_rejected_e1": "9/9",
+      "probes_rejected_e2": "9/9"
+    }
+  },
+  "pass2_probe_results_e1": [
+    {
+      "wr": "c4a",
+      "probe": "probe_c4a_01_dup_key_float.json",
+      "rc": 1,
+      "wall_ms": 101,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "raise CertRejectError(f\"JSON float literal forbidden: {s!r}\")",
+      "suite": "pass1"
+    },
+    {
+      "wr": "c4a",
+      "probe": "probe_c4a_02_int64_wrap_3b_julia.json",
+      "rc": 1,
+      "wall_ms": 154,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "raise CertRejectError(msg)",
+      "suite": "pass1"
+    },
+    {
+      "wr": "c4a",
+      "probe": "probe_c4a_03_pivot_dist2_replace.json",
+      "rc": 1,
+      "wall_ms": 137,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "raise CertRejectError(msg)",
+      "suite": "pass1"
+    },
+    {
+      "wr": "c4a",
+      "probe": "probe_c4a_04_flag_multiblock_out.json",
+      "rc": 1,
+      "wall_ms": 90,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "raise CertRejectError(msg)",
+      "suite": "pass1"
+    },
+    {
+      "wr": "c4a",
+      "probe": "probe_c4a_05_perron_J_inflated.json",
+      "rc": 1,
+      "wall_ms": 12503,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "raise CertRejectError(msg)",
+      "suite": "pass1"
+    },
+    {
+      "wr": "c4a",
+      "probe": "probe_c4a_06_sci_float_1E5.json",
+      "rc": 1,
+      "wall_ms": 86,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "raise CertRejectError(f\"JSON float literal forbidden: {s!r}\")",
+      "suite": "pass1"
+    },
+    {
+      "wr": "c57a",
+      "probe": "probe_c57a_01_dup_key_float.json",
+      "rc": 1,
+      "wall_ms": 95,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "raise CertRejectError(f\"JSON float literal forbidden: {s!r}\")",
+      "suite": "pass1"
+    },
+    {
+      "wr": "c57a",
+      "probe": "probe_c57a_02_sci_float_1E5.json",
+      "rc": 1,
+      "wall_ms": 94,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "raise CertRejectError(f\"JSON float literal forbidden: {s!r}\")",
+      "suite": "pass1"
+    },
+    {
+      "wr": "c57a",
+      "probe": "probe_c57a_03_int100_overflow_stripN.json",
+      "rc": 1,
+      "wall_ms": 98,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "raise CertRejectError(msg)",
+      "suite": "pass1"
+    },
+    {
+      "wr": "c57a",
+      "probe": "probe_c57a_04_gl_node_order_swap.json",
+      "rc": 1,
+      "wall_ms": 100,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "raise CertRejectError(msg)",
+      "suite": "pass1"
+    },
+    {
+      "wr": "c57a",
+      "probe": "probe_c57a_05_orbit_mult_inflation.json",
+      "rc": 1,
+      "wall_ms": 104,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "raise CertRejectError(msg)",
+      "suite": "pass1"
+    },
+    {
+      "wr": "c57a",
+      "probe": "probe_c57a_06_target_B_1ulp_overclaim.json",
+      "rc": 1,
+      "wall_ms": 102505,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "raise CertRejectError(msg)",
+      "suite": "pass1"
+    },
+    {
+      "wr": "c57c",
+      "probe": "probe_c57c_01_dup_key_float.json",
+      "rc": 1,
+      "wall_ms": 104,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "raise CertRejectError(f\"JSON float literal forbidden: {s!r}\")",
+      "suite": "pass1"
+    },
+    {
+      "wr": "c57c",
+      "probe": "probe_c57c_02_dup_key_forged_target.json",
+      "rc": 1,
+      "wall_ms": 93,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "raise CertRejectError(f\"Duplicate JSON object key forbidden: {k!r}\")",
+      "suite": "pass1"
+    },
+    {
+      "wr": "c57c",
+      "probe": "probe_c57c_03_sci_float_1E5.json",
+      "rc": 1,
+      "wall_ms": 102,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "raise CertRejectError(f\"JSON float literal forbidden: {s!r}\")",
+      "suite": "pass1"
+    },
+    {
+      "wr": "c57c",
+      "probe": "probe_c57c_04_crossing_slits.json",
+      "rc": 1,
+      "wall_ms": 238,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "raise CertRejectError(msg)",
+      "suite": "pass1"
+    },
+    {
+      "wr": "c57c",
+      "probe": "probe_c57c_05_forged_P_tau.json",
+      "rc": 1,
+      "wall_ms": 109,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "raise CertRejectError(msg)",
+      "suite": "pass1"
+    },
+    {
+      "wr": "c57c",
+      "probe": "probe_c57c_06_target_1ulp_overclaim.json",
+      "rc": 1,
+      "wall_ms": 55145,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "raise CertRejectError(msg)",
+      "suite": "pass1"
+    },
+    {
+      "wr": "c82a",
+      "probe": "probe_c82a_01_dup_key_float.json",
+      "rc": 1,
+      "wall_ms": 88,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "raise CertRejectError(f\"JSON float literal forbidden: {s!r}\")",
+      "suite": "pass1"
+    },
+    {
+      "wr": "c82a",
+      "probe": "probe_c82a_02_sci_float_1E5.json",
+      "rc": 1,
+      "wall_ms": 87,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "raise CertRejectError(f\"JSON float literal forbidden: {s!r}\")",
+      "suite": "pass1"
+    },
+    {
+      "wr": "c82a",
+      "probe": "probe_c82a_03_int100_overflow_panel.json",
+      "rc": 1,
+      "wall_ms": 107,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "raise CertRejectError(msg)",
+      "suite": "pass1"
+    },
+    {
+      "wr": "c82a",
+      "probe": "probe_c82a_04_overlapping_root_disks.json",
+      "rc": 1,
+      "wall_ms": 536,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "raise CertRejectError(msg)",
+      "suite": "pass1"
+    },
+    {
+      "wr": "c82a",
+      "probe": "probe_c82a_05_non_coprime_scaled_denom.json",
+      "rc": 1,
+      "wall_ms": 155,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "raise CertRejectError(msg)",
+      "suite": "pass1"
+    },
+    {
+      "wr": "c82a",
+      "probe": "probe_c82a_06_panel_overlap.json",
+      "rc": 1,
+      "wall_ms": 109,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "raise CertRejectError(msg)",
+      "suite": "pass1"
+    },
+    {
+      "wr": "c57c",
+      "probe": "probe_p2_c57c_01_nested_dup_nan.json",
+      "rc": 1,
+      "wall_ms": 85,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "raise CertRejectError(f\"JSON constant forbidden: {s!r}\")",
+      "suite": "pass2"
+    },
+    {
+      "wr": "c57c",
+      "probe": "probe_p2_c57c_02_huge_int_2p100.json",
+      "rc": 1,
+      "wall_ms": 94,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "raise CertRejectError(msg)",
+      "suite": "pass2"
+    },
+    {
+      "wr": "c57a",
+      "probe": "probe_p2_c57a_01_trefethen_4x_wedge.json",
+      "rc": 1,
+      "wall_ms": 109418,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "CertRejectError: Certified log k upper bound failed to beat target_logk!",
+      "suite": "pass2"
+    },
+    {
+      "wr": "c57a",
+      "probe": "probe_p2_c57a_02_nested_dup_sci_1E5.json",
+      "rc": 1,
+      "wall_ms": 183,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "raise CertRejectError(f\"JSON float literal forbidden: {s!r}\")",
+      "suite": "pass2"
+    },
+    {
+      "wr": "c4a",
+      "probe": "probe_p2_c4a_01_int64_wrap_bp_3b.json",
+      "rc": 1,
+      "wall_ms": 158,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "raise CertRejectError(msg)",
+      "suite": "pass2"
+    },
+    {
+      "wr": "c4a",
+      "probe": "probe_p2_c4a_02_nested_dup_infinity.json",
+      "rc": 1,
+      "wall_ms": 93,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "raise CertRejectError(f\"JSON constant forbidden: {s!r}\")",
+      "suite": "pass2"
+    },
+    {
+      "wr": "c82a",
+      "probe": "probe_p2_c82a_01_mpanel_stress_tight_target.json",
+      "rc": 1,
+      "wall_ms": 93871,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "raise CertRejectError(msg)",
+      "suite": "pass2"
+    },
+    {
+      "wr": "c82a",
+      "probe": "probe_p2_c82a_02_nested_dup_sci_float.json",
+      "rc": 1,
+      "wall_ms": 96,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "raise CertRejectError(f\"JSON float literal forbidden: {s!r}\")",
+      "suite": "pass2"
+    },
+    {
+      "wr": "c57c",
+      "probe": "probe_p2_c57c_03_pure_nested_dup_key.json",
+      "suite": "pass2",
+      "rc": 1,
+      "wall_ms": 95,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "CertRejectError: Duplicate JSON object key forbidden: 'y'"
+    },
+    {
+      "wr": "c57a",
+      "probe": "probe_p2_c57a_03_pure_nested_dup_key.json",
+      "suite": "pass2",
+      "rc": 1,
+      "wall_ms": 95,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "CertRejectError: Duplicate JSON object key forbidden: 'name'"
+    },
+    {
+      "wr": "c4a",
+      "probe": "probe_p2_c4a_03_pure_nested_dup_key.json",
+      "suite": "pass2",
+      "rc": 1,
+      "wall_ms": 95,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "CertRejectError: Duplicate JSON object key forbidden: 'z_in'"
+    },
+    {
+      "wr": "c82a",
+      "probe": "probe_p2_c82a_03_pure_nested_dup_key.json",
+      "suite": "pass2",
+      "rc": 1,
+      "wall_ms": 95,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "CertRejectError: Duplicate JSON object key forbidden: 'mult'"
+    }
+  ],
+  "pass2_probe_results_e2": [
+    {
+      "wr": "c4a",
+      "probe": "probe_c4a_01_dup_key_float.json",
+      "rc": 1,
+      "wall_ms": 7114,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "ERROR: LoadError: CertRejectError(\"JSON: forbidden floating-point number detected\")",
+      "suite": "pass1"
+    },
+    {
+      "wr": "c4a",
+      "probe": "probe_c4a_02_int64_wrap_3b_julia.json",
+      "rc": 1,
+      "wall_ms": 9117,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "ERROR: LoadError: CertRejectError(\"round[0]: rate_test(v) failed\")",
+      "suite": "pass1"
+    },
+    {
+      "wr": "c4a",
+      "probe": "probe_c4a_03_pivot_dist2_replace.json",
+      "rc": 1,
+      "wall_ms": 7483,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "ERROR: LoadError: CertRejectError(\"pivot_code: distance-2 collision detected\")",
+      "suite": "pass1"
+    },
+    {
+      "wr": "c4a",
+      "probe": "probe_c4a_04_flag_multiblock_out.json",
+      "rc": 1,
+      "wall_ms": 7085,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "ERROR: LoadError: CertRejectError(\"flag_table: multi outgoing blocks at 2\")",
+      "suite": "pass1"
+    },
+    {
+      "wr": "c4a",
+      "probe": "probe_c4a_05_perron_J_inflated.json",
+      "rc": 1,
+      "wall_ms": 21198,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "ERROR: LoadError: CertRejectError(\"round[3].2D: J[1,1] exceeds scaled exact K\")",
+      "suite": "pass1"
+    },
+    {
+      "wr": "c4a",
+      "probe": "probe_c4a_06_sci_float_1E5.json",
+      "rc": 1,
+      "wall_ms": 6904,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "ERROR: LoadError: CertRejectError(\"JSON: forbidden floating-point number detected\")",
+      "suite": "pass1"
+    },
+    {
+      "wr": "c57a",
+      "probe": "probe_c57a_01_dup_key_float.json",
+      "rc": 1,
+      "wall_ms": 11110,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "ERROR: LoadError: CertRejectError(\"JSON float literal forbidden\")",
+      "suite": "pass1"
+    },
+    {
+      "wr": "c57a",
+      "probe": "probe_c57a_02_sci_float_1E5.json",
+      "rc": 1,
+      "wall_ms": 11089,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "ERROR: LoadError: CertRejectError(\"JSON float literal forbidden\")",
+      "suite": "pass1"
+    },
+    {
+      "wr": "c57a",
+      "probe": "probe_c57a_03_int100_overflow_stripN.json",
+      "rc": 1,
+      "wall_ms": 11211,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "ERROR: LoadError: CertRejectError(\"strip_N: integer out of Int64 range\")",
+      "suite": "pass1"
+    },
+    {
+      "wr": "c57a",
+      "probe": "probe_c57a_04_gl_node_order_swap.json",
+      "rc": 1,
+      "wall_ms": 11504,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "ERROR: LoadError: CertRejectError(\"GL nodes not strictly decreasing / disjoint\")",
+      "suite": "pass1"
+    },
+    {
+      "wr": "c57a",
+      "probe": "probe_c57a_05_orbit_mult_inflation.json",
+      "rc": 1,
+      "wall_ms": 10583,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "ERROR: LoadError: CertRejectError(\"vertices[9]: mult mismatch\")",
+      "suite": "pass1"
+    },
+    {
+      "wr": "c57a",
+      "probe": "probe_c57a_06_target_B_1ulp_overclaim.json",
+      "rc": 1,
+      "wall_ms": 306344,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "ERROR: LoadError: CertRejectError(\"Certified Bloch B failed to beat target_B\")",
+      "suite": "pass1"
+    },
+    {
+      "wr": "c57c",
+      "probe": "probe_c57c_01_dup_key_float.json",
+      "rc": 1,
+      "wall_ms": 8948,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "ERROR: LoadError: CertRejectError(\"JSON: forbidden floating-point number\")",
+      "suite": "pass1"
+    },
+    {
+      "wr": "c57c",
+      "probe": "probe_c57c_02_dup_key_forged_target.json",
+      "rc": 1,
+      "wall_ms": 8635,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "ERROR: LoadError: CertRejectError(\"JSON: duplicate key 'target'\")",
+      "suite": "pass1"
+    },
+    {
+      "wr": "c57c",
+      "probe": "probe_c57c_03_sci_float_1E5.json",
+      "rc": 1,
+      "wall_ms": 9310,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "ERROR: LoadError: CertRejectError(\"JSON: forbidden floating-point number\")",
+      "suite": "pass1"
+    },
+    {
+      "wr": "c57c",
+      "probe": "probe_c57c_04_crossing_slits.json",
+      "rc": 1,
+      "wall_ms": 10248,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "ERROR: LoadError: CertRejectError(\"Bernstein disjointness exceeded max depth\")",
+      "suite": "pass1"
+    },
+    {
+      "wr": "c57c",
+      "probe": "probe_c57c_05_forged_P_tau.json",
+      "rc": 1,
+      "wall_ms": 9469,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "ERROR: LoadError: CertRejectError(\"cover_tree: P leaf exceeds rho\")",
+      "suite": "pass1"
+    },
+    {
+      "wr": "c57c",
+      "probe": "probe_c57c_06_target_1ulp_overclaim.json",
+      "rc": 1,
+      "wall_ms": 89340,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "ERROR: LoadError: CertRejectError(\"Final Bloch inequality failed: (rho/rD)^3 >= target^3\")",
+      "suite": "pass1"
+    },
+    {
+      "wr": "c82a",
+      "probe": "probe_c82a_01_dup_key_float.json",
+      "rc": 1,
+      "wall_ms": 8306,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "ERROR: LoadError: CertRejectError(\"JSON float literal forbidden\")",
+      "suite": "pass1"
+    },
+    {
+      "wr": "c82a",
+      "probe": "probe_c82a_02_sci_float_1E5.json",
+      "rc": 1,
+      "wall_ms": 7741,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "ERROR: LoadError: CertRejectError(\"JSON float literal forbidden\")",
+      "suite": "pass1"
+    },
+    {
+      "wr": "c82a",
+      "probe": "probe_c82a_03_int100_overflow_panel.json",
+      "rc": 1,
+      "wall_ms": 7937,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "ERROR: LoadError: CertRejectError(\"panels[1].lvl: integer out of Int64 range\")",
+      "suite": "pass1"
+    },
+    {
+      "wr": "c82a",
+      "probe": "probe_c82a_04_overlapping_root_disks.json",
+      "rc": 1,
+      "wall_ms": 9159,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "ERROR: LoadError: CertRejectError(\"SP_d112_e85_q55_s101_a52b49_p_d0: root disks 1 and 2 not strictly disjoint\")",
+      "suite": "pass1"
+    },
+    {
+      "wr": "c82a",
+      "probe": "probe_c82a_05_non_coprime_scaled_denom.json",
+      "rc": 1,
+      "wall_ms": 7952,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "ERROR: LoadError: CertRejectError(\"H3 failed: gcd(S_0, SP_d112_e85_q55_s101_a52b49_p_d0) != 1\")",
+      "suite": "pass1"
+    },
+    {
+      "wr": "c82a",
+      "probe": "probe_c82a_06_panel_overlap.json",
+      "rc": 1,
+      "wall_ms": 7566,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "ERROR: LoadError: CertRejectError(\"panels[2]: gap or overlap in [0, 1] partition\")",
+      "suite": "pass1"
+    },
+    {
+      "wr": "c57c",
+      "probe": "probe_p2_c57c_01_nested_dup_nan.json",
+      "rc": 1,
+      "wall_ms": 8624,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "ERROR: LoadError: CertRejectError(\"JSON: unexpected byte 78\")",
+      "suite": "pass2"
+    },
+    {
+      "wr": "c57c",
+      "probe": "probe_p2_c57c_02_huge_int_2p100.json",
+      "rc": 1,
+      "wall_ms": 9756,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "ERROR: LoadError: CertRejectError(\"S.axis: integer overflow\")",
+      "suite": "pass2"
+    },
+    {
+      "wr": "c57a",
+      "probe": "probe_p2_c57a_01_trefethen_4x_wedge.json",
+      "rc": 1,
+      "wall_ms": 302913,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "ERROR: LoadError: CertRejectError(\"Certified log k failed to beat target_logk\")",
+      "suite": "pass2"
+    },
+    {
+      "wr": "c57a",
+      "probe": "probe_p2_c57a_02_nested_dup_sci_1E5.json",
+      "rc": 1,
+      "wall_ms": 10885,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "ERROR: LoadError: CertRejectError(\"JSON float literal forbidden\")",
+      "suite": "pass2"
+    },
+    {
+      "wr": "c4a",
+      "probe": "probe_p2_c4a_01_int64_wrap_bp_3b.json",
+      "rc": 1,
+      "wall_ms": 8528,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "ERROR: LoadError: CertRejectError(\"round[0]: rate_test(p) failed\")",
+      "suite": "pass2"
+    },
+    {
+      "wr": "c4a",
+      "probe": "probe_p2_c4a_02_nested_dup_infinity.json",
+      "rc": 1,
+      "wall_ms": 6644,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "ERROR: LoadError: CertRejectError(\"JSON: unexpected byte 73\")",
+      "suite": "pass2"
+    },
+    {
+      "wr": "c82a",
+      "probe": "probe_p2_c82a_01_mpanel_stress_tight_target.json",
+      "rc": 1,
+      "wall_ms": 47047,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "ERROR: LoadError: CertRejectError(\"Final Zhang-Zagier bound failed: Mahler + Integral >= target\")",
+      "suite": "pass2"
+    },
+    {
+      "wr": "c82a",
+      "probe": "probe_p2_c82a_02_nested_dup_sci_float.json",
+      "rc": 1,
+      "wall_ms": 7436,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "ERROR: LoadError: CertRejectError(\"JSON float literal forbidden\")",
+      "suite": "pass2"
+    },
+    {
+      "wr": "c57c",
+      "probe": "probe_p2_c57c_03_pure_nested_dup_key.json",
+      "rc": 1,
+      "wall_ms": 9237,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "ERROR: LoadError: CertRejectError(\"JSON: duplicate key 'y'\")",
+      "suite": "pass2"
+    },
+    {
+      "wr": "c57a",
+      "probe": "probe_p2_c57a_03_pure_nested_dup_key.json",
+      "rc": 1,
+      "wall_ms": 11328,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "ERROR: LoadError: CertRejectError(\"JSON: duplicate object key name\")",
+      "suite": "pass2"
+    },
+    {
+      "wr": "c4a",
+      "probe": "probe_p2_c4a_03_pure_nested_dup_key.json",
+      "rc": 1,
+      "wall_ms": 6925,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "ERROR: LoadError: CertRejectError(\"JSON: duplicate object key 'z_in'\")",
+      "suite": "pass2"
+    },
+    {
+      "wr": "c82a",
+      "probe": "probe_p2_c82a_03_pure_nested_dup_key.json",
+      "rc": 1,
+      "wall_ms": 8370,
+      "status": "CLEAN_CERT_REJECT",
+      "detail": "ERROR: LoadError: CertRejectError(\"JSON: duplicate object key mult\")",
+      "suite": "pass2"
+    }
+  ]
+}

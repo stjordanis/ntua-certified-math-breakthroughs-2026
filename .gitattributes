@@ -23,3 +23,8 @@ teorth_world_records/**/*.json -text
 teorth_world_records/wave18_hunter_alpha_and_c71a_6wr_sound_verified/c71a_lb/verification_receipt.txt -text
 teorth_world_records/wave18_hunter_epsilon_4wr_sound_verified/**/*.jl -text
 teorth_world_records/wave18_hunter_epsilon_4wr_sound_verified/**/*.py -text
+teorth_world_records/wave18_hunter_zeta_4wr_sound_verified/**/*.jl -text
+teorth_world_records/wave18_hunter_zeta_4wr_sound_verified/**/*.py -text
+audits_and_manifests/Referee18_referee18_receipt.json -text
+lean4_modules/14_wave18_lefttosolve_batch3/*.lean -text
+audits_and_manifests/lefttosolve_submissions/reductions/oeis-a262136.R1.lean -text

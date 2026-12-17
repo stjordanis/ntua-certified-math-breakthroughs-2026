@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "Certified Mathematical Breakthroughs Archive (v1.6): 58/58 Dual-Certified teorth/optimizationproblems World Records Across 47 Constants, 154 Kernel-Verified Lean 4.33.1 Modules (106,074 Lines) + 5/5 Live Green lefttosolve PRs, Five MIPLIB 2017 Closures & Upgraded Refereed Papers 9-10"
+title: "Certified Mathematical Breakthroughs Archive (v1.7): 62/62 Dual-Certified teorth/optimizationproblems World Records Across 50 Constants (12 Both Sides), 159 Kernel-Verified Lean 4.33.1 Modules (108,148 Lines) + 10/10 Live Green lefttosolve PRs, Five MIPLIB 2017 Closures & Upgraded Refereed Papers 9-10"
 message: "If you use these proofs, certificates, Lean 4 modules, verification scripts, or manuscripts, please cite the archive below."
 type: dataset
 authors:
@@ -7,7 +7,7 @@ authors:
     given-names: Stylianos
     affiliation: "National Technical University of Athens (NTUA)"
     orcid: "https://orcid.org/0000-0002-1217-5591"
-version: "1.6"
+version: "1.7"
 date-released: "2026-12-17"
 doi: "10.5281/zenodo.25161966"
 url: "https://doi.org/10.5281/zenodo.25161966"
@@ -40,31 +40,33 @@ keywords:
   - MIPLIB 2017
   - exact certificates
   - LRAT
+  - Bloch constant
+  - univalent Bloch constant
+  - ternary cap set constant
+  - Zhang-Zagier height
   - complex Grothendieck constant
   - Lebesgue universal covering problem
   - no-three-in-line problem
   - unit equilateral triangle avoidance
-  - Caccetta-Haggkvist conjecture
-  - diagonal Ramsey constant
-  - Landau constant
-  - Hardy-Littlewood maximal constant
   - lefttosolve
   - strongly regular graphs
 abstract: >-
   Self-contained, cryptographically checksummed archive of independently verified
   mathematical breakthroughs produced at the National Technical University of Athens
-  (NTUA): 58/58 SOUND_VERIFIED teorth/optimizationproblems world records across 47
-  distinct constants (11 held on both sides, adding Hunter Epsilon WR-55 100%
-  unconditional Complex Grothendieck C_10b UB <= 14048973759/10^10, WR-56 100%
-  unconditional Lebesgue Universal Covering C_13b UB < 844082253048/10^12, WR-57
-  No-Three-in-Line C_98a LB > 1568111390427/10^12, and WR-58 100% unconditional
-  Unit Equilateral Triangle Avoidance C_100a UB <= 546523451501/10^12) audited
-  across 14 independent hostile soundness referee suites (19 passes, 0 retracted),
-  154 zero-sorry zero-native_decide Lean 4.33.1 / Mathlib v4.33.1 modules (106,074
-  lines, adding Batch-2 #154 OeisA362006R1H1Proof.lean plus all 5/5 LIVE CI-green
-  lefttosolve2/open-math-agents PRs #304537/#305030/#305035/#305040/#305048 and
-  queued PR #6 oeis-a362006.R1.H1), five uncontested MIPLIB 2017 open-v31 global
-  optimality closures plus ns1690781 exact primal repair, srg(85,42,20,21)
-  strict-LRAT closure manifests, and 10 refereed academic papers (incl. Paper 9
-  v1.7, Paper 10 v1.6, Paper 8 v1.2) plus DAIDALOS CERTCOMB-v2.2. Zero proprietary
-  solver source code is required or included.
+  (NTUA): 62/62 SOUND_VERIFIED teorth/optimizationproblems world records across 50
+  distinct constants (12 held on both sides — C_82a joins both sides! Adding Hunter
+  Zeta WR-59 100% unconditional Univalent Bloch C_57c UB < 65626791/10^8, WR-60
+  Classical Bloch C_57a UB < 117964107/250000000 with log k < -2769/250000000,
+  WR-61 exact-integer Ternary Cap Set C_4a LB 2D > 111485823021/50000000000 and
+  1D > 111485822181/50000000000, and WR-62 100% unconditional Zhang-Zagier Height
+  Essential Minimum C_82a UB <= 2518616293/10^10) audited across 15 independent
+  hostile soundness referee suites (21 passes, 0 retracted), 159 zero-sorry
+  zero-native_decide Lean 4.33.1 / Mathlib v4.33.1 modules (108,148 lines, 3,319
+  proved declarations, adding Batch-3 #155-#159 plus all 10/10 LIVE CI-green
+  lefttosolve2/open-math-agents PRs #304537/#305030/#305035/#305040/#305048/
+  #305765/#305767/#305770/#305775/#305780 and queued PR #6 oeis-a362006.R1.H1),
+  five uncontested MIPLIB 2017 open-v31 global optimality closures plus ns1690781
+  exact primal repair and 1,403/1,404-box exact refutation (Box (16,10,3) 16/16
+  ZIB viprchk certified), srg(85,42,20,21) strict-LRAT closure manifests, and 10
+  refereed academic papers (incl. Paper 9 v1.8, Paper 10 v1.7, Paper 8 v1.2) plus
+  DAIDALOS CERTCOMB-v2.2. Zero proprietary solver source code is required or included.
