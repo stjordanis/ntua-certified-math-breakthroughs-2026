@@ -1,11 +1,28 @@
-# Quickstart Verification Guide — GitHub Repository (`v2.2`, December 18, 2026)
+# Quickstart Verification Guide — GitHub Repository (`v2.3`, December 18, 2026)
 
 1. **Verify Cryptographic Integrity (`SHA-256`):**
    ```bash
    sha256sum -c audits_and_manifests/SHA256SUMS.txt
    (cd miplib2017_zib_package && sha256sum -c SHA256SUMS.txt)
    ```
-2. **NEW `v2.2`: Verify Wave-18N Hunter Kappa World Records (`78 / 78` Live `teorth` WRs Across `66` Constants [`12` Both Sides] — Zero Floats, Zero `assert`s, Zero-Import Julia; `C_1c`/`C_88b` 100% Unconditional, `C_1d`/`C_31b` Conditional Scope Explicitly Disclosed):**
+2. **NEW `v2.3`: Verify Any of the `209` Lean 4.33.1 Modules (`146,635` Lines · `4,673` Decls · `0 sorry` · `0 native_decide`) & `60 / 60` LIVE CI-Green `lefttosolve` PRs (`61` PR `.lean` Files):**
+   ```bash
+   # NEW Batch 12 (#200-#204, LIVE CI-GREEN PRs #312028..#312044):
+   lake env lean lean4_modules/23_wave18_lefttosolve_batch12/OeisA326409HilbertMinesweeperReduction.lean
+   lake env lean lean4_modules/23_wave18_lefttosolve_batch12/OeisA329425PrimeSumTuranK23Reduction.lean
+   lake env lean lean4_modules/23_wave18_lefttosolve_batch12/OeisA275455ChristolHypergeometricReduction.lean
+   lake env lean lean4_modules/23_wave18_lefttosolve_batch12/OeisA332084PiBaseDigitsFejerWeylReduction.lean
+   lake env lean lean4_modules/23_wave18_lefttosolve_batch12/OeisA350086NontotientMonoidReduction.lean
+
+   # NEW Batch 13 (#205-#209, LIVE CI-GREEN PRs #312558..#312584):
+   lake env lean lean4_modules/24_wave18_lefttosolve_batch13/Mo315925RootsOfUnitySignSumReduction.lean
+   lake env lean lean4_modules/24_wave18_lefttosolve_batch13/OeisA262597LurothNormalityReduction.lean
+   lake env lean lean4_modules/24_wave18_lefttosolve_batch13/OeisA359858BinaryOnesCompReduction.lean
+   lake env lean lean4_modules/24_wave18_lefttosolve_batch13/OeisA398149SquareSpiralSumsReduction.lean
+   lake env lean lean4_modules/24_wave18_lefttosolve_batch13/OeisA336485SimilarPhiTauSigmaReduction.lean
+   ```
+   *(All `60/60` LIVE CI-green `lefttosolve2/open-math-agents` PR reductions `#304537`..`#312584` and queued PR #6 `oeis-a362006.R1.H1.lean` are bundled under [`audits_and_manifests/lefttosolve_submissions/`](audits_and_manifests/lefttosolve_submissions/). Full `209`-module guide: [`lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_3.md`](lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_3.md).)*
+3. **Verify Wave-18N Hunter Kappa World Records (`78 / 78` Live `teorth` WRs Across `66` Constants [`12` Both Sides] — Zero Floats, Zero `assert`s, Zero-Import Julia; `C_1c`/`C_88b` 100% Unconditional, `C_1d`/`C_31b` Conditional Scope Explicitly Disclosed):**
    ```bash
    cd teorth_world_records/wave18_hunter_kappa_wrs75_78
    python3 -B -O c1d_lb/verify_c1d_lb_independent.py   c1d_lb/c1d_lb_cert.json   # stdout SHA-256: 6d0eb5a0...
@@ -18,7 +35,7 @@
    julia --startup-file=no c88b_ub/verify_c88b_ub_engine2.jl c88b_ub/c88b_ub_cert.json
    ```
    *(Referee #27 Pass 2 `4/4 SOUND_VERIFIED`: `108/108` external hostile probe runs + `146/146` built-in NCs = `254/254` Hunter Kappa rejections, `4/4` Clean-Room E3 PASS, `4/4` 3-way cross-OS bit-identical. Full `78/78` guide: [`teorth_world_records/REVIEWER_INSTRUCTIONS_TEORTH_78_WORLD_RECORDS_v2_2.md`](teorth_world_records/REVIEWER_INSTRUCTIONS_TEORTH_78_WORLD_RECORDS_v2_2.md).)*
-3. **Verify MIPLIB 2017 `ns1690781` Exact-Rational Dual Bound World Record (`-932.6852757600417`, `0.31995%` Gap) & `1,403 / 1,404` `viprchk` Certification (`5/5` Archived `.vipr.gz` Live Pure-Python Verified, Zero External Dependencies!):**
+4. **Verify MIPLIB 2017 `ns1690781` Exact-Rational Dual Bound World Record (`-932.6852757600417`, `0.31995%` Gap) & `1,403 / 1,404` `viprchk` Certification (`5/5` Archived `.vipr.gz` Live Pure-Python Verified, Zero External Dependencies!):**
    Download official `ns1690781.mps.gz` from `https://miplib.zib.de/` (SHA-256 `73491752fd5ef563322b8a26c4040b1925c80b56e8ef33f76c9c19e362b693e1`) and run:
    ```bash
    python3 -B -O miplib2017_zib_package/ns1690781_exact_wr_v1_4/verify_ns169_closure6_all.py \
@@ -28,15 +45,6 @@
      --check-manifest
    ```
    *(Expected verdict: `"SOUND_VERIFIED_NS169_WORLD_RECORD_EXACT"`, `295/295` manifest files verified, `8/8` full-raw-MPS sub-verifiers PASS, `5/5` `.vipr.gz` certificates verified across `9,139/9,139` exact derivations, global optimality honestly open. Full guide: [`miplib2017_zib_package/REVIEWER_INSTRUCTIONS_MIPLIB_v2_1.md`](miplib2017_zib_package/REVIEWER_INSTRUCTIONS_MIPLIB_v2_1.md).)*
-4. **Verify Any of the `199` Lean 4.33.1 Modules (`138,098` Lines · `4,381` Decls · `0 sorry` · `0 native_decide`) & `50 / 50` LIVE CI-Green `lefttosolve` PRs:**
-   ```bash
-   lake env lean lean4_modules/22_wave18_lefttosolve_batch11/Mo437309LegendreSymbolRunsReduction.lean
-   lake env lean lean4_modules/22_wave18_lefttosolve_batch11/OeisA321217GenocchiIrregularPrimesReduction.lean
-   lake env lean lean4_modules/22_wave18_lefttosolve_batch11/OeisA143586KolakoskiFanRatioReduction.lean
-   lake env lean lean4_modules/22_wave18_lefttosolve_batch11/OeisA124168NStepFibonacciIntersectionsReduction.lean
-   lake env lean lean4_modules/22_wave18_lefttosolve_batch11/OeisA358315MirimanoffS3OrbitsReduction.lean
-   ```
-   *(All `50/50` LIVE CI-green `lefttosolve2/open-math-agents` PR reductions `#304537`..`#310229` and queued PR #6 `oeis-a362006.R1.H1.lean` are bundled under [`audits_and_manifests/lefttosolve_submissions/`](audits_and_manifests/lefttosolve_submissions/).)*
 5. **Verify Wave-18L Hunter Iota World Records (`WR #71` – `WR #74`: `C_7b`, `C_102c`, `C_33a` Unconditional; `C_84a` Conditional on `[SDP2026-84a-2]*` ERH-Port):**
    ```bash
    cd teorth_world_records/wave18_hunter_iota_4wr_sound_verified
