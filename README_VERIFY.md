@@ -1,27 +1,27 @@
-# Quickstart Verification Guide — GitHub Repository (`v2.11`, December 18, 2026)
+# Quickstart Verification Guide — GitHub Repository (`v2.12`, December 18, 2026)
 
 1. **Verify Cryptographic Integrity (`SHA-256`):**
    ```bash
    sha256sum -c audits_and_manifests/SHA256SUMS.txt
    (cd miplib2017_zib_package && sha256sum -c SHA256SUMS.txt)
    ```
-2. **NEW `v2.11`: Verify Any of the `239` Lean 4.33.1 Modules (`161,647` Lines · `5,348` Decls · `0 sorry` · `0 native_decide`) & HISTORIC `90 / 90` LIVE CI-Green `lefttosolve` PRs (`91` PR `.lean` Files):**
+2. **NEW `v2.12`: Verify Any of the `244` Lean 4.33.1 Modules (`163,681` Lines · `5,392` Decls · `0 sorry` · `0 native_decide`) & HISTORIC `95 / 95` LIVE CI-Green `lefttosolve` PRs (`96` PR `.lean` Files):**
    ```bash
-   # NEW Batch 19 (#235-#239, LIVE CI-GREEN PRs #315327, #315330, #315334, #315339, #315342):
+   # NEW Batch 20 (#240-#244, LIVE CI-GREEN PRs #315889, #315897, #315902, #315916, #315923):
+   lake env lean lean4_modules/31_wave18_lefttosolve_batch20/OeisA387852BaseBDigitEditPrimeWalkReduction.lean
+   lake env lean lean4_modules/31_wave18_lefttosolve_batch20/Mo222646PartitionRegularitySquaresReduction.lean
+   lake env lean lean4_modules/31_wave18_lefttosolve_batch20/Mo430497NonGeometricCubicGaloisRepReduction.lean
+   lake env lean lean4_modules/31_wave18_lefttosolve_batch20/OeisA262857MixedCubicQuadraticCircleMethodReduction.lean
+   lake env lean lean4_modules/31_wave18_lefttosolve_batch20/OeisA266953SimultaneousTwinPrimeGoldbachReduction.lean
+
+   # Batch 19 (#235-#239, LIVE CI-GREEN PRs #315327..#315342):
    lake env lean lean4_modules/30_wave18_lefttosolve_batch19/OeisA397297EkgPascalTriangleReduction.lean
    lake env lean lean4_modules/30_wave18_lefttosolve_batch19/OeisA357432DecimalConcatPermutationReduction.lean
    lake env lean lean4_modules/30_wave18_lefttosolve_batch19/OeisA269261KourbatovMod10PrimeGapsReduction.lean
    lake env lean lean4_modules/30_wave18_lefttosolve_batch19/OeisA273995TwinPrimeDifferenceDyadicReduction.lean
    lake env lean lean4_modules/30_wave18_lefttosolve_batch19/OeisA104638ExpPrimeP2ParityBarrierReduction.lean
-
-   # Batch 18 (#230-#234, LIVE CI-GREEN PRs #314968..#314985):
-   lake env lean lean4_modules/29_wave18_lefttosolve_batch18/OeisA333676UlamPrimeEquidistributionReduction.lean
-   lake env lean lean4_modules/29_wave18_lefttosolve_batch18/OeisA283152TwoUntouchableAliquotDensityReduction.lean
-   lake env lean lean4_modules/29_wave18_lefttosolve_batch18/OeisA370503SopfrOmegaSumDiffBijectionReduction.lean
-   lake env lean lean4_modules/29_wave18_lefttosolve_batch18/OeisA107578KourbatovRecordGapGaloisReduction.lean
-   lake env lean lean4_modules/29_wave18_lefttosolve_batch18/OeisA259540SunRationalQuotientDicksonReduction.lean
    ```
-   *(All `90/90` LIVE CI-green `lefttosolve2/open-math-agents` PR reductions `#304537`..`#315342` and queued PR #6 `oeis-a362006.R1.H1.lean` are bundled under [`audits_and_manifests/lefttosolve_submissions/`](audits_and_manifests/lefttosolve_submissions/). Full `239`-module guide: [`lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_11.md`](lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_11.md) · Batch 19 report: [`audits_and_manifests/lefttosolve_submissions/AUTONOMOUS_BATCH_19_REPORT.md`](audits_and_manifests/lefttosolve_submissions/AUTONOMOUS_BATCH_19_REPORT.md) · `v2.11` release notes: [`RELEASE_NOTES_v2.11.md`](RELEASE_NOTES_v2.11.md).)*
+   *(All `95/95` LIVE CI-green `lefttosolve2/open-math-agents` PR reductions `#304537`..`#315923` and queued PR #6 `oeis-a362006.R1.H1.lean` are bundled under [`audits_and_manifests/lefttosolve_submissions/`](audits_and_manifests/lefttosolve_submissions/). Full `244`-module guide: [`lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_12.md`](lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_12.md) · Batch 20 report: [`audits_and_manifests/lefttosolve_submissions/AUTONOMOUS_BATCH_20_REPORT.md`](audits_and_manifests/lefttosolve_submissions/AUTONOMOUS_BATCH_20_REPORT.md) · `v2.12` release notes: [`RELEASE_NOTES_v2.12.md`](RELEASE_NOTES_v2.12.md).)*
 3. **Verify Wave-18S Hunter Mu World Records (`86 / 86` Live `teorth` WRs Across `74` Constants [`12` Both Sides] — LIVE in `v2.7`; Zero Floats, Zero `assert`s, Zero-Import Julia; `C_9a`/`C_22c` 100% Unconditional, `C_18a`/`C_102a` Conditional MIT Scopes Explicitly Disclosed):**
    ```bash
    cd teorth_world_records/wave18_hunter_mu_wrs83_86

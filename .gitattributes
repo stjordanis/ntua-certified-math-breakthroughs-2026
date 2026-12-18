@@ -96,3 +96,9 @@ audits_and_manifests/lefttosolve_submissions/reductions/oeis-a357432.R1.lean -te
 audits_and_manifests/lefttosolve_submissions/reductions/oeis-a269261.R1.lean -text
 audits_and_manifests/lefttosolve_submissions/reductions/oeis-a273995.R1.lean -text
 audits_and_manifests/lefttosolve_submissions/reductions/oeis-a104638.R1.lean -text
+lean4_modules/31_wave18_lefttosolve_batch20/*.lean -text
+audits_and_manifests/lefttosolve_submissions/reductions/oeis-a387852.R1.lean -text
+audits_and_manifests/lefttosolve_submissions/reductions/mo-222646.R1.lean -text
+audits_and_manifests/lefttosolve_submissions/reductions/mo-430497.R1.lean -text
+audits_and_manifests/lefttosolve_submissions/reductions/oeis-a262857.R1.lean -text
+audits_and_manifests/lefttosolve_submissions/reductions/oeis-a266953.R1.lean -text
