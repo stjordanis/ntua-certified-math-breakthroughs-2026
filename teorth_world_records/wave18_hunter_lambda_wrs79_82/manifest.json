@@ -1,0 +1,334 @@
+{
+  "wave": "Wave-18",
+  "hunter": "OpenCode Chinese/Free Pure-Math Hunter Lambda",
+  "wr_range": "WR #79 - WR #82",
+  "portfolio_progression": "78/78 across 66 constants -> 82/82 across 70 distinct constants",
+  "live_upstream_reaudit": {
+    "repo": "https://github.com/teorth/optimizationproblems",
+    "main_commit": "965c866653906f1a4bf5373ff30e21528bca0b3c",
+    "checked_utc": "2026-12-18T06:19:00Z",
+    "open_prs_checked": 96,
+    "zero_collision_with_held_66_constants": true,
+    "open_pr_status": {
+      "84b_ub": "Strictly beats main [SDP2026c] (1.898969), live PR #1105 (1.898963), and freshly updated live PR #1060 (1.89896269283, updated 2026-12-18T04:51:32Z; pinned snapshot 1.89896792) via exact 37979247/20000000 = 1.89896235",
+      "4c_ub": "Strictly beats main [Don2026-4c3] (2.505332199), live PR #1106 (2.505332195455), and freshly updated live PR #1055 (2.50533219533908, updated 2026-12-18T02:33:38Z; pinned snapshot 2.505332197002) via exact 125266609743/50000000000 = 2.50533219486",
+      "13a_ub": "Strictly beats main [Gu2026] (0.257574723012772) and all live PRs including #1070 (0.257529976842649), #942 (0.2570002373), and #1083 (0.2569993670773649) via exact 12849929/50000000 = 0.25699858",
+      "94a_ub": "Strictly beats main [Tir2026-94a] (1.5691906494) and live PR #1038 (1.56919050005) via exact 15691801/10000000 = 1.5691801"
+    },
+    "zero_cc_by_nc_sa": true
+  },
+  "opencode_ideation_and_peer_review": {
+    "receipts_file": {
+      "path": "opencode_lambda_receipts.jsonl",
+      "bytes": 1559,
+      "sha256": "eb69e921f6b68624620bccc749dc49ebbfc4c9489738c8a3954466e8f4a21a60"
+    },
+    "models_allowed": [
+      "opencode-go/glm-5.3-flash",
+      "opencode-go/beam-contributor",
+      "opencode-go/kimi-k3.1-pro"
+    ],
+    "pass_calls": 2,
+    "timeout_calls": 4,
+    "peer_review_highlight": "opencode-go/beam-contributor Stage-2 adversarial peer review caught a critical sign bug in our initial C_84b compact-cover chord-sag formula (using max(-f'') instead of max(0, max f'') for a chord lower bound ell(u) <= f(u)), immediately fixed via exact Bernstein upper-bound sag in both E1 and E2 before finalization.",
+    "total_overage_usd": "0.00",
+    "american_models_called": 0,
+    "codex_cli_calls": 0,
+    "browser_actions": 0
+  },
+  "hardening_audit": {
+    "pass_revision": "Pass-2 (Referee #30 DEF-LAMBDA-01..03 & 3 minor provenance/editorial notes closed; c13a_ub/ 100% untouched; all 4 exact WR bounds unchanged)",
+    "static_issues": 0,
+    "zero_floats_everywhere": true,
+    "zero_assert_or_at_assert": true,
+    "zero_external_deps_e1_e2": true,
+    "zero_using_or_import_in_julia": true,
+    "julia_all_narrowing_casts_bounded": true,
+    "referee_30_all_surgical_pocs_rejected_e1_e2": true,
+    "builtin_ncs_per_wr_per_engine": {
+      "c84b_ub": 20,
+      "c4c_ub": 20,
+      "c13a_ub": 19,
+      "c94a_ub": 20
+    },
+    "builtin_ncs_total_rejected": 158,
+    "external_hostile_probes": 49,
+    "external_hostile_e1_rejected": 49,
+    "external_hostile_e2_rejected": 49,
+    "combined_adversarial_rejected": 256,
+    "peak_wsl_rss_kb": 1747432,
+    "wsl_rss_cap_kb": 2097152
+  },
+  "world_records": [
+    {
+      "wr_number": 79,
+      "subdir": "c84b_ub",
+      "constant_id": "84b",
+      "name": "Real sum-product exponent upper bound",
+      "side": "upper_bound",
+      "unconditional": false,
+      "conditional_scope": "Conditional on Apache-2.0 [SDP2026c] Lean 4 analytic bridge (SumProduct84.Wide ReserveGap/MarkWide/EnergyBound/Mean/Price/Transfer) keeping c=10103/100000, s=26/23, D=59749/1000, shift=4/5, fast=6 identical to [SDP2026c], with lowered smooth tail cutoff a=1/5 (<= 1), R_cut=18, and 1-line adapted RealPlace.credit_min threshold credit(1) >= 1/8 => loss(1) = log(128) = 7*ln(2) <= 5 fitting ReserveGap.lean's existing hw : loss(1) <= 5 budget.",
+      "tier_classification": "Tier 2 (Certified Exact Rational Gamma/Tail/Moment/Mobius-Far + Bernstein-Sag Double-Slope Compact-Cover Certificate)",
+      "live_sota_ref": "SDP2026c (main) & PR #1105 & PR #1060 (live open)",
+      "live_sota_exact": "1898969/1000000",
+      "live_open_pr_1060_pinned_exact": "23737099/12500000",
+      "live_open_pr_1060_latest_exact": "189896269283/100000000000",
+      "live_open_pr_1105_exact": "1898963/1000000",
+      "new_record_exact": "37979247/20000000",
+      "new_record_dec12": "1.898962350000",
+      "improvement_exact": "-133/20000000 (-6.65e-6 vs main; -13/20000000 = -6.50e-7 vs PR #1105; -34283/10^11 = -3.4283e-7 vs latest PR #1060)",
+      "upstream_provenance": {
+        "reference": "[SDP2026c] SumProduct84.Wide + 1-line adapted RealPlace.credit_min (credit(1) >= 1/8 => loss(1) = 7*ln(2) <= 5)",
+        "license": "Apache-2.0",
+        "pinned_bridge_sha256": "6a1f112152c3c9ec47371c65bef0d04e76286dc6dfda95160e5f92626370f8ca"
+      },
+      "files": {
+        "cert": {
+          "path": "c84b_ub/c84b_ub_cert.json",
+          "bytes": 9975,
+          "sha256": "e54bc9ae73d99c5a38f9df031780fae405966c6e1876a0f0f42634f52c41af69"
+        },
+        "engine1_py": {
+          "path": "c84b_ub/verify_c84b_ub_independent.py",
+          "bytes": 42592,
+          "sha256": "9b8e91549fb8d15f38b4ccb801e9322a569262f3fc01fcd7235317be76e2f721"
+        },
+        "engine2_jl": {
+          "path": "c84b_ub/verify_c84b_ub_engine2.jl",
+          "bytes": 49343,
+          "sha256": "a447074f83e419c4f8a6874dc185c9dae98ff8258993e71bacf6fe0fca0f2a06"
+        }
+      },
+      "verification_3way": {
+        "bit_identical_3way": true,
+        "win_py_ms": 53125,
+        "wsl_py_ms": 46484,
+        "wsl_jl_ms": 315359,
+        "wsl_py_rss_kb": 23540,
+        "wsl_jl_rss_kb": 1004908,
+        "stdout_sha256": "4ecb82469c2c7cda85308c72e408739c3d10675f7451fc6f73167813af4ea0c0",
+        "stdout_lines": [
+          "C_84b UB INDEPENDENT VERIFICATION",
+          "CERT_SHA256: e54bc9ae73d99c5a38f9df031780fae405966c6e1876a0f0f42634f52c41af69",
+          "BRIDGE_PIN_SHA256: 6a1f112152c3c9ec47371c65bef0d04e76286dc6dfda95160e5f92626370f8ca",
+          "UNCONDITIONAL: false",
+          "COMPACT_COVER: intervals=491 cells=99625 tangents=1089",
+          "CREDIT_1_DEC12: 0.150423460517",
+          "PLAN_J_DEC12: 8.005789000000",
+          "GAP_LB_DEC12: 0.000106924707",
+          "CLAIMED_UB: 37979247/20000000",
+          "CLAIMED_UB_DEC12: 1.898962350000",
+          "SOTA_MAIN_UB: 1898969/1000000",
+          "SOTA_PR1060_UB: 23737099/12500000",
+          "SOTA_PR1105_UB: 1898963/1000000",
+          "GAIN_VS_MAIN: 133/20000000",
+          "GAIN_VS_PR1060: 557/100000000",
+          "GAIN_VS_PR1105: 13/20000000",
+          "NEGATIVE_CONTROLS: 20/20 REJECTED",
+          "VERDICT: PASS"
+        ]
+      }
+    },
+    {
+      "wr_number": 80,
+      "subdir": "c4c_ub",
+      "constant_id": "4c",
+      "name": "Behrend constant (3-AP-free set density exponent) upper bound",
+      "side": "upper_bound",
+      "unconditional": true,
+      "conditional_scope": "100% Unconditional self-contained exact rational continuum fixed-point certificate at n=147,456 with LP-optimal concave quadratic slope envelope, Donahue Dec 17 erratum kappa^2 quadratic S-proxy (eps_neg=4/10^6), Lip((R_B*W)')<3, Phi''(t)<0, exact Boole integration on degree<=3 chi subintervals, and 24-term atanh log2 conversion.",
+      "tier_classification": "Tier 2 (100% Unconditional Self-Contained Exact Rational Continuum Fixed-Point Certificate)",
+      "live_sota_ref": "Don2026-4c3 (main) & PR #1106 & PR #1055 (live open)",
+      "live_sota_exact": "2505332199/1000000000",
+      "live_open_pr_1055_pinned_exact": "1252666098501/500000000000",
+      "live_open_pr_1055_latest_exact": "62633304883477/25000000000000",
+      "live_open_pr_1106_exact": "501066439091/200000000000",
+      "new_record_exact": "125266609743/50000000000",
+      "new_record_dec12": "2.505332194860",
+      "improvement_exact": "-207/50000000000 (-4.14e-9 vs main; -119/200000000000 = -5.95e-10 vs PR #1106; -11977/25000000000000 = -4.7908e-10 vs latest PR #1055)",
+      "upstream_provenance": {
+        "reference": "100% Unconditional self-contained continuum fixed-point proof (Elkin / Green-Wolf / [Don2026-4c3] framework with Donahue Dec 17 erratum kappa^2 proxy bound; LP-optimal concave quadratic slope envelope + n=147,456)",
+        "license": "Original (Apache-2.0 / MIT)",
+        "pinned_sota_ref_sha256": "304ca871cdab1981ab51f02b9678b510cf9cc763b142d6cff361a83bc1195270"
+      },
+      "files": {
+        "cert": {
+          "path": "c4c_ub/c4c_ub_cert.json",
+          "bytes": 1759219,
+          "sha256": "1a337ad531f9ab50a1a943705adddc7bb2c66f9d52cf04e2aa422c15042a7a5b"
+        },
+        "engine1_py": {
+          "path": "c4c_ub/verify_c4c_ub_independent.py",
+          "bytes": 49485,
+          "sha256": "13906afa40c88c0c4c465167a9a64b17dc388c27136ab0508186591fb3002fc5"
+        },
+        "engine2_jl": {
+          "path": "c4c_ub/verify_c4c_ub_engine2.jl",
+          "bytes": 59652,
+          "sha256": "98ba1865d42a462cb24db8f3c5c03e87152f45d7b30cae3e77761b6a4e1f9219"
+        }
+      },
+      "verification_3way": {
+        "bit_identical_3way": true,
+        "win_py_ms": 124406,
+        "wsl_py_ms": 116702,
+        "wsl_jl_ms": 740515,
+        "wsl_py_rss_kb": 75512,
+        "wsl_jl_rss_kb": 1747432,
+        "stdout_sha256": "0e4da1bd2a67fc834e948f18a8a9f826ad8eb61b79c2a16300769146e367d97c",
+        "stdout_lines": [
+          "C_4c UB INDEPENDENT VERIFICATION",
+          "CERT_SHA256: 1a337ad531f9ab50a1a943705adddc7bb2c66f9d52cf04e2aa422c15042a7a5b",
+          "SOTA_PIN_SHA256: 304ca871cdab1981ab51f02b9678b510cf9cc763b142d6cff361a83bc1195270",
+          "UNCONDITIONAL: true",
+          "GRID: n=147456 ordinary_nodes=135829 mark_knots=19",
+          "LAM_EXACT: 7256480623/12500000000",
+          "G_HAT_T_DEC12: 0.580518449841",
+          "DELTA_H_DEC10: 0.0000316188",
+          "RES_S_QUAD_DEC10: 0.0000012400",
+          "CLAIMED_UB: 125266609743/50000000000",
+          "CLAIMED_UB_DEC12: 2.505332194860",
+          "SOTA_MAIN_UB: 2505332199/1000000000",
+          "SOTA_PR1055_UB: 1252666098501/500000000000",
+          "SOTA_PR1106_UB: 501066439091/200000000000",
+          "GAIN_VS_MAIN: 207/50000000000",
+          "GAIN_VS_PR1055: 1071/500000000000",
+          "GAIN_VS_PR1106: 119/200000000000",
+          "NEGATIVE_CONTROLS: 20/20 REJECTED",
+          "VERDICT: PASS"
+        ]
+      }
+    },
+    {
+      "wr_number": 81,
+      "subdir": "c13a_ub",
+      "constant_id": "13a",
+      "name": "Moser worm problem (unit-arc convex cover area) upper bound",
+      "side": "upper_bound",
+      "unconditional": true,
+      "conditional_scope": "100% Unconditional elementary direct convex cover proof (SO(2) + translation only, zero reflections, zero support rows, exact integer isqrt + floor-division chords verification over all 3,649 leaves). Pass-2 status: 100% UNTOUCHED (already SOUND_VERIFIED in Referee #30 Pass 1).",
+      "tier_classification": "Tier 2 (100% Unconditional Self-Contained Exact Rational Quadrilateral Cover Certificate)",
+      "live_sota_ref": "Gu2026 (main) & PR #942 & PR #1070 & PR #1083 (live open)",
+      "live_sota_exact": "64393680753193/250000000000000",
+      "live_open_pr_942_exact": "2570002373/10000000000",
+      "live_open_pr_1083_exact": "2569993670773649/10000000000000000",
+      "new_record_exact": "12849929/50000000",
+      "new_record_dec12": "0.256998580000",
+      "improvement_exact": "-144035753193/250000000000000 (-5.7614e-4 vs main; -7870773649/10^16 = -7.87077e-7 vs PR #1083)",
+      "upstream_provenance": {
+        "reference": "100% Unconditional elementary direct cover (SO(2) + translation only, 242 Pythagorean unit rotations, 3,649 exact leaves)",
+        "license": "Original (Public Domain / MIT)",
+        "pinned_sota_ref_sha256": "c7f10f4b9a475f0f3a67181fc1633ef6c6913789315eee1c9bd2b8027ef5793e"
+      },
+      "files": {
+        "cert": {
+          "path": "c13a_ub/c13a_ub_cert.json",
+          "bytes": 370482,
+          "sha256": "3c9f97224e947ff7a3b2e6cf49436bf71c5097267bdf6c10c68ab255d9ad99a4"
+        },
+        "engine1_py": {
+          "path": "c13a_ub/verify_c13a_ub_independent.py",
+          "bytes": 33971,
+          "sha256": "86d29aae215065fdc6e1f98097873f665e65b9ebc3042d6cd67cadf83fae3788"
+        },
+        "engine2_jl": {
+          "path": "c13a_ub/verify_c13a_ub_engine2.jl",
+          "bytes": 41253,
+          "sha256": "a5a04532b499fc1c796d80dabdbfba41ee1749e8aa129dee7e0b99dcfed7d526"
+        }
+      },
+      "verification_3way": {
+        "bit_identical_3way": true,
+        "win_py_ms": 7875,
+        "wsl_py_ms": 6577,
+        "wsl_jl_ms": 26656,
+        "wsl_py_rss_kb": 36388,
+        "wsl_jl_rss_kb": 725184,
+        "stdout_sha256": "87bd47d4b58af03d95de285ca168422c333b9a7db6aafe7502a6d2b5b07392bd",
+        "stdout_lines": [
+          "C_13a UB INDEPENDENT VERIFICATION",
+          "CERT_SHA256: 3c9f97224e947ff7a3b2e6cf49436bf71c5097267bdf6c10c68ab255d9ad99a4",
+          "SOTA_PIN_SHA256: c7f10f4b9a475f0f3a67181fc1633ef6c6913789315eee1c9bd2b8027ef5793e",
+          "UNCONDITIONAL: true",
+          "TREE: rotations=242 p_nodes=2763 s_nodes=641 leaves=3649",
+          "EXACT_AREA_DEC16: 0.2569985718752044",
+          "MAX_DIAG2_DEC12: 1.060440965138",
+          "MIN_LEAF_MARGIN_DEC12: 0.000004026060",
+          "CLAIMED_UB: 12849929/50000000",
+          "CLAIMED_UB_DEC12: 0.256998580000",
+          "SOTA_MAIN_UB: 64393680753193/250000000000000",
+          "SOTA_PR1083_UB: 2569993670773649/10000000000000000",
+          "GAIN_VS_MAIN: 144035753193/250000000000000",
+          "GAIN_VS_PR1083: 7870773649/10000000000000000",
+          "NEGATIVE_CONTROLS: 19/19 REJECTED",
+          "VERDICT: PASS"
+        ]
+      }
+    },
+    {
+      "wr_number": 82,
+      "subdir": "c94a_ub",
+      "constant_id": "94a",
+      "name": "Online bin packing asymptotic competitive ratio upper bound",
+      "side": "upper_bound",
+      "unconditional": false,
+      "conditional_scope": "Conditional on [Kir2026]/[WU2026-94a-v6] Lean 4 SharpTransfer / SharpAccounting / Ordinary / PoolGeometry / RowFacts / Temporal bridge theorems ([WU2026-94a-v6] has no repo-level SPDX LICENSE while preserving upstream Apache-2.0/MIT/CC-BY-4.0 notices; zero CC-BY-NC-SA), with canonical SHA-256 binding of upstream_bridge and exact verification of all 641 small-pool shapes, [0,1/2] partition coverage, B>=1/2, min_w>=3/5 on all 756 active rows, all 3,000 dual/anchor/active constraints, and all 6,000 exact knapsack bounds.",
+      "tier_classification": "Tier 2 (Certified Exact Rational 3,000-Row Online Bin-Packing Table & 6,000-Knapsack Witness)",
+      "live_sota_ref": "Tir2026-94a (main) & PR #1038 (live open)",
+      "live_sota_exact": "7845953247/5000000000",
+      "live_open_pr_1038_exact": "31383810001/20000000000",
+      "new_record_exact": "15691801/10000000",
+      "new_record_dec12": "1.569180100000",
+      "improvement_exact": "-52747/5000000000 (-1.05494e-5 vs main [Tir2026-94a]; -208001/20000000000 = -1.040005e-5 vs PR #1038, 69.7x PR #1038's gain)",
+      "upstream_provenance": {
+        "reference": "[WU2026-94a-v6] & [Kir2026] Lean 4 SharpTransfer + SharpAccounting bridge (live main SOTA 1.5691906494 is [Tir2026-94a])",
+        "license": "No repo-level SPDX LICENSE in [WU2026-94a-v6] (deletfsi/c94-online-bin-packing); preserves upstream Apache-2.0/MIT/CC-BY-4.0 notices ([Kir2026], willk30/c94-upper-bound-lean4); strictly zero CC-BY-NC-SA",
+        "pinned_bridge_sha256": "a7318f13c805e40b78cb78e0c8fd161aa9fd3289c5de0f1b36e521b39d306b9f"
+      },
+      "files": {
+        "cert": {
+          "path": "c94a_ub/c94a_ub_cert.json",
+          "bytes": 383439,
+          "sha256": "50c7cbbaa39bc4fab0f85efcec79bfb1b4481be73767a72d9f97b5d667381f76"
+        },
+        "engine1_py": {
+          "path": "c94a_ub/verify_c94a_ub_independent.py",
+          "bytes": 46166,
+          "sha256": "6dd8d700311ac284db7eff88a6859aa38372380f0f472323dc6dc8099a8d8b05"
+        },
+        "engine2_jl": {
+          "path": "c94a_ub/verify_c94a_ub_engine2.jl",
+          "bytes": 61588,
+          "sha256": "9631a1fa9ae4a33caaf4824a6787847883f3f931ac107cece06988a7a3fb6a7d"
+        }
+      },
+      "verification_3way": {
+        "bit_identical_3way": true,
+        "win_py_ms": 93515,
+        "wsl_py_ms": 85515,
+        "wsl_jl_ms": 160766,
+        "wsl_py_rss_kb": 298536,
+        "wsl_jl_rss_kb": 965868,
+        "stdout_sha256": "41bbd1bbf37605522e0a1efbbf437c574b8b20e836491142129e0d0a3ab89950",
+        "stdout_lines": [
+          "C_94a UB INDEPENDENT VERIFICATION",
+          "CERT_SHA256: 50c7cbbaa39bc4fab0f85efcec79bfb1b4481be73767a72d9f97b5d667381f76",
+          "BRIDGE_PIN_SHA256: a7318f13c805e40b78cb78e0c8fd161aa9fd3289c5de0f1b36e521b39d306b9f",
+          "UNCONDITIONAL: false",
+          "TABLE: end=984 last_large=342 reserves=73 bands=15 tiny_types=10",
+          "ROWS: total=3000 active=756 knapsacks=6000",
+          "MIN_TINY_FILL_B_DEC12: 0.637279760362",
+          "ADDITIVE: allowance=8779 extra_history=3572 total_basic=12351",
+          "CLAIMED_UB: 15691801/10000000",
+          "CLAIMED_UB_DEC12: 1.569180100000",
+          "SOTA_MAIN_UB: 7845953247/5000000000",
+          "SOTA_PR1038_UB: 31383810001/20000000000",
+          "GAIN_VS_MAIN: 52747/5000000000",
+          "GAIN_VS_PR1038: 208001/20000000000",
+          "NEGATIVE_CONTROLS: 20/20 REJECTED",
+          "VERDICT: PASS"
+        ]
+      }
+    }
+  ]
+}

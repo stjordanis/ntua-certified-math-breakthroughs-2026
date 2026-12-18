@@ -1,0 +1,101 @@
+{
+  "referee": "Wave-18 Independent Hostile Soundness Referee #30",
+  "pass": 2,
+  "target_hunter": "OpenCode Chinese/Free Pure-Math Hunter Lambda (WR #79 - WR #82)",
+  "audit_utc": "2026-12-18T06:40:00Z",
+  "verdict": "4 / 4 SOUND_VERIFIED",
+  "approved_for_public_github_v2_4_promotion": true,
+  "defects_closed": {
+    "DEF-LAMBDA-01": "CLOSED (C_84b 1-line adapted RealPlace.credit_min >= 1/8 => loss(1)=7*ln(2)<=5 + all 5 bridge checks enforced in E1/E2 + NC-20; raw & pin-matched Pass-1 PoCs + all boundary probes rejected E1 & E2)",
+    "DEF-LAMBDA-02": "CLOSED (C_4c Donahue Dec 17 erratum kappa^2 proxy formula enforced in E1/E2; eps_neg=1/250000 verified in E3 across 19 knots + 135,829 ordinary nodes + Mercator log2; Pass-1 PoC 2e-6, Pass-1 shipped 11e-7 & razor-edge 3777e-9 rejected E1 & E2)",
+    "DEF-LAMBDA-03": "CLOSED (C_94a canonical_json_str SHA-256 hashing of upstream_bridge enforced against cert & pinned digest a7318f13... in E1/E2 + NC-20; raw, pin-matched, nested 1-char flip, extra key, self-consistent forged pin & reordered whitespace tamper all rejected E1 & E2)"
+  },
+  "minor_notes_closed": {
+    "note1_tir2026_94a_attribution": true,
+    "note2_wu2026_honest_spdx_disclosure": true,
+    "note3_referee_30_numbering": true
+  },
+  "live_upstream_freshness": {
+    "repo": "teorth/optimizationproblems",
+    "main_commit": "965c866653906f1a4bf5373ff30e21528bca0b3c",
+    "checked_utc": "2026-12-18T06:26:00Z",
+    "all_4_strictly_beat_main_and_all_open_prs": true,
+    "zero_collisions_with_66_held_constants": true,
+    "margins": {
+      "WR79_84b_ub": {
+        "claimed_exact": "37979247/20000000",
+        "vs_main_1898969e-6": "-6.65e-6",
+        "vs_live_pr1060_0451Z_189896269283e-11": "-3.4283e-7",
+        "vs_live_pr1105_1898963e-6": "-6.50e-7"
+      },
+      "WR80_4c_ub": {
+        "claimed_exact": "125266609743/50000000000",
+        "vs_main_2505332199e-9": "-4.14e-9",
+        "vs_live_pr1055_0233Z_250533219533908e-14": "-4.7908e-10",
+        "vs_live_pr1106_2505332195455e-12": "-5.95e-10"
+      },
+      "WR81_13a_ub": {
+        "claimed_exact": "12849929/50000000",
+        "vs_main_Gu2026": "-5.76143e-4",
+        "vs_live_pr1083": "-7.87077e-7"
+      },
+      "WR82_94a_ub": {
+        "claimed_exact": "15691801/10000000",
+        "vs_main_Tir2026_94a": "-1.05494e-5",
+        "vs_live_pr1038_0244Z": "-1.040005e-5"
+      }
+    }
+  },
+  "clean_room_e3": {
+    "c84b_ub": "PASS (all 5 new bridge checks + Pass-1 Gamma/Tail/Far/491-interval/99625-cell compact cover)",
+    "c4c_ub": "PASS (Donahue kappa^2 en_need=3.778390e-6 <= 4.0e-6, 0/19 knot fails, 0/135829 node fails, Mercator log2 margin +5.153e-12)",
+    "c13a_ub": "PASS (100% untouched from Pass 1: 4 convex vertices, area=0.2569985718752044, 242 SO(2) rotations, 3649 leaves)",
+    "c94a_ub": "PASS (canonical bridge SHA-256 + 6/6 Lean files + Pass-1 E3 6000/6000 knapsacks at D_E3=10^13)"
+  },
+  "static_and_immutability": {
+    "file_count": 15,
+    "pycache_dirs": 0,
+    "static_issues": 0,
+    "zero_floats_everywhere": true,
+    "zero_assert_or_at_assert": true,
+    "zero_cc_by_nc_sa": true,
+    "opencode_american_models": 0,
+    "opencode_overage_usd": "0.00",
+    "pre_post_15_of_15_sha256_identical": true,
+    "c13a_ub_and_receipts_untouched_from_pass1": true
+  },
+  "nist_fips_180_4_sha256_julia": {
+    "c84b_ub": "20/20 PASS",
+    "c4c_ub": "20/20 PASS",
+    "c13a_ub": "20/20 PASS",
+    "c94a_ub": "20/20 PASS",
+    "total": "80/80 PASS"
+  },
+  "three_way_replay_and_rss": {
+    "bit_identical_4_of_4_and_manifest": true,
+    "peak_wsl_rss_kb": 1768360,
+    "peak_wsl_rss_mb": 1726.91,
+    "within_2048mb_cap": true,
+    "stdout_sha256": {
+      "c84b_ub": "4ecb82469c2c7cda85308c72e408739c3d10675f7451fc6f73167813af4ea0c0",
+      "c4c_ub": "0e4da1bd2a67fc834e948f18a8a9f826ad8eb61b79c2a16300769146e367d97c",
+      "c13a_ub": "87bd47d4b58af03d95de285ca168422c333b9a7db6aafe7502a6d2b5b07392bd",
+      "c94a_ub": "41bbd1bbf37605522e0a1efbbf437c574b8b20e836491142129e0d0a3ab89950"
+    },
+    "wsl_rss_kb_by_wr": {
+      "c84b_ub": {"py3": 23432, "julia": 1016576},
+      "c4c_ub": {"py3": 75568, "julia": 1768360},
+      "c13a_ub": {"py3": 36964, "julia": 751608},
+      "c94a_ub": {"py3": 298392, "julia": 965700}
+    }
+  },
+  "hostile_probes": {
+    "external_distinct_probes": 55,
+    "external_e1_rejected": 55,
+    "external_e2_rejected": 55,
+    "external_total_runs_rejected": "110/110",
+    "builtin_ncs_rejected_both_engines": "158/158",
+    "combined_adversarial_rejected": "268/268"
+  },
+  "report_path": "outputs/wave18_20261216/opencode_hunter_lambda_referee30_audit/REFEREE30_PASS2_VERDICT.md"
+}
