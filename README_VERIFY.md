@@ -1,11 +1,28 @@
-# Quickstart Verification Guide — GitHub Repository (`v2.4`, December 18, 2026)
+# Quickstart Verification Guide — GitHub Repository (`v2.5`, December 18, 2026)
 
 1. **Verify Cryptographic Integrity (`SHA-256`):**
    ```bash
    sha256sum -c audits_and_manifests/SHA256SUMS.txt
    (cd miplib2017_zib_package && sha256sum -c SHA256SUMS.txt)
    ```
-2. **NEW `v2.4`: Verify Wave-18P Hunter Lambda World Records (`82 / 82` Live `teorth` WRs Across `70` Constants [`12` Both Sides] — Zero Floats, Zero `assert`s, Zero-Import Julia; `C_4c`/`C_13a` 100% Unconditional, `C_84b`/`C_94a` Conditional & License Scopes Explicitly Disclosed):**
+2. **NEW `v2.5`: Verify Any of the `214` Lean 4.33.1 Modules (`149,823` Lines · `4,777` Decls · `0 sorry` · `0 native_decide`) & `65 / 65` LIVE CI-Green `lefttosolve` PRs (`66` PR `.lean` Files):**
+   ```bash
+   # NEW Batch 14 (#210-#214, LIVE CI-GREEN PRs #313297..#313400):
+   lake env lean lean4_modules/25_wave18_lefttosolve_batch14/OeisA120337EulerIrregularDensityReduction.lean
+   lake env lean lean4_modules/25_wave18_lefttosolve_batch14/OeisA336089HarmonicContinuedFractionReduction.lean
+   lake env lean lean4_modules/25_wave18_lefttosolve_batch14/OeisA396785DivStepAvoidPrimesReduction.lean
+   lake env lean lean4_modules/25_wave18_lefttosolve_batch14/OeisA344448CyclotomicPrimeColumnsReduction.lean
+   lake env lean lean4_modules/25_wave18_lefttosolve_batch14/OeisA387681PermutedPowerSumsReduction.lean
+
+   # Batch 13 (#205-#209, LIVE CI-GREEN PRs #312558..#312584):
+   lake env lean lean4_modules/24_wave18_lefttosolve_batch13/Mo315925RootsOfUnitySignSumReduction.lean
+   lake env lean lean4_modules/24_wave18_lefttosolve_batch13/OeisA262597LurothNormalityReduction.lean
+   lake env lean lean4_modules/24_wave18_lefttosolve_batch13/OeisA359858BinaryOnesCompReduction.lean
+   lake env lean lean4_modules/24_wave18_lefttosolve_batch13/OeisA398149SquareSpiralSumsReduction.lean
+   lake env lean lean4_modules/24_wave18_lefttosolve_batch13/OeisA336485SimilarPhiTauSigmaReduction.lean
+   ```
+   *(All `65/65` LIVE CI-green `lefttosolve2/open-math-agents` PR reductions `#304537`..`#313400` and queued PR #6 `oeis-a362006.R1.H1.lean` are bundled under [`audits_and_manifests/lefttosolve_submissions/`](audits_and_manifests/lefttosolve_submissions/). Full `214`-module guide: [`lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_5.md`](lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_5.md) · Batch 14 report: [`audits_and_manifests/lefttosolve_submissions/AUTONOMOUS_BATCH_14_REPORT.md`](audits_and_manifests/lefttosolve_submissions/AUTONOMOUS_BATCH_14_REPORT.md) · Release notes: [`RELEASE_NOTES_v2.5.md`](RELEASE_NOTES_v2.5.md).)*
+3. **Verify Wave-18P Hunter Lambda World Records (`82 / 82` Live `teorth` WRs Across `70` Constants [`12` Both Sides] — LIVE in `v2.4`; Zero Floats, Zero `assert`s, Zero-Import Julia; `C_4c`/`C_13a` 100% Unconditional, `C_84b`/`C_94a` Conditional & License Scopes Explicitly Disclosed):**
    ```bash
    cd teorth_world_records/wave18_hunter_lambda_wrs79_82
    python3 -B -O c84b_ub/verify_c84b_ub_independent.py c84b_ub/c84b_ub_cert.json # stdout SHA-256: 4ecb8246...
@@ -17,24 +34,7 @@
    julia --startup-file=no c13a_ub/verify_c13a_ub_engine2.jl c13a_ub/c13a_ub_cert.json
    julia --startup-file=no c94a_ub/verify_c94a_ub_engine2.jl c94a_ub/c94a_ub_cert.json
    ```
-   *(Referee #30 Pass 2 `4/4 SOUND_VERIFIED`: `80/80` NIST SHA-256 vectors, `110/110` external hostile CLI probe runs + `158/158` built-in NCs = `268/268` Hunter Lambda rejections, `4/4` Clean-Room E3 PASS, `4/4` 3-way cross-OS bit-identical, peak WSL RSS `1,726.91 MB`. Full `82/82` guide: [`teorth_world_records/REVIEWER_INSTRUCTIONS_TEORTH_82_WORLD_RECORDS_v2_4.md`](teorth_world_records/REVIEWER_INSTRUCTIONS_TEORTH_82_WORLD_RECORDS_v2_4.md) · Release notes: [`RELEASE_NOTES_v2.4.md`](RELEASE_NOTES_v2.4.md).)*
-3. **Verify Any of the `209` Lean 4.33.1 Modules (`146,635` Lines · `4,673` Decls · `0 sorry` · `0 native_decide`) & `60 / 60` LIVE CI-Green `lefttosolve` PRs (`61` PR `.lean` Files):**
-   ```bash
-   # Batch 12 (#200-#204, LIVE CI-GREEN PRs #312028..#312044):
-   lake env lean lean4_modules/23_wave18_lefttosolve_batch12/OeisA326409HilbertMinesweeperReduction.lean
-   lake env lean lean4_modules/23_wave18_lefttosolve_batch12/OeisA329425PrimeSumTuranK23Reduction.lean
-   lake env lean lean4_modules/23_wave18_lefttosolve_batch12/OeisA275455ChristolHypergeometricReduction.lean
-   lake env lean lean4_modules/23_wave18_lefttosolve_batch12/OeisA332084PiBaseDigitsFejerWeylReduction.lean
-   lake env lean lean4_modules/23_wave18_lefttosolve_batch12/OeisA350086NontotientMonoidReduction.lean
-
-   # Batch 13 (#205-#209, LIVE CI-GREEN PRs #312558..#312584):
-   lake env lean lean4_modules/24_wave18_lefttosolve_batch13/Mo315925RootsOfUnitySignSumReduction.lean
-   lake env lean lean4_modules/24_wave18_lefttosolve_batch13/OeisA262597LurothNormalityReduction.lean
-   lake env lean lean4_modules/24_wave18_lefttosolve_batch13/OeisA359858BinaryOnesCompReduction.lean
-   lake env lean lean4_modules/24_wave18_lefttosolve_batch13/OeisA398149SquareSpiralSumsReduction.lean
-   lake env lean lean4_modules/24_wave18_lefttosolve_batch13/OeisA336485SimilarPhiTauSigmaReduction.lean
-   ```
-   *(All `60/60` LIVE CI-green `lefttosolve2/open-math-agents` PR reductions `#304537`..`#312584` and queued PR #6 `oeis-a362006.R1.H1.lean` are bundled under [`audits_and_manifests/lefttosolve_submissions/`](audits_and_manifests/lefttosolve_submissions/). Full `209`-module guide: [`lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_3.md`](lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_3.md).)*
+   *(Referee #30 Pass 2 `4/4 SOUND_VERIFIED`: `80/80` NIST SHA-256 vectors, `110/110` external hostile CLI probe runs + `158/158` built-in NCs = `268/268` Hunter Lambda rejections, `4/4` Clean-Room E3 PASS, `4/4` 3-way cross-OS bit-identical, peak WSL RSS `1,726.91 MB`. Full `82/82` guide: [`teorth_world_records/REVIEWER_INSTRUCTIONS_TEORTH_82_WORLD_RECORDS_v2_4.md`](teorth_world_records/REVIEWER_INSTRUCTIONS_TEORTH_82_WORLD_RECORDS_v2_4.md) · `v2.4` release notes: [`RELEASE_NOTES_v2.4.md`](RELEASE_NOTES_v2.4.md).)*
 4. **Verify Wave-18N Hunter Kappa World Records (`WR #75` – `WR #78`: `C_1d`, `C_31b`, `C_1c`, `C_88b`):**
    ```bash
    cd teorth_world_records/wave18_hunter_kappa_wrs75_78

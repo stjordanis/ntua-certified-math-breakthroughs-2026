@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "Certified Mathematical Breakthroughs Archive (v2.4): 82/82 teorth World Records Across 70 Constants (Hunter Lambda WR #79-#82, Ref #30 Pass 2 SOUND_VERIFIED), 209 Kernel-Verified Lean 4.33.1 Modules (146,635 Lines) + 60/60 Live Green lefttosolve PRs (Batches 1-13), MIPLIB 2017 ns1690781 Exact-Rational Dual Bound WR (-932.685276) & 1,403/1,404 viprchk Certification & Five MIPLIB 2017 Closures"
+title: "Certified Mathematical Breakthroughs Archive (v2.5): 214 Kernel-Verified Lean 4.33.1 Modules (149,823 Lines, 4,777 Decls) + 65/65 Live Green lefttosolve PRs (Batches 1-14), 82/82 teorth World Records Across 70 Constants (Hunter Lambda WR #79-#82, Ref #30 Pass 2 SOUND_VERIFIED), MIPLIB 2017 ns1690781 Exact-Rational Dual Bound WR (-932.685276) & 1,403/1,404 viprchk Certification & Five MIPLIB 2017 Closures"
 message: "If you use these proofs, certificates, Lean 4 modules, verification scripts, or manuscripts, please cite the archive below."
 type: dataset
 authors:
@@ -7,7 +7,7 @@ authors:
     given-names: Stylianos
     affiliation: "National Technical University of Athens (NTUA)"
     orcid: "https://orcid.org/0000-0002-1217-5591"
-version: "2.4"
+version: "2.5"
 date-released: "2026-12-18"
 doi: "10.5281/zenodo.25161966"
 url: "https://doi.org/10.5281/zenodo.25161966"
@@ -55,22 +55,23 @@ keywords:
 abstract: >-
   Self-contained, cryptographically checksummed archive of independently verified
   mathematical breakthroughs produced at the National Technical University of Athens
-  (NTUA): 82/82 SOUND_VERIFIED teorth/optimizationproblems world records across 70
-  distinct constants (12 held on both sides, 0 retracted across 20 Hostile Referee
-  Suites / 31 Passes, incl. Wave-18P Hunter Lambda WR #79-#82 [C_84b, unconditional
-  C_4c Donahue kappa^2, unconditional C_13a Moser Worm, and C_94a with honest
-  no-repo-SPDX disclosure] cleared by Referee #30 Pass 2 with 80/80 NIST SHA-256
+  (NTUA): 214 zero-sorry zero-native_decide Lean 4.33.1 modules (149,823 lines, 4,777
+  proved declarations, incl. Wave-18Q Batch 14 #210-#214) + 65/65 LIVE CI-green
+  lefttosolve2/open-math-agents PRs (#304537..#313400, incl. Batch-14 PRs #313297..#313400)
+  plus queued PR #6 (66 PR .lean files), 82/82 SOUND_VERIFIED teorth/optimizationproblems
+  world records across 70 distinct constants (12 held on both sides, 0 retracted across
+  20 Hostile Referee Suites / 31 Passes, incl. Wave-18P Hunter Lambda WR #79-#82 [C_84b,
+  unconditional C_4c Donahue kappa^2, unconditional C_13a Moser Worm, and C_94a with
+  honest no-repo-SPDX disclosure] cleared by Referee #30 Pass 2 with 80/80 NIST SHA-256
   vectors and 110/110 external hostile probe runs + 158/158 built-in NCs = 268/268
-  rejections; 50 whitelisted .jl + 132 hardened Python -O verifiers), 209
-  zero-sorry zero-native_decide Lean 4.33.1 modules (146,635 lines, 4,673 proved
-  declarations) + 60/60 LIVE CI-green lefttosolve2/open-math-agents PRs
-  (#304537..#312584) plus queued PR #6 (61 PR .lean files), MIPLIB 2017 open-v31
+  rejections; 50 whitelisted .jl + 132 hardened Python -O verifiers), MIPLIB 2017 open-v31
   ns1690781 exact-rational dual lower bound world record (-512749152876815431/549755813888000
-  ~= -932.6852757600417, 0.31995% exact gap; global optimality strictly open) and
-  1,403/1,404 viprchk refutation (5/5 archived .vipr.gz live pure-Python verified,
-  Referee #26 SOUND_VERIFIED), five certified MIPLIB 2017 open-v31 global optimality
-  closures, Black-Hole Memgraph Waves 18H-18K receipts (1,231,535 V / 2,909,908 E / 625
-  sources / 61 indexes), srg(85,42,20,21) strict-LRAT manifests, and 10 refereed
-  academic papers (incl. Paper 9 v2.1 and Paper 10 v2.0, kept untouched as
-  v2.0-snapshot editions in v2.4 pending the next full manuscript bump) plus
-  DAIDALOS CERTCOMB-v2.2. Zero proprietary solver source code is required or included.
+  ~= -932.6852757600417, 0.31995% exact gap; global optimality strictly open; ZIB v1.4
+  Gmail V5 sent) and 1,403/1,404 viprchk refutation (5/5 archived .vipr.gz live
+  pure-Python verified, Referee #26 SOUND_VERIFIED), five certified MIPLIB 2017 open-v31
+  global optimality closures, Black-Hole Memgraph Waves 18H-18K receipts (1,231,535 V /
+  2,909,908 E / 625 sources / 61 indexes), srg(85,42,20,21) strict-LRAT manifests, and 10
+  refereed academic papers (incl. Paper 9 v2.1 and Paper 10 v2.0, kept untouched as
+  v2.0-snapshot editions in v2.5 pending the next full manuscript bump) plus DAIDALOS
+  CERTCOMB-v2.2. Closes Editorial Referee #32 advisories R32-N1 and R32-N2. Zero
+  proprietary solver source code is required or included.

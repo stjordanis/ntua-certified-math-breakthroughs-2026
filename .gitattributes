@@ -56,3 +56,9 @@ teorth_world_records/wave18_hunter_lambda_wrs79_82/**/*.jl -text
 teorth_world_records/wave18_hunter_lambda_wrs79_82/**/*.py -text
 teorth_world_records/wave18_hunter_lambda_wrs79_82/**/*.jsonl -text
 audits_and_manifests/referee_30_hunter_lambda/referee30_pass2_receipt.json -text
+lean4_modules/25_wave18_lefttosolve_batch14/*.lean -text
+audits_and_manifests/lefttosolve_submissions/reductions/oeis-a120337.R1.lean -text
+audits_and_manifests/lefttosolve_submissions/reductions/oeis-a336089.R1.lean -text
+audits_and_manifests/lefttosolve_submissions/reductions/oeis-a396785.R1.lean -text
+audits_and_manifests/lefttosolve_submissions/reductions/oeis-a344448.R1.lean -text
+audits_and_manifests/lefttosolve_submissions/reductions/oeis-a387681.R1.lean -text
