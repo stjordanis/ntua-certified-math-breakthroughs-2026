@@ -1,27 +1,27 @@
-# Quickstart Verification Guide — GitHub Repository (`v2.9`, December 18, 2026)
+# Quickstart Verification Guide — GitHub Repository (`v2.10`, December 18, 2026)
 
 1. **Verify Cryptographic Integrity (`SHA-256`):**
    ```bash
    sha256sum -c audits_and_manifests/SHA256SUMS.txt
    (cd miplib2017_zib_package && sha256sum -c SHA256SUMS.txt)
    ```
-2. **NEW `v2.9`: Verify Any of the `229` Lean 4.33.1 Modules (`157,497` Lines · `5,149` Decls · `0 sorry` · `0 native_decide`) & `80 / 80` LIVE CI-Green `lefttosolve` PRs (`81` PR `.lean` Files):**
+2. **NEW `v2.10`: Verify Any of the `234` Lean 4.33.1 Modules (`159,737` Lines · `5,263` Decls · `0 sorry` · `0 native_decide`) & `85 / 85` LIVE CI-Green `lefttosolve` PRs (`86` PR `.lean` Files):**
    ```bash
-   # NEW Batch 17 (#225-#229, LIVE CI-GREEN PRs #314661, #314666, #314672, #314679, #314684):
+   # NEW Batch 18 (#230-#234, LIVE CI-GREEN PRs #314968, #314974, #314979, #314982, #314985):
+   lake env lean lean4_modules/29_wave18_lefttosolve_batch18/OeisA333676UlamPrimeEquidistributionReduction.lean
+   lake env lean lean4_modules/29_wave18_lefttosolve_batch18/OeisA283152TwoUntouchableAliquotDensityReduction.lean
+   lake env lean lean4_modules/29_wave18_lefttosolve_batch18/OeisA370503SopfrOmegaSumDiffBijectionReduction.lean
+   lake env lean lean4_modules/29_wave18_lefttosolve_batch18/OeisA107578KourbatovRecordGapGaloisReduction.lean
+   lake env lean lean4_modules/29_wave18_lefttosolve_batch18/OeisA259540SunRationalQuotientDicksonReduction.lean
+
+   # Batch 17 (#225-#229, LIVE CI-GREEN PRs #314661..#314684):
    lake env lean lean4_modules/28_wave18_lefttosolve_batch17/OeisA246789FiroozbakhtRecordGapsReduction.lean
    lake env lean lean4_modules/28_wave18_lefttosolve_batch17/OeisA132990PrimeDivOrbitDriftReduction.lean
    lake env lean lean4_modules/28_wave18_lefttosolve_batch17/OeisA256410GreedyDivCofactorReduction.lean
    lake env lean lean4_modules/28_wave18_lefttosolve_batch17/OeisA329563PrimeSumWindowPermReduction.lean
    lake env lean lean4_modules/28_wave18_lefttosolve_batch17/OeisA213047GilbreathMajorityBufferReduction.lean
-
-   # Batch 16 (#220-#224, LIVE CI-GREEN PRs #314348..#314370):
-   lake env lean lean4_modules/27_wave18_lefttosolve_batch16/OeisA324965StackSortFibbinaryReduction.lean
-   lake env lean lean4_modules/27_wave18_lefttosolve_batch16/Mo351120ZetaPreimageIrrationalReduction.lean
-   lake env lean lean4_modules/27_wave18_lefttosolve_batch16/OeisA264789SqrtThreeCollatzDriftReduction.lean
-   lake env lean lean4_modules/27_wave18_lefttosolve_batch16/OeisA365474TotientLisThresholdReduction.lean
-   lake env lean lean4_modules/27_wave18_lefttosolve_batch16/OeisA187094ChengGoodPrimesReduction.lean
    ```
-   *(All `80/80` LIVE CI-green `lefttosolve2/open-math-agents` PR reductions `#304537`..`#314684` and queued PR #6 `oeis-a362006.R1.H1.lean` are bundled under [`audits_and_manifests/lefttosolve_submissions/`](audits_and_manifests/lefttosolve_submissions/). Full `229`-module guide: [`lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_9.md`](lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_9.md) · Batch 17 report: [`audits_and_manifests/lefttosolve_submissions/AUTONOMOUS_BATCH_17_REPORT.md`](audits_and_manifests/lefttosolve_submissions/AUTONOMOUS_BATCH_17_REPORT.md) · `v2.9` release notes: [`RELEASE_NOTES_v2.9.md`](RELEASE_NOTES_v2.9.md).)*
+   *(All `85/85` LIVE CI-green `lefttosolve2/open-math-agents` PR reductions `#304537`..`#314985` and queued PR #6 `oeis-a362006.R1.H1.lean` are bundled under [`audits_and_manifests/lefttosolve_submissions/`](audits_and_manifests/lefttosolve_submissions/). Full `234`-module guide: [`lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_10.md`](lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_10.md) · Batch 18 report: [`audits_and_manifests/lefttosolve_submissions/AUTONOMOUS_BATCH_18_REPORT.md`](audits_and_manifests/lefttosolve_submissions/AUTONOMOUS_BATCH_18_REPORT.md) · `v2.10` release notes: [`RELEASE_NOTES_v2.10.md`](RELEASE_NOTES_v2.10.md).)*
 3. **Verify Wave-18S Hunter Mu World Records (`86 / 86` Live `teorth` WRs Across `74` Constants [`12` Both Sides] — LIVE in `v2.7`; Zero Floats, Zero `assert`s, Zero-Import Julia; `C_9a`/`C_22c` 100% Unconditional, `C_18a`/`C_102a` Conditional MIT Scopes Explicitly Disclosed):**
    ```bash
    cd teorth_world_records/wave18_hunter_mu_wrs83_86
