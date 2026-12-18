@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "Certified Mathematical Breakthroughs Archive (v2.7): 86/86 teorth World Records Across 74 Constants (Hunter Mu WR #83-#86, Ref #33 Pass 3 SOUND_VERIFIED), 219 Kernel-Verified Lean 4.33.1 Modules (152,225 Lines, 4,864 Decls) + 70/70 Live Green lefttosolve PRs (Batches 1-15), MIPLIB 2017 ns1690781 Exact-Rational Dual Bound WR (-932.685276) & 1,403/1,404 viprchk Certification & Five MIPLIB 2017 Closures"
+title: "Certified Mathematical Breakthroughs Archive (v2.8): 224 Kernel-Verified Lean 4.33.1 Modules (154,402 Lines, 4,935 Decls) + 75/75 Live Green lefttosolve PRs (Batches 1-16), 86/86 teorth World Records Across 74 Constants (Hunter Mu WR #83-#86, Ref #33 Pass 3 SOUND_VERIFIED), MIPLIB 2017 ns1690781 Exact-Rational Dual Bound WR (-932.685276) & 1,403/1,404 viprchk Certification & Five MIPLIB 2017 Closures"
 message: "If you use these proofs, certificates, Lean 4 modules, verification scripts, or manuscripts, please cite the archive below."
 type: dataset
 authors:
@@ -7,7 +7,7 @@ authors:
     given-names: Stylianos
     affiliation: "National Technical University of Athens (NTUA)"
     orcid: "https://orcid.org/0000-0002-1217-5591"
-version: "2.7"
+version: "2.8"
 date-released: "2026-12-18"
 doi: "10.5281/zenodo.25161966"
 url: "https://doi.org/10.5281/zenodo.25161966"
@@ -59,25 +59,27 @@ keywords:
 abstract: >-
   Self-contained, cryptographically checksummed archive of independently verified
   mathematical breakthroughs produced at the National Technical University of Athens
-  (NTUA): 86/86 SOUND_VERIFIED teorth/optimizationproblems world records across 74
-  distinct constants (12 held on both sides, 0 retracted across 21 teorth Hostile
-  Referee Suites / 34 Passes; 22 total Suites / 35 Passes with MIPLIB Referee #26,
-  incl. NEW Wave-18S Hunter Mu WR #83-#86 [unconditional C_9a Shannon capacity
-  Theta(C_7), unconditional C_22c Trefoil Ropelength, conditional MIT C_18a Marton/PFR
-  compacted to 15.791 MiB, and conditional MIT [Xia2026] C_102a Hilbert 18th Regular
-  Tetrahedra] cleared 4/4 SOUND_VERIFIED by Referee #33 Pass 3 with 80/80 NIST SHA-256
-  vectors, 172/172 built-in NCs + 104/104 Hunter Mu external probes + 16/16 Referee #33
-  Pass-3 hostile CLI rejections; 54 whitelisted .jl + 136 hardened Python -O verifiers),
-  219 zero-sorry zero-native_decide Lean 4.33.1 modules (152,225 lines, 4,864 proved
-  declarations, Batches 1-15) + 70/70 LIVE CI-green lefttosolve2/open-math-agents PRs
-  (#304537..#313840) plus queued PR #6 (71 PR .lean files), MIPLIB 2017 open-v31
-  ns1690781 exact-rational dual lower bound world record (-512749152876815431/549755813888000
-  ~= -932.6852757600417, 0.31995% exact gap; global optimality strictly open; ZIB v1.4
-  Gmail V5 sent) and 1,403/1,404 viprchk refutation (5/5 archived .vipr.gz live
-  pure-Python verified, Referee #26 SOUND_VERIFIED), five certified MIPLIB 2017 open-v31
-  global optimality closures, Black-Hole Memgraph Waves 18H-18K receipts (1,231,535 V /
-  2,909,908 E / 625 sources / 61 indexes), srg(85,42,20,21) strict-LRAT manifests, and 10
-  refereed academic papers (incl. Paper 9 v2.1 and Paper 10 v2.0, kept untouched as
-  v2.0-snapshot editions in v2.7 pending the next full manuscript bump) plus DAIDALOS
-  CERTCOMB-v2.2. Builds atop LIVE GitHub v2.6 (Editorial Referee #35 8/8 ACCEPT, 2/2 CI
-  GREEN). Zero proprietary solver source code is required or included.
+  (NTUA): 224 zero-sorry zero-native_decide Lean 4.33.1 modules (154,402 lines, 4,935 proved
+  declarations, Batches 1-16, incl. NEW Wave-18T Batch 16 #220-#224: oeis-a324965,
+  mo-351120, oeis-a264789, oeis-a365474, oeis-a187094, 5/5 first-run CI green) + 75/75
+  LIVE CI-green lefttosolve2/open-math-agents PRs (#304537..#314370) plus queued PR #6
+  (76 PR .lean files), 86/86 SOUND_VERIFIED teorth/optimizationproblems world records
+  across 74 distinct constants (12 held on both sides, 0 retracted across 21 teorth
+  Hostile Referee Suites / 34 Passes; 22 total Suites / 35 Passes with MIPLIB Referee
+  #26, incl. LIVE v2.7 Wave-18S Hunter Mu WR #83-#86 [unconditional C_9a Shannon
+  capacity Theta(C_7), unconditional C_22c Trefoil Ropelength, conditional MIT C_18a
+  Marton/PFR compacted to 15.791 MiB, and conditional MIT [Xia2026] C_102a Hilbert 18th
+  Regular Tetrahedra] cleared 4/4 SOUND_VERIFIED by Referee #33 Pass 3 with 80/80 NIST
+  SHA-256 vectors, 172/172 built-in NCs + 104/104 Hunter Mu external probes + 16/16
+  Referee #33 Pass-3 hostile CLI rejections; 54 whitelisted .jl + 136 hardened Python
+  -O verifiers), MIPLIB 2017 open-v31 ns1690781 exact-rational dual lower bound world
+  record (-512749152876815431/549755813888000 ~= -932.6852757600417, 0.31995% exact
+  gap; global optimality strictly open; ZIB v1.4 Gmail V5 sent) and 1,403/1,404 viprchk
+  refutation (5/5 archived .vipr.gz live pure-Python verified, Referee #26
+  SOUND_VERIFIED), five certified MIPLIB 2017 open-v31 global optimality closures,
+  Black-Hole Memgraph Waves 18H-18K receipts (1,231,535 V / 2,909,908 E / 625 sources /
+  61 indexes), srg(85,42,20,21) strict-LRAT manifests, and 10 refereed academic papers
+  (incl. Paper 9 v2.1 and Paper 10 v2.0, kept untouched as v2.0-snapshot editions in
+  v2.8 pending the next full manuscript bump) plus DAIDALOS CERTCOMB-v2.2. Builds atop
+  LIVE GitHub v2.7 (Editorial Referee #36 8/8 ACCEPT, 2/2 CI GREEN). Zero proprietary
+  solver source code is required or included.
