@@ -1,0 +1,310 @@
+{
+  "wave": "Wave-18",
+  "hunter": "OpenCode Chinese/Free Pure-Math Hunter Kappa",
+  "wr_range": "WR #75 - WR #78",
+  "portfolio_progression": "74/74 across 62 constants -> 78/78 across 66 constants",
+  "live_upstream_reaudit": {
+    "repo": "https://github.com/teorth/optimizationproblems",
+    "main_commit": "965c866653906f1a4bf5373ff30e21528bca0b3c",
+    "open_prs_checked": 79,
+    "zero_collision_with_held_62_constants": true,
+    "open_pr_status": {
+      "1d_lb": "0 competing LB PRs (PR #1043 is upper bound only)",
+      "31b_ub": "Strictly beats both main [NW2026-31b] (0.677442958697) and live PR #1097 (677442958690899/10^15) via exact 6774429586908987/10^16",
+      "1c_lb": "0 competing PRs",
+      "88b_ub": "Strictly beats both main [Sta25] (3.8075) and live PR #1098 (380723573/10^8) via exact 3807235707/10^9"
+    },
+    "zero_cc_by_nc_sa": true
+  },
+  "opencode_ideation_and_peer_review": {
+    "receipts_file": {
+      "path": "opencode_kappa_receipts.jsonl",
+      "bytes": 1510,
+      "sha256": "c0f07879355ecad389548e7fbad6b81fd18b00165895f1cba43f2f07ea088424"
+    },
+    "models_allowed": [
+      "opencode-go/glm-5.3-flash",
+      "opencode-go/beam-contributor",
+      "opencode-go/kimi-k3.1-pro"
+    ],
+    "pass_calls": 2,
+    "timeout_calls": 4,
+    "peer_review_highlight": "opencode-go/beam-contributor adversarial peer review caught an inverted weighted-Jensen exponent in an earlier 2-band draft of C_1d, leading to the clean 1-band trimmed interior [-239/500, 239/500] certificate.",
+    "total_overage_usd": "0.00",
+    "american_models_called": 0,
+    "codex_cli_calls": 0,
+    "browser_actions": 0
+  },
+  "hardening_audit": {
+    "pass_revision": "Pass-2 (Referee #27 DEF-KAPPA-01..03 & NOTE-KAPPA-01..02 remediation complete)",
+    "static_issues": 0,
+    "zero_floats_everywhere": true,
+    "zero_assert_or_at_assert": true,
+    "zero_external_deps_e1_e2": true,
+    "zero_using_or_import_in_julia": true,
+    "julia_all_narrowing_casts_bounded": true,
+    "referee_27_poc_exploit_rejected_e1_e2": true,
+    "builtin_ncs_per_wr_per_engine": {
+      "c1d_lb": 18,
+      "c31b_ub": 18,
+      "c1c_lb": 18,
+      "c88b_ub": 19
+    },
+    "builtin_ncs_total_rejected": 146,
+    "external_hostile_probes": 41,
+    "external_hostile_e1_rejected": 41,
+    "external_hostile_e2_rejected": 41,
+    "combined_adversarial_rejected": 228,
+    "peak_wsl_rss_kb": 1171264,
+    "wsl_rss_cap_kb": 2097152
+  },
+  "world_records": [
+    {
+      "wr_number": 75,
+      "subdir": "c1d_lb",
+      "constant_id": "1d",
+      "name": "Signed third autoconvolution constant",
+      "side": "lower_bound",
+      "unconditional": false,
+      "conditional_scope": "Conditional on [Tom2026] Proposition 6.12 2,048-part nested-contour certificate (Apache-2.0 on tejasvi/autocorrelation-lower-bounds@v13 / CC-BY-4.0 on Zenodo doi:10.5281/zenodo.23715661, part 000 SHA-256 fcab49afcbbfce900a814dd97828755bf3546645740d0d251f37f5171f79e30b, header LF SHA-256 731167e8c8e8236e8fd611fb93341dce31c44076e3c89527c69e9c47940c6987; [Kir2026b] MIT).",
+      "tier_classification": "Tier 2 (Certified Quantitative Transfer Witness with Constant-Sign Quartic Chebyshev Lemma + Symmetric Interior Trimming + Exact Zero-Float Interval Arithmetic)",
+      "live_sota_ref": "Kir2026b",
+      "live_sota_exact": "1000000000081/750000000000",
+      "new_record_exact": "1000000000093/750000000000",
+      "new_record_dec20": "1.33333333345733333333",
+      "improvement_exact": "+1/62500000000 (+1.60e-11, +14.81% excess over 4/3)",
+      "upstream_provenance": {
+        "reference": "[Tom2026] / [Kir2026b]",
+        "license": "Apache-2.0 (tejasvi/autocorrelation-lower-bounds@v13) / CC-BY-4.0 (Zenodo doi:10.5281/zenodo.23715661); [Kir2026b] MIT",
+        "pinned_tomar_upstream_sha256": "9f46ece8e416624e22b89214557aeb4631dd6add24a8731322ac329ba1105ca7"
+      },
+      "files": {
+        "cert": {
+          "path": "c1d_lb/c1d_lb_cert.json",
+          "bytes": 597954,
+          "sha256": "4020448ce0839ebe228c0f051319e499581b6acf33e2a22f8a4062f88d61a56a"
+        },
+        "engine1_py": {
+          "path": "c1d_lb/verify_c1d_lb_independent.py",
+          "bytes": 56478,
+          "sha256": "fc4972ed7fc8c4938b6f40ffc882443f00fa3aaa65f063facd21ab35d6149cf8"
+        },
+        "engine2_jl": {
+          "path": "c1d_lb/verify_c1d_lb_engine2.jl",
+          "bytes": 65641,
+          "sha256": "6f9ad8b1a3e2c4aef4ced9befebd5e153f8fbdf726b23dd8282dade4037dd464"
+        }
+      },
+      "verification_3way": {
+        "bit_identical_3way": true,
+        "win_py_ms": 32265,
+        "wsl_py_ms": 31094,
+        "wsl_jl_ms": 68969,
+        "wsl_py_rss_kb": 88376,
+        "wsl_jl_rss_kb": 1171264,
+        "stdout_sha256": "6d0eb5a083dcc9d6738c30945bd40279af842183c92917c514b07f5b8bb8130f",
+        "stdout_lines": [
+          "C_1d LB INDEPENDENT VERIFICATION",
+          "CERT_SHA256: 4020448ce0839ebe228c0f051319e499581b6acf33e2a22f8a4062f88d61a56a",
+          "TOMAR_PIN_SHA256: 9f46ece8e416624e22b89214557aeb4631dd6add24a8731322ac329ba1105ca7",
+          "UNCONDITIONAL: false",
+          "TYPEE_EXCLUDED_ARCS: 124 (subarcs=1024)",
+          "ACTIVE_PAIRS: 180x864=155520 (mode1=154996 mode2=524 old=1792)",
+          "CLAIMED_LB_EXACT: 1000000000093/750000000000",
+          "CLAIMED_LB_DEC20: 1.33333333345733333333",
+          "SOTA_LB_EXACT: 1000000000081/750000000000",
+          "STRICT_GAIN_EXACT: 1/62500000000",
+          "DELTA_EXACT: 279/4000000000372",
+          "NEGATIVE_CONTROLS: 18/18 REJECTED",
+          "VERDICT: PASS"
+        ]
+      }
+    },
+    {
+      "wr_number": 76,
+      "subdir": "c31b_ub",
+      "constant_id": "31b",
+      "name": "Four-letter Chvatal-Sankoff constant",
+      "side": "upper_bound",
+      "unconditional": false,
+      "conditional_scope": "Conditional on [NW2026-31b] certified 626,120,518-state positive integer Collatz-Wielandt witness s2r_7_7_z1617_witness.u32 (SHA-256 b301b4994d0286dd05ed1bf75008d9fe22c94e0b2c750011d7b9a7ab9b77dd85) on [Son2026h] S**^{red}_{7,7} automaton (MIT license).",
+      "tier_classification": "Tier 2 (Certified Zero-Gap-Modification Run-Shortening KL Redistribution Witness + Deterministic Covering Lemma Audit)",
+      "live_sota_ref": "NW2026-31b (main) & PR #1097 (live open)",
+      "live_sota_exact": "677442958697/1000000000000",
+      "live_open_pr_1097_exact": "677442958690899/1000000000000000",
+      "new_record_exact": "6774429586908987/10000000000000000",
+      "new_record_dec18": "0.677442958690898700",
+      "improvement_exact": "-6.100284e-12 vs exact [NW2026-31b] base (-3e-16 vs live PR #1097)",
+      "upstream_provenance": {
+        "reference": "[NW2026-31b] / [Son2026h] / [Gu2026] / [Tir2026-31b]",
+        "license": "MIT",
+        "pinned_upstream_sha256": "8e7b1789f4f2588118439361a6788fb79d307c7bc7d30d4dafe7120e4e010506"
+      },
+      "files": {
+        "cert": {
+          "path": "c31b_ub/c31b_ub_cert.json",
+          "bytes": 2484,
+          "sha256": "43fb8bcbd1b6160628238be7b6fcfb0e0e6cee81c95486a0bd13c419789fc00b"
+        },
+        "engine1_py": {
+          "path": "c31b_ub/verify_c31b_ub_independent.py",
+          "bytes": 33953,
+          "sha256": "01aed53df3073e31976d7120618acb765cc34390218017172e4a6d8d8f15ae58"
+        },
+        "engine2_jl": {
+          "path": "c31b_ub/verify_c31b_ub_engine2.jl",
+          "bytes": 37246,
+          "sha256": "d31f142aaf0bd137b0694e5851c46e7c71f84c024cbb403391e339b12fc5e0db"
+        }
+      },
+      "verification_3way": {
+        "bit_identical_3way": true,
+        "win_py_ms": 2422,
+        "wsl_py_ms": 2828,
+        "wsl_jl_ms": 4515,
+        "wsl_py_rss_kb": 23464,
+        "wsl_jl_rss_kb": 360152,
+        "stdout_sha256": "ab1b2e74b94be13c5c68e6a492688dcd27a0eca9e8b0402b5bd30afe23c42533",
+        "stdout_lines": [
+          "C_31b UB INDEPENDENT VERIFICATION",
+          "CERT_SHA256: 43fb8bcbd1b6160628238be7b6fcfb0e0e6cee81c95486a0bd13c419789fc00b",
+          "UPSTREAM_PIN_SHA256: 8e7b1789f4f2588118439361a6788fb79d307c7bc7d30d4dafe7120e4e010506",
+          "UNCONDITIONAL: false",
+          "COVERING_AUDIT_H3: op1=26 op2=35 kdiv1=20 rejections=0",
+          "COVERING_AUDIT_H7: op1=25 op2=35 kdiv1=17 rejections=0",
+          "DELTA_LO_DEC18: 0.002808644478166640",
+          "DELTA_HI_DEC18: 0.002808644478166640",
+          "BASE_NW_LO_DEC18: 0.677442958696998984",
+          "NEW_UB_HI_DEC18: 0.677442958690898627",
+          "CLAIMED_UB: 6774429586908987/10000000000000000",
+          "GAIN_VS_EXACT_NW_DEC18: 0.000000000006100284",
+          "NEGATIVE_CONTROLS: 18/18 REJECTED",
+          "VERDICT: PASS"
+        ]
+      }
+    },
+    {
+      "wr_number": 77,
+      "subdir": "c1c_lb",
+      "constant_id": "1c",
+      "name": "Barnard-Steinerberger autocorrelation constant",
+      "side": "lower_bound",
+      "unconditional": true,
+      "conditional_scope": "100% Unconditional, 100% Original self-contained 72-bit dyadic 1-spike degree-24 piecewise-polynomial certificate verified via exact Heaviside distributional derivative-jump autocorrelation and de Casteljau Bernstein nonnegativity.",
+      "tier_classification": "Tier 2 (100% Unconditional, 100% Original Exact Rational Piecewise-Polynomial Certificate)",
+      "live_sota_ref": "Sag2026",
+      "live_sota_exact": "2051890978612577283104798527216924216531/5000000000000000000000000000000000000000",
+      "new_record_exact": "2051890978612577283104798527217125927913/5000000000000000000000000000000000000000",
+      "new_record_dec40": "0.4103781957225154566209597054434251855826",
+      "improvement_exact": "+100855691/2500000000000000000000000000000000000000 (+4.03422763e-32)",
+      "upstream_provenance": {
+        "reference": "100% Original (pinned [Sag2026] SOTA comparison only)",
+        "license": "Original (Public Domain / MIT)",
+        "pinned_sota_ref_sha256": "364bbb265cb31f5aea90ce1a81118c86dcc6ffc8da93936a230fac32ddc7e64b"
+      },
+      "files": {
+        "cert": {
+          "path": "c1c_lb/c1c_lb_cert.json",
+          "bytes": 15337,
+          "sha256": "0584ede80a5e52126e6f31778f14c9373f3ecdc44647c6ace5500f9a611de45b"
+        },
+        "engine1_py": {
+          "path": "c1c_lb/verify_c1c_lb_independent.py",
+          "bytes": 27417,
+          "sha256": "d641be439e784a5b23fc42e75a9826b9f2c8ad4e25e23ef664c1987717b4858e"
+        },
+        "engine2_jl": {
+          "path": "c1c_lb/verify_c1c_lb_engine2.jl",
+          "bytes": 31935,
+          "sha256": "27043fb0f2db8c4bc487c8ad7f65695227a23a5a0e43d891069a02eab0d80ff5"
+        }
+      },
+      "verification_3way": {
+        "bit_identical_3way": true,
+        "win_py_ms": 31125,
+        "wsl_py_ms": 32422,
+        "wsl_jl_ms": 7313,
+        "wsl_py_rss_kb": 22720,
+        "wsl_jl_rss_kb": 390964,
+        "stdout_sha256": "170ef5daf25a921140f279faf409a68c62d2afd86db89d9ca0728ac02f13b6b0",
+        "stdout_lines": [
+          "C_1c LB INDEPENDENT VERIFICATION",
+          "CERT_SHA256: 0584ede80a5e52126e6f31778f14c9373f3ecdc44647c6ace5500f9a611de45b",
+          "SOTA_PIN_SHA256: 364bbb265cb31f5aea90ce1a81118c86dcc6ffc8da93936a230fac32ddc7e64b",
+          "UNCONDITIONAL: true",
+          "LAG_CELLS_01: 35",
+          "BERNSTEIN_SPLITS: h=0 g=1",
+          "CERT_BOUND_DEC40: 0.4103781957225154566209597054434251855826",
+          "CLAIMED_LB_DEC40: 0.4103781957225154566209597054434251855826",
+          "SAG2026_LB_DEC40: 0.4103781957225154566209597054433848433062",
+          "STRICT_GAIN_DEC40: 0.0000000000000000000000000000000403422763",
+          "NEGATIVE_CONTROLS: 18/18 REJECTED",
+          "VERDICT: PASS"
+        ]
+      }
+    },
+    {
+      "wr_number": 78,
+      "subdir": "c88b_ub",
+      "constant_id": "88b",
+      "name": "Exponent for bounded gaps between many primes",
+      "side": "upper_bound",
+      "unconditional": true,
+      "conditional_scope": "100% Unconditional, relying exclusively on peer-reviewed published theorems ([Pol14b], [BW14], [BI17], [Sta25]) with zero unrefereed dependencies.",
+      "tier_classification": "Tier 2 (100% Unconditional Exact Rational Harman Sieve + Kuhn 16-Subsimplex Hermite-Hadamard Certificate)",
+      "live_sota_ref": "Sta25 (main) & PR #1098 (live open)",
+      "live_sota_exact": "1523/400",
+      "live_open_pr_1098_exact": "380723573/100000000",
+      "new_record_exact": "3807235707/1000000000",
+      "new_record_dec12": "3.807235707000",
+      "improvement_exact": "-264293/1000000000 (-0.000264293 vs [Sta25]; -2.3e-8 vs live PR #1098)",
+      "upstream_provenance": {
+        "reference": "Peer-reviewed published literature only ([Pol14b], [BW14], [BI17], [Sta25])",
+        "license": "Original (Public Domain / MIT)",
+        "pinned_published_theorems_sha256": "6b4fe8af905045c3ce5467e426356d77f5a07a015ccc7cc06f061e2882bba6ca"
+      },
+      "files": {
+        "cert": {
+          "path": "c88b_ub/c88b_ub_cert.json",
+          "bytes": 5081,
+          "sha256": "94e2d489993a13932d59d678d29c77792e335c1849407cf5f83504524d325ffd"
+        },
+        "engine1_py": {
+          "path": "c88b_ub/verify_c88b_ub_independent.py",
+          "bytes": 33845,
+          "sha256": "a5f028db5e50f7fd2ad5754a981d7f85f59e8f53650d8c751ddbcfe146ea221d"
+        },
+        "engine2_jl": {
+          "path": "c88b_ub/verify_c88b_ub_engine2.jl",
+          "bytes": 38554,
+          "sha256": "29769acfac84e9b097415ec6425bc1281bd998c21c6c2d6081e4bea6b9697afa"
+        }
+      },
+      "verification_3way": {
+        "bit_identical_3way": true,
+        "win_py_ms": 203,
+        "wsl_py_ms": 531,
+        "wsl_jl_ms": 4656,
+        "wsl_py_rss_kb": 22292,
+        "wsl_jl_rss_kb": 371568,
+        "stdout_sha256": "618671c4e697855623ec3269f127079edc980b6efb4657fe69fa98ebc3cec8f0",
+        "stdout_lines": [
+          "C_88b UB INDEPENDENT VERIFICATION",
+          "CERT_SHA256: 94e2d489993a13932d59d678d29c77792e335c1849407cf5f83504524d325ffd",
+          "THEOREMS_PIN_SHA256: 6b4fe8af905045c3ce5467e426356d77f5a07a015ccc7cc06f061e2882bba6ca",
+          "UNCONDITIONAL: true",
+          "PERMUTATIONS: rho5=4 rho6=20 total=24",
+          "THETA_DEC12: 0.525316455694",
+          "C1_LB_DEC12: 0.000001783413",
+          "C1_UB_DEC12: 0.000001783668",
+          "C0_UB_DEC12: 3.807235706524",
+          "CLAIMED_UB: 3807235707/1000000000",
+          "SOTA_UB: 1523/400",
+          "STRICT_GAIN: 264293/1000000000",
+          "NEGATIVE_CONTROLS: 19/19 REJECTED",
+          "VERDICT: PASS"
+        ]
+      }
+    }
+  ]
+}

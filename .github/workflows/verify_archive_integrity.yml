@@ -1,4 +1,4 @@
-name: Verify Certified Archive Integrity (v2.1)
+name: Verify Certified Archive Integrity (v2.2)
 
 on:
   push:
@@ -12,7 +12,7 @@ permissions:
 
 jobs:
   verify-integrity:
-    name: SHA-256, Lean 4 (199 modules + 51 PR files, 0 sorry), Python -O Verifiers & Zero-Leak Audit
+    name: SHA-256, Lean 4 (199 modules + 51 PR files, 0 sorry), Python -O Verifiers (128) & Zero-Leak Audit (46 .jl)
     runs-on: ubuntu-latest
 
     steps:
@@ -85,15 +85,15 @@ jobs:
           print(f"PASS: {len(lean_files)} Lean 4 modules ({total_lines:,} lines) + {len(lts_files)} lefttosolve PR files, 0 sorry/admit/native_decide.")
           PY
 
-      - name: Verify hardened Python -O verifiers (90 teorth + 34 MIPLIB = 124 files, 0 asserts via AST)
+      - name: Verify hardened Python -O verifiers (94 teorth + 34 MIPLIB = 128 files, 0 asserts via AST)
         run: |
           python3 -O - <<'PY'
           import ast, os, pathlib, py_compile, sys, tempfile
 
-          hv_dir = pathlib.Path("teorth_world_records/00_hardened_verifiers_v2_0_python_O_ready")
+          hv_dir = pathlib.Path("teorth_world_records/00_hardened_verifiers_v2_2_python_O_ready")
           hv_files = sorted(hv_dir.glob("*.py"))
-          if len(hv_files) != 90:
-              print(f"Expected 90 Python files in hardened teorth verifiers directory, found {len(hv_files)}")
+          if len(hv_files) != 94:
+              print(f"Expected 94 Python files in hardened teorth verifiers directory, found {len(hv_files)}")
               sys.exit(1)
           mip_files = sorted(pathlib.Path("miplib2017_zib_package").rglob("*.py"))
           if len(mip_files) != 34:
@@ -114,7 +114,7 @@ jobs:
           print(f"PASS: {len(hv_files)} teorth + {len(mip_files)} MIPLIB = {len(py_files)} hardened Python verifiers checked via AST (0 asserts) & python3 -O py_compile.")
           PY
 
-      - name: Run zero-leak, .jl whitelist (42 files), file-size (<50 MiB), binary, and pdftotext audit
+      - name: Run zero-leak, .jl whitelist (46 files), file-size (<50 MiB), binary, and pdftotext audit
         run: |
           python3 - <<'PY'
           import pathlib, re, shutil, subprocess, sys
@@ -137,11 +137,14 @@ jobs:
               "verify_c13b_ub_engine2.jl",
               "verify_c15b_lb_engine2.jl",
               "verify_c17a_ub_engine2.jl",
+              "verify_c1c_lb_engine2.jl",
+              "verify_c1d_lb_engine2.jl",
               "verify_c20c_ub_engine2.jl",
               "verify_c22a_ub_engine2.jl",
               "verify_c30a_lb_engine2.jl",
               "verify_c30a_ub_engine2.jl",
               "verify_c31a_ub_engine2.jl",
+              "verify_c31b_ub_engine2.jl",
               "verify_c33a_lb_engine2.jl",
               "verify_c38a_lb_engine2.jl",
               "verify_c41b_ub_engine1.jl",
@@ -160,6 +163,7 @@ jobs:
               "verify_c82a_ub_engine2.jl",
               "verify_c84a_lb_engine2.jl",
               "verify_c86a_ub_engine2.jl",
+              "verify_c88b_ub_engine2.jl",
               "verify_c89a_ub_engine2.jl",
               "verify_c96a_ub_engine2.jl",
               "verify_c97a_ub_engine2.jl",
@@ -268,7 +272,7 @@ jobs:
 
           if pdfs_checked != 11:
               violations.append(("papers/", "PDF_COUNT_MISMATCH", str(pdfs_checked)))
-          if len(jl_seen) != 42:
+          if len(jl_seen) != 46:
               violations.append(("*.jl", "JL_WHITELIST_COUNT_MISMATCH", str(len(jl_seen))))
           if violations:
               print("ZERO-LEAK AUDIT FAILED:", violations[:20])

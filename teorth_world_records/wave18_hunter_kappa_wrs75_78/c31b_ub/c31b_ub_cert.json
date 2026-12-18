@@ -1,0 +1,51 @@
+{
+  "schema_version": "c31b_ub_cert_v1",
+  "constant_id": "31b",
+  "constant_name": "Four-letter Chvatal-Sankoff constant",
+  "bound_type": "upper",
+  "unconditional": false,
+  "conditional_dependency": "Depends on [NW2026-31b] certified positive integer Collatz-Wielandt witness s2r_7_7_z1617_witness.u32 (626,120,518 states, 4,086,761,889 transitions, SHA-256 b301b4994d0286dd05ed1bf75008d9fe22c94e0b2c750011d7b9a7ab9b77dd85) on [Son2026h] S**^{red}_{7,7} automaton (MIT license).",
+  "upstream_nw2026": {
+    "automaton": "S**_red_{7,7}",
+    "h": 7,
+    "lambda": "690685693/2500000000",
+    "license": "MIT",
+    "n_states": 626120518,
+    "n_transitions": 4086761889,
+    "reference": "[NW2026-31b] Devin Wright (NIGHTFALL), commit 80b7e53512d28f46d536c2565ca1b516752b4fa1, reusing [Son2026h] commit 462628e227dba4c6afdfe2eb8bdda51f5884a21a",
+    "sonny_commit": "462628e227dba4c6afdfe2eb8bdda51f5884a21a",
+    "upstream_commit": "80b7e53512d28f46d536c2565ca1b516752b4fa1",
+    "witness_bytes": 2504482072,
+    "witness_file": "s2r_7_7_z1617_witness.u32",
+    "witness_sha256": "b301b4994d0286dd05ed1bf75008d9fe22c94e0b2c750011d7b9a7ab9b77dd85",
+    "z": "1617/10000"
+  },
+  "upstream_nw2026_sha256": "8e7b1789f4f2588118439361a6788fb79d307c7bc7d30d4dafe7120e4e010506",
+  "redistribution_parameters": {
+    "alphabet_size": 4,
+    "h": 7,
+    "b": 13,
+    "a": 3,
+    "k": 15,
+    "log_atanh_terms": 65,
+    "series_terms": 120,
+    "z0_tail_terms": 40,
+    "slice_check_max_t": 15,
+    "claimed_ub": "6774429586908987/10000000000000000",
+    "sota_displayed_ub": "677442958697/1000000000000"
+  },
+  "derived_witness": {
+    "r": "653672250000/3556340633257",
+    "q": "3556340633257/4042500000000",
+    "theta": "44979026915441064160414688535643025593/66061751765625000000000000000000000000",
+    "H": "66389403277212430698124150867069846083078816303599/160748516772900158135343285937500000000000000000000",
+    "g0": "1024191980327122997056234322739020816947500/1055224757105518346138821643669494867796119",
+    "g1": "3035312963244417904469913431807889839072648023102506250000/2889160654418094436981370616860894102026383762490115045237",
+    "base_nw_dec18_lo": "0.677442958696998984",
+    "base_nw_dec18_hi": "0.677442958696998984",
+    "delta_dec18_lo": "0.002808644478166640",
+    "delta_dec18_hi": "0.002808644478166640",
+    "new_ub_dec18_lo": "0.677442958690898627",
+    "new_ub_dec18_hi": "0.677442958690898627"
+  }
+}

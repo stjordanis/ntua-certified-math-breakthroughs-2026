@@ -1,0 +1,118 @@
+{
+  "referee": "Wave-18 Independent Hostile Soundness Referee #27",
+  "pass_revision": "Pass-2 Final",
+  "target": "Hunter Kappa (WR #75 - WR #78)",
+  "target_dir": "outputs/wave18_20261216/opencode_hunter_kappa",
+  "audit_dir": "outputs/wave18_20261216/referee_27_hunter_kappa",
+  "pass1_verdict": "NEEDS_FIX",
+  "verdict": "4 / 4 SOUND_VERIFIED",
+  "mathematical_bounds_e3_verified": "4/4 PASS",
+  "per_wr_status": {
+    "WR_75_c1d_lb": "SOUND_VERIFIED",
+    "WR_76_c31b_ub": "SOUND_VERIFIED",
+    "WR_77_c1c_lb": "SOUND_VERIFIED",
+    "WR_78_c88b_ub": "SOUND_VERIFIED"
+  },
+  "pass2_remediation_closure": {
+    "DEF-KAPPA-01": "CLOSED (sign-exact two_cx_r_iv[lo] selection when cos_max_hi < 0 in both C_1d E1 fc4972ed... and E2 6f9ad8b1...; 0 remaining rounding violations across all 49 E1 / 52 E2 div sites; E3 re-check identical to Pass-1)",
+    "DEF-KAPPA-02": "CLOSED (4*zeta > 1 and 0 <= eta_bi < 2/95 enforced + NC-19 added in both C_88b E1 a5f028db... and E2 29769acf...; live PoC s88_13_surgical_4zeta_le_1.json + new s88_14_surgical_eta_bi_ge_2_95.json + s88_15_surgical_eta_bi_neg.json ALL cleanly rejected rc=1, 0 stderr by both E1 & E2)",
+    "DEF-KAPPA-03": "CLOSED (Apache-2.0 / CC-BY-4.0 attribution for [Tom2026] and MIT for [Kir2026b] consistently applied across c1d_lb_cert.json, E1/E2, manifest.json, and HUNTER_KAPPA_REPORT.md; 0 CC-BY-NC-SA)",
+    "NOTE-KAPPA-01": "CLOSED (C_31b and C_88b top docstrings synchronized; Referee #27 fixed in HUNTER_KAPPA_REPORT.md)",
+    "NOTE-KAPPA-02": "CLOSED ([BI17] Lemma 5 runtime checks and error strings updated; c88b_ub_cert.json kept immutable)"
+  },
+  "live_upstream_audit": {
+    "repo": "https://github.com/teorth/optimizationproblems",
+    "main_commit": "965c866653906f1a4bf5373ff30e21528bca0b3c",
+    "open_prs_checked_pass2": 83,
+    "newest_pr_checked": 1114,
+    "collisions_with_held_62_constants": 0,
+    "strict_improvement_all_4_vs_main_and_open_prs": true,
+    "margins": {
+      "1d_lb": "+1/62500000000 (+1.60e-11, +14.81% excess over 4/3) vs main [Kir2026b]; 0 competing LB PRs",
+      "31b_ub": "-6.100284e-12 vs exact [NW2026-31b] main base; -3/10^16 vs live PR #1097",
+      "1c_lb": "+100855691/2500000000000000000000000000000000000000 (+4.03422763e-32) vs main [Sag2026]; 0 competing PRs",
+      "88b_ub": "-264293/10^9 vs main [Sta25]; -23/10^9 vs live PR #1098"
+    }
+  },
+  "clean_room_e3": {
+    "passed": 4,
+    "total": 4,
+    "c1d_lb_pass2_recheck_identical_to_pass1": true,
+    "c1d_lb": "PASS (decimal 10^24 scale, Gaussian-integer-proved Stormer pi, rigorous Z2_max_hi fix, 124 Type-E / 1024 subarcs, 155520 active pairs, min Type-E margin/vnorm 5.871e-4)",
+    "c31b_ub": "PASS (binary-reduced direct log(1+u) 90-term Taylor, 160-term Delta, 0.677442958690898627 < claimed_ub, 200 fresh covering trials 0 rejections)",
+    "c1c_lb": "PASS (exact symbolic bivariate pairwise antiderivatives with ZERO Heaviside jumps, 35/35 exact 1D midpoint matches, h=0 g=1 Bernstein splits)",
+    "c88b_ub": "PASS (25/25 Stadlmann Lemmas 18-22 checks, Cramer vertex enumeration, Leibniz 4x4 dets, Kuhn n=2 exact match + Kuhn n=4 bracket [3.807235705929, 3.807235706103] < 3.807235707)"
+  },
+  "pass2_replay_3way_sequential": {
+    "julia_version": "1.12.7",
+    "bit_identical_3way": "4/4",
+    "matches_manifest_stdout_sha256": "4/4",
+    "manifest_sha256": "0693943ed9083a62de38fe72f87e5367229b2b3ecefbdcef111b25280a4f4bf0",
+    "stdout_sha256": {
+      "c1d_lb": "6d0eb5a083dcc9d6738c30945bd40279af842183c92917c514b07f5b8bb8130f",
+      "c31b_ub": "ab1b2e74b94be13c5c68e6a492688dcd27a0eca9e8b0402b5bd30afe23c42533",
+      "c1c_lb": "170ef5daf25a921140f279faf409a68c62d2afd86db89d9ca0728ac02f13b6b0",
+      "c88b_ub": "618671c4e697855623ec3269f127079edc980b6efb4657fe69fa98ebc3cec8f0"
+    },
+    "peak_wsl_rss_kb": 1292020,
+    "peak_wsl_rss_mb": 1261.74,
+    "wsl_rss_cap_kb": 2097152,
+    "within_rss_cap": true
+  },
+  "pass2_static_and_nist_audit": {
+    "e1_python_ast_issues": 0,
+    "e2_julia_static_issues": 0,
+    "json_zero_float_issues": 0,
+    "nist_sha256_5vectors_julia": "20/20 PASS (5/5 on all 4 E2 scripts)"
+  },
+  "pass2_hostile_mutation_probes": {
+    "pass2_updated_wrs_probes_per_engine": 42,
+    "pass2_updated_wrs_e1_rejected": 42,
+    "pass2_updated_wrs_e2_rejected": 42,
+    "by_wr_pass2": {
+      "c1d_lb": "15/15 E1 & 15/15 E2 REJECTED (rc=1, 0 stderr)",
+      "c31b_ub": "12/12 E1 & 12/12 E2 REJECTED (rc=1, 0 stderr)",
+      "c88b_ub": "15/15 E1 & 15/15 E2 REJECTED (rc=1, 0 stderr)"
+    },
+    "untouched_c1c_lb_pass1_verified": "12/12 E1 & 12/12 E2 REJECTED (rc=1, 0 stderr)",
+    "combined_all_4_wrs_probes": 54,
+    "combined_all_4_wrs_runs_rejected": "108/108 (100%)",
+    "surgical_exploit_replays": {
+      "s88_13_surgical_4zeta_le_1": {
+        "e1_rc": 1,
+        "e2_rc": 1,
+        "stderr_empty_both": true,
+        "reason": "REJECTED: Precondition failed: [Sta25] Lemma 20 requires 4*zeta > 1"
+      },
+      "s88_14_surgical_eta_bi_ge_2_95": {
+        "e1_rc": 1,
+        "e2_rc": 1,
+        "stderr_empty_both": true,
+        "reason": "REJECTED: Precondition failed: [BI17] Lemma 5 domain 0 <= eta_bi < 2/95"
+      },
+      "s88_15_surgical_eta_bi_neg": {
+        "e1_rc": 1,
+        "e2_rc": 1,
+        "stderr_empty_both": true,
+        "reason": "REJECTED: Precondition failed: [BI17] Lemma 5 domain 0 <= eta_bi < 2/95"
+      }
+    }
+  },
+  "provenance_and_firewall": {
+    "unconditional_consistent_4_of_4": true,
+    "cc_by_nc_sa_dependencies": 0,
+    "american_models_called": 0,
+    "overage_usd": "0.00",
+    "immutable_from_pass1_verified": [
+      "c1c_lb/c1c_lb_cert.json",
+      "c1c_lb/verify_c1c_lb_independent.py",
+      "c1c_lb/verify_c1c_lb_engine2.jl",
+      "c31b_ub/c31b_ub_cert.json",
+      "c88b_ub/c88b_ub_cert.json",
+      "opencode_kappa_receipts.jsonl"
+    ],
+    "manifest_13_of_13_file_hashes_match_disk": true,
+    "opencode_hunter_kappa_15_of_15_pass2_sha256_unchanged": true
+  },
+  "open_defects": []
+}

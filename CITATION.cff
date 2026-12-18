@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "Certified Mathematical Breakthroughs Archive (v2.1): MIPLIB 2017 ns1690781 Exact-Rational Dual Bound World Record (-932.685276) & 1,403/1,404 viprchk Certification, 199 Kernel-Verified Lean 4.33.1 Modules (138,098 Lines) + 50/50 Live Green lefttosolve PRs, 74/74 teorth World Records & Five MIPLIB 2017 Closures"
+title: "Certified Mathematical Breakthroughs Archive (v2.2): 78/78 teorth World Records Across 66 Constants (Hunter Kappa WR #75-#78, Ref #27 Pass 2 SOUND_VERIFIED), MIPLIB 2017 ns1690781 Exact-Rational Dual Bound WR (-932.685276) & 1,403/1,404 viprchk Certification, 199 Kernel-Verified Lean 4.33.1 Modules (138,098 Lines) + 50/50 Live Green lefttosolve PRs & Five MIPLIB 2017 Closures"
 message: "If you use these proofs, certificates, Lean 4 modules, verification scripts, or manuscripts, please cite the archive below."
 type: dataset
 authors:
@@ -7,7 +7,7 @@ authors:
     given-names: Stylianos
     affiliation: "National Technical University of Athens (NTUA)"
     orcid: "https://orcid.org/0000-0002-1217-5591"
-version: "2.1"
+version: "2.2"
 date-released: "2026-12-18"
 doi: "10.5281/zenodo.25161966"
 url: "https://doi.org/10.5281/zenodo.25161966"
@@ -37,39 +37,43 @@ license:
   - CC-BY-4.0
   - MIT
 keywords:
+  - teorth/optimizationproblems
+  - signed autoconvolution constant
+  - Chvatal-Sankoff constant
+  - Barnard-Steinerberger autocorrelation
+  - bounded gaps between primes
   - MIPLIB 2017
   - ns1690781
   - VIPR
   - SCIP Exact
-  - teorth/optimizationproblems
   - Lean 4
   - formal verification
   - exact certificates
   - LRAT
   - lefttosolve
-  - irrationality measure of Gamma(1/4)
-  - dodecahedron packing density
-  - binary Ihara constant
-  - Erdos planar unit distances
   - strongly regular graphs
 abstract: >-
   Self-contained, cryptographically checksummed archive of independently verified
   mathematical breakthroughs produced at the National Technical University of Athens
-  (NTUA): MIPLIB 2017 open-v31 ns1690781 exact-rational dual lower bound world record
-  (-512749152876815431/549755813888000 ~= -932.6852757600417, 0.31995% exact gap,
-  16/16 shards beating LLM4MIP -932.721305 by +0.036029, S14/S15 exact infeasible;
-  global optimality strictly open) and 1,403/1,404 machine-checked opening-box
-  refutation (Box (16,10,3) 16/16 unpresolved ZIB C++ viprchk rc==0 + 5/5 archived
-  .vipr.gz certificates live pure-Python verified across 9,139/9,139 derivations,
-  Referee #26 SOUND_VERIFIED with 41/41 hostile probes rejected), 199 zero-sorry
-  zero-native_decide Lean 4.33.1 / Mathlib v4.33.1 modules (138,098 lines, 4,381
-  proved declarations, adding Batch 11 #195-#199) reaching 50/50 LIVE CI-green
-  lefttosolve2/open-math-agents PRs (#304537..#310229) plus queued PR #6, 74/74
-  SOUND_VERIFIED teorth/optimizationproblems world records across 62 distinct
-  constants (12 both sides; WR #74 C_84a conditional on [SDP2026-84a-2]* ERH-port
-  dedekindZeta_criticalLine explicitly labeled unconditional=false), five certified
-  MIPLIB 2017 open-v31 global optimality closures, Black-Hole Memgraph Waves 18H-18K
-  receipts (1,231,535 V / 2,909,908 E / 625 sources / 61 indexes), srg(85,42,20,21)
-  strict-LRAT manifests, and 10 refereed academic papers (incl. Paper 9 v2.1 and
-  Paper 10 v2.0, kept unchanged in v2.1) plus DAIDALOS CERTCOMB-v2.2. Zero
-  proprietary solver source code is required or included.
+  (NTUA): 78/78 SOUND_VERIFIED teorth/optimizationproblems world records across 66
+  distinct constants (12 held on both sides, 0 retracted across 19 Hostile Referee
+  Suites / 29 Passes), adding Wave-18N Hunter Kappa WR #75-#78 (Referee #27 Pass 2
+  4/4 SOUND_VERIFIED, 108/108 external hostile probe runs + 146/146 built-in NCs =
+  254/254 rejections, 4/4 Clean-Room E3 PASS, 4/4 3-way bit-identical, beating both
+  live main and all 83 live open PRs; explicit unconditional scopes: WR #75 C_1d LB
+  unconditional=false [Apache-2.0/CC-BY-4.0 Tom2026 + MIT Kir2026b], WR #76 C_31b UB
+  unconditional=false [MIT NW2026-31b/Son2026h], WR #77 C_1c LB unconditional=true
+  [100% original], WR #78 C_88b UB unconditional=true [100% peer-reviewed published
+  Pol14b/BW14/BI17/Sta25]; WR #74 C_84a conditional on [SDP2026-84a-2]* ERH-port
+  explicitly labeled unconditional=false), MIPLIB 2017 open-v31 ns1690781
+  exact-rational dual lower bound world record (-512749152876815431/549755813888000
+  ~= -932.6852757600417, 0.31995% exact gap; global optimality strictly open) and
+  1,403/1,404 viprchk refutation (5/5 archived .vipr.gz live pure-Python verified,
+  Referee #26 SOUND_VERIFIED), 199 zero-sorry zero-native_decide Lean 4.33.1 modules
+  (138,098 lines, 4,381 proved declarations) + 50/50 LIVE CI-green lefttosolve PRs
+  plus queued PR #6, five certified MIPLIB 2017 open-v31 global optimality closures,
+  Black-Hole Memgraph Waves 18H-18K receipts (1,231,535 V / 2,909,908 E / 625
+  sources / 61 indexes), srg(85,42,20,21) strict-LRAT manifests, and 10 refereed
+  academic papers (incl. Paper 9 v2.1 and Paper 10 v2.0, kept untouched as
+  v2.0-snapshot editions in v2.2 pending the next full manuscript bump) plus
+  DAIDALOS CERTCOMB-v2.2. Zero proprietary solver source code is required or included.

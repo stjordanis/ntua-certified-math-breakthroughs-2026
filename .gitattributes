@@ -48,3 +48,7 @@ miplib2017_zib_package/ns1690781_exact_wr_v1_4/**/*.log -text
 miplib2017_zib_package/ns1690781_exact_wr_v1_4/**/*.md -text
 miplib2017_zib_package/audits/referee26_receipt.json -text
 audits_and_manifests/Referee26_referee_26_receipt.json -text
+teorth_world_records/wave18_hunter_kappa_wrs75_78/**/*.jl -text
+teorth_world_records/wave18_hunter_kappa_wrs75_78/**/*.py -text
+teorth_world_records/wave18_hunter_kappa_wrs75_78/**/*.jsonl -text
+audits_and_manifests/referee_27_hunter_kappa/referee_27_receipt.json -text

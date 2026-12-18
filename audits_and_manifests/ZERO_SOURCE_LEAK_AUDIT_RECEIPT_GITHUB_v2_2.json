@@ -1,14 +1,14 @@
 {
-  "audit_version": "v2.1",
+  "audit_version": "v2.2",
   "scope": "github_public_release",
-  "timestamp_utc": "2026-12-17T23:43:51.379030+00:00",
+  "timestamp_utc": "2026-12-18T00:54:36.139841+00:00",
   "status": "CLEAN_ZERO_LEAK",
-  "files_checked": 1393,
+  "files_checked": 1418,
   "pdfs_checked": 11,
-  "whitelisted_jl_count": 42,
+  "whitelisted_jl_count": 46,
   "max_file_bytes": 22672273,
   "max_file_rel": "teorth_world_records/wave15_c1a_1403_wr_sound_verified/c1a_1403_super_certs.json.gz",
   "violation_count": 0,
   "violations": [],
-  "total_tracked_files_expected": 1394
+  "total_tracked_files_expected": 1419
 }
