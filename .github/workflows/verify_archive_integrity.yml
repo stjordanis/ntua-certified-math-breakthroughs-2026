@@ -1,4 +1,4 @@
-name: Verify Certified Archive Integrity (v2.10)
+name: Verify Certified Archive Integrity (v2.11)
 
 on:
   push:
@@ -12,7 +12,7 @@ permissions:
 
 jobs:
   verify-integrity:
-    name: SHA-256, Lean 4 (234 modules + 86 PR files, 0 sorry), Python -O Verifiers (136) & Zero-Leak Audit (54 .jl)
+    name: SHA-256, Lean 4 (239 modules + 91 PR files, 0 sorry), Python -O Verifiers (136) & Zero-Leak Audit (54 .jl)
     runs-on: ubuntu-latest
 
     steps:
@@ -27,7 +27,7 @@ jobs:
           sha256sum -c audits_and_manifests/SHA256SUMS.txt
           (cd miplib2017_zib_package && sha256sum -c SHA256SUMS.txt)
 
-      - name: Verify Lean 4 modules (234 files + 86 lefttosolve PR files, 0 sorry/admit/native_decide)
+      - name: Verify Lean 4 modules (239 files + 91 lefttosolve PR files, 0 sorry/admit/native_decide)
         run: |
           python3 - <<'PY'
           import pathlib, re, sys
@@ -55,12 +55,12 @@ jobs:
               return "".join(out)
 
           lean_files = sorted(pathlib.Path("lean4_modules").rglob("*.lean"))
-          if len(lean_files) != 234:
-              print(f"Expected 234 .lean files, found {len(lean_files)}")
+          if len(lean_files) != 239:
+              print(f"Expected 239 .lean files, found {len(lean_files)}")
               sys.exit(1)
           lts_files = sorted(pathlib.Path("audits_and_manifests/lefttosolve_submissions").rglob("*.lean"))
-          if len(lts_files) != 86:
-              print(f"Expected 86 lefttosolve PR .lean files, found {len(lts_files)}")
+          if len(lts_files) != 91:
+              print(f"Expected 91 lefttosolve PR .lean files, found {len(lts_files)}")
               sys.exit(1)
           bad = []
           total_lines = 0
