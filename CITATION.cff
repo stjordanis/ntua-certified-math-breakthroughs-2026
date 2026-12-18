@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "Certified Mathematical Breakthroughs Archive (v2.5): 214 Kernel-Verified Lean 4.33.1 Modules (149,823 Lines, 4,777 Decls) + 65/65 Live Green lefttosolve PRs (Batches 1-14), 82/82 teorth World Records Across 70 Constants (Hunter Lambda WR #79-#82, Ref #30 Pass 2 SOUND_VERIFIED), MIPLIB 2017 ns1690781 Exact-Rational Dual Bound WR (-932.685276) & 1,403/1,404 viprchk Certification & Five MIPLIB 2017 Closures"
+title: "Certified Mathematical Breakthroughs Archive (v2.6): 219 Kernel-Verified Lean 4.33.1 Modules (152,225 Lines, 4,864 Decls) + 70/70 Live Green lefttosolve PRs (Batches 1-15), 82/82 teorth World Records Across 70 Constants (Hunter Lambda WR #79-#82, Ref #30 Pass 2 SOUND_VERIFIED), MIPLIB 2017 ns1690781 Exact-Rational Dual Bound WR (-932.685276) & 1,403/1,404 viprchk Certification & Five MIPLIB 2017 Closures"
 message: "If you use these proofs, certificates, Lean 4 modules, verification scripts, or manuscripts, please cite the archive below."
 type: dataset
 authors:
@@ -7,7 +7,7 @@ authors:
     given-names: Stylianos
     affiliation: "National Technical University of Athens (NTUA)"
     orcid: "https://orcid.org/0000-0002-1217-5591"
-version: "2.5"
+version: "2.6"
 date-released: "2026-12-18"
 doi: "10.5281/zenodo.25161966"
 url: "https://doi.org/10.5281/zenodo.25161966"
@@ -55,10 +55,10 @@ keywords:
 abstract: >-
   Self-contained, cryptographically checksummed archive of independently verified
   mathematical breakthroughs produced at the National Technical University of Athens
-  (NTUA): 214 zero-sorry zero-native_decide Lean 4.33.1 modules (149,823 lines, 4,777
-  proved declarations, incl. Wave-18Q Batch 14 #210-#214) + 65/65 LIVE CI-green
-  lefttosolve2/open-math-agents PRs (#304537..#313400, incl. Batch-14 PRs #313297..#313400)
-  plus queued PR #6 (66 PR .lean files), 82/82 SOUND_VERIFIED teorth/optimizationproblems
+  (NTUA): 219 zero-sorry zero-native_decide Lean 4.33.1 modules (152,225 lines, 4,864
+  proved declarations, incl. Wave-18R Batch 15 #215-#219) + 70/70 LIVE CI-green
+  lefttosolve2/open-math-agents PRs (#304537..#313840, incl. Batch-15 PRs #313815..#313840)
+  plus queued PR #6 (71 PR .lean files), 82/82 SOUND_VERIFIED teorth/optimizationproblems
   world records across 70 distinct constants (12 held on both sides, 0 retracted across
   20 Hostile Referee Suites / 31 Passes, incl. Wave-18P Hunter Lambda WR #79-#82 [C_84b,
   unconditional C_4c Donahue kappa^2, unconditional C_13a Moser Worm, and C_94a with
@@ -72,6 +72,6 @@ abstract: >-
   global optimality closures, Black-Hole Memgraph Waves 18H-18K receipts (1,231,535 V /
   2,909,908 E / 625 sources / 61 indexes), srg(85,42,20,21) strict-LRAT manifests, and 10
   refereed academic papers (incl. Paper 9 v2.1 and Paper 10 v2.0, kept untouched as
-  v2.0-snapshot editions in v2.5 pending the next full manuscript bump) plus DAIDALOS
-  CERTCOMB-v2.2. Closes Editorial Referee #32 advisories R32-N1 and R32-N2. Zero
-  proprietary solver source code is required or included.
+  v2.0-snapshot editions in v2.6 pending the next full manuscript bump) plus DAIDALOS
+  CERTCOMB-v2.2. Builds atop LIVE GitHub v2.5 (Editorial Referee #34 8/8 ACCEPT, 2/2 CI
+  GREEN). Zero proprietary solver source code is required or included.
