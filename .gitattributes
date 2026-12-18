@@ -68,3 +68,7 @@ audits_and_manifests/lefttosolve_submissions/reductions/oeis-a179812.R1.lean -te
 audits_and_manifests/lefttosolve_submissions/reductions/oeis-a260965.R1.lean -text
 audits_and_manifests/lefttosolve_submissions/reductions/oeis-a197877.R1.lean -text
 audits_and_manifests/lefttosolve_submissions/reductions/oeis-a268984.R1.lean -text
+teorth_world_records/wave18_hunter_mu_wrs83_86/**/*.jl -text
+teorth_world_records/wave18_hunter_mu_wrs83_86/**/*.py -text
+teorth_world_records/wave18_hunter_mu_wrs83_86/**/*.jsonl -text
+audits_and_manifests/referee_33_hunter_mu/referee33_pass3_receipt.json -text

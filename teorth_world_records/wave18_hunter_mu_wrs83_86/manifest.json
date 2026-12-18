@@ -1,0 +1,308 @@
+{
+  "schema_version": "hunter_mu_manifest_v1",
+  "wave": "Wave-18",
+  "hunter": "opencode_hunter_mu",
+  "remediation_pass": "Pass-3 (Independent Hostile Soundness Referee #33 Pass-2 R33-B3 remediation)",
+  "target_repo": "teorth/optimizationproblems",
+  "portfolio_before": {
+    "world_records": 82,
+    "distinct_constants": 70
+  },
+  "portfolio_after": {
+    "world_records": 86,
+    "distinct_constants": 74
+  },
+  "zero_collision_verified": true,
+  "zero_cc_by_nc_sa_verified": true,
+  "referee33_remediation": {
+    "R33_B1_c102a_corollary_b_over_1_plus_b": "CLOSED (upstream_bridge updated verbatim to [Xia2026] Prop. prop:thmA phi_cong(T) <= 1/(1+b) = 1 - b/(1+b); pinned bridge SHA-256 7f2d48a4b9d378280c3bc1738a23ad8b43b5736e570743c374ee9a55e48eb6ef; exact rational check_corollary_void enforced in E1 & E2; PoC-1 rejected live on E1 & E2 with rc=1, 0B stderr)",
+    "R33_B2_c102a_julia_int64_wraparound": "CLOSED (parse_dual_weights enforces 1 <= M <= 64 and mw_targets in [-10, 10] in E1 & E2; all obj_hi, delta_lo, dual-LP, cap, and Psi accumulators promoted to Int128 + check_i64 in E2; PoC-2 and M=65 rejected live on E1 & E2 with rc=1, 0B stderr)",
+    "R33_B3_c102a_theorem_a_shift_wrap": "CLOSED (wrapped loss_per_v << 2, sq << 1, iv_d << 1, and every non-SHA256/non-UTF8 Int64 shift and scalar multiply in verify_c102a_ub_engine2.jl with Int128-backed shl_i64/mulc_i64/add_i64/sub_i64 + check_i64; added matching shl_i64 to E1 and NC-24_poc3_theorem_a_shift_wrap to E1 & E2; 0 unchecked Int64 shifts remain; live PoC-3 rejected on E1 & E2 with rc=1, 0B stderr, REJECTED: fixed-point overflow)",
+    "R33_S1_c18a_github_size_blocker": "CLOSED (Exact Tight-Peeling + Convex-Combination Uniform-Slack Rounding shrank plain uncompressed base-10 c18a_ub_cert.json 10.25x from 169,690,221 B / 161.829 MiB down to 16,557,859 B / 15.791 MiB <= 35 MiB with 0 bytes modified in E1 or E2 and exact claimed_ub = 99717541/20000000 preserved)",
+    "R33_N1_c22c_julia_row1_row2_int128": "CLOSED (row1/row2 wrapped in Int128 + check_i64 in verify_c22c_ub_engine2.jl; c22c_ub_cert.json and verify_c22c_ub_independent.py untouched; 3-way stdout SHA-256 bit-identical)",
+    "R33_N2_c9a_metadata_and_referee_label": "CLOSED (c9a_lb/ 3/3 files untouched; WR_83 live_main_sota_ref corrected to AH2026C7b matching c9a_lb_cert.json and teorth/optimizationproblems main; report updated for Referee #33 Pass 2)"
+  },
+  "upstream_audit": {
+    "pre_work_checked_utc": "2026-12-18T03:00:00Z",
+    "pre_finalization_checked_utc": "2026-12-18T06:57:53Z",
+    "live_main_commit": "965c866653906f1a4bf5373ff30e21528bca0b3c",
+    "live_main_commit_date_utc": "2026-12-17T17:02:30Z",
+    "live_open_prs_scanned": 97,
+    "all_four_strictly_beat_main_and_all_open_prs": true
+  },
+  "opencode_firewall": {
+    "models_called": [
+      "opencode-go/beam-contributor",
+      "opencode-go/glm-5.3-flash",
+      "opencode-go/kimi-k3.1-pro"
+    ],
+    "american_models_called": 0,
+    "codex_cli_calls": 0,
+    "browser_actions": 0,
+    "overage_usd": "0.00",
+    "receipts_file": {
+      "relative_path": "opencode_mu_receipts.jsonl",
+      "bytes": 1631,
+      "sha256": "ac5951886f20a8fa7a43962f203c3128a94ac77c3e7513685ea6ed0a14b0a896"
+    }
+  },
+  "hardening_summary": {
+    "static_audit_files_clean": 12,
+    "floats_in_certs_verifiers_manifest_receipts": 0,
+    "python_ast_asserts": 0,
+    "julia_at_asserts": 0,
+    "julia_using_or_import_statements": 0,
+    "third_party_python_deps": 0,
+    "max_single_file_bytes": 16557859,
+    "max_single_file_cap_bytes": 41943040,
+    "builtin_negative_controls_per_engine": 86,
+    "builtin_negative_controls_total_both_engines": 172,
+    "external_hostile_cli_probes_per_engine": 52,
+    "external_hostile_cli_probes_total_both_engines": 104,
+    "total_adversarial_rejections": 276,
+    "total_adversarial_failures": 0,
+    "wsl_rss_cap_mb": 2048,
+    "max_observed_wsl_rss_kb": 1015264
+  },
+  "world_records": [
+    {
+      "world_record_id": "WR_83",
+      "constant": "C_9a",
+      "name": "Shannon capacity of C_7 (Theta(C_7))",
+      "direction": "LB",
+      "tier": "Tier 1 (Certified Machine-Checked Self-Contained Construction)",
+      "unconditional": true,
+      "license_provenance": "Original + Apache-2.0 BPZ seed + MIT/CC-BY-4.0 framework (all factors & side books independently re-verified from scratch)",
+      "claimed_bound_rat": "3258849408999999/1000000000000000",
+      "claimed_bound_dec": "3.258849408999999",
+      "live_main_sota_rat": "203677553387398005996136065129/62500000000000000000000000000",
+      "live_main_sota_ref": "AH2026C7b",
+      "pr1088_sota_rat": "1629424703634277/500000000000000",
+      "best_live_open_pr": "PR #1101 ([Tir2026-9a])",
+      "best_live_open_pr_rat": "1629424703634283069/500000000000000000",
+      "gain_vs_main_rat": "534675101931503863934871/62500000000000000000000000000",
+      "gain_vs_best_open_pr_rat": "865716431/500000000000000000",
+      "sota_pin_sha256": "46783fb962c7350ab73e4034e28c1f609ca2c32590bd212f116658774e350091",
+      "three_way_stdout_sha256": "f5a1919e66c31ce58338b082c16dc80afeb45db478e9f922a9d9ad5a4876da5d",
+      "three_way_stdout_bytes": 729,
+      "wsl_julia_peak_rss_kb": 772224,
+      "builtin_negative_controls_rejected": 20,
+      "external_hostile_probes_rejected_per_engine": 12,
+      "key_witness_metrics": {
+        "dimension": 300,
+        "factors_5d": 218,
+        "fiber10_j": 134753,
+        "fiber10_q": 27512,
+        "side_book_rows": 18070,
+        "surplus_1e45": "219566315577691039178976463794375494"
+      },
+      "files": {
+        "cert": {
+          "relative_path": "c9a_lb/c9a_lb_cert.json",
+          "bytes": 431716,
+          "sha256": "092bc77aa4d055994a730dd6389446ebeda7344616c49dcdbf5b57c2daedf35b"
+        },
+        "engine1_py": {
+          "relative_path": "c9a_lb/verify_c9a_lb_independent.py",
+          "bytes": 60712,
+          "sha256": "66c5c7ce076dbd610f165d4ddff06e22a773b31cbf60f05df3ec253096677f00"
+        },
+        "engine2_jl": {
+          "relative_path": "c9a_lb/verify_c9a_lb_engine2.jl",
+          "bytes": 79472,
+          "sha256": "6d5b6c61c28e1848a6f6d2dd06122b9d71c3f1175f7a0de55b8441eb2894fff3"
+        }
+      }
+    },
+    {
+      "world_record_id": "WR_84",
+      "constant": "C_22c",
+      "name": "Minimum ropelength of a nontrivial knot (trefoil Rop(3_1))",
+      "direction": "UB",
+      "tier": "Tier 1 (Certified Machine-Checked Self-Contained Geometric & Topological Proof)",
+      "unconditional": true,
+      "license_provenance": "Original D_3-symmetric C^{1,1} cubic Bezier curve + first-principles SCALE_BITS=52 integer interval geometry & Poincare-Miranda/Banach topology",
+      "claimed_bound_rat": "32742935101/1000000000",
+      "claimed_bound_dec": "32.7429351010",
+      "live_main_sota_rat": "327429351547/10000000000",
+      "live_main_sota_ref": "[V2026e]",
+      "best_live_open_pr": "PR #1087 (updated 2026-12-18T04:51:32Z; PR #1107 is 327429351186/10^10)",
+      "best_live_open_pr_rat": "16371467559099/500000000000",
+      "pr1107_sota_rat": "163714675593/5000000000",
+      "gain_vs_main_rat": "537/10000000000",
+      "gain_vs_best_open_pr_rat": "8599/500000000000",
+      "gain_vs_pr1107_rat": "11/625000000",
+      "sota_pin_sha256": "4f88b34eebce7a8a2515fdf0e3430431a50b24638f41680daf8c440ac9cdb862",
+      "three_way_stdout_sha256": "93edafb2851453d6fb9b0c9f572eabdb225f8f49f65c57943c9e12502489454b",
+      "three_way_stdout_bytes": 767,
+      "wsl_julia_peak_rss_kb": 448040,
+      "builtin_negative_controls_rejected": 20,
+      "external_hostile_probes_rejected_per_engine": 12,
+      "key_witness_metrics": {
+        "degree": 3,
+        "segments_per_sixth": 232,
+        "total_segments": 1392,
+        "scale_bits": 52,
+        "r_cert_rat": "1999999999/2000000000",
+        "curv_boxes": 460,
+        "dc_boxes": 200339,
+        "topo_boxes": 535,
+        "max_curvature_hi_dec12": "1.000000000491",
+        "certified_rop_hi_dec12": "32.742935100915",
+        "crossing_dz_lo_dec6": "2.040201",
+        "banach_contraction_inf_hi_dec6": "0.000019"
+      },
+      "files": {
+        "cert": {
+          "relative_path": "c22c_ub/c22c_ub_cert.json",
+          "bytes": 81730,
+          "sha256": "de9f784aed40f915e00be0cb32f7dba09096197c1e4275f9efedb5d28b849aeb"
+        },
+        "engine1_py": {
+          "relative_path": "c22c_ub/verify_c22c_ub_independent.py",
+          "bytes": 55511,
+          "sha256": "1fff9e951e5fb33d817cea4ee7704059eb511949123b46f71a12088cd91b7f1e"
+        },
+        "engine2_jl": {
+          "relative_path": "c22c_ub/verify_c22c_ub_engine2.jl",
+          "bytes": 63546,
+          "sha256": "6b61fc5411ad7ac53879dcdc7a3eae5828b681a03bd6d89ddadf3e0910ed588e"
+        }
+      }
+    },
+    {
+      "world_record_id": "WR_85",
+      "constant": "C_18a",
+      "name": "Marton's conjecture / PFR covering exponent over F_2^n",
+      "direction": "UB",
+      "tier": "Tier 2 (Certified Exact-Rational Proof Conditional on MIT [U2026] Lean 4 Bridge)",
+      "unconditional": false,
+      "license_provenance": "MIT [U2026] (aliuyar1234/verified-math-bounds Lean 4 MartonPFR) + MIT [Iqb2026h] (abdulrahimiqbal/verified-world-records) + 456 brand-new exact FLINT klstep identities compressed via Exact Tight-Peeling + Convex-Combination Uniform-Slack Rounding",
+      "claimed_bound_rat": "99717541/20000000",
+      "claimed_bound_dec": "4.985877050000",
+      "exact_cert_bound_dec12": "4.985877048146",
+      "live_main_sota_rat": "4986800651/1000000000",
+      "live_main_sota_ref": "[Iqb2026h]",
+      "best_live_open_pr": "PR #1062 (PR #1100 is 2492945963/500000000)",
+      "best_live_open_pr_rat": "4985886114361/1000000000000",
+      "gain_vs_main_rat": "923601/1000000000",
+      "gain_vs_pr1100_rat": "3719/250000000",
+      "gain_vs_best_open_pr_rat": "9064361/1000000000000",
+      "sota_pin_sha256": "595f3d9e5991b7044d62ed9a88fee081fedf171831aa51c5f5ec466b6132fda2",
+      "bridge_pin_sha256": "b8148e70e66af2a27609717b93e71bd144ef0c853989a9d65ff7b7ee55576581",
+      "three_way_stdout_sha256": "1329acc44ce5dfe6278ef68f6ba1c370892c10b4026797bd1fab41e51f3c744f",
+      "three_way_stdout_bytes": 837,
+      "wsl_julia_peak_rss_kb": 1015264,
+      "builtin_negative_controls_rejected": 22,
+      "external_hostile_probes_rejected_per_engine": 12,
+      "key_witness_metrics": {
+        "identities_total": 663,
+        "klbranch_count": 112,
+        "klstep_count": 551,
+        "row_catalog_size": 4540,
+        "positive_multipliers_total": 405818,
+        "max_weight_denominator_digits_klbranch": 38,
+        "max_weight_denominator_digits_klstep": 45,
+        "kl_branch_max_ratio_dec12": "0.999997503723"
+      },
+      "files": {
+        "cert": {
+          "relative_path": "c18a_ub/c18a_ub_cert.json",
+          "bytes": 16557859,
+          "sha256": "4fd0d467ef3fc5738d100698b6b385c362d4fb73456e5cb73bc959f005a76626"
+        },
+        "engine1_py": {
+          "relative_path": "c18a_ub/verify_c18a_ub_independent.py",
+          "bytes": 73019,
+          "sha256": "3aca20ad1a01cf1fcc3e936bc24a2aa7896cdfe13edcd332340345149af34f92"
+        },
+        "engine2_jl": {
+          "relative_path": "c18a_ub/verify_c18a_ub_engine2.jl",
+          "bytes": 90774,
+          "sha256": "2c6fc52c8d29837ecfc543927956e6488725feb01dddbcc690fc3217a1974ec4"
+        }
+      }
+    },
+    {
+      "world_record_id": "WR_86",
+      "constant": "C_102a",
+      "name": "Congruent regular tetrahedron packing density in R^3 (Hilbert 18th)",
+      "direction": "UB",
+      "tier": "Tier 2 (Certified Zero-Float Proof Conditional on MIT [Xia2026] Continuous Fubini Bridge)",
+      "unconditional": false,
+      "license_provenance": "MIT [Xia2026] (xccElephant/platonic-packing-bounds continuous Fubini Prop. prop:thmA phi_cong(T) <= 1/(1+b) = 1 - b/(1+b) & spherical-shell relaxation bridge) + original zero-4D-B&B ordered-s multi-radius dual LP & Clarke-MVF integer verification",
+      "claimed_bound_rat": "99999999841/100000000000",
+      "claimed_void_lb_rat": "159/100000000000",
+      "claimed_bound_dec15": "0.999999998410000",
+      "live_main_sota_rat": "24999999978947707/25000000000000000",
+      "live_main_sota_ref": "[Xia2026]",
+      "best_live_open_pr": "PR #1057",
+      "best_live_open_pr_rat": "19999999975115181/20000000000000000",
+      "gain_vs_main_rat": "18697707/25000000000000000",
+      "gain_vs_best_open_pr_rat": "6915181/20000000000000000",
+      "void_ratio_vs_main_dec2": "1.89",
+      "void_ratio_vs_pr1057_dec2": "1.28",
+      "sota_pin_sha256": "2a64516cdb3056be4e6b5c0cdb2573ff1301d8de063d86b7f221dba82675db22",
+      "bridge_pin_sha256": "7f2d48a4b9d378280c3bc1738a23ad8b43b5736e570743c374ee9a55e48eb6ef",
+      "three_way_stdout_sha256": "37e96827d4a1f2adc0f3714527ba16775d456a7efa125c98b0d04ad7be22267d",
+      "three_way_stdout_bytes": 814,
+      "wsl_julia_peak_rss_kb": 405724,
+      "builtin_negative_controls_rejected": 24,
+      "external_hostile_probes_rejected_per_engine": 16,
+      "referee33_live_poc_rejections": {
+        "poc1_forged_sha256": "a837c64bad3df0271c22db1df8871cb8ff1680eaf7c6cba3c94a0225bd531af8",
+        "poc1_e1_rc": 1,
+        "poc1_e1_stderr_bytes": 0,
+        "poc1_e1_stdout": "REJECTED: certified b/(1+b) < claimed_void_lb",
+        "poc1_e2_rc": 1,
+        "poc1_e2_stderr_bytes": 0,
+        "poc1_e2_stdout": "REJECTED: certified b/(1+b) < claimed_void_lb",
+        "poc2_forged_sha256": "2dd95f4216a1c6ac5f9b744a92cba515d7de619c3db4760441521bdf1156c142",
+        "poc2_e1_rc": 1,
+        "poc2_e1_stderr_bytes": 0,
+        "poc2_e1_stdout": "REJECTED: c4_05.mw[0] out of [-10,10]",
+        "poc2_e2_rc": 1,
+        "poc2_e2_stderr_bytes": 0,
+        "poc2_e2_stdout": "REJECTED: c4_05.mw out of [-10,10]",
+        "poc3_forged_sha256": "54f6776ce2dcb9a841f4ab18dc695fa11b098f70d7c505bf05bd564fe155f0e0",
+        "poc3_e1_rc": 1,
+        "poc3_e1_stderr_bytes": 0,
+        "poc3_e1_stdout": "REJECTED: fixed-point overflow",
+        "poc3_e2_rc": 1,
+        "poc3_e2_stderr_bytes": 0,
+        "poc3_e2_stdout": "REJECTED: fixed-point overflow"
+      },
+      "key_witness_metrics": {
+        "scale_bits": 54,
+        "theorem_a_c_global_lb_dec10": "0.0000409727",
+        "chain_d_inf1": "41/250",
+        "chain_d_inf2": "59/1000",
+        "chain_d_23": "7/1250",
+        "chain_d_14": "1/500",
+        "chain_d_05": "39/1000000",
+        "certified_2d_nodes_c1": 2105,
+        "certified_2d_nodes_c2": 1594,
+        "certified_2d_nodes_c3": 6594,
+        "certified_2d_nodes_c4": 7824,
+        "certified_4d_bnb_nodes": 0
+      },
+      "files": {
+        "cert": {
+          "relative_path": "c102a_ub/c102a_ub_cert.json",
+          "bytes": 11224,
+          "sha256": "3077602c5f7bcb681a17ad07b2951db88937eb8067473f5847fa40d9e59ecb0d"
+        },
+        "engine1_py": {
+          "relative_path": "c102a_ub/verify_c102a_ub_independent.py",
+          "bytes": 77091,
+          "sha256": "9b08cc0d7993047b755e48c28b67d5856346dbf5f550ddb580a6242402d95178"
+        },
+        "engine2_jl": {
+          "relative_path": "c102a_ub/verify_c102a_ub_engine2.jl",
+          "bytes": 87671,
+          "sha256": "aa74abece4c5f7a59c687b029acffafab7f487b0a27da45bda381f4c6e213180"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "repository": "ntua-certified-math-breakthroughs-2026",
+  "version": "2.7",
+  "release_type": "priority_github_release_fast_track",
+  "staging_status": "STAGED_LOCALLY_PENDING_EDITORIAL_REFEREE_36_ACCEPT",
+  "author": "Stylianos Iordanis",
+  "affiliation": "National Technical University of Athens (NTUA)",
+  "orcid": "0000-0002-1217-5591",
+  "github_v2_6_live_commit": "f7b4fe463110b6258c330792e7d252bdba7ee851",
+  "github_v2_6_live_tag_sha": "c783534968231bb37d48a3497078d7595328f286",
+  "github_v2_6_editorial_referee": "Referee #35 (8/8 ACCEPT (GO), 0 blocking defects, 2/2 CI GREEN)",
+  "github_v2_5_live_commit": "6c1a3d726c5fbacb7b35c491e2ce34168539fb09",
+  "github_v2_5_live_tag_sha": "195180e26587169b90f303556cd712d0b01a7adb",
+  "github_v2_5_editorial_referee": "Referee #34 (8/8 ACCEPT (GO), 0 blocking defects, 2/2 CI GREEN)",
+  "github_v2_4_live_commit": "877490f215b7246ecb5278f2977be32d62fafd1f",
+  "github_v2_4_live_tag_sha": "8c9adb102b20252b04dac3f3fbd714bc7f51d4d6",
+  "github_v2_4_editorial_referee": "Referee #32 (8/8 ACCEPT (GO), 0 blocking defects, 2/2 CI GREEN; non-blocking advisories R32-N1 & R32-N2 closed in v2.5)",
+  "github_v2_3_live_commit": "2f93d35e8a75593cbce5b4bffe43309a59a42e7f",
+  "github_v2_3_live_tag_sha": "23a24582c7e5e0d43a7f2489643817db953358b2",
+  "github_v2_3_editorial_referee": "Referee #31 (8/8 ACCEPT (GO), 0 blocking defects, 2/2 CI GREEN)",
+  "github_v2_2_live_commit": "db2eae05439c02fb68f49bf847f4853191c99858",
+  "github_v2_2_live_tag_sha": "49a7441665dfb8e39d7209d12a99ac31731fd4ef",
+  "github_v2_2_editorial_referee": "Referee #29 (8/8 ACCEPT (GO), 0 blocking defects; R29-N1 closed in v2.3)",
+  "github_v2_1_live_commit": "f148b54b5754ac6d42a132af3d3795b858913450",
+  "github_v2_1_live_tag_sha": "fd96f8f0e27cdc1eacd4eede46dc339ee9eb15fa",
+  "github_v2_1_editorial_referee": "Referee #28 (8/8 ACCEPT (GO), 0 blocking defects; R28-N1 closed in v2.2)",
+  "github_v2_0_live_commit": "bc4bc257235ad823aa9e34512ea8e075940266d3",
+  "github_v2_0_live_tag_sha": "9d7b759766ff3238e0351ab07ccb1d2977dd3b5a",
+  "zenodo_v1_7_doi": "10.5281/zenodo.25316224",
+  "zenodo_concept_doi": "10.5281/zenodo.25161966",
+  "zib_v1_4_outreach_status": "Gmail V5 SENT",
+  "generated_utc": "2026-12-18T11:00:00+00:00",
+  "portfolio_totals_v2_7": {
+    "teorth_world_records_sound_verified": 86,
+    "teorth_distinct_constants": 74,
+    "teorth_both_sides_constants": 12,
+    "teorth_hostile_referee_suites": 21,
+    "teorth_hostile_referee_passes": 34,
+    "total_hostile_referee_suites_with_miplib_ref26": 22,
+    "total_hostile_referee_passes_with_miplib_ref26": 35,
+    "retracted_world_records": 0,
+    "whitelisted_jl_verifiers": 54,
+    "hardened_py_verifiers_teorth": 102,
+    "hardened_py_verifiers_miplib": 34,
+    "hardened_py_verifiers_total": 136,
+    "lean4_standalone_modules": 219,
+    "lean4_standalone_lines": 152225,
+    "lean4_standalone_decls": 4864,
+    "lean4_print_axioms_inline": 1540,
+    "lean4_print_axioms_total_with_w13_external": 1626,
+    "lefttosolve_pr_lean_files": 71,
+    "lefttosolve_live_ci_green_prs": 70,
+    "lefttosolve_queued_prs": 1,
+    "miplib_sha256sums_entries": 369
+  },
+  "wave18s_hunter_mu_wrs83_86": {
+    "directory": "teorth_world_records/wave18_hunter_mu_wrs83_86",
+    "manifest_sha256": "16e6eae6161f83b1e924f152d163bf2686593884c6f6e3d3fd6d261ba3ae6bcc",
+    "live_upstream_main_commit_hunter_mu": "965c866653906f1a4bf5373ff30e21528bca0b3c",
+    "live_upstream_main_commit_referee33_pass3": "49382f8b36ad451c5b5253691f4d83c657cfd5d6",
+    "live_open_prs_scanned": 97,
+    "strict_beat_both_main_and_all_open_prs": true,
+    "zero_collisions_with_held_70_constants": true,
+    "cc_by_nc_sa_dependencies": 0,
+    "referee_33_pass3_verdict": "4 / 4 SOUND_VERIFIED",
+    "all_6_referee33_findings_closed": [
+      "R33-B1",
+      "R33-B2",
+      "R33-B3",
+      "R33-S1",
+      "R33-N1",
+      "R33-N2"
+    ],
+    "clean_room_e3_pass": "4/4",
+    "bit_identical_3way": "4/4",
+    "nist_sha256_vectors_julia": "80/80 (20 vectors x 4 E2 scripts)",
+    "max_single_file_bytes": 16557859,
+    "max_single_file_mib": 15.7908,
+    "peak_wsl_rss_kb_full_audit": 1051208,
+    "peak_wsl_rss_mib_full_audit": 1026.57,
+    "adversarial_rejections_no_double_counting": {
+      "hunter_mu_wr83_86_builtin_ncs": "172/172 (20+20+22+24 = 86 x 2 engines)",
+      "hunter_mu_wr83_86_external_hostile_runs": "104/104 (52 distinct attacks x 2 engines)",
+      "hunter_mu_wr83_86_total": "276/276 (172/172 built-in NCs + 104/104 Hunter Mu external probes)",
+      "referee33_pass3_live_hostile_probes": "16/16 negative probes REJECTED (rc=1, 0 B stderr, incl. PoC-1, PoC-2, PoC-3, PoC-3b) + 2/2 KeyReorder PASS",
+      "prior_hunter_lambda_wr79_82_segregated": "268/268 (110/110 external + 158/158 built-in NCs)",
+      "prior_hunter_kappa_wr75_78_segregated": "254/254 (108/108 external + 146/146 built-in NCs)",
+      "prior_hunter_iota_wr71_74_segregated": "288/288 (142/142 external + 146/146 built-in NCs)"
+    },
+    "unconditional_and_license_scopes": {
+      "WR_83_C_9a_LB": {
+        "claimed_exact": "3258849408999999/1000000000000000",
+        "unconditional": true,
+        "scope": "100% Unconditional self-contained Shannon capacity Theta(C_7) certificate (dim=300, 218 5D factors, 18,070 side-book rows; AH2026C7b main SOTA; Original + Apache-2.0 BPZ seed + MIT/CC-BY-4.0 framework, all factors & side books independently re-verified from scratch; 0 CC-BY-NC-SA)",
+        "stdout_sha256": "f5a1919e66c31ce58338b082c16dc80afeb45db478e9f922a9d9ad5a4876da5d"
+      },
+      "WR_84_C_22c_UB": {
+        "claimed_exact": "32742935101/1000000000",
+        "unconditional": true,
+        "scope": "100% Unconditional original D_3-symmetric C^{1,1} cubic Bezier trefoil ropelength certificate ([V2026e] main SOTA; 1,392 segments, SCALE_BITS=52, 200,339 DC boxes, 535 Poincare-Miranda/Banach topology boxes)",
+        "stdout_sha256": "93edafb2851453d6fb9b0c9f572eabdb225f8f49f65c57943c9e12502489454b"
+      },
+      "WR_85_C_18a_UB": {
+        "claimed_exact": "99717541/20000000",
+        "unconditional": false,
+        "scope": "Conditional on MIT [U2026] Lean 4 MartonPFR bridge + MIT [Iqb2026h] (663 identities, 4,540 rows; compacted 10.25x to 16,557,859 B / 15.791 MiB plain JSON; 0 CC-BY-NC-SA)",
+        "stdout_sha256": "1329acc44ce5dfe6278ef68f6ba1c370892c10b4026797bd1fab41e51f3c744f"
+      },
+      "WR_86_C_102a_UB": {
+        "claimed_exact": "99999999841/100000000000",
+        "claimed_void_lb_exact": "159/100000000000",
+        "unconditional": false,
+        "scope": "Conditional on MIT [Xia2026] continuous Fubini Proposition prop:thmA phi_cong(T) <= 1/(1+b) = 1 - b/(1+b) (bridge pin 7f2d48a4...; zero-4D-B&B ordered-s dual LP & Clarke-MVF integer check, 0 unchecked Int64 shifts/multiplies; 0 CC-BY-NC-SA)",
+        "stdout_sha256": "37e96827d4a1f2adc0f3714527ba16775d456a7efa125c98b0d04ad7be22267d"
+      }
+    },
+    "immutable_files_14_of_15_bit_identical": {
+      "manifest.json": {
+        "bytes": 15546,
+        "sha256": "16e6eae6161f83b1e924f152d163bf2686593884c6f6e3d3fd6d261ba3ae6bcc"
+      },
+      "opencode_mu_receipts.jsonl": {
+        "bytes": 1631,
+        "sha256": "ac5951886f20a8fa7a43962f203c3128a94ac77c3e7513685ea6ed0a14b0a896"
+      },
+      "c9a_lb/c9a_lb_cert.json": {
+        "bytes": 431716,
+        "sha256": "092bc77aa4d055994a730dd6389446ebeda7344616c49dcdbf5b57c2daedf35b"
+      },
+      "c9a_lb/verify_c9a_lb_independent.py": {
+        "bytes": 60712,
+        "sha256": "66c5c7ce076dbd610f165d4ddff06e22a773b31cbf60f05df3ec253096677f00"
+      },
+      "c9a_lb/verify_c9a_lb_engine2.jl": {
+        "bytes": 79472,
+        "sha256": "6d5b6c61c28e1848a6f6d2dd06122b9d71c3f1175f7a0de55b8441eb2894fff3"
+      },
+      "c22c_ub/c22c_ub_cert.json": {
+        "bytes": 81730,
+        "sha256": "de9f784aed40f915e00be0cb32f7dba09096197c1e4275f9efedb5d28b849aeb"
+      },
+      "c22c_ub/verify_c22c_ub_independent.py": {
+        "bytes": 55511,
+        "sha256": "1fff9e951e5fb33d817cea4ee7704059eb511949123b46f71a12088cd91b7f1e"
+      },
+      "c22c_ub/verify_c22c_ub_engine2.jl": {
+        "bytes": 63546,
+        "sha256": "6b61fc5411ad7ac53879dcdc7a3eae5828b681a03bd6d89ddadf3e0910ed588e"
+      },
+      "c18a_ub/c18a_ub_cert.json": {
+        "bytes": 16557859,
+        "sha256": "4fd0d467ef3fc5738d100698b6b385c362d4fb73456e5cb73bc959f005a76626"
+      },
+      "c18a_ub/verify_c18a_ub_independent.py": {
+        "bytes": 73019,
+        "sha256": "3aca20ad1a01cf1fcc3e936bc24a2aa7896cdfe13edcd332340345149af34f92"
+      },
+      "c18a_ub/verify_c18a_ub_engine2.jl": {
+        "bytes": 90774,
+        "sha256": "2c6fc52c8d29837ecfc543927956e6488725feb01dddbcc690fc3217a1974ec4"
+      },
+      "c102a_ub/c102a_ub_cert.json": {
+        "bytes": 11224,
+        "sha256": "3077602c5f7bcb681a17ad07b2951db88937eb8067473f5847fa40d9e59ecb0d"
+      },
+      "c102a_ub/verify_c102a_ub_independent.py": {
+        "bytes": 77091,
+        "sha256": "9b08cc0d7993047b755e48c28b67d5856346dbf5f550ddb580a6242402d95178"
+      },
+      "c102a_ub/verify_c102a_ub_engine2.jl": {
+        "bytes": 87671,
+        "sha256": "aa74abece4c5f7a59c687b029acffafab7f487b0a27da45bda381f4c6e213180"
+      }
+    },
+    "sanitized_report_ledger": {
+      "HUNTER_MU_REPORT.md": {
+        "note": "Local Windows drive URI prefixes rewritten ONLY to working repo-relative links inside wave18_hunter_mu_wrs83_86/ and local WSL lock path replaced with <wsl_build_lock> (normalized to LF); 14/15 core files 100% byte-identical.",
+        "workspace_raw_sha256": "053f40c22fa64b7d7cbd514aa7a891a088c47db539c3fe0e8ac266c799a79840",
+        "workspace_raw_bytes": 12899,
+        "public_sanitized_sha256": "be124a49abd900f5dd3c1710aeba036a10ec55eb89e6bacd03c9e5a7c83b2513",
+        "public_sanitized_bytes": 11484
+      }
+    }
+  },
+  "referee33_path_sanitization_ledger": {
+    "note": "Local workspace drive prefixes and local WSL mount token stripped ONLY for zero-leak compliance; workspace originals untouched; valid JSON verified with 0 non-path semantic diffs; 3-way bit-identical across audits_and_manifests/referee_33_hunter_mu/, wave18_hunter_mu_wrs83_86/referee_33_receipts/, and 00_independent_soundness_referee_audits_suites1_to_21/.",
+    "referee33_pass3_receipt.json": {
+      "workspace_raw_sha256": "fabd6185875dc29c1d2afc60f222f474ec8cd2cbc00a3efb8cdebb9569176b26",
+      "workspace_raw_bytes": 6255,
+      "public_sanitized_sha256": "44f3e138b9ec17ff182669c93ca4380691ece6b689f5976a557d7f0666589bf1",
+      "public_sanitized_bytes": 6222,
+      "valid_json": true,
+      "non_path_semantic_diffs": 0
+    },
+    "REFEREE33_PASS3_VERDICT.md": {
+      "workspace_raw_sha256": "d8d893903cc9699b77287e502207edbd9ddc5e8d84350eb5ba0f87131f55df9f",
+      "workspace_raw_bytes": 12916,
+      "public_sanitized_sha256": "319be3364ca86a2248985dabdc71a6f9334cf3426318b871aec268aafcefb37b",
+      "public_sanitized_bytes": 12474
+    }
+  },
+  "untouched_assets_in_v2_7": {
+    "note": "All 219/219 standalone Lean 4.33.1 modules (152,225 lines, 4,864 decls) + 71/71 lefttosolve PR .lean files (70/70 LIVE CI-GREEN + queued PR #6), all 11/11 papers/ PDFs (incl. Paper 9 v2.1 & Paper 10 v2.0 as v2.0-snapshot editions), miplib2017_zib_package/ (369/369 SHA256SUMS.txt), srg85_receipts/, and all prior teorth_world_records/ WR #1-#82 certificate and verifier files remain 100% untouched.",
+    "Paper09_AI_Math_Discovery_Methodologies_and_Sovereign_Workflow_v2.1.pdf": "640f94541e30a258789731c42816a20167e65dd30811109b8718389e85b73a56",
+    "Paper10_BlackHole_Math_Graph_Universe_Discovery_Engine_v2.0.pdf": "5ca3b51230bd2dbd6a522ecf00555bc806edef28e1131de67fd89a2db33fddb5",
+    "miplib2017_zib_package/SHA256SUMS.txt": "bc2d63ebdd13ebf9cfe53eaaa80b7f1d630e5be25dc13ee32f32b50a1d55e865",
+    "teorth_world_records/wave18_hunter_lambda_wrs79_82/manifest.json": "a157343993dd05b900a8d13dc9b6f4d60e195b4164d0209a4be3935599afabdd"
+  }
+}

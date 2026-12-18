@@ -54,7 +54,7 @@ Only 3 human-readable / metadata report copies were sanitized strictly to strip 
 ## 4. Synchronized Portfolio Totals (`v2.4`) & Untouched Assets
 
 - **`teorth/optimizationproblems`:** **`82 / 82` `SOUND_VERIFIED` World Records across `70` distinct constants** (`12` both sides, `20` `teorth` Hostile Referee Suites / `31` Passes, `0` retracted).
-- **Hardened Python `-O` Verifiers:** **`132`** (`98` `teorth` in [`teorth_world_records/00_hardened_verifiers_v2_4_python_O_ready/`](teorth_world_records/00_hardened_verifiers_v2_4_python_O_ready/) + `34` MIPLIB; `0` AST `assert`/`eval`/`exec`/`pickle`).
+- **Hardened Python `-O` Verifiers:** **`132`** (`98` `teorth` in [`teorth_world_records/00_hardened_verifiers_v2_7_python_O_ready/`](teorth_world_records/00_hardened_verifiers_v2_7_python_O_ready/) *(superseded from `v2_4` in `v2.7`)* + `34` MIPLIB; `0` AST `assert`/`eval`/`exec`/`pickle`).
 - **Whitelisted Standalone Julia `.jl` Verifiers:** **`50`** (strictly whitelisted in [`.github/workflows/verify_archive_integrity.yml`](.github/workflows/verify_archive_integrity.yml)).
 - **Lean `4.33.1` Formal Mathematics (Untouched from `v2.3`):** **`209`** standalone zero-`sorry` modules (`146,635` lines, `4,673` proved decls, `1,626` `#print axioms`) + **`61`** `lefttosolve` PR `.lean` files (**`60 / 60` LIVE CI-GREEN PRs** + queued PR #6).
 - **MIPLIB 2017 (Untouched from `v2.3`):** `5` certified global optimality closures + `ns1690781` Exact-Rational Dual Bound WR (`-932.6852757600417`, `0.31995%` gap, `1,403/1,404` `viprchk`, `5/5` `.vipr.gz` live; global optimality strictly open); `369 / 369` [`miplib2017_zib_package/SHA256SUMS.txt`](miplib2017_zib_package/SHA256SUMS.txt) (`bc2d63eb...`) strictly untouched.

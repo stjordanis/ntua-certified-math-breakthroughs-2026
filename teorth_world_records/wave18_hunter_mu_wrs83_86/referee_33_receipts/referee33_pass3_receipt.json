@@ -1,0 +1,141 @@
+{
+  "schema_version": "referee33_pass3_receipt_v1",
+  "referee_id": "Independent Hostile Soundness Referee #33 (Pass 3 — Final)",
+  "target_bundle": "outputs/wave18_20261216/opencode_hunter_mu",
+  "audit_date_utc": "2026-12-18",
+  "overall_verdict": "SOUND_VERIFIED",
+  "sound_verified_count": 4,
+  "total_wrs": 4,
+  "cleared_for_github_v2_7": true,
+  "all_findings_closed": {
+    "R33-B1": "CLOSED (Pass 2)",
+    "R33-B2": "CLOSED (Pass 2)",
+    "R33-B3": "CLOSED (Pass 3)",
+    "R33-S1": "CLOSED (Pass 2)",
+    "R33-N1": "CLOSED (Pass 2)",
+    "R33-N2": "CLOSED (Pass 2)"
+  },
+  "per_wr_verdict": {
+    "WR_83": {
+      "constant": "C_9a",
+      "direction": "LB",
+      "unconditional": true,
+      "claimed_bound_rat": "3258849408999999/1000000000000000",
+      "status": "SOUND_VERIFIED",
+      "three_way_stdout_sha256": "f5a1919e66c31ce58338b082c16dc80afeb45db478e9f922a9d9ad5a4876da5d",
+      "builtin_ncs": "20/20",
+      "nist_sha256": "20/20",
+      "frozen_since": "Pass-1"
+    },
+    "WR_84": {
+      "constant": "C_22c",
+      "direction": "UB",
+      "unconditional": true,
+      "claimed_bound_rat": "32742935101/1000000000",
+      "status": "SOUND_VERIFIED",
+      "three_way_stdout_sha256": "93edafb2851453d6fb9b0c9f572eabdb225f8f49f65c57943c9e12502489454b",
+      "builtin_ncs": "20/20",
+      "nist_sha256": "20/20",
+      "frozen_since": "Pass-2"
+    },
+    "WR_85": {
+      "constant": "C_18a",
+      "direction": "UB",
+      "unconditional": false,
+      "claimed_bound_rat": "99717541/20000000",
+      "cert_bytes": 16557859,
+      "cert_mib": 15.7908,
+      "status": "SOUND_VERIFIED",
+      "three_way_stdout_sha256": "1329acc44ce5dfe6278ef68f6ba1c370892c10b4026797bd1fab41e51f3c744f",
+      "builtin_ncs": "22/22",
+      "nist_sha256": "20/20",
+      "frozen_since": "Pass-2"
+    },
+    "WR_86": {
+      "constant": "C_102a",
+      "direction": "UB",
+      "unconditional": false,
+      "claimed_bound_rat": "99999999841/100000000000",
+      "claimed_void_lb_rat": "159/100000000000",
+      "bridge_pin_sha256": "7f2d48a4b9d378280c3bc1738a23ad8b43b5736e570743c374ee9a55e48eb6ef",
+      "status": "SOUND_VERIFIED",
+      "three_way_stdout_sha256": "37e96827d4a1f2adc0f3714527ba16775d456a7efa125c98b0d04ad7be22267d",
+      "three_way_stdout_bytes": 814,
+      "builtin_ncs": "24/24",
+      "nist_sha256": "20/20",
+      "wsl_julia_maxrss_kb": 407808,
+      "unchecked_int64_shifts_remaining": 0,
+      "unchecked_int64_multiplies_remaining": 0,
+      "pass3_probes": {
+        "negative_probes_rejected": "16/16",
+        "key_reorder_pass": "2/2",
+        "stderr_bytes_total": 0,
+        "poc3_exact_rejected_both_engines": {
+          "cert_sha256": "83d46e994665748066e0d0a0cf13c6942d3182eaf1b0ad4c1e6e60fb5f2345c3",
+          "e1_rc": 1,
+          "e1_out": "REJECTED: fixed-point overflow",
+          "e2_rc": 1,
+          "e2_out": "REJECTED: fixed-point overflow"
+        },
+        "poc3b_rejected_both_engines": {
+          "cert_sha256": "44eae38ed7f29f7a19b968d88bdb9d61f6d78a6fb52096696fd50a080cf892ce",
+          "e1_rc": 1,
+          "e1_out": "REJECTED: fixed-point overflow",
+          "e2_rc": 1,
+          "e2_out": "REJECTED: fixed-point overflow"
+        },
+        "poc1_rejected_both_engines": {
+          "cert_sha256": "b0f42c75af376b438ae6efef2d33c28553b76c432fc44268a129b19c2eb5b7d8",
+          "e1_rc": 1,
+          "e1_out": "REJECTED: certified b/(1+b) < claimed_void_lb",
+          "e2_rc": 1,
+          "e2_out": "REJECTED: certified b/(1+b) < claimed_void_lb"
+        },
+        "poc2_rejected_both_engines": {
+          "cert_sha256": "4897e75baed0e5f32e3d9c21bdf8ad37ada7140b01e16ab625c01525f856e07c",
+          "e1_rc": 1,
+          "e1_out": "REJECTED: c4_05.mw[0] out of [-10,10]",
+          "e2_rc": 1,
+          "e2_out": "REJECTED: c4_05.mw out of [-10,10]"
+        }
+      }
+    }
+  },
+  "environment_and_hardening": {
+    "julia_version": "julia version 1.12.7",
+    "file_count": 15,
+    "max_file_bytes": 16557859,
+    "max_file_mib": 15.7908,
+    "frozen_11_files_bit_identical_to_pass2": true,
+    "changed_files_count_from_pass2": 4,
+    "pre_post_15_files_immutable": true,
+    "pycache_or_pyc_count": 0,
+    "static_issues": 0,
+    "three_way_bit_identical_matches": "4/4",
+    "nist_sha256_total": "80/80",
+    "pass3_peak_wsl_rss_kb": 407808,
+    "full_audit_peak_wsl_rss_kb": 1051208,
+    "full_audit_peak_wsl_rss_mib": 1026.57,
+    "wsl_rss_limit_mib": 2048,
+    "wsl_tmp_cleaned": true,
+    "live_upstream_main_commit": "49382f8b36ad451c5b5253691f4d83c657cfd5d6",
+    "all_four_beat_live_main_and_open_prs": true
+  },
+  "bundle_sha256_verified_15_of_15": {
+    "c9a_lb/c9a_lb_cert.json": "092bc77aa4d055994a730dd6389446ebeda7344616c49dcdbf5b57c2daedf35b",
+    "c9a_lb/verify_c9a_lb_independent.py": "66c5c7ce076dbd610f165d4ddff06e22a773b31cbf60f05df3ec253096677f00",
+    "c9a_lb/verify_c9a_lb_engine2.jl": "6d5b6c61c28e1848a6f6d2dd06122b9d71c3f1175f7a0de55b8441eb2894fff3",
+    "c22c_ub/c22c_ub_cert.json": "de9f784aed40f915e00be0cb32f7dba09096197c1e4275f9efedb5d28b849aeb",
+    "c22c_ub/verify_c22c_ub_independent.py": "1fff9e951e5fb33d817cea4ee7704059eb511949123b46f71a12088cd91b7f1e",
+    "c22c_ub/verify_c22c_ub_engine2.jl": "6b61fc5411ad7ac53879dcdc7a3eae5828b681a03bd6d89ddadf3e0910ed588e",
+    "c18a_ub/c18a_ub_cert.json": "4fd0d467ef3fc5738d100698b6b385c362d4fb73456e5cb73bc959f005a76626",
+    "c18a_ub/verify_c18a_ub_independent.py": "3aca20ad1a01cf1fcc3e936bc24a2aa7896cdfe13edcd332340345149af34f92",
+    "c18a_ub/verify_c18a_ub_engine2.jl": "2c6fc52c8d29837ecfc543927956e6488725feb01dddbcc690fc3217a1974ec4",
+    "c102a_ub/c102a_ub_cert.json": "3077602c5f7bcb681a17ad07b2951db88937eb8067473f5847fa40d9e59ecb0d",
+    "c102a_ub/verify_c102a_ub_independent.py": "9b08cc0d7993047b755e48c28b67d5856346dbf5f550ddb580a6242402d95178",
+    "c102a_ub/verify_c102a_ub_engine2.jl": "aa74abece4c5f7a59c687b029acffafab7f487b0a27da45bda381f4c6e213180",
+    "manifest.json": "16e6eae6161f83b1e924f152d163bf2686593884c6f6e3d3fd6d261ba3ae6bcc",
+    "HUNTER_MU_REPORT.md": "053f40c22fa64b7d7cbd514aa7a891a088c47db539c3fe0e8ac266c799a79840",
+    "opencode_mu_receipts.jsonl": "ac5951886f20a8fa7a43962f203c3128a94ac77c3e7513685ea6ed0a14b0a896"
+  }
+}
