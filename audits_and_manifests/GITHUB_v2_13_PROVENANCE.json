@@ -1,0 +1,330 @@
+{
+  "repository": "ntua-certified-math-breakthroughs-2026",
+  "version": "2.13",
+  "release_type": "priority_github_release_wave19",
+  "staging_status": "STAGED_LOCALLY_PENDING_EDITORIAL_REFEREE_43_ACCEPT",
+  "author": "Stylianos Iordanis",
+  "email": "stjordanis@mail.ntua.gr",
+  "affiliation": "National Technical University of Athens (NTUA)",
+  "orcid": "0000-0002-1217-5591",
+  "companion_public_repositories": [
+    "https://github.com/stjordanis/black-hole-math-graph-universe",
+    "https://github.com/stjordanis/certified-math-stack",
+    "https://github.com/stjordanis/hesse-elliptic-abelian-variety-lean4"
+  ],
+  "github_v2_12_live_commit": "3b8560bf7002e4f0532e3119ed9e95f3d8d8f683",
+  "github_v2_12_live_tag_sha": "7c38b8b86bd18dca00168befff4572d41edb158e",
+  "github_v2_12_editorial_referee": "Referee #42 (8/8 ACCEPT (GO), 0 blocking defects, CI Run 50357023908 completed/success)",
+  "github_v2_11_live_commit": "eba62b4ec7bcdb96e72aa48b8693510d12c59d32",
+  "github_v2_11_live_tag_sha": "3ed1614e3267632c9e7f9e28522322c328c559a3",
+  "zenodo_v1_7_doi": "10.5281/zenodo.25316224",
+  "zenodo_concept_doi": "10.5281/zenodo.25161966",
+  "generated_utc": "2026-12-21T04:20:00+00:00",
+  "portfolio_totals_v2_13": {
+    "teorth_world_records_sound_verified": 90,
+    "teorth_distinct_constants": 78,
+    "teorth_both_sides_constants": 12,
+    "teorth_hostile_referee_suites": 22,
+    "teorth_hostile_referee_passes": 36,
+    "total_hostile_referee_suites_with_miplib_ref26": 23,
+    "total_hostile_referee_passes_with_miplib_ref26": 37,
+    "retracted_world_records": 0,
+    "lean4_standalone_modules": 252,
+    "lean4_standalone_lines": 171260,
+    "lean4_standalone_decls": 5589,
+    "lean4_print_axioms_inline": 1540,
+    "lean4_print_axioms_total_with_w13_external": 1626,
+    "lefttosolve_pr_lean_files": 102,
+    "lefttosolve_live_submitted_prs": 101,
+    "lefttosolve_live_merged_prs": 88,
+    "lefttosolve_live_open_prs": 13,
+    "lefttosolve_live_closed_unmerged_prs": 0,
+    "lefttosolve_live_ci_green_prs": 100,
+    "lefttosolve_live_ci_startup_failure_awaiting_rerun_prs": 1,
+    "lefttosolve_queued_prs": 1,
+    "bundled_pdfs": 12,
+    "whitelisted_jl_verifiers": 58,
+    "hardened_py_verifiers_teorth": 106,
+    "hardened_py_verifiers_miplib": 34,
+    "hardened_py_verifiers_total": 140,
+    "miplib_sha256sums_entries": 369
+  },
+  "wave19_hunter_nu_pass2_wrs87_90": {
+    "bundle_dir": "teorth_world_records/wave18_hunter_nu_pass2_wrs87_90",
+    "immutable_deliverable_files": 15,
+    "manifest_sha256": "ded1490672177bdabacf04d6eb323fa0292448eb3b3e08702ce3dd3de6ca5cca",
+    "referee_40_pass2_verdict": "4/4 SOUND_VERIFIED (6/6 Pass-1 defects R40-B1..R40-B6 closed, 80/80 NIST SHA-256, 194/194 built-in NCs, 158/158 hostile PoC & deep-JSON rejections with 0 B stderr, 4/4 3-way bit-identical, peak WSL RSS 813.5 MiB)",
+    "live_teorth_main_checked": "17acb035c4fe21598e2c83649810c93ddb005643",
+    "live_teorth_checked_date": "2026-12-21",
+    "world_records": [
+      {
+        "wr": 87,
+        "constant": "C_36a",
+        "bound": "126626373/200000000",
+        "decimal": "0.633131865",
+        "unconditional": true,
+        "live_status_2026_12_21": "STILL_STRICTLY_AHEAD_OF_MAIN_17acb035",
+        "live_main_sota_17acb035": "0.633156740353",
+        "open_prs_on_constant": 0,
+        "three_way_stdout_sha256": "c1d8c0cb50a65bec6abc7e64da3a4c8f242b955e73c4ad9291b3ba2c6ae7afea"
+      },
+      {
+        "wr": 88,
+        "constant": "C_95a",
+        "bound": "24855/19964",
+        "decimal": "1.244990983771",
+        "unconditional": false,
+        "live_status_2026_12_21": "VALID_DEC18_WR_SUPERSEDED_DEC20_17acb035",
+        "three_way_stdout_sha256": "5c0bb9b583371e61b5a21c4ce8302d9f910f47c2101448e8d2fa54033e102ca5"
+      },
+      {
+        "wr": 89,
+        "constant": "C_22b",
+        "bound": "35327/5000",
+        "decimal": "7.0654",
+        "unconditional": true,
+        "live_status_2026_12_21": "VALID_DEC18_WR_SUPERSEDED_DEC20_17acb035",
+        "three_way_stdout_sha256": "4c6e2f1540b36c5356a7592addfaa26d7b592ecc514f941e2c57e867ea68225c"
+      },
+      {
+        "wr": 90,
+        "constant": "C_90a",
+        "bound": "<= 13080",
+        "decimal": "13080",
+        "unconditional": false,
+        "live_status_2026_12_21": "VALID_DEC18_WR_SUPERSEDED_DEC20_17acb035",
+        "three_way_stdout_sha256": "f63b83bc098a8866311f7f31e37c70eff5e7c69718129eba54acf6d38269634b"
+      }
+    ]
+  },
+  "wave18_tier1_closer_modules_250_252": {
+    "standalone_dir": "lean4_modules/33_wave18_tier1_closer",
+    "pr_file": "audits_and_manifests/lefttosolve_submissions/proofs/mo-389948.lean",
+    "mo389948_pr_number": 329437,
+    "mo389948_pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/329437",
+    "mo389948_pr_head_sha": "d60075701c63378fc4391d298405165180f5ffb0",
+    "mo389948_ci_run_id": "50725437832",
+    "mo389948_ci_conclusion": "success",
+    "mo389948_verdict": "accepted",
+    "mo389948_oma_guard": "ok",
+    "mo389948_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "nanoda_bin_v0_4_33_dual_kernel": {
+      "HesseGroupLawKernelCore.lean": {
+        "decls_checked": 2482,
+        "peak_rss_mb": 98.4,
+        "rc": 0
+      },
+      "TeorthC103aHeilbronnWR.lean": {
+        "decls_checked": 1946,
+        "peak_rss_mb": 29.5,
+        "rc": 0
+      }
+    },
+    "files": [
+      {
+        "rel": "lean4_modules/33_wave18_tier1_closer/Mo389948AbelianPushforward.lean",
+        "bytes": 247197,
+        "lines": 4459,
+        "sha256": "e88d85fd69c4f7f82b06d7b2004619e345f6f296b5e5ca88547ced51a73b35de"
+      },
+      {
+        "rel": "lean4_modules/33_wave18_tier1_closer/HesseGroupLawKernelCore.lean",
+        "bytes": 12276,
+        "lines": 260,
+        "sha256": "4319b2d24c08a05a00c349ea120b9a9d246ea1e77d4e6a78e130cfd5206c9fc3"
+      },
+      {
+        "rel": "lean4_modules/33_wave18_tier1_closer/TeorthC103aHeilbronnWR.lean",
+        "bytes": 30171,
+        "lines": 676,
+        "sha256": "8929a599eca7e5da71fc471ff8e44b038ff1bc3372f1598122f0a87f4a7ca680"
+      },
+      {
+        "rel": "audits_and_manifests/lefttosolve_submissions/proofs/mo-389948.lean",
+        "bytes": 245617,
+        "lines": 4414,
+        "sha256": "ddab11c1b36b5428db4c9ecc22f71ff0db829b0010912515386311ea16335764"
+      }
+    ]
+  },
+  "wave18_lefttosolve_batch21_modules_245_249": {
+    "standalone_dir": "lean4_modules/32_wave18_lefttosolve_batch21",
+    "pr_dir": "audits_and_manifests/lefttosolve_submissions/reductions",
+    "modules_and_prs": [
+      {
+        "module_number": 245,
+        "pr_number": 329428,
+        "pr_head_sha": "60130cc6150149f0a3775c1efe82e9c3c942ac45",
+        "ci_run_id": "50691601913",
+        "ci_conclusion": "success",
+        "standalone": {
+          "rel": "lean4_modules/32_wave18_lefttosolve_batch21/Mo67057UniformThueEquationsReduction.lean",
+          "bytes": 18953,
+          "lines": 361,
+          "sha256": "6c6f4f60292df711115e60e8742345ade005e5b9023cec05e7495c97195a391b"
+        },
+        "pr": {
+          "rel": "audits_and_manifests/lefttosolve_submissions/reductions/mo-67057.R1.lean",
+          "bytes": 17207,
+          "lines": 329,
+          "sha256": "db7c7993149726d5a58a6539022e99818b05626893abdf6375d3d60661fbdd81"
+        }
+      },
+      {
+        "module_number": 246,
+        "pr_number": 329429,
+        "pr_head_sha": "abeb81dc6d27554a7ef74ecfd31127bb82724c65",
+        "ci_run_id": "50691936213",
+        "ci_conclusion": "success",
+        "standalone": {
+          "rel": "lean4_modules/32_wave18_lefttosolve_batch21/Mo271702SecondStagePrimeGapDensityReduction.lean",
+          "bytes": 21607,
+          "lines": 460,
+          "sha256": "f7de62696ac1d4a80a9ef754f6f696fcfbabd987f55fac7c4322d005c6c4071e"
+        },
+        "pr": {
+          "rel": "audits_and_manifests/lefttosolve_submissions/reductions/mo-271702.R1.lean",
+          "bytes": 20395,
+          "lines": 426,
+          "sha256": "16c2b8d7792a861300d8324120849aea7746731d4cc44fcd48196aff9ddc9fd4"
+        }
+      },
+      {
+        "module_number": 247,
+        "pr_number": 329430,
+        "pr_head_sha": "0b1d45575bcb47de269126da8fe0560045649d6a",
+        "ci_run_id": "50691591845",
+        "ci_conclusion": "success",
+        "standalone": {
+          "rel": "lean4_modules/32_wave18_lefttosolve_batch21/OeisA216063AdjacentDigitFreePowersReduction.lean",
+          "bytes": 15914,
+          "lines": 343,
+          "sha256": "d49e27e13749a38f70df8f3d1674bc78aed5e03c52d4a0e6f8c9379a6518aa38"
+        },
+        "pr": {
+          "rel": "audits_and_manifests/lefttosolve_submissions/reductions/oeis-a216063.R1.lean",
+          "bytes": 14551,
+          "lines": 312,
+          "sha256": "cb18c792d02577241a5b2236c389948ec98ac2bd376d9eecb0d4c4f60c0323a0"
+        }
+      },
+      {
+        "module_number": 248,
+        "pr_number": 329431,
+        "pr_head_sha": "8cb052aed4974528c8bbd06dadc12fb44b74e83f",
+        "ci_run_id": "50691795367",
+        "ci_conclusion": "success",
+        "standalone": {
+          "rel": "lean4_modules/32_wave18_lefttosolve_batch21/OeisA329415LexSevenWindowPrimeSumsReduction.lean",
+          "bytes": 24212,
+          "lines": 513,
+          "sha256": "38e7e57fd450d2e6796d33622352bdcc83f45d8cc23cb8214c33891a6e6f0301"
+        },
+        "pr": {
+          "rel": "audits_and_manifests/lefttosolve_submissions/reductions/oeis-a329415.R1.lean",
+          "bytes": 22207,
+          "lines": 469,
+          "sha256": "06627ac01e37d9fcaee8d88b5288995094cfa3a8df3b622746472bb9b848c6f6"
+        }
+      },
+      {
+        "module_number": 249,
+        "pr_number": 329433,
+        "pr_head_sha": "832b82c3a7f65bf9971de6bf212d0e05585bb610",
+        "ci_run_id": "50691630816",
+        "ci_conclusion": "startup_failure",
+        "ci_note": "0s GitHub Actions workflow startup_failure; 100% locally Lean 4.33.1 + #oma_guard + lint.py verified, awaiting upstream rerun",
+        "standalone": {
+          "rel": "lean4_modules/32_wave18_lefttosolve_batch21/OeisA217016SmoothGapGoldbachBroadhurstReduction.lean",
+          "bytes": 24224,
+          "lines": 507,
+          "sha256": "ae186aed1640d843f2eb776c22b33cb89baa38c54c6b11b55a460c43ae22abb2"
+        },
+        "pr": {
+          "rel": "audits_and_manifests/lefttosolve_submissions/reductions/oeis-a217016.R1.lean",
+          "bytes": 22256,
+          "lines": 465,
+          "sha256": "5ac5a3b7a63ad234bf28278d77918f97c231ef1b2f7251f4d9cf52c1e8a85a00"
+        }
+      }
+    ]
+  },
+  "paper11_frontier_certified_math_stack": {
+    "pages": 26,
+    "files": [
+      {
+        "rel": "papers/paper11_frontier_certified_math_stack/paper11_frontier_certified_math_stack.pdf",
+        "bytes": 751264,
+        "lines": null,
+        "sha256": "909ba9c1b1c4eb769ad63e895c6e5e2d6a4fe906be317aa90030f21ec91941a2"
+      },
+      {
+        "rel": "papers/paper11_frontier_certified_math_stack/paper11_frontier_certified_math_stack.tex",
+        "bytes": 79093,
+        "lines": 1140,
+        "sha256": "4a6272c5d19c004be8650eebb1bcb746f48b61aa75c8bb5c5fc041d18014455d"
+      },
+      {
+        "rel": "papers/paper11_frontier_certified_math_stack/references.bib",
+        "bytes": 26456,
+        "lines": 756,
+        "sha256": "baddd116ba899a38d6db504f9829bf475c98dcbec39f4fd483dd58b602b6891f"
+      }
+    ]
+  },
+  "sanitized_reports_v2_13": {
+    "REFEREE40_PASS2_VERDICT.md": {
+      "raw_sha256": "8e7c7afe8e42464d70bbd4491c0ab1a4f2d7b3008d671af99d7c9d1c639a094a",
+      "raw_bytes": 14472,
+      "nu_bundle_copy": {
+        "rel": "teorth_world_records/wave18_hunter_nu_pass2_wrs87_90/REFEREE40_PASS2_VERDICT.md",
+        "bytes": 13595,
+        "lines": 104,
+        "sha256": "7876fbac92dc02086b94724ff02fad9262101d4f007381e3c8b4b93e2ec96720"
+      },
+      "audits_copy": {
+        "rel": "audits_and_manifests/referee_40_hunter_nu/REFEREE40_PASS2_VERDICT.md",
+        "bytes": 13675,
+        "lines": 104,
+        "sha256": "32f9d590fcc3bffac253c786bcc76431a6d120e92aac31e7ea49fd70b2e9d43c"
+      },
+      "suites_copy": {
+        "rel": "teorth_world_records/00_independent_soundness_referee_audits_suites1_to_22/Referee40_HunterNu_REFEREE40_PASS2_VERDICT.md",
+        "bytes": 13630,
+        "lines": 104,
+        "sha256": "418733af57b65a19e30dfaa63766246e3e516209a63f0d9010b57666ab2aa3f5"
+      }
+    },
+    "AUTONOMOUS_BATCH_21_REPORT.md": {
+      "raw_sha256": "e15a9c3cef60dad29bc0f877959e292e71df1c5cf1d114ea01b0dc4f3125a0c3",
+      "raw_bytes": 32950,
+      "public_copy": {
+        "rel": "audits_and_manifests/lefttosolve_submissions/AUTONOMOUS_BATCH_21_REPORT.md",
+        "bytes": 31114,
+        "lines": 283,
+        "sha256": "5180ee467a1f4b09a6603c5baa2393e4cccc5fdd69bcb38eceb0b1beec8222c0"
+      }
+    },
+    "TIER1_CLOSER_REPORT.md": {
+      "raw_sha256": "76bea081391701b20765e0aa080e796b8991d0c024bccd886e550e78155b8b50",
+      "raw_bytes": 25811,
+      "public_copy": {
+        "rel": "audits_and_manifests/lefttosolve_submissions/TIER1_CLOSER_REPORT.md",
+        "bytes": 25507,
+        "lines": 202,
+        "sha256": "83fd8e58c03f18bebbdd6e21b1d244f08c3f0fd070e2b2ab2ab91892ea3d1d43"
+      }
+    }
+  },
+  "untouched_assets_in_v2_13": {
+    "miplib2017_zib_package/SHA256SUMS.txt": "bc2d63ebdd13ebf9cfe53eaaa80b7f1d630e5be25dc13ee32f32b50a1d55e865",
+    "teorth_world_records/wave18_hunter_mu_wrs83_86/manifest.json": "16e6eae6161f83b1e924f152d163bf2686593884c6f6e3d3fd6d261ba3ae6bcc",
+    "teorth_world_records/wave18_hunter_lambda_wrs79_82/manifest.json": "a157343993dd05b900a8d13dc9b6f4d60e195b4164d0209a4be3935599afabdd",
+    "papers/Paper09_AI_Math_Discovery_Methodologies_and_Sovereign_Workflow_v2.1.pdf": "640f94541e30a258789731c42816a20167e65dd30811109b8718389e85b73a56",
+    "papers/Paper10_BlackHole_Math_Graph_Universe_Discovery_Engine_v2.0.pdf": "5ca3b51230bd2dbd6a522ecf00555bc806edef28e1131de67fd89a2db33fddb5"
+  }
+}

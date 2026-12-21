@@ -1,4 +1,4 @@
-name: Verify Certified Archive Integrity (v2.12)
+name: Verify Certified Archive Integrity (v2.13)
 
 on:
   push:
@@ -12,7 +12,7 @@ permissions:
 
 jobs:
   verify-integrity:
-    name: SHA-256, Lean 4 (244 modules + 96 PR files, 0 sorry), Python -O Verifiers (136) & Zero-Leak Audit (54 .jl)
+    name: SHA-256, Lean 4 (252 modules + 102 PR files, 0 sorry), Python -O Verifiers (140) & Zero-Leak Audit (58 .jl, 12 PDFs)
     runs-on: ubuntu-latest
 
     steps:
@@ -27,7 +27,7 @@ jobs:
           sha256sum -c audits_and_manifests/SHA256SUMS.txt
           (cd miplib2017_zib_package && sha256sum -c SHA256SUMS.txt)
 
-      - name: Verify Lean 4 modules (244 files + 96 lefttosolve PR files, 0 sorry/admit/native_decide)
+      - name: Verify Lean 4 modules (252 files + 102 lefttosolve PR files, 0 sorry/admit/native_decide)
         run: |
           python3 - <<'PY'
           import pathlib, re, sys
@@ -55,12 +55,12 @@ jobs:
               return "".join(out)
 
           lean_files = sorted(pathlib.Path("lean4_modules").rglob("*.lean"))
-          if len(lean_files) != 244:
-              print(f"Expected 244 .lean files, found {len(lean_files)}")
+          if len(lean_files) != 252:
+              print(f"Expected 252 .lean files, found {len(lean_files)}")
               sys.exit(1)
           lts_files = sorted(pathlib.Path("audits_and_manifests/lefttosolve_submissions").rglob("*.lean"))
-          if len(lts_files) != 96:
-              print(f"Expected 96 lefttosolve PR .lean files, found {len(lts_files)}")
+          if len(lts_files) != 102:
+              print(f"Expected 102 lefttosolve PR .lean files, found {len(lts_files)}")
               sys.exit(1)
           bad = []
           total_lines = 0
@@ -85,15 +85,15 @@ jobs:
           print(f"PASS: {len(lean_files)} Lean 4 modules ({total_lines:,} lines) + {len(lts_files)} lefttosolve PR files, 0 sorry/admit/native_decide.")
           PY
 
-      - name: Verify hardened Python -O verifiers (102 teorth + 34 MIPLIB = 136 files, 0 asserts via AST)
+      - name: Verify hardened Python -O verifiers (106 teorth + 34 MIPLIB = 140 files, 0 asserts via AST)
         run: |
           python3 -O - <<'PY'
           import ast, os, pathlib, py_compile, sys, tempfile
 
-          hv_dir = pathlib.Path("teorth_world_records/00_hardened_verifiers_v2_7_python_O_ready")
+          hv_dir = pathlib.Path("teorth_world_records/00_hardened_verifiers_v2_13_python_O_ready")
           hv_files = sorted(hv_dir.glob("*.py"))
-          if len(hv_files) != 102:
-              print(f"Expected 102 Python files in hardened teorth verifiers directory, found {len(hv_files)}")
+          if len(hv_files) != 106:
+              print(f"Expected 106 Python files in hardened teorth verifiers directory, found {len(hv_files)}")
               sys.exit(1)
           mip_files = sorted(pathlib.Path("miplib2017_zib_package").rglob("*.py"))
           if len(mip_files) != 34:
@@ -114,7 +114,7 @@ jobs:
           print(f"PASS: {len(hv_files)} teorth + {len(mip_files)} MIPLIB = {len(py_files)} hardened Python verifiers checked via AST (0 asserts) & python3 -O py_compile.")
           PY
 
-      - name: Run zero-leak, .jl whitelist (54 files), file-size (<50 MiB), binary, and pdftotext audit
+      - name: Run zero-leak, .jl whitelist (58 files), file-size (<50 MiB), binary, and pdftotext audit (12 PDFs)
         run: |
           python3 - <<'PY'
           import pathlib, re, shutil, subprocess, sys
@@ -144,12 +144,14 @@ jobs:
               "verify_c1d_lb_engine2.jl",
               "verify_c20c_ub_engine2.jl",
               "verify_c22a_ub_engine2.jl",
+              "verify_c22b_ub_engine2.jl",
               "verify_c22c_ub_engine2.jl",
               "verify_c30a_lb_engine2.jl",
               "verify_c30a_ub_engine2.jl",
               "verify_c31a_ub_engine2.jl",
               "verify_c31b_ub_engine2.jl",
               "verify_c33a_lb_engine2.jl",
+              "verify_c36a_ub_engine2.jl",
               "verify_c38a_lb_engine2.jl",
               "verify_c41b_ub_engine1.jl",
               "verify_c47a_lb_engine2.jl",
@@ -171,7 +173,9 @@ jobs:
               "verify_c86a_ub_engine2.jl",
               "verify_c88b_ub_engine2.jl",
               "verify_c89a_ub_engine2.jl",
+              "verify_c90a_ub_engine2.jl",
               "verify_c94a_ub_engine2.jl",
+              "verify_c95a_ub_engine2.jl",
               "verify_c96a_ub_engine2.jl",
               "verify_c97a_ub_engine2.jl",
               "verify_c98a_lb_engine2.jl",
@@ -179,7 +183,7 @@ jobs:
           }
           text_exts = {
               ".md", ".txt", ".json", ".jsonl", ".py", ".c", ".cpp", ".h", ".wl", ".jl",
-              ".lean", ".toml", ".sh", ".csv", ".yml", ".yaml", ".cff", ".tex", ".log",
+              ".lean", ".toml", ".sh", ".csv", ".yml", ".yaml", ".cff", ".tex", ".bib", ".log",
           }
           forbidden_names = (
               ".patch", "jordansolver_" + "math_fork", "jordansolver_" + "commercial",
@@ -278,9 +282,9 @@ jobs:
                       if m:
                           violations.append((rel, "PDF_LEAK", m.group(0)))
 
-          if pdfs_checked != 11:
+          if pdfs_checked != 12:
               violations.append(("papers/", "PDF_COUNT_MISMATCH", str(pdfs_checked)))
-          if len(jl_seen) != 54:
+          if len(jl_seen) != 58:
               violations.append(("*.jl", "JL_WHITELIST_COUNT_MISMATCH", str(len(jl_seen))))
           if violations:
               print("ZERO-LEAK AUDIT FAILED:", violations[:20])

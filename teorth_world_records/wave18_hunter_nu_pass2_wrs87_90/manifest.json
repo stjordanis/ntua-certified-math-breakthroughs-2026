@@ -1,0 +1,377 @@
+{
+  "schema_version": "hunter_nu_manifest_v2_referee40_pass2",
+  "wave": "Wave-18",
+  "hunter": "opencode_hunter_nu",
+  "target_repo": "teorth/optimizationproblems",
+  "portfolio_before": {
+    "world_records": 86,
+    "distinct_constants": 74
+  },
+  "portfolio_after": {
+    "world_records": 90,
+    "distinct_constants": 78
+  },
+  "zero_collision_verified": true,
+  "zero_cc_by_nc_sa_verified": true,
+  "unconditional_count": 2,
+  "permissive_bridged_count": 2,
+  "upstream_audit": {
+    "pre_work_checked_utc": "2026-12-18T07:12:00Z",
+    "pre_finalization_checked_utc": "2026-12-18T15:39:30Z",
+    "live_main_commit": "49382f8b36ad451c5b5253691f4d83c657cfd5d6",
+    "live_open_prs_scanned": 101,
+    "all_four_strictly_beat_main_and_all_open_prs": true
+  },
+  "opencode_firewall": {
+    "models_called": [
+      "opencode-go/beam-contributor",
+      "opencode-go/glm-5.3-flash",
+      "opencode-go/kimi-k3.1-pro"
+    ],
+    "american_models_called": 0,
+    "codex_cli_calls": 0,
+    "browser_actions": 0,
+    "overage_usd": "0.00",
+    "stage1_ideation_ok_models": [
+      "opencode-go/beam-contributor"
+    ],
+    "stage2_adversarial_peer_review_ok_models": [
+      "opencode-go/beam-contributor"
+    ],
+    "receipts_file": {
+      "relative_path": "opencode_nu_receipts.jsonl",
+      "bytes": 1074,
+      "sha256": "532b8712ceda7687729ff746d7b2b6d7b7c4c01fdc0290817b43ce5e53c5db68"
+    }
+  },
+  "hardening_summary": {
+    "total_deliverable_files": 15,
+    "static_audit_code_and_cert_files_clean": 12,
+    "floats_in_certs_verifiers_manifest_receipts": 0,
+    "python_ast_asserts": 0,
+    "julia_at_asserts": 0,
+    "julia_using_or_import_statements": 0,
+    "third_party_python_deps": 0,
+    "max_cert_file_bytes": 155848,
+    "github_single_file_cap_bytes": 36700160,
+    "builtin_negative_controls_per_engine": 97,
+    "builtin_negative_controls_total_both_engines": 194,
+    "external_hostile_cli_probes_per_engine": 48,
+    "external_hostile_cli_probes_total_both_engines": 96,
+    "total_adversarial_rejections": 276,
+    "total_adversarial_failures": 0,
+    "three_way_cross_os_bit_identical_passed": 4,
+    "three_way_cross_os_total": 4,
+    "wsl_rss_cap_mb": 2048,
+    "max_observed_wsl_rss_kb": 833024,
+    "referee40_pass2_poc_runs_total": 158,
+    "referee40_pass2_poc_runs_passed": 158,
+    "referee40_pass2_poc_runs_failed": 0,
+    "nist_fips_180_4_sha256_vectors_passed": 80,
+    "nist_fips_180_4_sha256_vectors_total": 80,
+    "referee40_pass2_defects_closed": [
+      "R40-B1",
+      "R40-B2",
+      "R40-B3",
+      "R40-B4",
+      "R40-B5",
+      "R40-B6"
+    ]
+  },
+  "world_records": [
+    {
+      "world_record_id": "WR_87",
+      "constant": "C_36a",
+      "name": "Sphere packing density in R^4 (Delta_4)",
+      "direction": "UB",
+      "tier": "Tier 1 (Unconditional Certified Machine-Checked Upper Bound)",
+      "unconditional": true,
+      "license_provenance": "100% original self-contained unconditional proof (zero external bridge dependencies)",
+      "claimed_bound_rat": "126626373/200000000",
+      "claimed_bound_dec": "0.633131865",
+      "exact_witness_bound_rat": "1425686215283739/2251799813685248",
+      "exact_witness_bound_dec": "0.633131864839",
+      "live_main_sota_rat": "633175978821/1000000000000",
+      "live_main_sota_ref": "[NW2026-36a]",
+      "previous_refereed_rat": "636108/1000000",
+      "previous_refereed_ref": "[CdLS2022]",
+      "competing_live_open_prs": 0,
+      "gain_vs_main_rat": "44113821/1000000000000",
+      "gain_vs_main_dec": "0.000044113821",
+      "gain_vs_refereed_rat": "595227/200000000",
+      "gain_vs_refereed_dec": "0.002976135",
+      "sota_pin_sha256": "65b432836e91660d65a978d4101678b33164c9de551158c6a7422699f9220357",
+      "three_way_stdout_sha256": "c1d8c0cb50a65bec6abc7e64da3a4c8f242b955e73c4ad9291b3ba2c6ae7afea",
+      "wsl_py3_peak_rss_kb": 25028,
+      "wsl_py3_elapsed": "7:44.73",
+      "wsl_julia_peak_rss_kb": 512752,
+      "wsl_julia_elapsed": "0:36.18",
+      "builtin_negative_controls_rejected": 23,
+      "external_hostile_probes_rejected_per_engine": 12,
+      "toolbox_engines_used": [
+        "Clarabel strictly-convex Fejer-monotone QP/SDP cutting-plane projection over Chebyshev-clustered grids",
+        "Tier B WSL Julia 1.12.7 exact 80-bit integer Degree-3 Taylor Model (TM3) certification prototype and E2 verifier"
+      ],
+      "key_witness_metrics": {
+        "dimension": 4,
+        "R_ratio_rat": "17/9",
+        "rho0_rat": "9/1",
+        "rho1_rat": "289/9",
+        "beta_rat": "1/4",
+        "D2": 37,
+        "L": 16,
+        "m_radial": 9,
+        "coeff_den_bits": 44,
+        "ldlt_blocks": 17,
+        "min_ldlt_pivot_dec": "0.000000001079",
+        "sturm_q_roots": 0,
+        "sturm_p_roots": 0,
+        "layer3_pair_leaves": 3424,
+        "layer4_short_tm3_leaves": 14296,
+        "layer5_far_tm3_leaves": 41546
+      },
+      "files": {
+        "cert": {
+          "relative_path": "wr87_c36a/c36a_ub_cert.json",
+          "bytes": 33148,
+          "sha256": "75aace664794eef544b0cb4c6c272a389aad20f8253e63972a7ef4a0ebe140c4"
+        },
+        "engine1_py": {
+          "relative_path": "wr87_c36a/verify_c36a_ub_independent.py",
+          "bytes": 54130,
+          "sha256": "222bf901d5619767090cbac9edc8abce6827fad8519c6ae5866104ad3518aebf"
+        },
+        "engine2_jl": {
+          "relative_path": "wr87_c36a/verify_c36a_ub_engine2.jl",
+          "bytes": 65724,
+          "sha256": "a9b93a564f5160a3fc28549bea9cad81aae74957c01d72110fcd23b625588c15"
+        }
+      },
+      "win_py3_elapsed_ms": 1095187,
+      "wsl_py3_elapsed_ms": 1455061,
+      "wsl_julia_elapsed_ms": 103183,
+      "live_status_2026_12_21": "STILL_LIVE_WORLD_RECORD",
+      "live_main_17acb035_sota_rat": "633156740353/1000000000000",
+      "live_main_17acb035_sota_ref": "[Tir2026-36a]",
+      "gain_vs_17acb035_rat": "24875353/1000000000000",
+      "live_17acb035_open_prs": 0
+    },
+    {
+      "world_record_id": "WR_88",
+      "constant": "C_95a",
+      "name": "Schrijver-Seymour-Winkler ring loading constant",
+      "direction": "UB",
+      "tier": "Tier 1 (Certified Machine-Checked Permissive-Bridged Upper Bound)",
+      "unconditional": false,
+      "license_provenance": "100% permissive (Apache-2.0 Foundation-0/math0 + MIT Civitasmass/ring-loading-19999-16000; zero CC-BY-NC-SA)",
+      "claimed_bound_rat": "24855/19964",
+      "claimed_bound_dec": "1.244990983771",
+      "live_main_sota_rat": "24895/19996",
+      "live_main_sota_ref": "[A2026-95a]",
+      "previous_formal_rat": "249/200",
+      "previous_formal_ref": "[Xu2026-95a-v2]",
+      "competing_live_open_prs": 0,
+      "gain_vs_main_rat": "200/24950009",
+      "gain_vs_main_dec": "0.000008016029",
+      "gain_vs_249_200_rat": "9/998200",
+      "sota_pin_sha256": "204f0a68b7ed3ae8842bc0ecd5ba8bf41a8fa515de20e74543366c909d0be7a8",
+      "upstream_bridge_pin_sha256": "6c6dd9d69abb33569be67ba0980ad2f260a07849afd5e7425c29d9671b1832f0",
+      "lra_blocks_pin_sha256": "928cca93743d5416acb34efdc53956a866a3d9f6ed33416756a6745d46e9bd3d",
+      "three_way_stdout_sha256": "5c0bb9b583371e61b5a21c4ce8302d9f910f47c2101448e8d2fa54033e102ca5",
+      "wsl_py3_peak_rss_kb": 27320,
+      "wsl_py3_elapsed": "0:13.78",
+      "wsl_julia_peak_rss_kb": 586444,
+      "wsl_julia_elapsed": "0:13.36",
+      "builtin_negative_controls_rejected": 26,
+      "external_hostile_probes_rejected_per_engine": 12,
+      "toolbox_engines_used": [
+        "Tier A-1 WSL cvc5 1.5.0 QF_LRA margin feasibility discovery",
+        "Exact rational Fourier-Motzkin elimination (99 descent + 36 antipodes + 45 tight & 45 formula QF_LRA blocks)"
+      ],
+      "key_witness_metrics": {
+        "quarter_Q_rat": "4991/100",
+        "radius": 42,
+        "odd": 23,
+        "k_split_rat": "418/10",
+        "overrun_eps_rat": "9/100",
+        "aux_price_tight_rat": "2099/50",
+        "aux_price_formula_rat": "2091/50",
+        "fm_descent_proofs": 99,
+        "fm_antipode_proofs": 36,
+        "fm_lra_blocks_each_price": 45
+      },
+      "files": {
+        "cert": {
+          "relative_path": "wr88_c95a/c95a_ub_cert.json",
+          "bytes": 155848,
+          "sha256": "df43d2bc854218bf983311bd0364ee43c5848a82e7c1058d9c5233e6a66f4b7f"
+        },
+        "engine1_py": {
+          "relative_path": "wr88_c95a/verify_c95a_ub_independent.py",
+          "bytes": 43406,
+          "sha256": "29869b4be146412d7bd814c32b4a2d88b5a3839c6b954f5fbe4838259589e414"
+        },
+        "engine2_jl": {
+          "relative_path": "wr88_c95a/verify_c95a_ub_engine2.jl",
+          "bytes": 54368,
+          "sha256": "40808b959ae8c5cf2b4f39ab7e17654fa7eecee2fd37185986546f0556b2be8d"
+        }
+      },
+      "win_py3_elapsed_ms": 48937,
+      "wsl_py3_elapsed_ms": 28812,
+      "wsl_julia_elapsed_ms": 17105,
+      "live_status_2026_12_21": "DEC18_VALID_WR_SUPERSEDED_DEC20",
+      "live_main_17acb035_sota_rat": "24405/19604",
+      "live_main_17acb035_sota_ref": "[Tir2026-95a-v2]"
+    },
+    {
+      "world_record_id": "WR_89",
+      "constant": "C_22b",
+      "name": "Tight alternating knot constant",
+      "direction": "UB",
+      "tier": "Tier 1 (Unconditional Certified Machine-Checked Upper Bound)",
+      "unconditional": true,
+      "license_provenance": "100% original self-contained unconditional C^{1,1} geometric construction (zero external bridge dependencies)",
+      "claimed_bound_rat": "35327/5000",
+      "claimed_bound_dec": "7.0654",
+      "live_main_sota_rat": "706712445/100000000",
+      "live_main_sota_ref": "[NW2026-22b]",
+      "previous_formal_rat": "706780/100000",
+      "previous_formal_ref": "[Du2026-22b]",
+      "competing_live_open_prs": 0,
+      "gain_vs_main_rat": "34489/20000000",
+      "gain_vs_main_dec": "0.00172445",
+      "gain_vs_du_rat": "3/1250",
+      "sota_pin_sha256": "c9f0f3e334a23401086d871b959a15c28fe3f3f8703c39572a36a5a3f9b94ba1",
+      "three_way_stdout_sha256": "4c6e2f1540b36c5356a7592addfaa26d7b592ecc514f941e2c57e867ea68225c",
+      "wsl_py3_peak_rss_kb": 25876,
+      "wsl_py3_elapsed": "1:01.72",
+      "wsl_julia_peak_rss_kb": 754540,
+      "wsl_julia_elapsed": "0:35.56",
+      "builtin_negative_controls_rejected": 24,
+      "external_hostile_probes_rejected_per_engine": 12,
+      "toolbox_engines_used": [
+        "Nonlinear Fourier-modulated 4-strand superhelix optimization (N=37, K=10, T(2, 148n+1))",
+        "Pure 80-bit integer interval arithmetic (curvature <= 1 and global non-local chord separation >= 2 across 256 kinematic cells)"
+      ],
+      "key_witness_metrics": {
+        "knot_family": "T(2, 148n + 1)",
+        "N_twist": 37,
+        "K_fourier_order": 10,
+        "expected_block_twists": 148,
+        "kin_cells": 256,
+        "interval_bits": 80,
+        "param_den": 10000000,
+        "R_n": 26509394,
+        "h_n": 116357159
+      },
+      "files": {
+        "cert": {
+          "relative_path": "wr89_c22b/c22b_ub_cert.json",
+          "bytes": 70109,
+          "sha256": "bf455b5e22c76fb6163b5c4a5d7c3aaab721cd94f916bf27fba9183362730a3e"
+        },
+        "engine1_py": {
+          "relative_path": "wr89_c22b/verify_c22b_ub_independent.py",
+          "bytes": 63401,
+          "sha256": "a4da78c540955162c86c940bac1f829124624cb571cceed59d7c60ac0541ded6"
+        },
+        "engine2_jl": {
+          "relative_path": "wr89_c22b/verify_c22b_ub_engine2.jl",
+          "bytes": 72077,
+          "sha256": "e05087bb7b3c66cfd5aaf9777831058ca58e8625d03ad718933eb8ade6f3b3eb"
+        }
+      },
+      "win_py3_elapsed_ms": 192890,
+      "wsl_py3_elapsed_ms": 103006,
+      "wsl_julia_elapsed_ms": 74173,
+      "live_status_2026_12_21": "DEC18_VALID_WR_SUPERSEDED_DEC20",
+      "live_main_17acb035_sota_rat": "69828/10000",
+      "live_main_17acb035_sota_ref": "[Tir2026-22b-v2]"
+    },
+    {
+      "world_record_id": "WR_90",
+      "constant": "C_90a",
+      "name": "Erdos distinct covering systems maximum minimum modulus",
+      "direction": "UB",
+      "tier": "Tier 1 (Certified Machine-Checked Permissive-Bridged Upper Bound)",
+      "unconditional": false,
+      "license_provenance": "100% permissive (MIT SonnyChecksIn/erdos-covering-90a-ub + Apache-2.0 Foundation-0/math0; zero CC-BY-NC-SA)",
+      "claimed_bound_int": 13080,
+      "claimed_bound_rat": "13080/1",
+      "live_main_sota_int": 13098,
+      "live_main_sota_ref": "[NW2026-90a]",
+      "best_live_open_pr": "PR #1143 ([Foundation-0/math0 @ 294c8ffe])",
+      "best_live_open_pr_int": 13081,
+      "parent_framework_bound_int": 13099,
+      "competing_live_open_prs": 1,
+      "gain_vs_main_int": 18,
+      "gain_vs_best_open_pr_int": 1,
+      "sota_pin_sha256": "7e599594dcd6ebe022e5e6e632e7ee75a19a6c62d65d476d18bb3c37773c229d",
+      "upstream_bridge_pin_sha256": "ee0ff6c6d0be6a2c002e66bea4407e9fc2d155062d64b54e84763c1ab942b14e",
+      "sonny_schedule_pin_sha256": "306c62605c4e2a6ba1a7bd9ca2f1dc9c3b94e4e6f59c6c4f43629b9d59c0eec7",
+      "three_way_stdout_sha256": "f63b83bc098a8866311f7f31e37c70eff5e7c69718129eba54acf6d38269634b",
+      "wsl_py3_peak_rss_kb": 87928,
+      "wsl_py3_elapsed": "1:03.15",
+      "wsl_julia_peak_rss_kb": 804552,
+      "wsl_julia_elapsed": "1:32.94",
+      "builtin_negative_controls_rejected": 24,
+      "external_hostile_probes_rejected_per_engine": 12,
+      "toolbox_engines_used": [
+        "Tier A-1 python-flint/gmpy2 + Tier B Julia 1.12.7 exact rational 2D+P0-conditional (D2,D3) tilted cubic averaging",
+        "Exact W(supp R_0)-weighted dual Q2/Q3 peeling across all 19 moduli 13081..13099 verified against BOTH MPFR-256 and Arb-256 parent endpoints"
+      ],
+      "key_witness_metrics": {
+        "target_upper_bound": 13080,
+        "excluded_min_modulus": 13081,
+        "parent_cutoff_K": 13100,
+        "deleted_31_smooth_moduli": [
+          13090
+        ],
+        "peeled_moduli_count": 18,
+        "smooth_credit_upper_H": 3000000000000,
+        "tilt_scale_bits": 60,
+        "perturb_scale_bits": 96,
+        "tilt_E_max": 69
+      },
+      "files": {
+        "cert": {
+          "relative_path": "wr90_c90a/c90a_ub_cert.json",
+          "bytes": 152453,
+          "sha256": "ae89b80b62e925508c070eb4bd245b3da9a0555d83aaa51e478b09ae881e871a"
+        },
+        "engine1_py": {
+          "relative_path": "wr90_c90a/verify_c90a_ub_independent.py",
+          "bytes": 54598,
+          "sha256": "3342bc9cb1b28077c375a452f2164ba0173473d3a1f690e21f36a637d8fd8b6b"
+        },
+        "engine2_jl": {
+          "relative_path": "wr90_c90a/verify_c90a_ub_engine2.jl",
+          "bytes": 65545,
+          "sha256": "899e403b47a972b20c062d10f1e238ac6fe72b5f3556696e6dbfeaea3d991e37"
+        }
+      },
+      "win_py3_elapsed_ms": 189813,
+      "wsl_py3_elapsed_ms": 104691,
+      "wsl_julia_elapsed_ms": 116355,
+      "live_status_2026_12_21": "DEC18_VALID_WR_SUPERSEDED_DEC20",
+      "live_main_17acb035_sota_int": 12999,
+      "live_main_17acb035_sota_ref": "[Zhou2026-90a]",
+      "live_17acb035_open_pr": "PR #1362 (<= 12996* [Tir2026-90a-v2])"
+    }
+  ],
+  "pass2_hardening_date_utc": "2026-12-21",
+  "live_upstream_recheck_2026_12_21": {
+    "live_main_commit": "17acb035c4fe21598e2c83649810c93ddb005643",
+    "live_main_date_utc": "2026-12-20T21:35:57Z",
+    "live_open_prs_scanned": 24,
+    "still_live_world_records": [
+      "WR_87 (C_36a <= 126626373/200000000 = 0.633131865 beats [Tir2026-36a] 0.633156740353 by 24875353/1000000000000; 0 open PRs)"
+    ],
+    "dec18_valid_superseded_dec20": [
+      "WR_88 (C_95a <= 24855/19964 superseded by [Tir2026-95a-v2] 24405/19604)",
+      "WR_89 (C_22b <= 35327/5000 superseded by [Tir2026-22b-v2] 69828/10000)",
+      "WR_90 (C_90a <= 13080 superseded by [Zhou2026-90a] 12999 and open PR #1362 12996)"
+    ]
+  }
+}

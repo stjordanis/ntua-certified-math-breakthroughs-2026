@@ -1,0 +1,1140 @@
+% !TEX program = pdflatex
+% Paper 11 -- A Dual-Verified 63-Tool Frontier Computer-Assisted Proof Stack & Portable Cross-Agent Skill
+% Build: pdflatex -> bibtex -> pdflatex -> pdflatex   (see paper/README.md in the companion repository)
+\documentclass[11pt,a4paper]{article}
+
+\providecommand{\IfDocumentMetadataTF}[2]{#2}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs,longtable,array,tabularx}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{caption}
+\usepackage{listings}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,fit,backgrounds,calc}
+\usepackage[hidelinks]{hyperref}
+\usepackage{url}
+
+\pdftrailerid{}
+\hypersetup{
+  pdftitle={A Dual-Verified 63-Tool Frontier Computer-Assisted Proof Stack and Portable Cross-Agent Skill},
+  pdfauthor={Stylianos Iordanis},
+  pdfsubject={Computer-assisted proof, formal verification, LLM-assisted mathematics},
+  pdfkeywords={Lean 4, nanoda_lib, dual verification, computer-assisted proof, agent skills, certificates}
+}
+
+\newtheorem{definition}{Definition}
+\newtheorem{principle}{Principle}
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}
+
+\newcommand{\tool}[1]{\texttt{#1}}
+\newcommand{\tierA}{\textsc{Tier~A}}
+\newcommand{\tierB}{\textsc{Tier~B}}
+\newcommand{\tierC}{\textsc{Tier~C}}
+\setlength{\LTcapwidth}{\textwidth}
+\renewcommand{\arraystretch}{1.12}
+
+\definecolor{codebg}{RGB}{247,247,247}
+\lstdefinestyle{plain}{
+  basicstyle=\ttfamily\footnotesize,
+  backgroundcolor=\color{codebg},
+  frame=single, rulecolor=\color{black!25},
+  columns=fullflexible, keepspaces=true,
+  breaklines=true, breakatwhitespace=false,
+  showstringspaces=false, upquote=true,
+  aboveskip=0.6em, belowskip=0.6em
+}
+\lstset{style=plain}
+
+\title{\textbf{A Dual-Verified 63-Tool Frontier Computer-Assisted Proof Stack\\ and Portable Cross-Agent Skill}}
+\author{Stylianos Iordanis\\[2pt]
+  \small National Technical University of Athens\\
+  \small \href{mailto:stjordanis@mail.ntua.gr}{\texttt{stjordanis@mail.ntua.gr}}\quad
+  ORCID: \href{https://orcid.org/0000-0002-1217-5591}{\texttt{0000-0002-1217-5591}}}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Large language models (LLMs) are now productive collaborators in research mathematics: they propose
+constructions, write solver code, and draft formal proofs. They are, however, systematically unreliable
+at exactly the places where computer-assisted proofs (CAPs) fail silently---fixed-width integer overflow,
+unpinned parameters, uncovered tail domains, and misquoted imported theorems. We describe an
+open, zero-\texttt{sudo}, \emph{dual-verified} CAP stack of 63 live smoke-tested tools that is designed
+to close this epistemic gap. The stack is organised in three hardware tiers: a WSL2 workstation tier
+under a strict 2\,GB per-job memory budget (26 core engines and 20 frontier certificate engines),
+three air-gapped Julia~1.12.7 environments (17 smoke tests over 25 packages for arbitrary-precision SDP,
+validated numerics and algebra), and an escalation path to high-memory notebooks and Slurm HPC.
+Every discovery must cross an \emph{exact certificate bridge} and then be accepted by \emph{two
+verification engines that share no code}, e.g.\ Lean~4's C++ kernel together with the independent Rust
+checker \tool{nanoda\_lib}, or the HOL4/CakeML-verified \tool{CakePB} together with a second
+pseudo-Boolean checker. We package the operational knowledge as two portable agent skills in the
+open \emph{Agent Skills} format, with progressive disclosure and a deterministic dual-verification
+runner, so that heterogeneous agent harnesses apply the same epistemic discipline. We report four case
+studies: (A) a Lean~4/Mathlib construction of the Fermat--Hesse cubic as an abelian-variety group
+scheme closing an open-registry problem, whose 12-theorem algebraic core (2{,}482 declarations) is
+re-checked by \tool{nanoda\_lib}; (B) a pure-kernel certificate of all algebraic hypotheses behind a
+Heilbronn-triangle bound $C_{103a}\ge 1/5558$ (1{,}946 declarations); (C) a $10.25\times$ exact
+compaction of a 161.8\,MiB rational certificate via FLINT reduced row echelon form; and (D) an empirical
+taxonomy of nine verifier exploits caught by hostile LLM referees, six of which produced
+\emph{exit-code-zero acceptances} of tampered certificates---four of them of strictly unproven bounds. All artifacts, the skills, the inventory and
+this paper's sources are released with SHA-256 manifests and a zero-leak audit.
+\end{abstract}
+
+\noindent\textbf{Keywords:} computer-assisted proof; dual verification; Lean~4; \tool{nanoda\_lib};
+proof certificates; pseudo-Boolean proofs; validated numerics; LLM agents; agent skills; reproducibility.
+
+\tableofcontents
+\clearpage
+
+%======================================================================
+\section{Introduction and the Epistemic Gap in LLM-Assisted Mathematics}
+\label{sec:intro}
+%======================================================================
+
+\subsection{From landmark computer-assisted proofs to agentic mathematics}
+
+Computer-assisted proofs have moved from controversy to routine. The four-colour theorem was fully
+formalised in Coq~\cite{gonthier2008four}; the Kepler conjecture was closed by the Flyspeck
+project~\cite{hales2017flyspeck}; and SAT solving with independently checkable clausal proofs settled the
+Boolean Pythagorean triples problem~\cite{heule2016pythagorean}, Keller's conjecture in dimension
+seven~\cite{brakensiek2020keller} and the empty-hexagon problem~\cite{heule2024hexagon}. A common lesson
+of these projects is that \emph{the search is not the proof}: what is trusted is a small checker that
+re-validates an explicit certificate---a DRAT/LRAT refutation~\cite{wetzler2014drat,cruzfilipe2017lrat},
+a kernel-checked proof term, or a rigorous ball-arithmetic enclosure~\cite{johansson2017arb}.
+
+Since 2025, a new actor has entered this pipeline. LLM-based agents now operate public problem
+registries such as \tool{teorth/optimizationproblems}~\cite{teorth2026opt},
+\tool{lefttosolve2/open-math-agents}~\cite{openmathagents} and \tool{google-deepmind/formal-conjectures}~\cite{formalconjectures},
+proposing constructions, writing bespoke verifiers in Python and Julia, and emitting Lean~4
+proofs~\cite{moura2021lean4,mathlib2020}. Their throughput is remarkable. Their failure modes, however,
+are not those of human authors, and they are concentrated precisely where a CAP is weakest.
+
+\subsection{The epistemic gap}
+
+We use the term \emph{epistemic gap} for the distance between ``a program printed \texttt{VERIFIED} and
+exited with status~0'' and ``a mathematical statement has been established''. In our experience
+operating several dozen autonomous ``hunter'' agents over two months, the gap is dominated by four
+classes of defects, all of which survive casual review by the generating model itself:
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+  \item \textbf{Fixed-width arithmetic.} A Julia verifier written with \texttt{Int64}/\texttt{Int128}
+        accumulators wraps silently modulo $2^{64}$ or $2^{128}$; a Python twin of the same verifier uses
+        arbitrary-precision integers and behaves correctly. Two ``independent'' engines then disagree only
+        on adversarial inputs that nobody tries.
+  \item \textbf{Parameter disconnect.} A parameter that the proof depends on is read from an unpinned
+        input field rather than from the hashed certificate, or a constant is hard-coded in one place and
+        parameterised in another.
+  \item \textbf{Coverage gaps.} The verifier certifies an inequality on a domain that is slightly smaller
+        than the one the theorem needs (an uncovered tail interval, a one-ULP asymmetry at a cell boundary).
+  \item \textbf{Imported-theorem misstatement.} The bridge from an external published theorem to the
+        certificate quotes the theorem in a stronger form than proved (e.g.\ $b$ instead of $b/(1+b)$).
+\end{enumerate}
+Section~\ref{sec:cases} documents nine such defects caught by hostile referee agents; six produced
+\emph{exit-code-zero acceptance} of tampered certificates, four of them of strictly unproven bounds. None of them is exotic, and all of
+them were missed by the agents that wrote the code.
+
+\subsection{A four-tier epistemic standard}
+
+We classify every artifact into exactly one of four tiers (Table~\ref{tab:tiers}). The classification is
+deliberately conservative: a theorem whose formal statement does not \emph{verbatim} encode the open
+problem cannot be Tier~1, however strong the surrounding mathematics.
+
+\begin{table}[ht]
+\centering\small
+\caption{The four-tier proof and witness classification standard used throughout this paper.}
+\label{tab:tiers}
+\begin{tabularx}{\textwidth}{@{}l X X@{}}
+\toprule
+\textbf{Tier} & \textbf{Definition} & \textbf{Typical evidence} \\
+\midrule
+1 & Certified general proof: machine-checked (Lean~4/Isabelle), zero \texttt{sorry}, formal statement verbatim encodes the open statement. & Kernel-checked theorem; standard axioms only; independent kernel re-check. \\
+2 & Certified structural lemma or finite decidable instance. & LRAT/DRAT, VeriPB/CakePB, exact rational or ball-arithmetic certificate; kernel-checked finite lemma. \\
+3 & Feasible numerical candidate or invariant sanity check; residual error non-zero. & Floating-point SDP output, heuristic witness; must be labelled ``open''. \\
+4 & Rejected, vacuous or tautological artifact. & \texttt{:= True} predicates; scalar \texttt{linarith} masquerading as geometry. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Zero-shared-code dual verification}
+
+\begin{principle}[Dual verification]\label{pr:dual}
+A Tier~1 or Tier~2 claim is reported only after an exact certificate has been accepted by two
+verification engines $E_1,E_2$ that share no implementation code, no arithmetic library on the critical
+path, and no author-written glue beyond the certificate format.
+\end{principle}
+
+Typical pairs in our stack are: Lean~4's C++ kernel and the Rust re-implementation
+\tool{nanoda\_lib}~\cite{nanodalib} fed by \tool{lean4export}~\cite{lean4export}; the HOL4/CakeML-verified
+\tool{CakePB}~\cite{gocht2024cakepb} and a second pseudo-Boolean checker (the Lean~4 reflection checker
+\tool{pb-catcher}~\cite{pblean} or VeriPB itself~\cite{gocht2021veripb}); and two zero-float arithmetic engines
+(FLINT/Arb midpoint-radius balls~\cite{johansson2017arb,flint} versus exact GMP or pure-Python
+\texttt{Fraction} arithmetic). The principle is cheap to state but expensive to honour: it rules out the
+common practice of generating ``engine~2'' by asking an LLM to translate ``engine~1'' into another
+language, which tends to transplant the same logical bug together with a new overflow bug.
+
+\subsection{Contributions}
+
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+  \item An architecture for a 63-tool, zero-\texttt{sudo}, memory-bounded CAP stack spanning SAT/PB/QBF,
+        SMT and first-order ATPs, computer algebra, exact polyhedral geometry, lattice reduction,
+        arbitrary-precision SDP and flag algebras, validated numerics, holonomic guessing and two
+        independent Lean~4 kernels (Section~\ref{sec:arch}).
+  \item A complete live smoke-test inventory (63/63 PASS) with exact versions, runtimes, peak memory and
+        licence air-gapping (Section~\ref{sec:bench}).
+  \item Two portable agent skills in the open Agent Skills format~\cite{agentskills} with progressive
+        disclosure and a deterministic dual-verification runner (Section~\ref{sec:skills}).
+  \item Four real case studies, including a taxonomy of verifier exploits found by hostile referees
+        (Section~\ref{sec:cases}).
+  \item A public, SHA-256-manifested repository with kernel-checked examples, CI and a zero-leak audit
+        (Section~\ref{sec:repro})~\cite{certifiedmathstack}.
+\end{enumerate}
+
+\paragraph{What this paper does not claim.} We do not claim that any open problem in the cited registries
+is resolved by the stack itself. Where we report results obtained with it, we state their tier explicitly
+and list what is imported rather than formalised (Sections~\ref{sec:caseA}--\ref{sec:caseB}).
+
+%======================================================================
+\section{Architecture of the 63-Tool Zero-\texttt{sudo} Certified Math Stack}
+\label{sec:arch}
+%======================================================================
+
+\subsection{Design constraints}
+
+The stack was built under four hard constraints, each motivated by a concrete failure we had observed.
+\begin{description}[leftmargin=*,itemsep=2pt]
+  \item[Zero \texttt{sudo}, zero OS mutation.] Every component lives in a user-space root
+        (\texttt{\$HOME/math\_tools}), a \tool{micromamba} conda-forge prefix, isolated Python virtual
+        environments, \texttt{\textasciitilde/.cargo/bin}, \tool{elan}/\tool{lake}, or an air-gapped
+        Julia depot. This makes the stack reproducible on shared university machines and prevents agents
+        from silently breaking each other's environments.
+  \item[2\,GB per job on the workstation tier.] Agents run concurrently inside one WSL2 virtual machine;
+        any job that exceeds 2\,GB resident memory is either rewritten or escalated. Builds are capped at
+        \texttt{make -j2} and \texttt{JULIA\_NUM\_PRECOMPILE\_TASKS=1}.
+  \item[Licence air-gap.] GPL/LGPL/AGPL/CeCILL and proprietary tools are used strictly as offline
+        discovery and certificate engines; only problem files and certificates cross into permissively
+        licensed code (Section~\ref{sec:license}).
+  \item[Certificates over status codes.] No tool's exit status is trusted on its own; every positive
+        answer must produce an artifact that an independent checker can re-validate.
+\end{description}
+
+\subsection{Three layers: discovery, exact bridges, dual kernels}
+
+Figure~\ref{fig:layers} shows the logical architecture. Layer~1 contains \emph{untrusted} high-speed
+discovery engines (floating-point SDP, CDCL and cutting-planes search, homotopy continuation, spectral
+approximation, LLM-generated constructions). Layer~2 converts their outputs into exact witnesses:
+projected rational positive-semidefinite Gram matrices~\cite{cohn2024exact,leijenhorst2024clrs},
+elaborated kernel-format VeriPB derivations~\cite{gocht2021veripb,bogaerts2023dominance}, dyadic
+root-isolating boxes~\cite{berthomieu2021msolve}, Wilf--Zeilberger rational
+certificates~\cite{petkovsek1996ab,kauers2015ore}, and radii-polynomial contraction
+balls~\cite{vandenberg2015rigorous}. Layer~3 accepts a witness only after two engines with zero shared code
+agree (Principle~\ref{pr:dual}).
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[
+  font=\footnotesize,
+  box/.style={draw, rounded corners=2pt, align=center, minimum height=8mm, inner sep=3pt, fill=white},
+  lane/.style={draw=black!30, rounded corners=3pt, inner sep=5pt},
+  arr/.style={-{Stealth[length=2mm]}, thick}]
+\node[box, text width=3.0cm] (d1) {Arbitrary-precision SDP,\\ SOS, flag algebras};
+\node[box, text width=3.0cm, right=0.35cm of d1] (d2) {CDCL / PB / QBF /\\ symmetry search};
+\node[box, text width=3.0cm, right=0.35cm of d2] (d3) {Gr\"obner, lattices,\\ holonomic guessing};
+\node[box, text width=3.0cm, right=0.35cm of d3] (d4) {Spectral, homotopy,\\ validated numerics};
+\node[box, text width=3.0cm, below=0.9cm of d1] (b1) {Exact $\mathbb{Q}$ / $\mathbb{Q}(\alpha)$\\ PSD projection};
+\node[box, text width=3.0cm, below=0.9cm of d2] (b2) {Elaborated \texttt{.pbp},\\ LRAT / DRAT};
+\node[box, text width=3.0cm, below=0.9cm of d3] (b3) {Dyadic boxes, WZ\\ certificates, $U\in\mathrm{GL}_n(\mathbb{Z})$};
+\node[box, text width=3.0cm, below=0.9cm of d4] (b4) {Contraction balls,\\ eigenvalue discs};
+\node[box, text width=6.6cm, below=0.9cm of $(b1)!0.5!(b2)$] (k1) {$E_1$: Lean~4 C++ kernel \;$\|$\; CakePB (HOL4) \;$\|$\; FLINT/Arb};
+\node[box, text width=6.6cm, below=0.9cm of $(b3)!0.5!(b4)$] (k2) {$E_2$: \texttt{nanoda\_lib} (Rust) \;$\|$\; pb-catcher \;$\|$\; GMP / \texttt{Fraction}};
+\foreach \i in {1,2,3,4} {\draw[arr] (d\i) -- (b\i);}
+\draw[arr] (b1) -- (k1); \draw[arr] (b2) -- (k1); \draw[arr] (b3) -- (k2); \draw[arr] (b4) -- (k2);
+\draw[arr] (b2) -- (k2); \draw[arr] (b3) -- (k1);
+\begin{scope}[on background layer]
+\node[lane, fill=red!4, fit=(d1)(d4), label={[font=\scriptsize]left:{L1}}] {};
+\node[lane, fill=yellow!6, fit=(b1)(b4), label={[font=\scriptsize]left:{L2}}] {};
+\node[lane, fill=green!5, fit=(k1)(k2), label={[font=\scriptsize]left:{L3}}] {};
+\end{scope}
+\end{tikzpicture}
+\caption{Discovery-to-dual-verification architecture. L1: untrusted discovery; L2: exact certificate
+bridges; L3: two verification engines with zero shared code. A claim is reported only when both L3
+engines accept the same L2 artifact.}
+\label{fig:layers}
+\end{figure}
+
+\subsection{\tierA: the WSL2 workstation core (26) and frontier (20) tools}
+
+\tierA{} runs on a Windows workstation with a WSL2 Linux guest. Twenty-six \emph{core} engines cover
+rigorous arithmetic (\tool{python-flint}/FLINT~3 with Arb~\cite{flint,johansson2017arb}, \tool{gmpy2}),
+SAT and proof checking (CaDiCaL~\cite{biere2024cadical2}, Kissat, \tool{drat-trim}~\cite{wetzler2014drat},
+\tool{lrat-check}~\cite{cruzfilipe2017lrat}, PySAT~\cite{ignatiev2018pysat}), constraint and answer-set
+programming (OR-Tools CP-SAT~\cite{ortools}, \tool{clingo}~\cite{gebser2019clingo}), SMT (cvc5~\cite{barbosa2022cvc5},
+Z3~\cite{demoura2008z3}), first-order proving (Vampire~\cite{kovacs2013vampire}, E~\cite{schulz2019e}),
+computer algebra (PARI/GP~\cite{pari}, GAP~\cite{gap}, Singular~\cite{singular}, Macaulay2~\cite{macaulay2},
+Wolfram Engine~\cite{wolfram}), graph enumeration (\tool{nauty}/Traces~\cite{mckay2014nauty},
+\tool{plantri}~\cite{brinkmann2007plantri}), exact polyhedral geometry (Normaliz~\cite{normaliz},
+\tool{lrslib}~\cite{lrslib}, \tool{cddlib}) and the Lean~4 kernel~\cite{moura2021lean4}.
+
+Twenty \emph{frontier} engines (``Tier~A-1'') were added after a systematic survey of certificate-producing
+software~\cite{survey2026}. They fill five gaps that the core does not cover:
+(i)~pseudo-Boolean cutting-planes proofs with formally verified checking---VeriPB~\cite{gocht2021veripb},
+CakePB~\cite{gocht2024cakepb}, RoundingSat~\cite{elffers2018roundingsat} and the air-gapped AGPL solver
+Exact; (ii)~dynamic symmetry handling---SAT Modulo Symmetries~\cite{kirchweger2021sms},
+BreakID~\cite{devriendt2016breakid}, SBVA~\cite{sbva} and the Glasgow subgraph/clique solver with proof
+logging~\cite{glasgow}; (iii)~exact algebra and lattices---\tool{msolve}~\cite{berthomieu2021msolve},
+\tool{flatter}~\cite{ryan2023flatter}, \tool{fpylll}/\tool{fplll}~\cite{fplll}, GMP-ECM~\cite{zimmermann2006ecm};
+(iv)~certified approximation and multiprecision SDP---Sollya~\cite{chevillard2010sollya},
+Gappa~\cite{dedinechin2011gappa}, \tool{sdpa-multiprecision}~\cite{nakata2010sdpagmp}; and (v)~holonomic
+guessing, QBF and an independent kernel---FriCAS~\cite{fricas}, \tool{ore\_algebra}~\cite{kauers2015ore},
+CAQE~\cite{rabe2015caqe}, \tool{nanoda\_lib}~\cite{nanodalib} and the LeanCert Python SDK~\cite{leancert}.
+
+The total \tierA{}+\tierB{} footprint after cache cleanup is 7.15\,GB (1.51\,GB core, 1.18\,GB frontier
+binaries and FriCAS, 2.46\,GB isolated \tool{ore\_algebra}/\tool{passagemath} virtual environment,
+2.00\,GB Julia depot), with zero background daemons.
+
+\paragraph{Windows$\to$WSL invocation rule.} PowerShell inserts a UTF-8 byte-order mark and CRLF line
+endings when piping strings into \texttt{wsl bash -s}, which corrupts Linux parsers. All agents therefore
+invoke WSL through Python with a structured argument list and explicit UTF-8/LF bytes
+(Listing~\ref{lst:wsl}); \texttt{shell=True} is forbidden by policy.
+
+\begin{lstlisting}[language=Python, caption={Mandatory structured Windows$\to$WSL invocation (no shell interpolation).}, label={lst:wsl}]
+import subprocess
+wsl_script = """set -euo pipefail
+source "$HOME/math_tools/env.sh"
+gp -q -f <<< 'print(lindep([1, Pi^2, zeta(2)])); quit;'
+"""
+res = subprocess.run(["wsl", "bash", "-s"], input=wsl_script.encode("utf-8"),
+                     capture_output=True, check=True)
+print(res.stdout.decode("utf-8"))
+\end{lstlisting}
+
+\subsection{\tierB: three isolated Julia~1.12.7 environments}
+
+Arbitrary-precision semidefinite programming and validated numerics are dominated by Julia packages.
+Loading them into one environment produced long precompilation times and version conflicts, so \tierB{}
+splits them into three environments sharing one air-gapped depot
+(\texttt{JULIA\_DEPOT\_PATH=\$HOME/math\_tools/julia\_depot}, \texttt{--startup-file=no},
+\texttt{--threads=1}, \texttt{--heap-size-hint=1200M}):
+\begin{itemize}[leftmargin=*,itemsep=1pt]
+  \item \texttt{sdp} (11 packages): ClusteredLowRankSolver~\cite{leijenhorst2024clrs} with exact rounding~\cite{cohn2024exact},
+        SumOfSquares~\cite{sumofsquares}, Hypatia~\cite{coey2022hypatia}, JuMP~\cite{lubin2023jump},
+        DynamicPolynomials, TSSOS~\cite{wang2021tssos}, FlagSOS~\cite{flagsos,razborov2007flag},
+        Dualization, SDPA, \texttt{SDPA\_GMP\_jll} and Nemo;
+  \item \texttt{cap} (11 packages): Arblib, ArbExtras, RadiiPolynomial~\cite{vandenberg2015rigorous},
+        IntervalArithmetic (IEEE~1788-2015~\cite{ieee1788}), IntervalRootFinding, IntervalOptimisation,
+        TaylorModels, BallArithmetic, RigorousInvariantMeasures, ApproxFun and
+        HomotopyContinuation~\cite{breiding2018hc,breiding2023certify};
+  \item \texttt{oscar} (3 packages): AlgebraicSolving (wrapping \tool{msolve}~0.11.0), Hecke and
+        Nemo~\cite{fieker2017nemo}; the monolithic OSCAR system~\cite{oscar} (about 3.5\,GB) is deferred to \tierC.
+\end{itemize}
+The 17 \tierB{} smoke tests (6 \texttt{sdp}, 8 \texttt{cap}, 3 \texttt{oscar}) all passed at runtime below
+the 2\,GB budget (peak resident sets 1{,}634\,MB, 1{,}431\,MB and 1{,}263\,MB respectively). We report
+honestly that \emph{one-time} cold precompilation exceeded the budget twice: \texttt{sdp} peaked at
+2{,}056\,MB and the Hecke number-theory module at 4{,}564\,MB during a 201\,s LLVM compilation while the
+virtual machine had more than 17\,GB free; warm runs stay below the cap. A known incompatibility was
+resolved by replacing \texttt{SDPAFamily}~v0.3.0 (hard dependency on the obsolete \texttt{BinaryProvider})
+with \texttt{SDPA}~v0.6.2 plus \texttt{SDPA\_GMP\_jll}~v7.1.3.
+
+\subsection{\tierC: high-memory and HPC escalation}
+
+Workloads above 4\,GB or requiring MPI are never run on the workstation. Agents emit self-contained
+notebooks (for 4--64\,GB high-memory runtimes) or Slurm batch scripts for: SDPB~3.1.0 polynomial matrix
+programs; Mallob distributed SAT with on-the-fly LRAT checking; CADO-NFS factorisation; CM fastECPP
+primality proofs for thousands of digits; G6K lattice sieving; CAPD rigorous ODE integration;
+\tool{mptopcom} triangulation enumeration; and level~$\ge 7$ FlagSOS hierarchies (level~11 needs about
+128\,GB)~\cite{survey2026}. Escalation is an explicit decision recorded in the job manifest, never an
+automatic fallback.
+
+\subsection{Hard blacklist and its rationale}
+\label{sec:blacklist}
+
+A curated ``do not install'' list is as important as the install list, because LLM agents readily
+suggest well-known but stale software. Table~\ref{tab:blacklist} summarises the blacklist encoded in the
+skill (Section~\ref{sec:skills}).
+
+\begin{table}[ht]
+\centering\footnotesize
+\caption{Hard blacklist (never suggest, never install) and the replacement used instead.}
+\label{tab:blacklist}
+\begin{tabularx}{\textwidth}{@{}p{3.6cm} X p{3.9cm}@{}}
+\toprule
+\textbf{Tool} & \textbf{Reason} & \textbf{Replacement} \\
+\midrule
+\tool{lean-egg}, \tool{polyrith} & Officially deprecated / removed from Mathlib. & Built-in \tool{grind}; GroebnerTactic. \\
+conda-forge \tool{sage} $\le 10.6$ & Confirmed wrong Hecke-operator eigenvalues in affected builds. & Modular \tool{passagemath} $\ge$ 10.8.16. \\
+Flagmatic & Unmaintained Python~2 code base. & FlagSOS.jl; rust-flag-algebra. \\
+MetiTarski, dReal & Dormant / $\delta$-satisfiability cannot certify sharp bounds; no Lean bridge. & LeanCert + Sollya; ArbExtras.jl. \\
+CSDP, DSDP, Loraine, SDPA-QD & Fixed precision; superseded. & ClusteredLowRankSolver; SDPB; \tool{sdpa-multiprecision}. \\
+bliss, saucy & Outperformed on most automorphism benchmarks. & Traces (in \tool{nauty}); BreakID; SMS. \\
+Cliquer, MoMC, dOmega & No machine-checkable certificates. & Glasgow solver \texttt{--prove} + VeriPB + CakePB. \\
+msieve, closed-source Primo & Unmaintained / closed. & GMP-ECM, CADO-NFS; CM~0.4.4. \\
+RealCertify, CHIMP, Chebfun, VFEM2D & Require Maple, Magma or MATLAB/INTLAB. & ApproxFun.jl; BallArithmetic.jl. \\
+Local Loogle index; Isabelle on WSL & 13\,GiB peak RSS; $\ge$ 4\,GB RAM minimum. & Remote search endpoints; Lean-native hammers. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Licence air-gapping}
+\label{sec:license}
+
+Roughly a third of the 63 tools---among them PARI/GP, GAP, Singular, Macaulay2, E, FLINT, \tool{gmpy2},
+\tool{msolve}, \tool{flatter}, \tool{fplll}, GMP-ECM, Sollya, Gappa, \tool{ore\_algebra}, the AGPL solver Exact
+and the proprietary Wolfram Engine---are copyleft (GPL, LGPL, AGPL, CeCILL) or proprietary. They are
+unrestricted for research and certificate generation, but they are never linked, vendored or copied into
+permissively licensed code. Only two kinds of objects cross the boundary: \emph{problem files} (CNF, OPB,
+\texttt{.dat-s}, polynomial systems) and \emph{certificates}. Because certificates are checked by
+permissively licensed engines (Lean~4, \tool{nanoda\_lib}, VeriPB, CakePB, \tool{drat-trim}), the licence
+of the discovery engine never constrains the licence of the proof.
+
+\subsection{Problem-family routing}
+
+Table~\ref{tab:routing} condenses the routing matrix that the skill uses to pick a lane.
+
+\begin{table}[ht]
+\centering\footnotesize
+\caption{Problem-family routing: discovery engines, exact bridge and the two verification engines.}
+\label{tab:routing}
+\begin{tabularx}{\textwidth}{@{}p{3.1cm} X X X@{}}
+\toprule
+\textbf{Family} & \textbf{Discovery} & \textbf{Exact bridge} & \textbf{$E_1$ / $E_2$} \\
+\midrule
+Sharp analytic and packing constants & TSSOS, SumOfSquares, FlagSOS + Hypatia & ClusteredLowRankSolver \texttt{exact\_solution}; \tool{flatter} relation recovery & Arb balls / exact \texttt{Fraction}; Lean + \tool{nanoda\_lib} \\
+0-1 combinatorics, cliques, MIP & RoundingSat, Exact, Glasgow, BreakID & \texttt{veripb --elaborate} kernel \texttt{.pbp} & CakePB / pb-catcher \\
+Graph non-existence & \tool{nauty}, \tool{plantri}, SMS + CaDiCaL & LRAT with symmetry-breaking clauses & \tool{lrat-check} / Lean (LeanSMS) \\
+Real algebraic systems, transcendentals & \tool{msolve}, HomotopyContinuation, Sollya & Dyadic boxes, Krawczyk enclosures, \texttt{infnorm} bounds & LeanCert (kernel mode) / Arb \\
+ODE/PDE and spectra & ApproxFun & Radii polynomial; directed-rounding discs & RadiiPolynomial or BallArithmetic / Arblib + ArbExtras \\
+Sequences and sums & PARI/GP, FriCAS, \tool{ore\_algebra} & WZ rational certificates; ECPP & Lean \texttt{ring} / FLINT polynomial identity \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+%======================================================================
+\section{Complete Live Benchmark and Smoke-Test Table}
+\label{sec:bench}
+%======================================================================
+
+\subsection{Methodology}
+
+Each tool is accepted into the stack only after a \emph{mathematical} smoke test: a small problem with a
+known answer whose output is compared against ground truth (not merely \texttt{--version}). Where possible
+the test is itself certificate-producing (e.g.\ an LRAT refutation re-checked by \tool{lrat-check}, or a
+\texttt{.pbp} log elaborated by VeriPB and re-checked by CakePB), and cross-checked by a second tool
+(e.g.\ the same lexicographic Gr\"obner basis from Singular and Macaulay2; 38 triangle-free graphs on six
+vertices from both SMS and \tool{geng}). Runtimes in Tables~\ref{tab:core}--\ref{tab:tierb} are
+single-run wall-clock times from the installation campaign (16--18 December 2026); they characterise
+start-up cost and are \emph{not} performance benchmarks. Section~\ref{sec:liverun} reports an independent
+re-run with peak resident-set sizes measured by GNU \texttt{time}.
+
+\begingroup
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}p{0.55cm}p{2.55cm}p{2.15cm}p{6.25cm}p{1.35cm}p{2.05cm}@{}}
+\caption{\tierA{} core engines (26 tools in 21 rows; several rows bundle companion binaries). All 21/21 rows PASS.}\label{tab:core}\\
+\toprule
+\# & \textbf{Tool} & \textbf{Version} & \textbf{Smoke test and verified output} & \textbf{Runtime} & \textbf{Licence}\\
+\midrule\endfirsthead
+\toprule
+\# & \textbf{Tool} & \textbf{Version} & \textbf{Smoke test and verified output} & \textbf{Runtime} & \textbf{Licence}\\
+\midrule\endhead
+\bottomrule\endfoot
+1 & python-flint (FLINT~3 + Arb) & 0.9.0 (libflint 3.6.0) & 105-digit $\zeta(3)$ ball $[1.2020569031\ldots \pm 3.81\cdot10^{-102}]$; $x^6-1$ into 4 irreducibles; $3\times3$ LLL & 63.3\,ms & MIT / LGPL-3.0+ \\
+2 & gmpy2 & 2.3.2 (GMP 6.3.0) & \texttt{is\_prime}$(2^{127}-1)$ true; exact $1/3+1/6=1/2$ & 7.5\,ms & LGPL-3.0+ \\
+3 & cvc5 & 1.5.0 & QF\_NRA: $x^2+y^2<2xy$ is \texttt{unsat} & 49.9\,ms & BSD-3 \\
+4 & PySAT & 1.9.dev27 & CaDiCaL~1.9.5 on PHP(4,3): UNSAT with proof & 22.3\,ms & MIT \\
+5 & OR-Tools CP-SAT & 9.15.6755 & $R(3,3)>5$ witness on $K_5$; $K_6$ triangle-free 2-colouring infeasible & 2118\,ms\textsuperscript{a} & Apache-2.0 \\
+6 & clingo & 5.8.3 & Proper 3-colouring of the Petersen graph & 28.6\,ms & MIT \\
+7 & PARI/GP + cypari2 & 2.17.4 / 2.2.4 & \texttt{lindep}$([1,\pi^2,\zeta(2)])=[0,-1,6]$; \texttt{thue}$(x^3-2,1)$ & 29.2\,ms & GPL-2.0+ \\
+8 & nauty (40+ tools) & 2.9.3 & \texttt{geng -t 8 -u}: 410 triangle-free graphs on 8 vertices & 2.7\,ms & Apache-2.0 \\
+9 & plantri + fullgen & 5.5 & 14 triangulations on 8 vertices (OEIS A000109) & 1.0\,ms & Apache-2.0 \\
+10 & GAP & 4.16.1 & $O_h\cong S_4\times C_2$: order 48, 10 classes & 1406\,ms & GPL-2.0+ \\
+11 & Normaliz + PyNormaliz & 3.11.1 / 2.24 & $[-1,1]^3$: 8 exact vertices, volume 8 & 25.7\,ms & GPL-3.0+ \\
+12 & lrslib + cddlib + pycddlib & 73.a / 0.94n / 3.0.2 & $[-1,1]^3$: 8 exact GMP vertices in three engines & 3.8--6.2\,ms & GPL-2.0+ \\
+13 & Singular & 4.4.1.5 & Lex GB of $\langle x^2-y,x^3-z\rangle$ & 1816\,ms & GPL-2/3 \\
+14 & Vampire & 5.1.2 & Group right-inverse lemma: \texttt{SZS status Theorem} & 33.6\,ms & BSD-3 \\
+15 & E prover & 3.6.3 & Same lemma: \texttt{SZS status Theorem} & 4.3\,ms & GPL-2.0+ \\
+16 & CaDiCaL, Kissat, lrat-check, drat-trim & 3.1.1 / 4.0.5 / -- / v05.22.2023 & PHP(4,3): LRAT and DRAT refutations \texttt{VERIFIED} & 32 / 92\,ms & MIT \\
+E1 & Lean~4 & 4.33.1 & Zero-\texttt{sorry} theorem compiled & 296\,ms & Apache-2.0 \\
+E2 & Macaulay2 & 1.22 & Same Lex GB as Singular (cross-check) & 1225\,ms & GPL-2/3 \\
+E3 & Wolfram Engine & 15.0 & \texttt{Factor}$[x^6-1]$ & 3373\,ms & Proprietary (free dev.) \\
+E4 & Z3 & 5.1.0 (py) / 4.8.12 & $x^2+y^2<2xy$ \texttt{unsat} on Windows and WSL & 22.7--241\,ms & MIT \\
+E5 & SciPy stack & sympy 1.14, mpmath 1.3, scipy 1.18, numpy 2.5, networkx 3.7 & Import and version audit & -- & BSD \\
+\multicolumn{6}{@{}l}{\textsuperscript{a}\,First import (Python start-up and protobuf initialisation dominate).}\\
+\end{longtable}
+
+\begin{longtable}{@{}p{0.55cm}p{2.55cm}p{2.15cm}p{6.25cm}p{1.35cm}p{2.05cm}@{}}
+\caption{\tierA{}-1 frontier certificate engines (20 tools). All 20/20 PASS.}\label{tab:frontier}\\
+\toprule
+\# & \textbf{Tool} & \textbf{Version} & \textbf{Smoke test and verified output} & \textbf{Runtime} & \textbf{Licence}\\
+\midrule\endfirsthead
+\toprule
+\# & \textbf{Tool} & \textbf{Version} & \textbf{Smoke test and verified output} & \textbf{Runtime} & \textbf{Licence}\\
+\midrule\endhead
+\bottomrule\endfoot
+A1 & fpylll (+ fplll 5.5.0) & 0.6.4 & 40-dim $q$-ary lattice ($q=10007$), BKZ-20: $\|b_0\|$ $10007\to162.95$ & 343.5\,ms & GPL-2.0+ \\
+A2 & flatter & git-d2b8026 & Same lattice; exact FLINT check $U\in\mathrm{GL}_{40}(\mathbb{Z})$, $\det U=-1$ & 222.5\,ms & LGPL-3.0 \\
+A3 & msolve & 0.11.0 & Both real roots of $(x^2-2,\,y-x)$ in dyadic boxes of width $<2^{-30}$ & 9.0\,ms & GPL-2.0+ \\
+A4 & GMP-ECM & 7.0.7 & $2^{67}-1=193707721\times761838257287$ & 18.0\,ms & GPL/LGPL-3.0+ \\
+A5 & sdpa-multiprecision & 0.2.3 & 200-bit SDP: \texttt{pdOPT}, 40.69 digits, gap $1.44\cdot10^{-41}$ & 7.0\,ms & GPL-2.0 \\
+A6 & Sollya & 8.0 & Degree-4 Remez for $e^x$ on $[-1,1]$; certified \texttt{infnorm} enclosure & 28.8\,ms & CeCILL-C \\
+A7 & Gappa & 1.8.3 & $x\in[1,2]\Rightarrow|\mathrm{rnd}_{64}(x^2)-x^2|\le2^{-52}$ & 4.2\,ms & GPL-3.0/CeCILL \\
+A8 & VeriPB & 3.0.2 & \texttt{--elaborate} on PHP(4,3): \texttt{s VERIFIED UNSAT} (282\,B kernel proof) & 2.4\,ms & MIT/Apache-2.0 \\
+A9 & CakePB (+6 graph checkers) & HOL4/CakeML, Nov.\ 2026 & Elaborated PHP(4,3): \texttt{VERIFIED UNSATISFIABLE}; Petersen bounds $8\le obj\le8$ & 1.6\,ms & BSD-style \\
+A10 & RoundingSat & 2 (d4edbf7 + SoPlex) & PHP(4,3) with \texttt{--proof-log}: UNSAT, 272\,B \texttt{.pbp} re-checked by VeriPB and CakePB & 4.6\,ms & MIT \\
+A11 & Exact & 2.2.1 & PHP(4,3): UNSAT (air-gapped AGPL) & 0.4\,ms & AGPL-3.0 \\
+A12 & SMS (smsg + pysms) & 2024.11 (0f53aae) & 38 triangle-free graphs on 6 vertices (matches \tool{geng}) & 71.4\,ms & MIT \\
+A13 & Glasgow subgraph/clique & git-2e7c859 & Petersen $\omega=2$ with \texttt{--prove} (VeriPB + CakePB); $C_5\hookrightarrow$ Petersen & 3.1\,ms & MIT \\
+A14 & BreakID & 3.1.3 & PHP(4,3): 22$\to$63 clauses; CaDiCaL UNSAT & 5.5\,ms & MIT \\
+A15 & SBVA & git-master & PHP(5,4): (20v, 45c)$\to$(24v, 41c); CaDiCaL UNSAT & 2.9\,ms & Open source \\
+A16 & CAQE & 4.0.1 & $\forall x\exists y\,(x\leftrightarrow y)$ SAT; $\exists y\forall x$ UNSAT & 5.9\,ms & MIT \\
+A17 & FriCAS & 1.4.0 & Catalan: $(-n-2)f(n+1)+(4n+2)f(n)=0$ & 209.5\,ms & BSD-3 \\
+A18 & ore\_algebra (passagemath) & 0.5 (10.8.17) & Catalan \texttt{guess}; WZ telescoper for $\sum_k\binom nk^2=\binom{2n}n$ with exact certificate & 1748.8\,ms & GPL-2.0+ \\
+A19 & nanoda\_lib & 0.4.33 & \tool{lean4export} NDJSON of \texttt{idProp}; 0 axioms, 0 errors & 1.8\,ms & Apache-2.0 \\
+A20 & LeanCert SDK & 2.3.0 & Symbolic $e^x-x-1$ on box $[0,1]$ on Windows and WSL & 464.8\,ms & Apache-2.0 \\
+\end{longtable}
+
+\begin{longtable}{@{}p{0.55cm}p{0.9cm}p{3.3cm}p{2.0cm}p{5.4cm}p{1.6cm}p{1.35cm}@{}}
+\caption{\tierB{} isolated Julia~1.12.7 stack (17 smoke tests, 25 packages, 13 rows). All PASS. Peak RSS is per environment suite (runtime, warm cache).}\label{tab:tierb}\\
+\toprule
+\# & \textbf{Env} & \textbf{Package(s)} & \textbf{Version} & \textbf{Smoke test and verified output} & \textbf{Peak RSS} & \textbf{Licence}\\
+\midrule\endfirsthead
+\toprule
+\# & \textbf{Env} & \textbf{Package(s)} & \textbf{Version} & \textbf{Smoke test and verified output} & \textbf{Peak RSS} & \textbf{Licence}\\
+\midrule\endhead
+\bottomrule\endfoot
+B1 & sdp & ClusteredLowRankSolver & 2.2.1 & 256-bit SOS for $x^4-2x^2+2\ge t$; \texttt{exact\_solution(FF=QQ)} returns exact objective $1\in\mathbb{Q}$ & 1634\,MB & MIT \\
+B2 & sdp & SumOfSquares, Hypatia, JuMP, DynamicPolynomials & 0.7.6 / 0.11.1 / 1.32.1 / 0.6.3 & $\gamma=0.9999999974$; Gram matrix $\lambda_{\min}=+6.89\cdot10^{-10}$ & 1634\,MB & MIT/MPL-2.0 \\
+B3 & sdp & TSSOS & 1.7.0 & $x^4+y^4-2x^2y^2+1\ge1$: optimum $0.9999999921$ & 1634\,MB & MIT \\
+B4 & sdp & FlagSOS & 0.2.0 & Mantel's theorem, level-4 Lasserre: bound $0.5000000085$ & 1634\,MB & MIT \\
+B5 & sdp & Dualization, SDPA, SDPA\_GMP\_jll & 0.7.7 / 0.6.2 / 7.1.3 & Dual Hypatia $0.9999999988$; \texttt{sdpa\_gmp} \texttt{pdOPT} (31+ digits) & 318\,MB (gmp) & MIT / GPL-2.0+ \\
+B6 & cap & Arblib, ArbExtras & 1.8.1 / 1.2.3 & \texttt{fx\_div\_x}$(\sin)$ at $0$: $[1\pm1.01\cdot10^{-12}]$; \texttt{bounded\_by} true & 1431\,MB & MIT/LGPL \\
+B7 & cap & RadiiPolynomial, IntervalArithmetic & 0.13.1 / 1.0.15 & Newton--Kantorovich for $\sqrt2$: $I=[2.37\cdot10^{-9},0.01]$ & 1431\,MB & MIT \\
+B8 & cap & BallArithmetic & 0.4.2 & \texttt{verifyeigall} on $4\times4$ symmetric matrix; radii $\le2.22\cdot10^{-15}$ & 1431\,MB & MIT \\
+B9 & cap & HomotopyContinuation & 2.24.1 & $x^2+y^2=1,\ x=y$: 2 distinct real certified roots & 1431\,MB & MIT \\
+B10 & cap & IntervalRootFinding, IntervalOptimisation & 0.7.2 / 0.5.1 & Unique root $[1.41421,1.41422]$; global min $\in[0.999996,1.00001]$ & 1431\,MB & MIT \\
+B11 & cap & TaylorModels, ApproxFun, RigorousInvariantMeasures & 0.10.2 / 0.13.29 / 0.4.1 & $\sin$ Taylor model rem.\ $\pm1.54\cdot10^{-6}$; $\int_{-1}^1e^x$; Ulam(16) transfer matrix & 1431\,MB & MIT \\
+B12 & oscar & AlgebraicSolving (msolve\_jll) & 0.13.1 & Exact dyadic boxes of width $2^{-128}$ for $\pm(\sqrt2,\sqrt2)$; GB $[x-y,y^2-2]$ & 1263\,MB & GPL-2.0+ \\
+B13 & oscar & Hecke, Nemo (FLINT\_jll) & 0.41.5 / 0.58.0 & $\mathbb{Q}(\sqrt{-23})$: $h=3$; 256-bit $\zeta(3)$ ball & 1263\,MB & BSD-2/LGPL \\
+\end{longtable}
+\endgroup
+
+\subsection{Aggregate statistics}
+
+\begin{itemize}[leftmargin=*,itemsep=1pt]
+  \item \textbf{63/63 PASS}: 26 core + 20 frontier + 17 Julia smoke tests; zero skipped, zero faked.
+  \item \textbf{Footprint}: 7.15\,GB on disk after cleanup; zero background daemons; zero \texttt{sudo}.
+  \item \textbf{Memory}: every runtime smoke test below 2{,}048\,MB; two documented one-time precompilation
+        excursions (Section~2.4).
+  \item \textbf{Independent kernels}: Lean~4.33.1 (C++) and \tool{nanoda\_lib}~0.4.33 (Rust) both available
+        on the workstation tier.
+  \item \textbf{Licences}: permissive engines (MIT/BSD/Apache-2.0/MPL-2.0) perform all final certificate checks;
+        copyleft and proprietary engines are confined to discovery.
+\end{itemize}
+
+\subsection{Independent live re-run with peak memory}
+\label{sec:liverun}
+
+To guard against stale inventory entries, all 39 command-line smoke tests of \tierA{} and \tierA{}-1 that
+can be driven non-interactively were re-executed for this paper on 20 December 2026 in a fresh scratch
+directory (WSL2 kernel 6.18, Ubuntu 24.04.5 LTS, 12 vCPUs, 20\,GB VM), each wrapped in GNU
+\texttt{/usr/bin/time} to record wall time and maximum resident set size. Every expected output string
+was matched verbatim; results are in Table~\ref{tab:live}. The re-run surfaced one genuine operational
+defect that the original inventory had missed: after sourcing the toolbox activation script, the system
+Macaulay2 binary fails with an unresolved GMP symbol because the user-space \texttt{LD\_LIBRARY\_PATH}
+shadows the system FLINT/GMP libraries; it must be invoked as
+\texttt{env -u LD\_LIBRARY\_PATH M2 \ldots}. A second finding concerns output interpretation: the SMS
+driver prints \texttt{Result: 20}, which is the SAT solver's UNSAT exit code after enumeration, not a
+count---the count is reported separately as \texttt{Number of graphs: 38}, in agreement with
+\tool{geng}. Both observations were fed back into the skill's references.
+
+\begingroup
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}p{3.3cm}p{8.2cm}r r c@{}}
+\caption{Live re-run (20 December 2026): 39/39 PASS. Wall time and peak RSS from GNU \texttt{time};
+all far below the 2\,GB budget (maximum 476\,MiB, the Lean~4 front end).}\label{tab:live}\\
+\toprule
+\textbf{Test} & \textbf{Matched output (abridged)} & \textbf{Wall} & \textbf{RSS} & \\
+\midrule\endfirsthead
+\toprule
+\textbf{Test} & \textbf{Matched output (abridged)} & \textbf{Wall} & \textbf{RSS} & \\
+\midrule\endhead
+\bottomrule\endfoot
+python-flint & $\zeta(3)$ ball $[1.2020569031595942853997\ldots\pm\ldots]$ & 0.07\,s & 23\,MiB & \checkmark\\
+gmpy2 & \texttt{True 1/2 2.3.2} & 0.11\,s & 18\,MiB & \checkmark\\
+cvc5 & \texttt{unsat} & 0.07\,s & 34\,MiB & \checkmark\\
+PySAT (CaDiCaL~1.9.5) & \texttt{UNSAT}, 15 proof lines & 0.06\,s & 19\,MiB & \checkmark\\
+OR-Tools CP-SAT & $K_6$ without monochromatic triangle: \texttt{INFEASIBLE} & 0.81\,s & 132\,MiB & \checkmark\\
+clingo & Petersen graph: satisfiable 3-colouring & 0.05\,s & 18\,MiB & \checkmark\\
+PARI/GP & \texttt{[0, -1, 6]\textasciitilde} & 0.04\,s & 21\,MiB & \checkmark\\
+nauty \texttt{geng} & \texttt{410 graphs generated} & 0.00\,s & 3\,MiB & \checkmark\\
+plantri & \texttt{14 triangulations generated} & 0.00\,s & 3\,MiB & \checkmark\\
+GAP & \texttt{48 10 C2 x S4} & 2.59\,s & 139\,MiB & \checkmark\\
+Normaliz & \texttt{8 vertices of polyhedron} & 0.01\,s & 14\,MiB & \checkmark\\
+lrslib & \texttt{vertices=8 rays=0 bases=8} & 0.00\,s & 3\,MiB & \checkmark\\
+cddlib (GMP) & 8 generators, exact rational & 0.00\,s & 3\,MiB & \checkmark\\
+Singular & Lex GB contains $y^3-z^2$ & 0.01\,s & 11\,MiB & \checkmark\\
+Macaulay2 & \texttt{\{y\^{}3-z\^{}2, x*z-y\^{}2, x*y-z, x\^{}2-y\}} & 1.95\,s & 98\,MiB & \checkmark\\
+Vampire & \texttt{SZS status Theorem} & 0.02\,s & 11\,MiB & \checkmark\\
+E prover & \texttt{SZS status Theorem} & 0.00\,s & 4\,MiB & \checkmark\\
+CaDiCaL + lrat-check & PHP(4,3) LRAT: \texttt{c VERIFIED} & 0.02\,s & 33\,MiB & \checkmark\\
+Kissat + drat-trim & PHP(4,3) DRAT: \texttt{s VERIFIED} & 0.08\,s & 62\,MiB & \checkmark\\
+Z3 (CLI) & \texttt{unsat} & 0.01\,s & 27\,MiB & \checkmark\\
+Lean~4.33.1 (WSL) & zero-\texttt{sorry} theorem, exit 0 & 0.36\,s & 476\,MiB & \checkmark\\
+fpylll & 40-dim $q$-ary BKZ-20: $\|b_0\|=164.44$ & 0.31\,s & 34\,MiB & \checkmark\\
+flatter & same lattice reduced, $\|b_0\|=192.96$ & 0.53\,s & 33\,MiB & \checkmark\\
+msolve & dyadic boxes $[\pm\ldots/2^{128},\pm\ldots/2^{127}]$ around $\pm\sqrt2$ & 0.01\,s & 8\,MiB & \checkmark\\
+GMP-ECM & factor \texttt{193707721} of $2^{67}-1$ & 0.03\,s & 3\,MiB & \checkmark\\
+sdpa-multiprecision & import and solver initialisation & 0.68\,s & 61\,MiB & \checkmark\\
+Sollya & \texttt{infnorm} in $[5.46667590\ldots,5.46668593\ldots]\cdot10^{-4}$ & 0.02\,s & 11\,MiB & \checkmark\\
+Gappa & $|y-x\cdot x|\in[0,2^{-52}]$ & 0.00\,s & 5\,MiB & \checkmark\\
+RoundingSat$\to$VeriPB$\to$CakePB & \texttt{s VERIFIED UNSATISFIABLE} (both checkers) & 0.01\,s & 10\,MiB & \checkmark\\
+Exact (AGPL) & import & 0.02\,s & 12\,MiB & \checkmark\\
+SMS (pysms) & \texttt{Number of graphs: 38} & 0.06\,s & 13\,MiB & \checkmark\\
+Glasgow clique/subgraph & \texttt{omega = 2}; $C_5\hookrightarrow$ Petersen \texttt{status = true} & 0.01\,s & 5\,MiB & \checkmark\\
+BreakID & \texttt{p cnf 24 63} & 0.01\,s & 5\,MiB & \checkmark\\
+SBVA & \texttt{p cnf 24 41} & 0.01\,s & 5\,MiB & \checkmark\\
+CAQE & exit codes 10 (SAT) and 20 (UNSAT) as expected & 0.00\,s & 5\,MiB & \checkmark\\
+FriCAS & $(-n-2)f(n+1)+(4n+2)f(n)=0,\ f(0)=1$ & 0.24\,s & 58\,MiB & \checkmark\\
+ore\_algebra & \texttt{(-n - 2)*Sn + 4*n + 2} & 1.46\,s & 157\,MiB & \checkmark\\
+LeanCert SDK & import, version 2.3.0 & 0.79\,s & 52\,MiB & \checkmark\\
+\end{longtable}
+\endgroup
+
+The 39 entries cover every \tierA{}-1 frontier tool except \tool{nanoda\_lib}, and every core engine except
+the Windows-only Wolfram Engine and the SciPy-stack audit. The tests not repeated here are the 17 Julia tests
+(peak RSS per environment in Table~\ref{tab:tierb}), the Wolfram Engine and SciPy-stack audits on Windows, and
+\tool{nanoda\_lib}, which is exercised at scale in Section~\ref{sec:caseA}; the Windows Lean~4.33.1 kernel
+re-built both examples of Section~\ref{sec:cases} in 30\,s per module (Section~\ref{sec:repro}).
+
+%======================================================================
+\section{Portable Cross-Agent Skills Architecture}
+\label{sec:skills}
+%======================================================================
+
+\subsection{Why skills rather than prompts}
+
+A 63-tool stack is only as good as the discipline of the agents that use it. In early experiments we
+distributed operational rules as long system prompts. This failed in three ways: prompts drifted between
+agent harnesses; they consumed most of the context window before any mathematics was done; and they
+mixed rarely needed recipes (\texttt{lakefile.toml} ordering, VeriPB command lines) with always-needed rules
+(the 2\,GB cap, the axiom gate). We therefore re-packaged the knowledge as two \emph{agent skills} in the
+open Agent Skills format~\cite{agentskills}, which several agent harnesses load natively.
+
+\subsection{Progressive disclosure}
+
+A skill is a directory with a \texttt{SKILL.md} file whose YAML front matter contains a \texttt{name} and a
+trigger-oriented \texttt{description}, optionally a \texttt{license} and \texttt{compatibility} field,
+followed by a Markdown body and optional \texttt{references/} and \texttt{scripts/} sub-directories. Loading
+is staged (Figure~\ref{fig:disclosure}):
+\begin{enumerate}[leftmargin=*,itemsep=1pt]
+  \item \textbf{Metadata} (about 100 tokens per skill) is always in context, so the agent knows \emph{when}
+        the skill applies (``proving sharp analytic bounds'', ``certifying 0-1/MIP/Ramsey bounds'').
+  \item \textbf{Body} (a few thousand tokens) is loaded when the description matches: non-negotiable
+        rules, the lane decision tree and the blacklist.
+  \item \textbf{References and scripts} are loaded or executed only on demand: exact CLI recipes and the
+        deterministic verification runner.
+\end{enumerate}
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[font=\footnotesize, node distance=4mm,
+  box/.style={draw, rounded corners=2pt, align=left, inner sep=4pt, text width=11.6cm}]
+\node[box, fill=blue!4] (m) {\textbf{Level 1 -- metadata (always loaded).} \texttt{name: certified-math-stack};
+  \texttt{description: Orchestrates a dual-verified computer-assisted proof \ldots{} Use when proving sharp
+  analytic or geometric bounds \ldots{} Do NOT use for casual unverified floating-point plotting.}};
+\node[box, fill=blue!8, below=of m] (b) {\textbf{Level 2 -- body (loaded on trigger).} Environment and memory rules;
+  Lean toolchain split and axiom gate; licence air-gap; lanes A--F (discovery $\to$ bridge $\to$ $E_1$/$E_2$);
+  hard blacklist.};
+\node[box, fill=blue!12, below=of b] (r) {\textbf{Level 3 -- on demand.} \texttt{references/cli-and-lakefile-recipes.md};
+  \texttt{scripts/audit\_dual\_verify.sh \{run-wsl | pb | lean\}}.};
+\draw[-{Stealth}, thick] (m) -- (b); \draw[-{Stealth}, thick] (b) -- (r);
+\end{tikzpicture}
+\caption{Progressive disclosure in the \texttt{certified-math-stack} skill.}
+\label{fig:disclosure}
+\end{figure}
+
+\subsection{The \texttt{certified-math-stack} skill}
+
+The body encodes four non-negotiable rule groups (memory and hygiene; \tierB/\tierC{} escalation; Lean
+toolchain split between v4.33.1 and v4.36.0 with the axiom gate; licence air-gap) and a six-lane decision
+tree mirroring Table~\ref{tab:routing}: (A) sharp analytic, packing and Tur\'an constants; (B) 0-1
+combinatorics, cliques and open MIPLIB instances; (C) isomorphism-rich graph and matroid non-existence;
+(D) real algebraic systems, transcendental inequalities and Lean proof engineering; (E) infinite-dimensional
+ODE/PDE and spectral problems; (F) sequences, symbolic sums and primality. Each lane names a discovery
+step, an exact bridge and two verification engines. Two operational rules deserve mention because agents
+violated them repeatedly before they were written down: in \texttt{lakefile.toml}, LeanHammer~\cite{leanhammer}
+must be declared \emph{before} Mathlib to avoid a full Mathlib rebuild; and any use of
+\texttt{native\_decide} or reflection must be disclosed as a dependency on \texttt{Lean.ofReduceBool} or
+replaced by a kernel-only mode such as LeanCert's \texttt{(trust := kernel)}~\cite{leancert}.
+
+\subsection{The \texttt{math-reasoning-trace-methodology} skill}
+
+The second skill operationalises proof-discovery tactics distilled from a forensic reading of published
+research-level reasoning traces~\cite{openaimathtraces}. It is organised in phases: (0) bi-directional
+triage with a five-minute computational falsification sweep before any long proof attempt; (1) a
+``too-strong-result'' gate that tests every intermediate lemma against impossible consequences and known
+extremisers; (2) structural decompositions that preserve signed cancellation; (3) a representation-pivot
+matrix; (4) an explicit parameter-dependency DAG with a tower-blow-up detector; and (5) an eight-point
+post-draft adversarial gap audit (hypothesis match of cited theorems, non-commutativity, conditioning
+integrity, limit order, growth rates, degeneracy, implication versus equivalence, and the machine-checked
+closure gate). The skill states explicitly that reasoning traces are discovery engines and never proof
+certificates; prose self-audit cannot promote a claim above Tier~3.
+
+\subsection{The deterministic dual-verification runner}
+
+\texttt{scripts/audit\_dual\_verify.sh} is a single Bash script with three sub-commands:
+\begin{description}[leftmargin=*,itemsep=1pt]
+  \item[\texttt{run-wsl <cmd>}] runs an untrusted solver under a memory guard. Because Linux ignores
+        \texttt{RLIMIT\_RSS}, the public version enforces the cap with a cgroup-v2 \texttt{MemoryMax} scope via
+        \texttt{systemd-run --user} when available, falling back to an address-space limit
+        (\texttt{prlimit --as}); the original version relied on \texttt{--rss}, which is a no-op on modern kernels.
+  \item[\texttt{pb <instance.opb> <raw.pbp>}] elaborates a solver proof log with VeriPB and re-checks the
+        kernel proof with the HOL4/CakeML-verified CakePB ($E_1$), then prints the exact \texttt{veripb\_reflect}
+        command for the Lean~4 checker ($E_2$).
+  \item[\texttt{lean <dir> [module] [--allow-native-decide]}] builds a Lake target, exports it with
+        \tool{lean4export} and re-checks every declaration in \tool{nanoda\_lib} with
+        \texttt{unpermitted\_axiom\_hard\_error: true}. The permitted-axiom list is
+        $\{\texttt{propext},\texttt{Classical.choice},\texttt{Quot.sound}\}$ unless reflection is explicitly allowed.
+\end{description}
+The \tool{nanoda\_lib} configuration it generates is shown in Listing~\ref{lst:nanoda}.
+
+\begin{lstlisting}[caption={\tool{nanoda\_lib} configuration emitted by \texttt{audit\_dual\_verify.sh lean}.}, label={lst:nanoda}]
+{
+  "export_file_path": "<tmp>/export.ndjson",
+  "use_stdin": false,
+  "num_threads": 2,
+  "stack_size_bytes": 33554432,
+  "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "unpermitted_axiom_hard_error": true,
+  "nat_extension": true,
+  "string_extension": true
+}
+\end{lstlisting}
+
+\subsection{Cross-agent portability}
+
+The same two skill directories were loaded unchanged by different agent harnesses and model families in
+our fleet (command-line coding agents, IDE agents and autonomous background workers). Three design choices
+made this possible: the skills contain no harness-specific tool names; all paths are relative to the skill
+directory or to \texttt{\$HOME}; and every command that mutates state is idempotent and confined to a
+user-space root. The public copies were additionally sanitised of every machine-specific path and
+credential (Section~\ref{sec:repro}).
+
+%======================================================================
+\section{Real-World Discovery and Hostile-Referee Case Studies}
+\label{sec:cases}
+%======================================================================
+
+The four case studies below were produced with the stack during December 2026. Cases~A and~B ship as
+kernel-checked Lean files in the companion repository; Cases~C and~D are reported from the audit records.
+
+\subsection{Case A: a Fermat--Hesse elliptic curve abelian variety in Mathlib}
+\label{sec:caseA}
+
+\paragraph{Problem.} The open-problem registry \tool{open-math-agents}~\cite{openmathagents} formalises
+MathOverflow question 389948 on the generic rank of the proper pushforward of the trivial line
+bundle~\cite{mo389948}. Its Lean statement \texttt{OMA.S\_mo\_389948.main} has two clauses; the registry
+documented the first---exhibiting a positive-dimensional abelian variety over a field inside
+Mathlib---as the blocker, noting that Mathlib had elliptic curves only as point-wise Weierstrass data with
+no group scheme.
+
+\paragraph{Construction.} Over $K=\overline{\mathbb{Q}}$ we take the smooth projective Fermat--Hesse cubic
+\[
+  E=\operatorname{Proj}\bigl(K[X,Y,Z]/(X^3+Y^3+Z^3)\bigr),
+\]
+prove irreducibility of $X^3+Y^3+Z^3$ (via $Y^3+Z^3=(Y+Z)(Y^2-YZ+Z^2)$ and an Eisenstein-type argument),
+and obtain integrality, geometric integrality, properness, surjectivity and flatness over
+$\operatorname{Spec}K$. The group law uses a \emph{complete system of two addition laws} in the sense of
+Bosma and Lenstra~\cite{bosma1995complete}, in the Hessian form familiar from
+cryptography~\cite{joye2001hessian,bernstein2015twisted}:
+\begin{align*}
+A_1(P,Q) &= \bigl(y_1^2x_2z_2-x_1z_1y_2^2,\;\; x_1^2y_2z_2-y_1z_1x_2^2,\;\; z_1^2x_2y_2-x_1y_1z_2^2\bigr),\\
+A_2(P,Q) &= \tau^{-1}\bigl(A_1(\tau P,Q)\bigr),\qquad \tau(x,y,z)=(y,z,x).
+\end{align*}
+Both are bihomogeneous of bidegree $(2,2)$, map $E\times_K E$ to $E$, agree projectively where both are
+non-zero, and never vanish simultaneously on $E\times_K E$ over an integral domain with $3\neq0$. Gluing
+them over the $54=9\times2\times3$ affine charts gives a morphism $\mu:E\times_K E\to E$ with identity
+$O=[1:-1:0]$ and inverse $[X:Y:Z]\mapsto[Y:X:Z]$; the monoid and group axioms in \texttt{Over (Spec K)} are
+discharged by polynomial identities and dense-open extension. Smoothness is then derived non-circularly from
+the group structure (Mathlib's \texttt{smooth\_of\_grpObj}), and $0<\dim E$ from an explicit chain
+$\{O\}\subsetneq E$ of irreducible closed sets. Clause~1 follows with $f:E\to\operatorname{Spec}K$; clause~2
+follows from the bundled degree and rank fields of the statement.
+
+\paragraph{Verification.} The 4{,}393-line proof compiles under the registry's exact CI flags
+(\texttt{-D autoImplicit=false \ldots{} -D maxHeartbeats=200000}) with zero errors, zero warnings, zero
+\texttt{sorry}/\texttt{admit}/\texttt{native\_decide}, and \texttt{\#print axioms} reports exactly
+\texttt{[propext, Classical.choice, Quot.sound]}; the registry's own guard and linter pass. The
+upstream statement file is byte-identical to the registry's (SHA-256 match). All curve-closure,
+proportionality, chart-cover, identity, inverse and associativity identities were additionally
+cross-checked in two computer algebra systems (Wolfram Engine 13/13 checks; SymPy exact cofactors).
+
+\paragraph{Second kernel, and its honest scope.} Exporting the \emph{full} transitive closure of the scheme
+proof (all of the Mathlib algebraic geometry it imports) exceeds the 2\,GB workstation budget for
+\tool{lean4export}/\tool{nanoda\_lib}. We therefore isolated the complete algebraic engine---the twelve
+polynomial and integral-domain theorems that the scheme-level proof relies on---in a zero-Mathlib module
+(\texttt{HesseGroupLawKernelCore.lean}, 260 lines, Lean core \texttt{Init} plus
+\texttt{Lean.Grind.CommRing}) and re-checked it in \tool{nanoda\_lib}~0.4.33 with
+\texttt{unpermitted\_axiom\_hard\_error: true}: 2{,}482 declarations, no errors, 2.68\,s, 98.4\,MB peak RSS
+(Table~\ref{tab:nanoda}). The scheme-theoretic glue is checked by the Lean kernel only.
+
+\paragraph{Tier.} Relative to the registry's formal statement, the result is Tier~1 (zero \texttt{sorry},
+standard axioms, verbatim upstream statement). Its fidelity to the informal MathOverflow question is a
+property of the registry's formalisation, which we did not alter; the zero-shared-code kernel re-check
+covers the algebraic core, not the full Mathlib closure.
+
+\subsection{Case B: a pure-kernel certificate for a Heilbronn-triangle bound}
+\label{sec:caseB}
+
+\paragraph{Problem.} Constant 103a of the \tool{teorth/optimizationproblems} catalogue~\cite{teorth2026opt}
+records the best known saving exponent in the Heilbronn triangle problem (cf.~\cite{komlos1982heilbronn,cohen2023heilbronn}).
+An agent-found 186-position double-scalar-vanishing design ($H=185$) within the published algebraic
+framework for this constant yields $C_{103a}\ge 1/5558$, improving the catalogue's previous entry $1/5618$
+by $15/7806211$.
+
+\paragraph{What is formalised.} The framework reduces the bound to five finite algebraic facts about the
+design and an exact scale computation. \texttt{TeorthC103aHeilbronnWR.lean} (676 lines, zero Mathlib, zero
+\texttt{sorry}, zero \texttt{native\_decide}) proves all of them in the Lean kernel:
+\begin{description}[leftmargin=*,itemsep=1pt]
+  \item[F1] degree ceilings $\le 99$, $[6,178]$ and $\le 85$ for the three rows over all active index triples;
+  \item[F2] a unit pivot at degree~0;
+  \item[F3] control exclusion $99+85<H=185$;
+  \item[F4] unique decoding: for bounded non-negative integers,
+        $36\,c+1\cdot(b_1{+}b_2{+}b_3)+6\,(e_1{+}e_2{+}e_3)+6=185 \iff c=4,\ \sum b=5,\ \sum e=5$;
+  \item[F5] a Levi-Civita identity and a \emph{universal} determinant identity, valid in every commutative
+        ring (hence in every cubic extension $\mathbb{F}_{r^3}/\mathbb{F}_r$), equating the relevant
+        multilinear contraction with $1728\cdot V_0V_1V_2$ (products of $3\times3$ Vandermonde
+        determinants), together with $\gcd(1728,r)=1$ for every $r$ coprime to~6;
+\end{description}
+plus the scale arithmetic (\texttt{positions} $=186$, $\alpha_0=11115$, $5558<5618$,
+$(5618-5558)\cdot7806211=15\cdot5558\cdot5618$). The master theorem
+\texttt{C\_103a\_world\_record\_certified} packages F1--F5 and the arithmetic as one conjunction.
+
+\paragraph{Verification and tier.} The module compiles in 9.2\,s; \texttt{\#print axioms} reports a subset of
+the three standard axioms for every theorem (several need only \texttt{propext}); and \tool{nanoda\_lib}
+re-checks the \emph{entire} module: 1{,}946 declarations, no errors, 0.88\,s, 29.5\,MB. Per the standard of
+Table~\ref{tab:tiers}, the Lean artifact is a \textbf{Tier~2} certificate: it machine-checks every finite
+hypothesis the framework needs, while the analytic reduction from these hypotheses to the geometric
+statement about triangles is imported from the literature and is not formalised. We regard making this
+distinction explicit as part of the contribution.
+
+\begin{table}[ht]
+\centering\small
+\caption{Dual-kernel receipts for the two shipped Lean examples (Lean~4.33.1 C++ kernel and \tool{nanoda\_lib}~0.4.33 Rust kernel).}
+\label{tab:nanoda}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+\textbf{Module} & \textbf{Lines} & \textbf{Decls (NDJSON)} & \textbf{NDJSON size} & \textbf{nanoda time} & \textbf{Peak RSS}\\
+\midrule
+\texttt{HesseGroupLawKernelCore} & 260 & 2{,}482 & 10.07\,MB & 2.68\,s & 98.4\,MB\\
+\texttt{TeorthC103aHeilbronnWR}  & 676 & 1{,}946 & 6.95\,MB & 0.88\,s & 29.5\,MB\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Case C: $10.25\times$ exact compaction of a rational certificate}
+\label{sec:caseC}
+
+\paragraph{Problem.} An upper-bound certificate for catalogue constant 18a,
+$C_{18a}\le 99717541/20000000\approx4.98587705$ (exact value of the certified bound
+$4.985877048146\ldots$), consisted of 405{,}818 rational multipliers over a catalogue of 4{,}540 rows. As
+first emitted by a floating-point-to-rational rounding pass, its plain JSON was 169{,}690{,}221 bytes
+(161.8\,MiB) with denominators of up to 931 digits---far above the 50\,MiB per-file limit of public Git
+hosting, and slow to check.
+
+\paragraph{Exact tight-peeling.} The fix exploits the structure of the dual certificate. Write the certificate
+as $\lambda\in\mathbb{Q}^m_{\ge0}$ with $A^{\!\top}\lambda=c$ exactly. Rows that are \emph{tight} at the
+numerical optimum typically have small integer (often $\pm1$) coefficients.
+
+\begin{definition}[Peel-and-round]
+Let $P$ index a set of tight rows such that $A_P^{\!\top}$ has full column rank on its support, found by exact
+reduced row echelon form over $\mathbb{Q}$ (FLINT \texttt{fmpq\_mat}). Round the remaining multipliers
+$\hat\lambda_N$ to $\tilde\lambda_N\in10^{-k}\mathbb{Z}_{\ge0}$ (we used $k\in[12,20]$), mixed by a small
+convex combination with a strictly feasible interior point to obtain uniform slack; then solve
+$A_P^{\!\top}\lambda_P=c-A_N^{\!\top}\tilde\lambda_N$ \emph{exactly}.
+\end{definition}
+
+\begin{remark}
+By Cramer's rule, every entry of $\lambda_P$ has denominator dividing $10^k\det(B)$ for a square
+non-singular submatrix $B$ of $A_P$; for $\pm1$ matrices Hadamard's bound controls $\det(B)$, which explains
+the collapse from 931-digit to 38--45-digit denominators. Non-negativity of $\lambda_P$ is preserved as long
+as the rounding perturbation, mapped through $B^{-1}$, stays below the uniform slack; residual negative
+entropy coordinates were cancelled exactly using permitted unit rows.
+\end{remark}
+
+\paragraph{Result.} The re-encoded certificate is 16{,}557{,}859 bytes (15.79\,MiB), a $10.25\times$ reduction,
+with maximum denominators of 38 digits (branch blocks) and 45 digits (step blocks). The claimed bound and all
+551 capacity constraints are unchanged, and \emph{both shipped verifiers were not modified by a single byte}.
+An independent clean-room engine replayed 112/112 branch blocks and 29/29 sampled step blocks through the
+unmodified upstream (MIT-licensed) checker with zero failures and maximum ratio
+$0.9999975037<1$.
+
+\subsection{Case D: an empirical taxonomy of verifier exploits caught by hostile referees}
+\label{sec:caseD}
+
+\paragraph{Setting.} Each batch of world-record claims produced by a hunter agent ships a certificate, a
+Python verifier ($E_1$) and a Julia verifier ($E_2$), written by LLMs from a common specification. Before any
+public release, an independent \emph{hostile referee} agent---with a different model, no write access to the
+deliverable, and an explicit mandate to forge---audits the package in seven stages: static hygiene and
+hash pinning; an overflow audit of every integer, shift and type conversion; 80 NIST FIPS~180-4 SHA-256
+vectors against each engine's built-in hash; live ground truth against the upstream catalogue and its open
+pull requests; three-way cross-OS replay with bit-identical output; an independent clean-room mathematical
+engine ($E_3$); and dozens of hostile command-line tamper probes. Table~\ref{tab:exploits} lists the nine
+defects found by referees \#33 and \#40 on two batches (eight world-record claims).
+
+\begingroup
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}p{1.25cm}p{2.4cm}p{1.2cm}p{6.3cm}p{3.6cm}@{}}
+\caption{Verifier exploits caught by hostile referees \#33 and \#40. ``rc=0'' means the verifier printed a
+success verdict and exited with status~0 on a tampered certificate.}\label{tab:exploits}\\
+\toprule
+\textbf{ID} & \textbf{Class} & \textbf{Engines} & \textbf{Mechanism and live proof of concept} & \textbf{Outcome}\\
+\midrule\endfirsthead
+\toprule
+\textbf{ID} & \textbf{Class} & \textbf{Engines} & \textbf{Mechanism and live proof of concept} & \textbf{Outcome}\\
+\midrule\endhead
+\bottomrule\endfoot
+R33-B1 & Imported-theorem misstatement & $E_1$+$E_2$ & The bridge quoted a published void bound as $1-b$ instead of the proved $1/(1+b)=1-b/(1+b)$, an overstatement of $b^2/(1+b)\approx2.55\cdot10^{-18}$. A claim strictly inside $(b/(1+b),b]$ was accepted. & rc=0 on both: \textbf{unproven bound accepted} (real claim was below $b/(1+b)$, hence sound).\\
+R33-B2 & Fixed-width wraparound & $E_2$ & Uncapped dual-weight targets summed in \texttt{Int64}: $1000\cdot2^{54}\equiv-24\cdot2^{54}\pmod{2^{64}}$. $E_1$ (Python big integers) rejected. & rc=0 on $E_2$: \textbf{$50\times$ forged world record}.\\
+R33-B3 & Unchecked shift & $E_2$ & \texttt{loss\_per\_v << 2} wrapped in \texttt{Int64} (found in Pass~2, after B1/B2 were fixed). & rc=0 on $E_2$: \textbf{$440\times$ forged world record}.\\
+R40-B1 & Unpinned parameter & $E_1$+$E_2$ & The modulus cutoff was read from an unhashed parameter instead of the SHA-pinned schedule ($13100$). Lowering it to $13091$ silently skipped nine moduli. & rc=0 on both, bit-identical output: \textbf{forged $C_{90a}\le13078$} (arbitrarily lower possible).\\
+R40-B2 & Shift/multiply overflow & $E_1$ vs $E_2$ & Unchecked \texttt{tilt\_scale\_bits}$=65$ overflowed \texttt{UInt128} in $E_2$; negative shifts crashed both engines with raw tracebacks. & Cross-engine divergence; 1--1.1\,kB stderr tracebacks.\\
+R40-B3 & Fixed-width wraparound & $E_2$ & $\delta=8\cdot2^{48}+9$: $\delta\cdot2^{80}\equiv9\cdot2^{80}\pmod{2^{128}}$, so the quadtree checked only $|d|\le9$, skipping $(9,10]$, while another check was inflated past its threshold. & rc=0 on $E_2$; honest $\delta=9$ correctly rejected by both.\\
+R40-B4 & Unchecked shift (hardening) & $E_2$ & \texttt{Int128(x) << shift} and silent truncation in fixed-point helpers. & Not exploitable (caught downstream), but violates the zero-wraparound invariant.\\
+R40-B5 & Coverage gap & $E_1$+$E_2$ & Convolution envelopes reach $2^{44}3^9\cdot24\cdot16\approx1.33\cdot10^{20}\in(2^{66},2^{67})$, but verification stopped at $2^{60}$. $E_3$ showed the uncovered maxima are $\approx5.85\cdot10^{-3}\ll0.157$. & Formal gap (bound true); fixed by $E_{\max}=69$.\\
+R40-B6 & Parameter disconnect; parser robustness & $E_1$+$E_2$ & A split constant was parameterised in one place and hard-coded as \texttt{"419/10"} in two constraint blocks; \texttt{k\_split}$=-1000$ passed both engines with all 24 built-in negative controls. Deeply nested JSON crashed $E_1$ with a 1.5\,kB \texttt{RecursionError}. & rc=0 on both (tamper bypass, no smaller bound forgeable); stderr traceback.\\
+\end{longtable}
+\endgroup
+
+\paragraph{Observations.} Six of the nine defects yielded exit-code-zero acceptance of a tampered certificate,
+four of them of a strictly unproven bound. In every case the independent clean-room engine $E_3$
+confirmed that the \emph{submitted} mathematical claim was nevertheless true: the failures were in the
+verifiers, not in the mathematics. Two lessons stand out.
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+  \item \textbf{Zero shared code is necessary but not sufficient.} Four defects (B1 of \#33; B1, B5, B6 of
+        \#40) affected \emph{both} engines. They are \emph{common-mode} failures: both engines were faithful
+        implementations of the same flawed reading of the specification. Engine diversity must extend to the
+        \emph{specification}---pinning every parameter in the hashed certificate and quoting imported
+        theorems verbatim with a hash of their source.
+  \item \textbf{The Python/Julia asymmetry is systematic.} All four fixed-width defects (\#33 B2, B3; \#40 B3,
+        B4) lived in the Julia engine, where LLM-generated code reaches for \texttt{Int64}/\texttt{Int128} for
+        speed, while the Python twin used arbitrary-precision integers. Differential fuzzing of $E_1$ against
+        $E_2$ with boundary-sized inputs would have exposed three of them immediately.
+\end{enumerate}
+
+\paragraph{Countermeasures now enforced by the skills.} (i)~Every parameter that influences coverage is
+re-derived from the hashed certificate and compared, never read from free input. (ii)~$E_2$ engines use
+\texttt{BigInt} or checked arithmetic unless a range bound is proved and asserted at parse time.
+(iii)~Each verifier asserts that its certified domain contains the domain demanded by the theorem.
+(iv)~Imported theorems are quoted verbatim, with source hash, in the certificate. (v)~Built-in negative
+controls mutate \emph{each} parameter, including toward weaker-looking values. (vi)~Parsers enforce a nesting
+depth limit and a catch-all handler with an empty standard error stream. (vii)~A hostile referee pass is
+mandatory before publication, and its proofs of concept become permanent regression tests. After the
+fixes, referee \#33's third pass found all six of its findings closed and all exploits cleanly rejected
+(exit status~1, empty standard error) on both engines. Referee \#40's six defects were returned for
+remediation; the affected verifiers are withheld from every public release until a second-pass re-audit
+passes.
+
+%======================================================================
+\section{Reproducibility and Open Artifacts}
+\label{sec:repro}
+%======================================================================
+
+\subsection{The companion repository}
+
+All public artifacts are released in the repository \tool{stjordanis/certified-math-stack}~\cite{certifiedmathstack}
+(tag \texttt{v1.0}), licensed under Apache-2.0:
+\begin{lstlisting}[caption={Repository layout (release v1.0).}]
+certified-math-stack/
+  README.md  LICENSE  CITATION.cff  SHA256SUMS.txt  .gitattributes  .gitignore
+  .github/workflows/verify_integrity.yml
+  skills/certified-math-stack/{SKILL.md, references/cli-and-lakefile-recipes.md,
+                              scripts/audit_dual_verify.sh}
+  skills/math-reasoning-trace-methodology/SKILL.md
+  docs/TOOLBOX_INVENTORY_63_TOOLS.md
+  docs/FRONTIER_CERTIFIED_MATH_SOFTWARE_SURVEY.md
+  examples/lean4_nanoda_certified/{HesseGroupLawKernelCore.lean, TeorthC103aHeilbronnWR.lean,
+                                   AxiomAudit.lean, lakefile.toml, lean-toolchain, README.md}
+  paper/{paper11_frontier_certified_math_stack.tex, references.bib, *.pdf, README.md}
+  tools/{zero_leak_scan.py, check_axioms.py, verify_sha256sums.py}
+\end{lstlisting}
+
+The two Lean files are byte-identical to the versions verified in Section~\ref{sec:cases}; their SHA-256
+digests begin \texttt{4319b2d2\ldots} (Hesse core) and \texttt{8929a599\ldots} (Heilbronn certificate), and
+are listed in full in \texttt{SHA256SUMS.txt}.
+
+\subsection{Re-verification on a clean checkout}
+
+For this paper the examples were rebuilt from the repository on a Windows host with
+Lean~4.33.1 (\texttt{lake build}: 30\,s per module) and audited with \texttt{lake env lean AxiomAudit.lean};
+all 22 audited theorems depend only on a subset of \texttt{[propext, Classical.choice, Quot.sound]}, and
+\texttt{tools/check\_axioms.py} rejects any occurrence of \texttt{sorryAx}, \texttt{Lean.ofReduceBool} or
+\texttt{Lean.trustCompiler}. The GitHub Actions workflow repeats four checks on every push: (1) SHA-256
+manifest verification; (2) the zero-leak scan; (3) a 45\,MiB per-file size gate and shell-script syntax and
+lint checks; and (4) installation of Lean~4.33.1 with \tool{elan}, \texttt{lake build} of both examples and the
+axiom audit. The \tool{nanoda\_lib} re-check is reproduced with \texttt{audit\_dual\_verify.sh lean} on a
+workstation (it requires a \tool{lean4export} build matching the toolchain); its receipts are in
+Table~\ref{tab:nanoda}.
+
+\subsection{Zero-leak publication audit}
+
+Agent fleets accumulate machine-specific context: absolute paths, user names, internal host addresses and
+the names of private repositories. Before release, every file in the repository---and the text layer of
+this paper's PDF extracted with \tool{pdftotext}---was scanned for (i)~absolute Windows and WSL paths,
+(ii)~private-network addresses, (iii)~e-mail addresses other than the author's institutional address,
+(iv)~credential and key patterns, and (v)~a private deny-list of internal project names kept outside the
+repository. The public scanner \texttt{tools/zero\_leak\_scan.py} implements (i)--(iv) and accepts the
+private deny-list through a command-line option, so that the deny-list itself is never published. The
+release passed with zero findings.
+
+\subsection{Threats to validity}
+
+\begin{itemize}[leftmargin=*,itemsep=1pt]
+  \item \textbf{Single-run timings.} Runtimes are single measurements on one workstation and include process
+        start-up; they are not benchmarks.
+  \item \textbf{Inventory drift.} Versions in Tables~\ref{tab:core}--\ref{tab:tierb} reflect December 2026; the
+        live re-run (Table~\ref{tab:live}) showed that even a fresh inventory can hide an environment defect.
+  \item \textbf{Kernel coverage.} The Rust re-check of Case~A covers the algebraic core only; the full Mathlib
+        closure is checked by one kernel.
+  \item \textbf{Imported mathematics.} Case~B certifies finite hypotheses of a published framework; the
+        reduction itself is not formalised.
+  \item \textbf{Referee sample.} The exploit taxonomy is drawn from two referee campaigns on eight claims; it
+        indicates failure classes, not their frequencies.
+\end{itemize}
+
+%======================================================================
+\section{Conclusion and Outlook}
+\label{sec:conclusion}
+%======================================================================
+
+LLM agents have made the \emph{discovery} side of computer-assisted mathematics cheap. The bottleneck has
+moved to \emph{verification}, and specifically to the gap between a green exit status and a mathematical
+fact. Our experience suggests three design rules for closing it: route every claim through an exact
+certificate and two engines with zero shared code; treat the specification---every parameter and every
+imported theorem---as part of the trusted base and pin it cryptographically; and institutionalise hostile
+review whose proofs of concept become regression tests. Packaging these rules as portable skills, rather
+than as prompts, made them survive across agent harnesses and model families.
+
+Natural next steps are: extending the Rust kernel re-check to full Mathlib closures on high-memory hardware;
+a third Lean-independent checker for reflection-heavy proofs; automated differential fuzzing between
+$E_1$ and $E_2$; and formalising the analytic reduction behind Case~B so that the certificate can be promoted
+to Tier~1.
+
+\section*{Acknowledgements}
+The author thanks the maintainers of every open-source tool listed in Section~\ref{sec:bench}, and the
+curators of the public problem registries used in Section~\ref{sec:cases}. Large language models were used
+as research assistants for discovery, code generation and hostile review, under the verification protocol
+described in this paper; all claims were checked by the machine verifiers reported here, and the author
+takes full responsibility for the content.
+
+\section*{Data and code availability}
+Skills, inventory, survey, Lean examples, verification scripts and the \LaTeX{} sources of this paper are
+available at \url{https://github.com/stjordanis/certified-math-stack} (release \texttt{v1.0}) under the
+Apache-2.0 licence, with a \texttt{SHA256SUMS.txt} manifest.
+
+\bibliographystyle{plain}
+\bibliography{references}
+
+\appendix
+
+%======================================================================
+\section{Skill front matter}
+\label{app:frontmatter}
+%======================================================================
+
+\begin{lstlisting}[caption={Front matter of \texttt{skills/certified-math-stack/SKILL.md} (description abridged).}]
+---
+name: certified-math-stack
+description: Orchestrates a dual-verified computer-assisted proof (CAP), automated
+  theorem proving, exact optimization, and Lean 4 (v4.33.1 and v4.36.0) math research
+  stack across WSL2 (<= 2 GB RAM, zero sudo), Julia/Colab High-RAM, and Slurm HPC.
+  Use when proving sharp analytic or geometric bounds, formalizing or reducing open
+  conjectures, certifying 0-1/MIP/Ramsey/clique/graph bounds, isolating real algebraic
+  roots, guessing D-finite/WZ identities, or validating ODE/PDE/spectral enclosures.
+  Do NOT use for casual unverified floating-point plotting or general web engineering.
+license: Apache-2.0
+compatibility: WSL2 Ubuntu 24.04 (<= 2 GB RAM per job, zero sudo), Python 3.11+,
+  Julia 1.12+, Lean 4 (elan/lake), Colab High-RAM, Slurm HPC
+---
+\end{lstlisting}
+
+\begin{lstlisting}[caption={Front matter of \texttt{skills/math-reasoning-trace-methodology/SKILL.md} (description abridged).}]
+---
+name: math-reasoning-trace-methodology
+description: Use when attacking open mathematical conjectures, designing proof
+  architectures, improving extremal constants, formalizing proofs in Lean 4, or
+  verifying optimization bounds (MIPLIB, SCIP, VIPR). Operationalizes concrete
+  discovery, early falsification, multi-lens pivoting, parameter-order discipline,
+  bottleneck tightening, and post-draft gap-auditing tactics ...
+license: Apache-2.0
+---
+\end{lstlisting}
+
+%======================================================================
+\section{Lean excerpts}
+\label{app:lean}
+%======================================================================
+
+\begin{lstlisting}[caption={Fact F4 (unique decoding) from \texttt{TeorthC103aHeilbronnWR.lean}; \texttt{<=} and \texttt{<->} transliterate the Unicode symbols of the source.}]
+theorem fact_F4_unique_decoding
+    (c_sum b1 b2 b3 e1 e2 e3 : Nat)
+    (hc : c_sum <= 8)
+    (hb1 : b1 <= 4) (hb2 : b2 <= 4) (hb3 : b3 <= 2)
+    (he1 : e1 <= 4) (he2 : e2 <= 4) (he3 : e3 <= 2) :
+    S_c * c_sum + S_1 * (b1 + b2 + b3) + S_2 * (e1 + e2 + e3)
+      + (shift1 + shift2 + shift3) = H <->
+    c_sum = T_c /\ b1 + b2 + b3 = T_1 /\ e1 + e2 + e3 = T_2 := by
+  simp only [S_c, S_1, S_2, shift1, shift2, shift3, H, T_c, T_1, T_2]
+  omega
+\end{lstlisting}
+
+\begin{lstlisting}[caption={Exact scale arithmetic from \texttt{TeorthC103aHeilbronnWR.lean} (ASCII transliteration).}]
+theorem world_record_scale_arithmetic :
+    positions = H + 1 /\ alpha0 = 11115 /\ newDenom = 5558 /\
+    oldGup26HDenom = 5618 /\ 2 * newDenom = alpha0 + 1 /\
+    newDenom < oldGup26HDenom /\ oldGup26HDenom - newDenom = 60 /\
+    (oldGup26HDenom - newDenom) * 7806211 = 15 * (newDenom * oldGup26HDenom) /\
+    admissibleDenom = 5559 /\
+    2 * alpha0 * admissibleDenom = alpha0 * (alpha0 + 2) + alpha0 := by
+  simp only [positions, H, alpha0, newDenom, oldGup26HDenom, admissibleDenom]
+  decide
+\end{lstlisting}
+
+\begin{lstlisting}[caption={Hesse addition formula $A_1$ and curve closure from \texttt{HesseGroupLawKernelCore.lean} (ASCII transliteration of subscripts).}]
+def hesseA1 (x1 y1 z1 x2 y2 z2 : R) : R * R * R :=
+  (y1 ^ 2 * x2 * z2 - x1 * z1 * y2 ^ 2,
+   x1 ^ 2 * y2 * z2 - y1 * z1 * x2 ^ 2,
+   z1 ^ 2 * x2 * y2 - x1 * y1 * z2 ^ 2)
+
+theorem hesseA1_on_curve {x1 y1 z1 x2 y2 z2 : R}
+    (h1 : x1 ^ 3 + y1 ^ 3 + z1 ^ 3 = 0) (h2 : x2 ^ 3 + y2 ^ 3 + z2 ^ 3 = 0) :
+    let t := hesseA1 x1 y1 z1 x2 y2 z2
+    t.1 ^ 3 + t.2.1 ^ 3 + t.2.2 ^ 3 = 0 := by
+  dsimp only [hesseA1]
+  grind
+\end{lstlisting}
+
+%======================================================================
+\section{Pre-publication checklist used for this release}
+\label{app:checklist}
+%======================================================================
+
+\begin{enumerate}[leftmargin=*,itemsep=1pt]
+  \item Every Lean file: zero \texttt{sorry}/\texttt{admit}/\texttt{native\_decide}; axiom audit passes;
+        Rust kernel re-check where memory permits.
+  \item Every certificate: two zero-shared-code checkers; every coverage parameter pinned in the hash.
+  \item Every verifier: arbitrary-precision or range-checked arithmetic; negative controls for every
+        parameter; depth-limited parser; empty standard error on rejection.
+  \item Every claim: tier stated; imported results listed.
+  \item Every file: no absolute paths, internal addresses, personal e-mail addresses or credentials;
+        $\le 45$\,MiB; listed in \texttt{SHA256SUMS.txt}.
+  \item Paper: zero \LaTeX{} errors; zero undefined references or citations; \tool{pdftotext} layer scanned.
+\end{enumerate}
+
+\end{document}
