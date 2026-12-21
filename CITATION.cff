@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "Certified Mathematical Breakthroughs Archive (v2.13): 90/90 teorth World Records Across 78 Constants (Hunter Nu Pass-2 WR #87-#90, Ref #40 Pass 2 SOUND_VERIFIED; WR #87 C_36a Live Ahead of 17acb035), 252 Kernel-Verified Lean 4.33.1 Modules (171,260 Lines, 5,589 Decls) + 100 Live CI-Green lefttosolve PRs (88 Merged, Incl. Tier-1 Full Proof PR #329437 mo-389948 & Batch 21), Paper 11 (Frontier Certified Math Stack, 26 pp.), MIPLIB 2017 ns1690781 Exact-Rational Dual Bound WR (-932.685276) & Five MIPLIB 2017 Closures"
+title: "Certified Mathematical Breakthroughs Archive (v2.14): NEW LIVE WR #91 C_83a Wirsing Constant (1,087 Shared Certified Digits, Width 252e-1090, +483 Digits Ahead of 5196f843), 91/91 teorth World Records Across 78 Constants (C_83a, C_36a & C_89a Live), 252 Kernel-Verified Lean 4.33.1 Modules (171,260 Lines, 5,589 Decls) + 101/101 Live CI-Green lefttosolve PRs (88 Merged, Incl. Tier-1 Full Proof PR #329437 mo-389948 & PR #329433 CI Green), Paper 11 (26 pp.), MIPLIB 2017 ns1690781 Exact-Rational Dual Bound WR (-932.685276) & Five MIPLIB 2017 Closures"
 message: "If you use these proofs, certificates, Lean 4 modules, verification scripts, or manuscripts, please cite the archive below."
 type: dataset
 authors:
@@ -8,7 +8,7 @@ authors:
     email: "stjordanis@mail.ntua.gr"
     affiliation: "National Technical University of Athens (NTUA)"
     orcid: "https://orcid.org/0000-0002-1217-5591"
-version: "2.13"
+version: "2.14"
 date-released: "2026-12-21"
 doi: "10.5281/zenodo.25161966"
 url: "https://doi.org/10.5281/zenodo.25161966"
@@ -46,6 +46,8 @@ keywords:
   - Heilbronn triangle problem
   - lefttosolve
   - teorth/optimizationproblems
+  - Wirsing constant
+  - Gauss-Kuzmin-Wirsing operator
   - four-dimensional sphere packing
   - ring loading constant
   - tight alternating knot
@@ -61,33 +63,30 @@ keywords:
 abstract: >-
   Self-contained, cryptographically checksummed archive of independently verified
   mathematical breakthroughs produced at the National Technical University of Athens
-  (NTUA): 90/90 SOUND_VERIFIED teorth/optimizationproblems world records across 78
-  distinct constants (12 held on both sides, 0 retracted across 22 teorth Hostile
-  Referee Suites / 36 Passes; 23 total Suites / 37 Passes including MIPLIB Referee #26),
-  led by NEW Wave-18/19 Hunter Nu Pass-2 WR #87-#90 cleared 4/4 SOUND_VERIFIED by
-  Independent Hostile Soundness Referee #40 Pass 2 (80/80 NIST SHA-256 vectors, 194/194
-  built-in NCs + 158/158 hostile PoC/deep-JSON regressions rejected with 0 B stderr,
-  4/4 3-way cross-OS bit-identical, peak WSL RSS 813.5 MiB), spotlighting Unconditional
-  Tier-1 WR #87 (C_36a Delta_4 <= 126626373/200000000 = 0.633131865) as STILL STRICTLY
-  AHEAD of live teorth/optimizationproblems main 17acb035 (0.633156740353, 0 open PRs)
-  as of 2026-12-21 while honestly disclosing that valid Dec-18 WRs #88-#90 (C_95a,
-  C_22b, C_90a) were superseded on Dec 20 (17acb035); 252 zero-sorry zero-native_decide
-  Lean 4.33.1 modules (171,260 lines, 5,589 proved declarations) adding 3 Tier-1
-  breakthrough closures (Mo389948AbelianPushforward.lean first smooth projective
+  (NTUA): 91/91 historically certified teorth/optimizationproblems world records across
+  78 distinct constants (12 held on both sides, 0 retractions across 23 independent
+  referee suites [22 teorth + MIPLIB Referee #26]), headlined by BRAND-NEW LIVE
+  Unconditional Tier-1 WR #91 C_83a (The Wirsing Constant: 1,087 shared certified
+  decimal digits, width 252 * 10^-1090, beating live main 5196f843 [Tir2026-83a-v2]
+  604 digits by +483 new certified digits and ~6.311 * 10^482x narrower, 0 open PRs;
+  dual zero-float verified on Windows python-flint Arb and Linux/WSL Julia Arblib.jl
+  with 10/10 adversarial negative controls rejected on both engines, peak WSL RSS
+  786.06 MiB) alongside still-live WR #87 C_36a (<= 0.633131865) and WR #65 C_89a
+  (<= 0.030138829) against live main 5196f843 (0 open PRs on all three); 252
+  zero-sorry zero-native_decide Lean 4.33.1 modules (171,260 lines, 5,589 proved
+  declarations, incl. Mo389948AbelianPushforward.lean first smooth projective
   Fermat/Hesse elliptic curve abelian variety group scheme in Mathlib 4.33.1, plus
   Rust nanoda_bin v0.4.33 dual-kernel audited HesseGroupLawKernelCore.lean [2,482 decls]
-  and TeorthC103aHeilbronnWR.lean [1,946 decls, C_103a >= 1/5558]) and Batch 21
-  (#245-#249: mo-67057, mo-271702, oeis-a216063, oeis-a329415, oeis-a217016) + 100 LIVE
-  CI-green lefttosolve2/open-math-agents PRs (101 live submitted PRs #304537..#329437:
-  88 MERGED, 13 open, 0 rejected, incl. Tier-1 full proof PR #329437 mo-389948 Run
-  50725437832 accepted & Batch-21 CI-green PRs #329428-#329431, with #329433
-  oeis-a217016.R1 locally Lean 4.33.1 verified awaiting upstream CI rerun after GitHub
-  Actions startup_failure Run 50691630816; plus queued PR #6 = 102 PR .lean files);
-  NEW Paper 11 (A Dual-Verified 63-Tool Frontier Computer-Assisted Proof Stack and
-  Portable Cross-Agent Skill, 26 pp., PDF + LaTeX + BibTeX, 0 leaks); MIPLIB 2017
-  open-v31 ns1690781 exact-rational dual lower bound WR (-932.6852757600417, 0.31995%
-  gap; global optimality strictly open) and five certified MIPLIB 2017 closures;
-  srg(85,42,20,21) strict-LRAT manifests; 58 whitelisted .jl + 140 hardened Python -O
-  verifiers (106 teorth + 34 MIPLIB); and links to three companion public NTUA GitHub
-  repositories. Builds atop LIVE GitHub v2.12 (3b8560bf, Editorial Referee #42 8/8
-  ACCEPT, CI Run 50357023908 success). Zero proprietary source code is included.
+  and TeorthC103aHeilbronnWR.lean [1,946 decls, C_103a >= 1/5558]) + 101/101 LIVE
+  CI-green lefttosolve2/open-math-agents PRs (88 MERGED, 13 open, 0 rejected, incl.
+  Tier-1 full proof PR #329437 mo-389948 Run 50725437832 accepted & PR #329433
+  oeis-a217016.R1 Run 50739901407 completed/success; plus queued PR #6 = 102 PR .lean
+  files); Paper 11 (A Dual-Verified 63-Tool Frontier Computer-Assisted Proof Stack and
+  Portable Cross-Agent Skill, 26 pp., PDF + LaTeX + BibTeX, 0 leaks) + 10 prior papers
+  and DAIDALOS v2.2; MIPLIB 2017 open-v31 ns1690781 exact-rational dual lower bound WR
+  (-932.6852757600417, 0.31995% gap; global optimality strictly open) and five
+  certified MIPLIB 2017 closures; srg(85,42,20,21) strict-LRAT manifests; 59
+  whitelisted .jl + 141 hardened Python -O verifiers (107 teorth + 34 MIPLIB); and
+  links to three companion public NTUA GitHub repositories. Builds atop LIVE GitHub
+  v2.13 (5050fb3c, Editorial Referee #43 8/8 ACCEPT, CI Run 50730332893 success). Zero
+  proprietary source code is included.

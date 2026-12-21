@@ -4,7 +4,7 @@
 **Author:** Stylianos Iordanis — National Technical University of Athens (NTUA · [`stjordanis@mail.ntua.gr`](mailto:stjordanis@mail.ntua.gr) · ORCID `0000-0002-1217-5591`)  
 **Builds Atop:** LIVE GitHub `v2.12` (`3b8560bf7002e4f0532e3119ed9e95f3d8d8f683`, annotated tag `7c38b8b86bd18dca00168befff4572d41edb158e`, Editorial Referee #42 `8/8 ACCEPT (GO)`, CI Run [`50357023908`](https://github.com/stjordanis/ntua-certified-math-breakthroughs-2026/actions/runs/50357023908) `completed/success`)  
 **Concept DOI:** [`10.5281/zenodo.25161966`](https://doi.org/10.5281/zenodo.25161966) (LIVE Zenodo `v1.7` DOI: [`10.5281/zenodo.25316224`](https://doi.org/10.5281/zenodo.25316224))  
-**Staging Status:** Local staging ONLY (`0` `git commit`, `0` `git push`) pending Independent Adversarial Editorial Peer Reviewer — Referee #43 (`8/8 ACCEPT (GO)`).
+**Release Status:** **LIVE GitHub `v2.13`** (`5050fb3c847795d0c41cfc21397ebf913421994b`, annotated tag `b599f5bcf3b7eb80705704a8f73f258fa65fe35a`, Independent Adversarial Editorial Peer Reviewer — Referee #43 **`8/8 ACCEPT (GO)`**, live GitHub Actions CI Run [`50730332893`](https://github.com/stjordanis/ntua-certified-math-breakthroughs-2026/actions/runs/50730332893) `completed/success`). *(Superseded by `v2.14`.)*
 
 ---
 
@@ -24,7 +24,7 @@ Priority Release `v2.13` bundles all `15 / 15` bit-identical Referee #40 Pass-2 
 | **#90** | **$C_{90a}$** (Erdős Covering) | `<= 13080` (`unconditional: false`, MIT+Apache-2.0) | Valid Dec-18 WR (`< 13098`, `< PR #1143`), superseded Dec 20 | `24 / 24` | `f63b83bc098a8866311f7f31e37c70eff5e7c69718129eba54acf6d38269634b` |
 
 - **Independent Hostile Soundness Referee #40 Pass 2:** `4 / 4 SOUND_VERIFIED`, `6/6` Pass-1 defects (`R40-B1`–`R40-B6`) closed, `80/80` NIST FIPS 180-4 SHA-256 vectors, `194/194` built-in NCs, `158/158` hostile PoC & deep-JSON regressions REJECTED (`rc = 1`, `0 B` stderr), `4/4` 3-way cross-OS bit-identical, peak WSL RSS `813.5 MiB <= 2,048 MiB`. Sanitized verdict: [`teorth_world_records/wave18_hunter_nu_pass2_wrs87_90/REFEREE40_PASS2_VERDICT.md`](teorth_world_records/wave18_hunter_nu_pass2_wrs87_90/REFEREE40_PASS2_VERDICT.md) (also mirrored in [`audits_and_manifests/referee_40_hunter_nu/REFEREE40_PASS2_VERDICT.md`](audits_and_manifests/referee_40_hunter_nu/REFEREE40_PASS2_VERDICT.md)).
-- **Verifier Counts Updated:** `106` hardened `teorth` Python `-O` verifiers in [`teorth_world_records/00_hardened_verifiers_v2_13_python_O_ready/`](teorth_world_records/00_hardened_verifiers_v2_13_python_O_ready/) (`+ 34` MIPLIB = **`140`** total, `0` AST `assert`s) + **`58`** whitelisted `.jl` verifiers. Full `90/90` guide: [`teorth_world_records/REVIEWER_INSTRUCTIONS_TEORTH_90_WORLD_RECORDS_v2_13.md`](teorth_world_records/REVIEWER_INSTRUCTIONS_TEORTH_90_WORLD_RECORDS_v2_13.md).
+- **Verifier Counts Updated:** `106` hardened `teorth` Python `-O` verifiers in [`teorth_world_records/00_hardened_verifiers_v2_14_python_O_ready/`](teorth_world_records/00_hardened_verifiers_v2_14_python_O_ready/) *(upgraded to `107` in `v2.14`)* (`+ 34` MIPLIB = **`140`** total at `v2.13`, `0` AST `assert`s) + **`58`** whitelisted `.jl` verifiers. Full `teorth` guide *(upgraded to `91/91` in `v2.14`)*: [`teorth_world_records/REVIEWER_INSTRUCTIONS_TEORTH_91_WORLD_RECORDS_v2_14.md`](teorth_world_records/REVIEWER_INSTRUCTIONS_TEORTH_91_WORLD_RECORDS_v2_14.md).
 
 ---
 
@@ -43,7 +43,7 @@ Priority Release `v2.13` adds **`+8` standalone zero-`sorry` Lean `4.33.1` modul
 | **#251** | [`33_wave18_tier1_closer/HesseGroupLawKernelCore.lean`](lean4_modules/33_wave18_tier1_closer/HesseGroupLawKernelCore.lean) | `260` / `12` (`4319b2d2...`) | *(Dual-kernel core)* | — | — | Lean `4.33.1` PASS + Rust `nanoda_bin v0.4.33` PASS (`2,482` decls, `98.4 MB` RSS) |
 | **#252** | [`33_wave18_tier1_closer/TeorthC103aHeilbronnWR.lean`](lean4_modules/33_wave18_tier1_closer/TeorthC103aHeilbronnWR.lean) | `676` / `40` (`8929a599...`) | *(Pure-kernel WR)* | — | — | Lean `4.33.1` PASS + Rust `nanoda_bin v0.4.33` PASS (`1,946` decls, `29.5 MB` RSS, $C_{103a} \ge 1/5558$) |
 
-All `6 / 6` live PR files match their live GitHub PR blobs byte-for-byte (`6 / 6` SHA-256 verified), have `0` `sorry`/`admit`/`native_decide`/custom `axiom`, `0` `"`, `0` `set_option maxHeartbeats`, and `max_col <= 100`. Full `252`-module guide: [`lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_13.md`](lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_13.md).
+All `6 / 6` live PR files match their live GitHub PR blobs byte-for-byte (`6 / 6` SHA-256 verified), have `0` `sorry`/`admit`/`native_decide`/custom `axiom`, `0` `"`, `0` `set_option maxHeartbeats`, and `max_col <= 100`. Full `252`-module guide *(updated in `v2.14`)*: [`lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_14.md`](lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_14.md).
 
 ---
 
