@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "Certified Mathematical Breakthroughs Archive (v2.16): FOUR NEW LIVE WRs — WR #94 C_51a Erdos #513 Maximum-Term Constant (2,100d Unconditional LB), WR #95 C_21c Davenport-Heilbronn de Bruijn-Newman Constant (1,000d: Unconditional Rouche LB + Disclosed Cond. [Ray2026f] Thm 2.2 UB), WR #96 C_48a 1D Convex Sub-Gaussian Constant (3,000d Unconditional Two-Sided, New 79th Constant), & WR #97 C_59a Bidisc Bohr Radius K_2 (1,000d Unconditional UB); 97/97 teorth WRs Across 79 Constants (NINE Live Uncontested), 252 Lean 4.33.1 Modules + 101/101 Live CI-Green lefttosolve PRs (88 Merged), Paper 11, & MIPLIB 2017 Closures"
+title: "Certified Mathematical Breakthroughs Archive (v2.17 — Century Milestone): 100/100 Dual-Verified teorth/optimizationproblems World Records Across 80 Distinct Constants (14 Both-Sides, 12 Still-Live Uncontested WRs, 0 Retractions) — Adding WR #98 C_41a Moving Sofa Constant (3,000d: Unconditional LB + Disclosed Cond. [Baek2024] UB, New 80th Constant), WR #99 C_55a Acyclic Chromatic Index (1,000d UB), & WR #100 C_80a Ising Perceptron Capacity Threshold (1,000d Both Sides); 252 Lean 4.33.1 Modules + 101/101 Live CI-Green lefttosolve PRs (88 Merged), Paper 11, & MIPLIB 2017 Closures"
 message: "If you use these proofs, certificates, Lean 4 modules, verification scripts, or manuscripts, please cite the archive below."
 type: dataset
 authors:
@@ -8,7 +8,7 @@ authors:
     email: "stjordanis@mail.ntua.gr"
     affiliation: "National Technical University of Athens (NTUA)"
     orcid: "https://orcid.org/0000-0002-1217-5591"
-version: "2.16"
+version: "2.17"
 date-released: "2026-12-21"
 doi: "10.5281/zenodo.25161966"
 url: "https://doi.org/10.5281/zenodo.25161966"
@@ -46,6 +46,10 @@ keywords:
   - Heilbronn triangle problem
   - lefttosolve
   - teorth/optimizationproblems
+  - moving sofa constant
+  - Gerver sofa
+  - acyclic chromatic index
+  - Ising perceptron capacity threshold
   - Brezis-Gallouet-Wainger constant
   - Epstein zeta de Bruijn-Newman constant
   - Davenport-Heilbronn de Bruijn-Newman constant
@@ -69,42 +73,41 @@ keywords:
 abstract: >-
   Self-contained, cryptographically checksummed archive of independently verified
   mathematical breakthroughs produced at the National Technical University of Athens
-  (NTUA): 97/97 historically certified teorth/optimizationproblems world records across
-  79 distinct constants (13 held on both sides, 0 retractions across 25 independent
-  referee suites [24 teorth + MIPLIB Referee #26]), headlined by NINE STILL-LIVE
-  UNCONTESTED WORLD RECORDS against live teorth/optimizationproblems main 5196f843
-  (0 open PRs on all nine): (1) BRAND-NEW LIVE Unconditional Tier-1 WR #96 C_48a
-  (1D convex sub-Gaussian comparison constant [DP2026], brand-new 79th constant:
-  3,000 certified decimal digits, 2,999 shared fractional digits, width 10^-3000,
-  +2,995 new certified digits on BOTH sides via self-contained Kummer erfc and
-  extremizer stop-loss checks), (2) BRAND-NEW LIVE Unconditional Tier-1 WR #94 C_51a
-  (Erdos #513 maximum-term constant: 2,100 certified decimal digits lower bound,
-  +2,000 new digits over live [Tir2026-51a-v2] 100d LB and +2,083d over [Du2026-51a]),
-  (3) LIVE Unconditional Tier-1 WR #92 C_16a (Brezis-Gallouet-Wainger remainder
-  constant on T^2: 2,058 shared fractional digits, width 3 * 10^-2060), (4) LIVE
-  Unconditional Tier-1 WR #91 C_83a (Wirsing Constant: 1,087 shared digits, width
-  252 * 10^-1090), (5) LIVE WR #93 C_21b (Epstein zeta Q_15 de Bruijn-Newman constant:
-  1,000 digits, unconditional Rouche LB + disclosed cond. [Ray2026e] Thm 2.1 UB),
-  (6) BRAND-NEW LIVE WR #95 C_21c (Davenport-Heilbronn D(s) de Bruijn-Newman constant:
-  1,000 certified decimal digits, width 10^-1000 — 100% unconditional Tier-1 lower
-  bound via complex-disc Rouche beating [Tir2026-21c-v2] 120d LB by +880 new digits,
-  plus companion 2D real Krawczyk double-zero upper bound beating [Ray2026f] 30d box
-  by +970 new digits, explicitly disclosed conditional on [Ray2026f] Theorem 2.2 global
-  nonreal-zero exclusion), (7) BRAND-NEW LIVE Unconditional Tier-1 WR #97 C_59a
-  (Bohr radius for the bidisc K_2: 1,000 certified decimal digits upper bound via
-  explicit finite Schur witness f_E in S_2 at E = 10^1030, +900 new digits over live
-  [Tir2026-59a-v3] 100d UB and +961d over [Feng2026g]), (8) LIVE WR #87 C_36a
-  (<= 0.633131865), and (9) LIVE WR #65 C_89a (<= 0.030138829) — all four new records
-  dual zero-float verified on Windows python-flint Arb (python3 -B -O, 0 asserts) and
-  WSL Linux Julia 1.12.7 Arblib.jl (peak RSS 374.25-421.81 MiB) with 10/10 adversarial
-  negative controls rejected on both engines; 252 zero-sorry zero-native_decide Lean
-  4.33.1 modules (171,260 lines, 5,589 proved declarations) + 101/101 LIVE CI-green
-  lefttosolve2/open-math-agents PRs (88 MERGED, 13 open, 0 rejected; plus queued PR #6
-  = 102 PR .lean files); Paper 11 (26 pp., PDF + LaTeX + BibTeX, 0 leaks) + 10 prior
-  papers and DAIDALOS v2.2; MIPLIB 2017 open-v31 ns1690781 exact-rational dual lower
-  bound WR (-932.6852757600417, 0.31995% gap; global optimality strictly open) and
-  five certified MIPLIB 2017 closures; srg(85,42,20,21) strict-LRAT manifests; 65
-  whitelisted .jl + 147 hardened Python -O verifiers (113 teorth + 34 MIPLIB); and
-  links to three companion public NTUA GitHub repositories. Builds atop LIVE GitHub
-  v2.15 (0000d101, Editorial Referee #45 8/8 ACCEPT, CI Run 50814816228 success). Zero
-  proprietary source code is included.
+  (NTUA): HISTORIC CENTURY MILESTONE of 100/100 historically certified
+  teorth/optimizationproblems world records across 80 distinct constants (14 held on
+  both sides, 0 retractions across 26 independent referee suites [25 teorth + MIPLIB
+  Referee #26]), headlined by TWELVE STILL-LIVE UNCONTESTED WORLD RECORDS against live
+  teorth/optimizationproblems main 5196f843 (0 open PRs on all twelve), adding +5,000
+  brand-new certified decimal digits in v2.17: (1) NEW LIVE WR #98 C_41a (Moving Sofa
+  Constant, brand-new 80th constant & 14th both-sides: 3,000 fractional digits, width
+  10^-3000, matching all 85 OEIS A128463 digits — 100% unconditional Tier-1 lower
+  bound +2,995d over live [Gerver1992] 2.2195 via first-principles 4D Krawczyk, Romik
+  22-eq gluing, rotating-frame corridor inclusion & Green's theorem, plus companion UB
+  +2,995d explicitly disclosed conditional on [Baek2024]), (2) NEW LIVE WR #99 C_55a
+  (coefficient of the acyclic chromatic index: 1,000 fractional digits UB, +983d
+  strictly below live [NW2026-55a] 17d via 5,000-level coupled Polya supersolution &
+  C_tail=2 infinite tail — supersolution and [Rex2026] cutoff bracket unconditional
+  Tier 1, graph-coloring transfer explicitly inherits [KLS2026] Lemma 7 on identical
+  footing to upstream, and 2+gamma_lb is strictly the [Rex2026] test cutoff obstruction
+  rather than a lower bound on C_55a), and (3) NEW LIVE CENTURY-MILESTONE WR #100
+  C_80a (Ising perceptron capacity threshold: 1,000 fractional digits on BOTH sides,
+  width 10^-1000, +940d UB below live [NW2026-80a] 60d and +900d LB above live
+  [Tir2026-80a-v2] 100d via analytic-strip Poisson summation & Envelope Theorem with
+  ZERO black-box integrators — scalar Gardner root bracket unconditional Tier 1,
+  capacity transfer C_80a = alpha* explicitly inherits [DS2025] Prop. 1.3 & [Shm2026]
+  Thm 1.1 on identical footing to upstream) — alongside nine prior live uncontested WRs
+  (C_48a 3,000d, C_51a 2,100d, C_16a 2,058 frac d, C_83a 1,087d, C_21b 1,000d, C_21c
+  1,000d, C_59a 1,000d, C_36a <= 0.633131865, C_89a <= 0.030138829) — all three new
+  records dual zero-float verified on Windows python-flint Arb (python3 -B -O, 0
+  asserts) and WSL Linux Julia 1.12.7 Arblib.jl (peak RSS 387.28-705.65 MiB) with
+  10/10 adversarial negative controls rejected on both engines (60/60 total); 252
+  zero-sorry zero-native_decide Lean 4.33.1 modules (171,260 lines, 5,589 proved
+  declarations) + 101/101 LIVE CI-green lefttosolve2/open-math-agents PRs (88 MERGED,
+  13 open, 0 rejected; plus queued PR #6 = 102 PR .lean files); Paper 11 (26 pp., PDF
+  + LaTeX + BibTeX, 0 leaks) + 10 prior papers and DAIDALOS v2.2; MIPLIB 2017 open-v31
+  ns1690781 exact-rational dual lower bound WR (-932.6852757600417, 0.31995% gap;
+  global optimality strictly open) and five certified MIPLIB 2017 closures;
+  srg(85,42,20,21) strict-LRAT manifests; 68 whitelisted .jl + 150 hardened Python -O
+  verifiers (116 teorth + 34 MIPLIB); and links to three companion public NTUA GitHub
+  repositories. Builds atop LIVE GitHub v2.16 (b5fbbb29, Editorial Referee #46 8/8
+  ACCEPT, CI Run 50823004830 success). Zero proprietary source code is included.

@@ -136,3 +136,12 @@ teorth_world_records/wave25_wr96_c48a_subgaussian_3000digits/**/*.json -text
 teorth_world_records/wave25_wr97_c59a_bidisc_bohr_1000digits/**/*.py -text
 teorth_world_records/wave25_wr97_c59a_bidisc_bohr_1000digits/**/*.jl -text
 teorth_world_records/wave25_wr97_c59a_bidisc_bohr_1000digits/**/*.json -text
+teorth_world_records/wave26_wr98_c41a_moving_sofa_3000digits/**/*.py -text
+teorth_world_records/wave26_wr98_c41a_moving_sofa_3000digits/**/*.jl -text
+teorth_world_records/wave26_wr98_c41a_moving_sofa_3000digits/**/*.json -text
+teorth_world_records/wave26_wr99_c55a_acyclic_chromatic_1000digits/**/*.py -text
+teorth_world_records/wave26_wr99_c55a_acyclic_chromatic_1000digits/**/*.jl -text
+teorth_world_records/wave26_wr99_c55a_acyclic_chromatic_1000digits/**/*.json -text
+teorth_world_records/wave26_wr100_c80a_ising_perceptron_1000digits/**/*.py -text
+teorth_world_records/wave26_wr100_c80a_ising_perceptron_1000digits/**/*.jl -text
+teorth_world_records/wave26_wr100_c80a_ising_perceptron_1000digits/**/*.json -text
