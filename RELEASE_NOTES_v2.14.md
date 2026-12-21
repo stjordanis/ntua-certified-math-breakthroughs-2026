@@ -4,7 +4,7 @@
 **Author:** Stylianos Iordanis — National Technical University of Athens (NTUA · [`stjordanis@mail.ntua.gr`](mailto:stjordanis@mail.ntua.gr) · ORCID `0000-0002-1217-5591`)  
 **Builds Atop:** LIVE GitHub `v2.13` (`5050fb3c847795d0c41cfc21397ebf913421994b`, annotated tag `b599f5bcf3b7eb80705704a8f73f258fa65fe35a`, Editorial Referee #43 `8/8 ACCEPT (GO)`, CI Run [`50730332893`](https://github.com/stjordanis/ntua-certified-math-breakthroughs-2026/actions/runs/50730332893) `completed/success`)  
 **Concept DOI:** [`10.5281/zenodo.25161966`](https://doi.org/10.5281/zenodo.25161966) (LIVE Zenodo `v1.7` DOI: [`10.5281/zenodo.25316224`](https://doi.org/10.5281/zenodo.25316224))  
-**Staging Status:** Local commit ONLY on `main` (`0` `git push`) pending Independent Adversarial Editorial Peer Reviewer — Referee #44 (`8/8 ACCEPT (GO)`).
+**Release Status:** **LIVE GitHub `v2.14`** (`32405b5843375f4054d168e09e5c7e0e9b39e0dc`, annotated tag `b04d32d92b38b9a1f5ea7524904f8d034005870f`, Independent Adversarial Editorial Peer Reviewer — Referee #44 **`8/8 ACCEPT (GO)`**, live GitHub Actions CI Run [`50795060111`](https://github.com/stjordanis/ntua-certified-math-breakthroughs-2026/actions/runs/50795060111) `completed/success`). *(Superseded by `v2.15`.)*
 
 ---
 
@@ -35,14 +35,14 @@ All `4` core `C_83a` deliverables (`cert_c83a.json` [`2,002,309` B, `0` JSON flo
   - `h_min >= 0.610892652685...`, `E1 <= 7.66487191575...e-1089`, `E2 <= 1.48645658569...e-1094`, `E3 <= 5.19802551488...e-1262`, `margin = eps / h_min <= 1.25470272831...e-1088`
   - `Shared certified decimal digits: 1087 (width = 252 * 10^(-1090))`, strict two-sided nesting inside `[Tir2026-83a-v2]` PASS
   - **Adversarial Negative Controls:** **`10 / 10` REJECTED**
-- **Verifier Counts Updated:** `107` hardened `teorth` Python `-O` verifiers in [`teorth_world_records/00_hardened_verifiers_v2_14_python_O_ready/`](teorth_world_records/00_hardened_verifiers_v2_14_python_O_ready/) (`+ 34` MIPLIB = **`141`** total, `0` AST `assert`s) + **`59`** whitelisted `.jl` verifiers. Full `91/91` guide: [`teorth_world_records/REVIEWER_INSTRUCTIONS_TEORTH_91_WORLD_RECORDS_v2_14.md`](teorth_world_records/REVIEWER_INSTRUCTIONS_TEORTH_91_WORLD_RECORDS_v2_14.md).
+- **Verifier Counts Updated:** `107` hardened `teorth` Python `-O` verifiers in [`teorth_world_records/00_hardened_verifiers_v2_15_python_O_ready/`](teorth_world_records/00_hardened_verifiers_v2_15_python_O_ready/) *(upgraded to `109` in `v2.15`)* (`+ 34` MIPLIB = **`141`** total at `v2.14`, `0` AST `assert`s) + **`59`** whitelisted `.jl` verifiers. Full `teorth` guide *(upgraded to `93/93` in `v2.15`)*: [`teorth_world_records/REVIEWER_INSTRUCTIONS_TEORTH_93_WORLD_RECORDS_v2_15.md`](teorth_world_records/REVIEWER_INSTRUCTIONS_TEORTH_93_WORLD_RECORDS_v2_15.md).
 
 ---
 
 ## 2. `101 / 101` LIVE CI-GREEN `lefttosolve2/open-math-agents` PRs (`88` MERGED, `13` Open, `0` Rejected) & `252` Lean `4.33.1` Modules
 
 - **PR [`#329433`](https://github.com/lefttosolve2/open-math-agents/pull/329433) (`reductions/oeis-a217016.R1.lean`, Batch 21 `#249`)** — which awaited upstream GitHub Actions rerun in `v2.13` after a `0s` infra `startup_failure` — is now **LIVE CI-GREEN** on commit `3b664db4f5e28ad83ba69f76229a440cb1c85d9c` (GitHub Actions Run [`50739901407`](https://github.com/lefttosolve2/open-math-agents/actions/runs/50739901407) `completed/success`, remote blob SHA-256 `5ac5a3b7a63ad234bf28278d77918f97c231ef1b2f7251f4d9cf52c1e8a85a00`, `100%` byte-identical to our bundled file!).
-- **Milestone Reached:** **`101 / 101` LIVE CI-GREEN `lefttosolve2/open-math-agents` PRs** (`88` MERGED into `main`, `13` Open, `0` Rejected; `+ 1` queued PR #6 = `102` PR `.lean` files bundled bit-identically) alongside **`252` standalone zero-`sorry` Lean `4.33.1` modules (`171,260` lines · `5,589` proved declarations)**, including flagship Tier-1 full proof PR [`#329437`](https://github.com/lefttosolve2/open-math-agents/pull/329437) (`mo-389948`, `"verdict": "accepted"`). Full guide: [`lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_14.md`](lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_14.md).
+- **Milestone Reached:** **`101 / 101` LIVE CI-GREEN `lefttosolve2/open-math-agents` PRs** (`88` MERGED into `main`, `13` Open, `0` Rejected; `+ 1` queued PR #6 = `102` PR `.lean` files bundled bit-identically) alongside **`252` standalone zero-`sorry` Lean `4.33.1` modules (`171,260` lines · `5,589` proved declarations)**, including flagship Tier-1 full proof PR [`#329437`](https://github.com/lefttosolve2/open-math-agents/pull/329437) (`mo-389948`, `"verdict": "accepted"`). Full guide *(updated in `v2.15`)*: [`lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_15.md`](lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_15.md).
 
 ---
 

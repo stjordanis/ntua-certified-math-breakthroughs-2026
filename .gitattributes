@@ -118,3 +118,9 @@ audits_and_manifests/lefttosolve_submissions/reductions/oeis-a217016.R1.lean -te
 audits_and_manifests/lefttosolve_submissions/proofs/mo-389948.lean -text
 teorth_world_records/wave20_wr91_c83a_wirsing_1087digits/**/*.py -text
 teorth_world_records/wave20_wr91_c83a_wirsing_1087digits/**/*.jl -text
+teorth_world_records/wave23_wr92_c16a_bgw_2058digits/**/*.py -text
+teorth_world_records/wave23_wr92_c16a_bgw_2058digits/**/*.jl -text
+teorth_world_records/wave23_wr92_c16a_bgw_2058digits/**/*.json -text
+teorth_world_records/wave23_wr93_c21b_epstein_1000digits/**/*.py -text
+teorth_world_records/wave23_wr93_c21b_epstein_1000digits/**/*.jl -text
+teorth_world_records/wave23_wr93_c21b_epstein_1000digits/**/*.json -text
