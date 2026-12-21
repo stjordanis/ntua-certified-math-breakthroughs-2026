@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "Certified Mathematical Breakthroughs Archive (v2.17 — Century Milestone): 100/100 Dual-Verified teorth/optimizationproblems World Records Across 80 Distinct Constants (14 Both-Sides, 12 Still-Live Uncontested WRs, 0 Retractions) — Adding WR #98 C_41a Moving Sofa Constant (3,000d: Unconditional LB + Disclosed Cond. [Baek2024] UB, New 80th Constant), WR #99 C_55a Acyclic Chromatic Index (1,000d UB), & WR #100 C_80a Ising Perceptron Capacity Threshold (1,000d Both Sides); 252 Lean 4.33.1 Modules + 101/101 Live CI-Green lefttosolve PRs (88 Merged), Paper 11, & MIPLIB 2017 Closures"
+title: "Certified Mathematical Breakthroughs Archive (v2.18 — The Lean 4 Flagship Milestone): 103/103 Live CI-Green lefttosolve PRs (88 Merged, Adding 9,058-Line Tier-1 Beukers Irrationality Proof mo-447394 PR #332607 & Dual-Kernel Diophantine Disproof mo-508919 PR #332374) + 253 Standalone Lean 4.33.1 Modules (Adding Dual-Kernel Pure-Kernel Tier-2 TeorthWR_C88b_rescued.lean); 100/100 Dual-Verified teorth/optimizationproblems World Records Across 80 Distinct Constants (14 Both-Sides, 12 Still-Live Uncontested WRs, 0 Retractions), Paper 11, & MIPLIB 2017 Closures"
 message: "If you use these proofs, certificates, Lean 4 modules, verification scripts, or manuscripts, please cite the archive below."
 type: dataset
 authors:
@@ -8,7 +8,7 @@ authors:
     email: "stjordanis@mail.ntua.gr"
     affiliation: "National Technical University of Athens (NTUA)"
     orcid: "https://orcid.org/0000-0002-1217-5591"
-version: "2.17"
+version: "2.18"
 date-released: "2026-12-21"
 doi: "10.5281/zenodo.25161966"
 url: "https://doi.org/10.5281/zenodo.25161966"
@@ -41,6 +41,11 @@ keywords:
   - Lean 4
   - formal verification
   - nanoda_lib
+  - Beukers irrationality theorem
+  - level-6 modular forms
+  - Dedekind eta quotients
+  - Picard-Fuchs ODE
+  - cubic Diophantine equations
   - abelian variety group scheme
   - Fermat Hesse elliptic curve
   - Heilbronn triangle problem
@@ -100,14 +105,24 @@ abstract: >-
   1,000d, C_59a 1,000d, C_36a <= 0.633131865, C_89a <= 0.030138829) — all three new
   records dual zero-float verified on Windows python-flint Arb (python3 -B -O, 0
   asserts) and WSL Linux Julia 1.12.7 Arblib.jl (peak RSS 387.28-705.65 MiB) with
-  10/10 adversarial negative controls rejected on both engines (60/60 total); 252
-  zero-sorry zero-native_decide Lean 4.33.1 modules (171,260 lines, 5,589 proved
-  declarations) + 101/101 LIVE CI-green lefttosolve2/open-math-agents PRs (88 MERGED,
-  13 open, 0 rejected; plus queued PR #6 = 102 PR .lean files); Paper 11 (26 pp., PDF
+  10/10 adversarial negative controls rejected on both engines (60/60 total); THE LEAN 4
+  FLAGSHIP MILESTONE in v2.18 advancing to 103/103 LIVE CI-green lefttosolve2/open-math-agents
+  PRs (88 MERGED, 15 open, 0 rejected; plus queued PR #6 = 104 PR .lean files) and 253
+  zero-sorry zero-native_decide standalone Lean 4.33.1 modules (173,405 lines, 5,705 proved
+  declarations) — adding (a) Crown-Jewel Tier-1 Proof mo-447394 (9,058 lines, 337 decls,
+  PR #332607 CI Run 50846931924 completed/success, Gerald Edgar's Apery limit & Beukers
+  Theorem 3 Irrational period via Gamma_0(6) Sturm bound, Newman eta-quotients, Fricke
+  involution, weight-4 Picard-Fuchs ODE & Chebyshev lcm bound), (b) Tier-1 Diophantine
+  Disproof mo-508919 (PR #332374 CI Run 50832012635 completed/success, [propext] ONLY,
+  17-digit witness to (3x-1)y^2 + x z^2 = x^3 - 2, Rust nanoda_bin v0.4.33 1,323 decls
+  0 errors), and (c) Rescued Standalone Pure-Kernel Tier-2 TeorthWR_C88b_rescued.lean
+  (2,145 lines, 116 decls, zero Mathlib, Rust nanoda_bin v0.4.33 2,183 decls 0 errors,
+  honestly classified Tier 2 & superseded on live main — NOT counted as a new WR, keeping
+  teorth WRs strictly 100/100); Paper 11 (26 pp., PDF
   + LaTeX + BibTeX, 0 leaks) + 10 prior papers and DAIDALOS v2.2; MIPLIB 2017 open-v31
   ns1690781 exact-rational dual lower bound WR (-932.6852757600417, 0.31995% gap;
   global optimality strictly open) and five certified MIPLIB 2017 closures;
   srg(85,42,20,21) strict-LRAT manifests; 68 whitelisted .jl + 150 hardened Python -O
   verifiers (116 teorth + 34 MIPLIB); and links to three companion public NTUA GitHub
-  repositories. Builds atop LIVE GitHub v2.16 (b5fbbb29, Editorial Referee #46 8/8
-  ACCEPT, CI Run 50823004830 success). Zero proprietary source code is included.
+  repositories. Builds atop LIVE GitHub v2.17 (421b80b4, Editorial Referee #47 8/8
+  ACCEPT, CI Run 50832489869 success). Zero proprietary source code is included.

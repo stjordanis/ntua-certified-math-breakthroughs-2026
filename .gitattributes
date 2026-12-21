@@ -145,3 +145,6 @@ teorth_world_records/wave26_wr99_c55a_acyclic_chromatic_1000digits/**/*.json -te
 teorth_world_records/wave26_wr100_c80a_ising_perceptron_1000digits/**/*.py -text
 teorth_world_records/wave26_wr100_c80a_ising_perceptron_1000digits/**/*.jl -text
 teorth_world_records/wave26_wr100_c80a_ising_perceptron_1000digits/**/*.json -text
+lean4_modules/34_wave27_29_flagship_lean4/*.lean -text
+audits_and_manifests/lefttosolve_submissions/proofs/mo-447394.lean -text
+audits_and_manifests/lefttosolve_submissions/proofs/mo-508919.lean -text
