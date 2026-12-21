@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "Certified Mathematical Breakthroughs Archive (v2.15): TWO NEW LIVE WRs — WR #92 C_16a Brezis-Gallouet-Wainger Remainder Constant (2,058 Shared Fractional Digits, Width 3e-2060, Unconditional) & WR #93 C_21b Epstein Zeta Q_15 de Bruijn-Newman Constant (1,000 Certified Digits, Unconditional Rouché LB + Companion 2D Krawczyk UB), 93/93 teorth WRs Across 78 Constants (FIVE Live Uncontested: C_16a, C_83a, C_21b, C_36a & C_89a), 252 Kernel-Verified Lean 4.33.1 Modules + 101/101 Live CI-Green lefttosolve PRs (88 Merged), Paper 11 (26 pp.), & MIPLIB 2017 Closures"
+title: "Certified Mathematical Breakthroughs Archive (v2.16): FOUR NEW LIVE WRs — WR #94 C_51a Erdos #513 Maximum-Term Constant (2,100d Unconditional LB), WR #95 C_21c Davenport-Heilbronn de Bruijn-Newman Constant (1,000d: Unconditional Rouche LB + Disclosed Cond. [Ray2026f] Thm 2.2 UB), WR #96 C_48a 1D Convex Sub-Gaussian Constant (3,000d Unconditional Two-Sided, New 79th Constant), & WR #97 C_59a Bidisc Bohr Radius K_2 (1,000d Unconditional UB); 97/97 teorth WRs Across 79 Constants (NINE Live Uncontested), 252 Lean 4.33.1 Modules + 101/101 Live CI-Green lefttosolve PRs (88 Merged), Paper 11, & MIPLIB 2017 Closures"
 message: "If you use these proofs, certificates, Lean 4 modules, verification scripts, or manuscripts, please cite the archive below."
 type: dataset
 authors:
@@ -8,7 +8,7 @@ authors:
     email: "stjordanis@mail.ntua.gr"
     affiliation: "National Technical University of Athens (NTUA)"
     orcid: "https://orcid.org/0000-0002-1217-5591"
-version: "2.15"
+version: "2.16"
 date-released: "2026-12-21"
 doi: "10.5281/zenodo.25161966"
 url: "https://doi.org/10.5281/zenodo.25161966"
@@ -48,6 +48,10 @@ keywords:
   - teorth/optimizationproblems
   - Brezis-Gallouet-Wainger constant
   - Epstein zeta de Bruijn-Newman constant
+  - Davenport-Heilbronn de Bruijn-Newman constant
+  - Erdos maximum-term constant
+  - convex sub-Gaussian comparison constant
+  - bidisc Bohr radius
   - Wirsing constant
   - Gauss-Kuzmin-Wirsing operator
   - four-dimensional sphere packing
@@ -65,40 +69,42 @@ keywords:
 abstract: >-
   Self-contained, cryptographically checksummed archive of independently verified
   mathematical breakthroughs produced at the National Technical University of Athens
-  (NTUA): 93/93 historically certified teorth/optimizationproblems world records across
-  78 distinct constants (12 held on both sides, 0 retractions across 24 independent
-  referee suites [23 teorth + MIPLIB Referee #26]), headlined by FIVE STILL-LIVE
+  (NTUA): 97/97 historically certified teorth/optimizationproblems world records across
+  79 distinct constants (13 held on both sides, 0 retractions across 25 independent
+  referee suites [24 teorth + MIPLIB Referee #26]), headlined by NINE STILL-LIVE
   UNCONTESTED WORLD RECORDS against live teorth/optimizationproblems main 5196f843
-  (0 open PRs on all five): (1) BRAND-NEW LIVE Unconditional Tier-1 WR #92 C_16a
-  (Brezis-Gallouet-Wainger remainder constant on T^2: 2,058 shared certified
-  fractional digits, width 3 * 10^-2060, beating live [Tir2026-16a-v2] 120d LB by
-  +1,938 digits / 3.33 * 10^1939x narrower and [Du2026-16a] 50d UB by +2,008 digits;
-  dual zero-float verified on Windows python-flint Arb and WSL Linux Julia Arblib.jl
-  with 10/10 adversarial negative controls rejected on both engines), (2) LIVE
-  Unconditional Tier-1 WR #91 C_83a (Wirsing Constant: 1,087 shared certified decimal
-  digits, width 252 * 10^-1090, +483 digits over [Tir2026-83a-v2]), (3) BRAND-NEW
-  LIVE WR #93 C_21b (de Bruijn-Newman constant of principal Epstein zeta Q_15(s):
+  (0 open PRs on all nine): (1) BRAND-NEW LIVE Unconditional Tier-1 WR #96 C_48a
+  (1D convex sub-Gaussian comparison constant [DP2026], brand-new 79th constant:
+  3,000 certified decimal digits, 2,999 shared fractional digits, width 10^-3000,
+  +2,995 new certified digits on BOTH sides via self-contained Kummer erfc and
+  extremizer stop-loss checks), (2) BRAND-NEW LIVE Unconditional Tier-1 WR #94 C_51a
+  (Erdos #513 maximum-term constant: 2,100 certified decimal digits lower bound,
+  +2,000 new digits over live [Tir2026-51a-v2] 100d LB and +2,083d over [Du2026-51a]),
+  (3) LIVE Unconditional Tier-1 WR #92 C_16a (Brezis-Gallouet-Wainger remainder
+  constant on T^2: 2,058 shared fractional digits, width 3 * 10^-2060), (4) LIVE
+  Unconditional Tier-1 WR #91 C_83a (Wirsing Constant: 1,087 shared digits, width
+  252 * 10^-1090), (5) LIVE WR #93 C_21b (Epstein zeta Q_15 de Bruijn-Newman constant:
+  1,000 digits, unconditional Rouche LB + disclosed cond. [Ray2026e] Thm 2.1 UB),
+  (6) BRAND-NEW LIVE WR #95 C_21c (Davenport-Heilbronn D(s) de Bruijn-Newman constant:
   1,000 certified decimal digits, width 10^-1000 — 100% unconditional Tier-1 lower
-  bound via complex-disc Rouche beating [Tir2026-21b] 50d LB by +950 new digits, plus
-  companion 2D real Krawczyk double-zero upper bound beating [Ray2026e] 30d box by
-  +970 new digits, explicitly disclosed conditional on [Ray2026e] Theorem 2.1 global
-  nonreal-zero exclusion; dual zero-float verified python-flint Arb + Julia Arblib.jl
-  with 10/10 negative controls rejected on both engines), (4) LIVE WR #87 C_36a
-  (<= 0.633131865), and (5) LIVE WR #65 C_89a (<= 0.030138829); 252 zero-sorry
-  zero-native_decide Lean 4.33.1 modules (171,260 lines, 5,589 proved declarations,
-  incl. Mo389948AbelianPushforward.lean first smooth projective Fermat/Hesse elliptic
-  curve abelian variety group scheme in Mathlib 4.33.1, plus Rust nanoda_bin v0.4.33
-  dual-kernel audited HesseGroupLawKernelCore.lean [2,482 decls] and
-  TeorthC103aHeilbronnWR.lean [1,946 decls, C_103a >= 1/5558]) + 101/101 LIVE
-  CI-green lefttosolve2/open-math-agents PRs (88 MERGED, 13 open, 0 rejected, incl.
-  Tier-1 full proof PR #329437 mo-389948 Run 50725437832 accepted & PR #329433
-  oeis-a217016.R1 Run 50739901407 completed/success; plus queued PR #6 = 102 PR .lean
-  files); Paper 11 (A Dual-Verified 63-Tool Frontier Computer-Assisted Proof Stack and
-  Portable Cross-Agent Skill, 26 pp., PDF + LaTeX + BibTeX, 0 leaks) + 10 prior papers
-  and DAIDALOS v2.2; MIPLIB 2017 open-v31 ns1690781 exact-rational dual lower bound WR
-  (-932.6852757600417, 0.31995% gap; global optimality strictly open) and five
-  certified MIPLIB 2017 closures; srg(85,42,20,21) strict-LRAT manifests; 61
-  whitelisted .jl + 143 hardened Python -O verifiers (109 teorth + 34 MIPLIB); and
+  bound via complex-disc Rouche beating [Tir2026-21c-v2] 120d LB by +880 new digits,
+  plus companion 2D real Krawczyk double-zero upper bound beating [Ray2026f] 30d box
+  by +970 new digits, explicitly disclosed conditional on [Ray2026f] Theorem 2.2 global
+  nonreal-zero exclusion), (7) BRAND-NEW LIVE Unconditional Tier-1 WR #97 C_59a
+  (Bohr radius for the bidisc K_2: 1,000 certified decimal digits upper bound via
+  explicit finite Schur witness f_E in S_2 at E = 10^1030, +900 new digits over live
+  [Tir2026-59a-v3] 100d UB and +961d over [Feng2026g]), (8) LIVE WR #87 C_36a
+  (<= 0.633131865), and (9) LIVE WR #65 C_89a (<= 0.030138829) — all four new records
+  dual zero-float verified on Windows python-flint Arb (python3 -B -O, 0 asserts) and
+  WSL Linux Julia 1.12.7 Arblib.jl (peak RSS 374.25-421.81 MiB) with 10/10 adversarial
+  negative controls rejected on both engines; 252 zero-sorry zero-native_decide Lean
+  4.33.1 modules (171,260 lines, 5,589 proved declarations) + 101/101 LIVE CI-green
+  lefttosolve2/open-math-agents PRs (88 MERGED, 13 open, 0 rejected; plus queued PR #6
+  = 102 PR .lean files); Paper 11 (26 pp., PDF + LaTeX + BibTeX, 0 leaks) + 10 prior
+  papers and DAIDALOS v2.2; MIPLIB 2017 open-v31 ns1690781 exact-rational dual lower
+  bound WR (-932.6852757600417, 0.31995% gap; global optimality strictly open) and
+  five certified MIPLIB 2017 closures; srg(85,42,20,21) strict-LRAT manifests; 65
+  whitelisted .jl + 147 hardened Python -O verifiers (113 teorth + 34 MIPLIB); and
   links to three companion public NTUA GitHub repositories. Builds atop LIVE GitHub
-  v2.14 (32405b58, Editorial Referee #44 8/8 ACCEPT, CI Run 50795060111 success). Zero
+  v2.15 (0000d101, Editorial Referee #45 8/8 ACCEPT, CI Run 50814816228 success). Zero
   proprietary source code is included.

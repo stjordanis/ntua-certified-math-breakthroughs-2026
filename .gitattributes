@@ -124,3 +124,15 @@ teorth_world_records/wave23_wr92_c16a_bgw_2058digits/**/*.json -text
 teorth_world_records/wave23_wr93_c21b_epstein_1000digits/**/*.py -text
 teorth_world_records/wave23_wr93_c21b_epstein_1000digits/**/*.jl -text
 teorth_world_records/wave23_wr93_c21b_epstein_1000digits/**/*.json -text
+teorth_world_records/wave24_wr94_c51a_erdos513_2100digits/**/*.py -text
+teorth_world_records/wave24_wr94_c51a_erdos513_2100digits/**/*.jl -text
+teorth_world_records/wave24_wr94_c51a_erdos513_2100digits/**/*.json -text
+teorth_world_records/wave24_wr95_c21c_davenport_heilbronn_1000digits/**/*.py -text
+teorth_world_records/wave24_wr95_c21c_davenport_heilbronn_1000digits/**/*.jl -text
+teorth_world_records/wave24_wr95_c21c_davenport_heilbronn_1000digits/**/*.json -text
+teorth_world_records/wave25_wr96_c48a_subgaussian_3000digits/**/*.py -text
+teorth_world_records/wave25_wr96_c48a_subgaussian_3000digits/**/*.jl -text
+teorth_world_records/wave25_wr96_c48a_subgaussian_3000digits/**/*.json -text
+teorth_world_records/wave25_wr97_c59a_bidisc_bohr_1000digits/**/*.py -text
+teorth_world_records/wave25_wr97_c59a_bidisc_bohr_1000digits/**/*.jl -text
+teorth_world_records/wave25_wr97_c59a_bidisc_bohr_1000digits/**/*.json -text
