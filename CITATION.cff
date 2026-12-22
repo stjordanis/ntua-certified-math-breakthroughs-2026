@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "Certified Mathematical Breakthroughs Archive (v2.21 — The Pseudo-Riemannian Isometry Smoothness Milestone): 107/107 Unique Live CI-Green lefttosolve PRs (88 Merged, 19 Open, 0 Rejected; Adding 8,419-Line Tier-1 Proof mo-433240 PR #333663 Smoothness of C1 Pseudo-Riemannian Isometries, Crossing 100,000+ PR Lines) + 253 Standalone Lean 4.33.1 Modules; 100/100 Dual-Verified teorth/optimizationproblems World Records Across 80 Distinct Constants (14 Both-Sides, 12 Still-Live Uncontested WRs, 0 Retractions), Paper 11, & MIPLIB 2017 Closures"
+title: "Certified Mathematical Breakthroughs Archive (v2.22 — The Jacobi Theta & Singular Moduli Algebraicity Milestone): 108/108 Unique Live CI-Green lefttosolve PRs (88 Merged, 20 Open, 0 Rejected; Adding 2,710-Line Dual-Kernel Tier-1 Proof mo-186183 PR #333778 Algebraicity of a Ratio of Jacobi Theta Constants, Rust nanoda_bin 72,267 Decls 0 Errors) + 253 Standalone Lean 4.33.1 Modules; 100/100 Dual-Verified teorth/optimizationproblems World Records Across 80 Distinct Constants (14 Both-Sides, 12 Still-Live Uncontested WRs, 0 Retractions), Paper 11, & MIPLIB 2017 Closures"
 message: "If you use these proofs, certificates, Lean 4 modules, verification scripts, or manuscripts, please cite the archive below."
 type: dataset
 authors:
@@ -8,7 +8,7 @@ authors:
     email: "stjordanis@mail.ntua.gr"
     affiliation: "National Technical University of Athens (NTUA)"
     orcid: "https://orcid.org/0000-0002-1217-5591"
-version: "2.21.0"
+version: "2.22.0"
 date-released: "2026-12-22"
 doi: "10.5281/zenodo.25161966"
 url: "https://doi.org/10.5281/zenodo.25161966"
@@ -41,6 +41,10 @@ keywords:
   - Lean 4
   - formal verification
   - nanoda_lib
+  - Jacobi theta constants
+  - singular moduli
+  - cyclotomic Galois invariance
+  - Hermite normal form
   - pseudo-Riemannian isometries
   - Myers-Steenrod theorem
   - Nirenberg difference quotients
@@ -122,37 +126,38 @@ abstract: >-
   records dual zero-float verified on Windows python-flint Arb (python3 -B -O, 0
   asserts) and WSL Linux Julia 1.12.7 Arblib.jl (peak RSS 387.28-705.65 MiB) with
   10/10 adversarial negative controls rejected on both engines (60/60 total); THE
-  PSEUDO-RIEMANNIAN ISOMETRY SMOOTHNESS MILESTONE in v2.21 advancing to 107/107
-  unique LIVE CI-green lefttosolve2/open-math-agents PRs (88 MERGED, 19 open, 0
+  JACOBI THETA & SINGULAR MODULI ALGEBRAICITY MILESTONE in v2.22 advancing to 108/108
+  unique LIVE CI-green lefttosolve2/open-math-agents PRs (88 MERGED, 20 open, 0
   rejected; 1 self-closed superseded draft #333194 replaced cleanly by #333501; plus
-  queued PR #6 = 108 PR .lean files totaling 101,202 lines) alongside 253 untouched
+  queued PR #6 = 109 PR .lean files totaling 103,912 lines) alongside 253 untouched
   zero-sorry zero-native_decide standalone Lean 4.33.1 modules (173,405 lines, 5,705
-  proved declarations; 361 total .lean files / 274,607 lines) — adding +8,419 lines
-  via Pseudo-Riemannian PDE Flagship Tier-1 Proof mo-433240 (8,419 lines, 517,190 B,
-  115 proved decls, PR #333663 CI Run 50951092588 completed/success, OMA guard ok,
-  [propext, Classical.choice, Quot.sound], pure-kernel Lean 4.33.1
-  maxSynthPendingDepth=1,2,3 with 0 errors and 8 non-blocking Mathlib linter warnings
-  in verdict.json; smooth-manifold + Bochner-integral DAG exceeds <=2 GiB WSL RSS cap
-  for nanoda_bin, honestly matching mo-386537), delivering the first-ever
-  machine-checked Lean 4.33.1 formalization of the classical Myers-Steenrod /
-  Calabi-Hartman / Taylor smoothness theorem for C1 pseudo-Riemannian isometries via
-  radial mollifiers, partial graph swap Phi(x)=(x_+, f_-(x)), Nirenberg W^{2,2}
-  difference-quotient regularity, smooth contraction transfer, and distributional
-  Koszul C1 => C2 => C^infty bootstrap, atop v2.20 Dual-Kernel Flagship Tier-1 Proof
-  mo-258206 (6,904 lines, PR #333612 CI Run 50940236669, resolving Tito Piezas III's
-  unanswered 2016 MathOverflow question on Ramanujan-Sato hypergeometric series;
-  Rust nanoda_bin v0.4.33 Checked 67,252 declarations with 0 errors), v2.19
-  dual-flagships mo-426338 (9,194 lines, PR #333501, Rust nanoda_bin 38,743 decls 0
-  errs) & mo-386537 (6,206 lines, PR #333335, maxSynthPendingDepth=1,2,3; nanoda_bin
-  bounded at 320.4 MB DAG), v2.18 flagships mo-447394 (9,058 lines, PR #332607),
-  mo-508919 (PR #332374, [propext] ONLY, Rust nanoda_bin 1,323 decls), & rescued
-  Tier-2 standalone TeorthWR_C88b_rescued.lean (2,145 lines, Rust nanoda_bin 2,183
-  decls, NOT counted as a new WR, keeping teorth WRs strictly 100/100); Paper 11
-  (26 pp., PDF + LaTeX + BibTeX, 0 leaks) + 10 prior papers and DAIDALOS v2.2;
-  MIPLIB 2017 open-v31 ns1690781 exact-rational dual lower bound WR (-932.6852757600417,
-  0.31995% gap; global optimality strictly open) and five certified MIPLIB 2017
-  closures; srg(85,42,20,21) strict-LRAT manifests; 68 whitelisted .jl + 150 hardened
-  Python -O verifiers (116 teorth + 34 MIPLIB); and links to three companion public
-  NTUA GitHub repositories. Builds atop LIVE GitHub v2.20 (0aad680d, Editorial
-  Referee #50 8/8 ACCEPT, CI Run 50944658475 success). Zero proprietary source code
-  is included.
+  proved declarations; 362 total .lean files / 277,317 lines) — adding +2,710 lines
+  via Dual-Kernel Flagship Tier-1 Proof mo-186183 (2,710 lines, 135,865 B, 139 proved
+  decls, PR #333778 CI Run 50954642637 completed/success, OMA guard ok, 0 errors / 0
+  warnings, [propext, Classical.choice, Quot.sound], pure-kernel Lean 4.33.1
+  maxSynthPendingDepth=1,2 AND zero-shared-code Rust nanoda_bin v0.4.33 Checked 72,267
+  declarations with 0 errors across 9,575,602 expressions in 130.9 s at 573.4 MiB RSS),
+  delivering the first-ever dual-kernel machine-checked Lean 4.33.1 + Rust nanoda_bin
+  formalization of the classical algebraicity theorem for ratios of Jacobi theta
+  constants theta2(q)/theta3(q) at CM nomes q = -exp(-pi*sqrt(n)) via Jacobi theta
+  identities, modular polynomials Phi_n(X, Y) over Q (cyclotomic Galois invariance +
+  HNF Hecke orbits), and CM algebraicity of j(i*sqrt(n)), atop v2.21 Pseudo-Riemannian
+  PDE Flagship Tier-1 Proof mo-433240 (8,419 lines, PR #333663 CI Run 50951092588,
+  maxSynthPendingDepth=1,2,3; nanoda_bin DAG exceeds <=2 GiB WSL RSS cap matching
+  mo-386537), v2.20 Dual-Kernel Flagship Tier-1 Proof mo-258206 (6,904 lines, PR
+  #333612 CI Run 50940236669, resolving Tito Piezas III's unanswered 2016 MathOverflow
+  question on Ramanujan-Sato hypergeometric series; Rust nanoda_bin v0.4.33 Checked
+  67,252 declarations with 0 errors), v2.19 dual-flagships mo-426338 (9,194 lines, PR
+  #333501, Rust nanoda_bin 38,743 decls 0 errs) & mo-386537 (6,206 lines, PR #333335,
+  maxSynthPendingDepth=1,2,3; nanoda_bin bounded at 320.4 MB DAG), v2.18 flagships
+  mo-447394 (9,058 lines, PR #332607), mo-508919 (PR #332374, [propext] ONLY, Rust
+  nanoda_bin 1,323 decls), & rescued Tier-2 standalone TeorthWR_C88b_rescued.lean
+  (2,145 lines, Rust nanoda_bin 2,183 decls, NOT counted as a new WR, keeping teorth
+  WRs strictly 100/100); Paper 11 (26 pp., PDF + LaTeX + BibTeX, 0 leaks) + 10 prior
+  papers and DAIDALOS v2.2; MIPLIB 2017 open-v31 ns1690781 exact-rational dual lower
+  bound WR (-932.6852757600417, 0.31995% gap; global optimality strictly open) and
+  five certified MIPLIB 2017 closures; srg(85,42,20,21) strict-LRAT manifests; 68
+  whitelisted .jl + 150 hardened Python -O verifiers (116 teorth + 34 MIPLIB); and
+  links to three companion public NTUA GitHub repositories. Builds atop LIVE GitHub
+  v2.21 (41db58fa, Editorial Referee #51 8/8 ACCEPT, CI Run 50955619807 success). Zero
+  proprietary source code is included.

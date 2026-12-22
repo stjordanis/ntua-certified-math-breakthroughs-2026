@@ -1,13 +1,16 @@
-# Quickstart Verification Guide — GitHub Repository (`v2.21` The Pseudo-Riemannian Isometry Smoothness Milestone, December 22, 2026)
+# Quickstart Verification Guide — GitHub Repository (`v2.22` The Jacobi Theta & Singular Moduli Algebraicity Milestone, December 22, 2026)
 
 1. **Verify Cryptographic Integrity (`SHA-256`):**
    ```bash
    sha256sum -c audits_and_manifests/SHA256SUMS.txt
    (cd miplib2017_zib_package && sha256sum -c SHA256SUMS.txt)
    ```
-2. **NEW `v2.21` PSEUDO-RIEMANNIAN ISOMETRY SMOOTHNESS MILESTONE — `107 / 107` UNIQUE LIVE CI-GREEN `lefttosolve` PRs (`88` MERGED, `19` Open, `0` Rejected; `#333194` Self-Closed & Superseded by `#333501`; `108` PR `.lean` Files, `101,202` L) & `253` Untouched Standalone Lean `4.33.1` Modules (`173,405` Lines · `5,705` Decls · `0` `sorry` · `0` `native_decide`):**
+2. **NEW `v2.22` JACOBI THETA & SINGULAR MODULI ALGEBRAICITY MILESTONE — `108 / 108` UNIQUE LIVE CI-GREEN `lefttosolve` PRs (`88` MERGED, `20` Open, `0` Rejected; `#333194` Self-Closed & Superseded by `#333501`; `109` PR `.lean` Files, `103,912` L) & `253` Untouched Standalone Lean `4.33.1` Modules (`173,405` Lines · `5,705` Decls · `0` `sorry` · `0` `native_decide`):**
    ```bash
-   # NEW v2.21 Flagship Tier-1 lefttosolve PR (+8,419 L; verify inside lefttosolve2/open-math-agents Lean 4.33.1 repo):
+   # NEW v2.22 Dual-Kernel Flagship Tier-1 lefttosolve PR (+2,710 L; verify inside lefttosolve2/open-math-agents Lean 4.33.1 repo):
+   #   PR #333778 (mo-186183, 2,710 L, Run 50954642637, Rust nanoda_bin 72,267 decls 0 errs): audits_and_manifests/lefttosolve_submissions/proofs/mo-186183.lean
+
+   # LIVE v2.21 Flagship Tier-1 lefttosolve PR (+8,419 L; verify inside lefttosolve2/open-math-agents Lean 4.33.1 repo):
    #   PR #333663 (mo-433240, 8,419 L, Run 50951092588, maxSynthPendingDepth=1,2,3):          audits_and_manifests/lefttosolve_submissions/proofs/mo-433240.lean
 
    # LIVE v2.20 Flagship Tier-1 lefttosolve PR (+6,904 L; verify inside lefttosolve2/open-math-agents Lean 4.33.1 repo):
@@ -24,7 +27,7 @@
    #   PR #332607 (mo-447394, 9,058 L, Run 50846931924): audits_and_manifests/lefttosolve_submissions/proofs/mo-447394.lean
    #   PR #332374 (mo-508919, 30 L, Run 50832012635, [propext] ONLY, Rust nanoda_bin 1,323 decls): audits_and_manifests/lefttosolve_submissions/proofs/mo-508919.lean
    ```
-   *(Complete `253`-module & `108`-PR manifest: [`lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_21.md`](lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_21.md) · `mo-433240` flagship report: [`audits_and_manifests/lefttosolve_submissions/MO433240_FLAGSHIP_REPORT.md`](audits_and_manifests/lefttosolve_submissions/MO433240_FLAGSHIP_REPORT.md) · `mo-258206` flagship report: [`audits_and_manifests/lefttosolve_submissions/MO258206_FLAGSHIP_REPORT.md`](audits_and_manifests/lefttosolve_submissions/MO258206_FLAGSHIP_REPORT.md) · `mo-426338` flagship report: [`audits_and_manifests/lefttosolve_submissions/MO426338_FLAGSHIP_REPORT.md`](audits_and_manifests/lefttosolve_submissions/MO426338_FLAGSHIP_REPORT.md) · `mo-386537` flagship report: [`audits_and_manifests/lefttosolve_submissions/MO386537_FLAGSHIP_REPORT.md`](audits_and_manifests/lefttosolve_submissions/MO386537_FLAGSHIP_REPORT.md) · `mo-447394` report: [`audits_and_manifests/lefttosolve_submissions/MO447394_FLAGSHIP_REPORT.md`](audits_and_manifests/lefttosolve_submissions/MO447394_FLAGSHIP_REPORT.md) · `mo-508919` & `C_88b` report: [`audits_and_manifests/lefttosolve_submissions/WAVE27_MO508919_AND_C88B_REPORT.md`](audits_and_manifests/lefttosolve_submissions/WAVE27_MO508919_AND_C88B_REPORT.md) · `v2.21` release notes: [`RELEASE_NOTES_v2.21.md`](RELEASE_NOTES_v2.21.md).)*
+   *(Complete `253`-module & `109`-PR manifest: [`lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_22.md`](lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_22.md) · `mo-186183` flagship report: [`audits_and_manifests/lefttosolve_submissions/MO186183_FLAGSHIP_REPORT.md`](audits_and_manifests/lefttosolve_submissions/MO186183_FLAGSHIP_REPORT.md) · `mo-433240` flagship report: [`audits_and_manifests/lefttosolve_submissions/MO433240_FLAGSHIP_REPORT.md`](audits_and_manifests/lefttosolve_submissions/MO433240_FLAGSHIP_REPORT.md) · `mo-258206` flagship report: [`audits_and_manifests/lefttosolve_submissions/MO258206_FLAGSHIP_REPORT.md`](audits_and_manifests/lefttosolve_submissions/MO258206_FLAGSHIP_REPORT.md) · `mo-426338` flagship report: [`audits_and_manifests/lefttosolve_submissions/MO426338_FLAGSHIP_REPORT.md`](audits_and_manifests/lefttosolve_submissions/MO426338_FLAGSHIP_REPORT.md) · `mo-386537` flagship report: [`audits_and_manifests/lefttosolve_submissions/MO386537_FLAGSHIP_REPORT.md`](audits_and_manifests/lefttosolve_submissions/MO386537_FLAGSHIP_REPORT.md) · `mo-447394` report: [`audits_and_manifests/lefttosolve_submissions/MO447394_FLAGSHIP_REPORT.md`](audits_and_manifests/lefttosolve_submissions/MO447394_FLAGSHIP_REPORT.md) · `mo-508919` & `C_88b` report: [`audits_and_manifests/lefttosolve_submissions/WAVE27_MO508919_AND_C88B_REPORT.md`](audits_and_manifests/lefttosolve_submissions/WAVE27_MO508919_AND_C88B_REPORT.md) · `v2.22` release notes: [`RELEASE_NOTES_v2.22.md`](RELEASE_NOTES_v2.22.md).)*
 3. **LIVE `v2.17` CENTURY MILESTONE WRs #98–#100 (`100 / 100` Across `80` Constants, `14` Both-Sides, `12` Live Uncontested WRs): Verify `C_41a` (3,000d, 80th Constant!), `C_55a` (1,000d UB), & `C_80a` (1,000d BOTH Sides!; ALL THREE Strictly Ahead of Live `main` `5196f843`, `0` Open PRs!):**
    ```bash
    # WR #98 — C_41a (Moving Sofa Constant, 3,000d: 100% Unconditional Tier-1 LB +2,995d over [Gerver1992] + disclosed cond. [Baek2024] UB):
@@ -101,7 +104,7 @@
    julia --startup-file=no wr90_c90a/verify_c90a_ub_engine2.jl wr90_c90a/c90a_ub_cert.json
    ```
    *(Referee #40 Pass 2 `4/4 SOUND_VERIFIED`: `6/6` Pass-1 defects `R40-B1`–`R40-B6` closed, `80/80` NIST SHA-256 vectors, `194/194` built-in NCs, `158/158` hostile PoC & deep-JSON regressions REJECTED with `0 B` stderr, `4/4` 3-way cross-OS bit-identical, peak WSL RSS `813.5 MiB <= 2,048 MiB`. Referee #40 Pass-2 verdict: [`teorth_world_records/wave18_hunter_nu_pass2_wrs87_90/REFEREE40_PASS2_VERDICT.md`](teorth_world_records/wave18_hunter_nu_pass2_wrs87_90/REFEREE40_PASS2_VERDICT.md).)*
-8. **Verify Prior Tier-1 & Batch-21 Lean 4.33.1 Modules (`253` Total Standalone Modules · `173,405` Lines · `5,705` Decls · `0 sorry` · `0 native_decide`) & `107 / 107` UNIQUE LIVE CI-Green `lefttosolve` PRs (`88` MERGED, `19` Open, `0` Rejected; `108` PR `.lean` Files):**
+8. **Verify Prior Tier-1 & Batch-21 Lean 4.33.1 Modules (`253` Total Standalone Modules · `173,405` Lines · `5,705` Decls · `0 sorry` · `0 native_decide`) & `108 / 108` UNIQUE LIVE CI-Green `lefttosolve` PRs (`88` MERGED, `20` Open, `0` Rejected; `109` PR `.lean` Files):**
    ```bash
    # Tier-1 Breakthrough Closures (#250-#252; PR #329437 CI Run 50725437832 accepted):
    lake env lean lean4_modules/33_wave18_tier1_closer/Mo389948AbelianPushforward.lean
@@ -115,7 +118,7 @@
    lake env lean lean4_modules/32_wave18_lefttosolve_batch21/OeisA329415LexSevenWindowPrimeSumsReduction.lean
    lake env lean lean4_modules/32_wave18_lefttosolve_batch21/OeisA217016SmoothGapGoldbachBroadhurstReduction.lean
    ```
-   *(All `107 / 107` unique live `lefttosolve2/open-math-agents` PR files `#304537`..`#333663` [`88` MERGED, `19` Open, `107 / 107` LIVE CI-GREEN, `0` Rejected; `#333194` superseded by `#333501`] and queued PR #6 `oeis-a362006.R1.H1.lean` are bundled under [`audits_and_manifests/lefttosolve_submissions/`](audits_and_manifests/lefttosolve_submissions/). Full `253`-module & `108`-PR guide: [`lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_21.md`](lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_21.md) · Tier-1 report: [`audits_and_manifests/lefttosolve_submissions/TIER1_CLOSER_REPORT.md`](audits_and_manifests/lefttosolve_submissions/TIER1_CLOSER_REPORT.md) · Batch 21 report: [`audits_and_manifests/lefttosolve_submissions/AUTONOMOUS_BATCH_21_REPORT.md`](audits_and_manifests/lefttosolve_submissions/AUTONOMOUS_BATCH_21_REPORT.md).)*
+   *(All `108 / 108` unique live `lefttosolve2/open-math-agents` PR files `#304537`..`#333778` [`88` MERGED, `20` Open, `108 / 108` LIVE CI-GREEN, `0` Rejected; `#333194` superseded by `#333501`] and queued PR #6 `oeis-a362006.R1.H1.lean` are bundled under [`audits_and_manifests/lefttosolve_submissions/`](audits_and_manifests/lefttosolve_submissions/). Full `253`-module & `109`-PR guide: [`lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_22.md`](lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_22.md) · Tier-1 report: [`audits_and_manifests/lefttosolve_submissions/TIER1_CLOSER_REPORT.md`](audits_and_manifests/lefttosolve_submissions/TIER1_CLOSER_REPORT.md) · Batch 21 report: [`audits_and_manifests/lefttosolve_submissions/AUTONOMOUS_BATCH_21_REPORT.md`](audits_and_manifests/lefttosolve_submissions/AUTONOMOUS_BATCH_21_REPORT.md).)*
 9. **Verify Wave-18S Hunter Mu World Records (`WR #83` – `WR #86`: `C_9a`, `C_22c`, `C_18a`, `C_102a`, LIVE in `v2.7`):**
    ```bash
    cd teorth_world_records/wave18_hunter_mu_wrs83_86

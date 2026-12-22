@@ -1,9 +1,9 @@
 {
   "repository": "ntua-certified-math-breakthroughs-2026",
-  "version": "2.21.0",
-  "release_tag_target": "v2.21",
-  "release_type": "pseudo_riemannian_isometry_smoothness_milestone_priority_github_release_wave28_29",
-  "staging_status": "STAGED_LOCALLY_COMMITTED_PENDING_EDITORIAL_REFEREE_51_ACCEPT_NO_PUSH",
+  "version": "2.22.0",
+  "release_tag_target": "v2.22",
+  "release_type": "jacobi_theta_singular_moduli_algebraicity_milestone_priority_github_release_wave28_29",
+  "staging_status": "STAGED_LOCALLY_COMMITTED_PENDING_EDITORIAL_REFEREE_52_ACCEPT_NO_PUSH",
   "author": "Stylianos Iordanis",
   "email": "stjordanis@mail.ntua.gr",
   "affiliation": "National Technical University of Athens (NTUA)",
@@ -13,6 +13,13 @@
     "https://github.com/stjordanis/certified-math-stack",
     "https://github.com/stjordanis/hesse-elliptic-abelian-variety-lean4"
   ],
+  "github_v2_21_live_commit": "41db58fa3648cc9775410f7ccc755f9280d52f76",
+  "github_v2_21_live_tag_sha": "68119c58d8bf2a3e3c6795b96a5f7d20c3e5e377",
+  "github_v2_21_ci_run_id": 50955619807,
+  "github_v2_21_ci_url": "https://github.com/stjordanis/ntua-certified-math-breakthroughs-2026/actions/runs/50955619807",
+  "github_v2_21_ci_status": "completed",
+  "github_v2_21_ci_conclusion": "success",
+  "github_v2_21_editorial_referee": "Referee #51 (8/8 ACCEPT (GO), 0 blocking defects, CI Run 50955619807 completed/success)",
   "github_v2_20_live_commit": "0aad680db49de938d79e6b377259a276292c8f4d",
   "github_v2_20_live_tag_sha": "9688d1d93739e645ea8a0a930206637c8b69dec6",
   "github_v2_20_editorial_referee": "Referee #50 (8/8 ACCEPT (GO), 0 blocking defects, CI Run 50944658475 completed/success)",
@@ -21,8 +28,8 @@
   "github_v2_19_editorial_referee": "Referee #49 (8/8 ACCEPT (GO), 0 blocking defects, CI Run 50936786729 completed/success)",
   "zenodo_v1_7_doi": "10.5281/zenodo.25316224",
   "zenodo_concept_doi": "10.5281/zenodo.25161966",
-  "generated_utc": "2026-12-22T02:22:44+00:00",
-  "portfolio_totals_v2_21": {
+  "generated_utc": "2026-12-22T02:44:49+00:00",
+  "portfolio_totals_v2_22": {
     "teorth_world_records_historically_certified": 100,
     "teorth_distinct_constants": 80,
     "teorth_both_sides_constants": 14,
@@ -49,14 +56,14 @@
     "lean4_standalone_decls": 5705,
     "lean4_print_axioms_inline": 1540,
     "lean4_print_axioms_total_with_w13_external": 1626,
-    "lefttosolve_pr_lean_files": 108,
-    "lefttosolve_pr_lean_lines": 101202,
-    "total_lean4_files_all": 361,
-    "total_lean4_lines_all": 274607,
-    "lefttosolve_unique_live_submitted_prs": 107,
-    "lefttosolve_unique_live_ci_green_prs": 107,
+    "lefttosolve_pr_lean_files": 109,
+    "lefttosolve_pr_lean_lines": 103912,
+    "total_lean4_files_all": 362,
+    "total_lean4_lines_all": 277317,
+    "lefttosolve_unique_live_submitted_prs": 108,
+    "lefttosolve_unique_live_ci_green_prs": 108,
     "lefttosolve_live_merged_prs": 88,
-    "lefttosolve_live_open_prs": 19,
+    "lefttosolve_live_open_prs": 20,
     "lefttosolve_live_rejected_prs": 0,
     "lefttosolve_self_closed_superseded_prs": [
       {
@@ -74,26 +81,26 @@
     "hardened_py_verifiers_miplib": 34,
     "hardened_py_verifiers_total": 150,
     "miplib_sha256sums_entries": 369,
-    "total_tracked_files": 1700,
-    "root_sha256sums_entries": 1699
+    "total_tracked_files": 1703,
+    "root_sha256sums_entries": 1702
   },
-  "v2_21_flagship_milestones": {
-    "mo_433240_pseudo_riemannian_pde_flagship_tier1_proof": {
-      "problem": "mo-433240",
-      "title": "Smoothness of C^1 pseudo-Riemannian isometries (Myers-Steenrod / Calabi-Hartman / Taylor, MathOverflow #433240)",
+  "v2_22_flagship_milestones": {
+    "mo_186183_jacobi_theta_singular_moduli_flagship_tier1_proof": {
+      "problem": "mo-186183",
+      "title": "Algebraicity of a ratio of Jacobi theta constants (theta3 q != 0 and IsAlgebraic Q (theta2 q / theta3 q) for q = -exp(-pi*sqrt(n)), MathOverflow #186183)",
       "classification": "Tier 1: Certified General Proof",
-      "epistemic_novelty_note": "First-ever machine-checked Lean 4.33.1 / Mathlib v4.33.1 formalization of the classical smoothness theorem for C^1 pseudo-Riemannian isometries (Myers-Steenrod / Calabi-Hartman / Taylor, MathOverflow #433240; zero prior formalization in Mathlib or lefttosolve2/open-math-agents; 0-open-PR uncontested target at submission).",
-      "pr_number": 333663,
-      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/333663",
-      "pr_head_commit": "25fcc8df68f4ac485e9d90ff8df7d73c652f29f5",
-      "remote_git_blob_sha1": "3f740bb4614b9ef6d6fa91f69ef257fbbcc36297",
-      "upstream_statement_blob_sha1": "1b8fc9a8ee6275472b7bb3ca8ac183bdd7b626bb",
-      "upstream_statement_sha256": "507f75bde7b064aa1ffd86104537673686672c1181da6e4350ee97abc5c08f7c",
+      "epistemic_novelty_note": "First-ever dual-kernel machine-checked Lean 4.33.1 + Rust nanoda_bin v0.4.33 formalization of the classical singular-moduli / Jacobi theta ratio algebraicity theorem (MathOverflow #186183; zero prior formalization in Mathlib or lefttosolve2/open-math-agents; 0-open-PR uncontested target at submission).",
+      "pr_number": 333778,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/333778",
+      "pr_head_commit": "3c93ff203f2fd1b15fa87100db42aba5fced2c15",
+      "remote_git_blob_sha1": "c8241920fe82c1baa3b746a3d8713f7723db032d",
+      "upstream_statement_blob_sha1": "eaac95110ac52513397d7636e133da40a5b1405c",
+      "upstream_statement_sha256": "a922a299cf120b8c1b057d42e56f81ab397aa15909958c70e60db62cc404d263",
       "bit_identical_to_remote_pr": true,
-      "upstream_ci_run_id": 50951092588,
-      "upstream_ci_job_id": 157290376258,
-      "upstream_ci_artifact_id": 17500799567,
-      "upstream_ci_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/50951092588",
+      "upstream_ci_run_id": 50954642637,
+      "upstream_ci_job_id": 157302230589,
+      "upstream_ci_artifact_id": 17503457135,
+      "upstream_ci_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/50954642637",
       "upstream_ci_status": "completed",
       "upstream_ci_conclusion": "success",
       "upstream_verdict": "accepted",
@@ -105,43 +112,53 @@
       ],
       "max_synth_pending_depths_verified": [
         1,
-        2,
-        3
+        2
       ],
       "max_heartbeats": 200000,
       "errors": 0,
-      "upstream_verdict_non_blocking_linter_warnings": 8,
-      "upstream_verdict_linter_warnings_note": "Upstream CI verdict.json logs 8 non-blocking Mathlib linter warnings (2 unusedVariables, 4 unusedSimpArgs, 2 deprecated ContinuousLinearMap.smul_apply) with 0 errors and verdict accepted.",
-      "proved_declarations": 115,
-      "proved_theorems": 5,
-      "proved_lemmas": 110,
-      "auxiliary_defs_abbrevs_structures_instances": {
-        "def": 12,
-        "abbrev": 2,
-        "structure": 5,
-        "instance": 6
+      "warnings": 0,
+      "proved_declarations": 139,
+      "proved_theorems": 10,
+      "proved_lemmas": 129,
+      "auxiliary_defs_structures_instances": {
+        "def": 30,
+        "structure": 1,
+        "instance": 1
       },
       "rust_nanoda_bin_v0_4_33": {
-        "status": "BOUNDED_NOT_CLAIMED",
-        "note": "Smooth-manifold + Bochner-integral + measure-theory transitive proof-term DAG exceeds the safe <= 2 GiB WSL RSS export envelope (matching mo-386537). Certified by pure Lean 4.33.1 kernel (maxSynthPendingDepth=1, 2, 3), upstream sandboxed CI (Run 50951092588), #oma_guard, and axiom audit."
+        "status": "PASS",
+        "declarations_checked": 72267,
+        "names_exported": 451769,
+        "levels_exported": 3644,
+        "expressions_exported": 9575602,
+        "typechecker_errors": 0,
+        "elapsed_seconds": 130.9,
+        "peak_rss_mib": 573.4,
+        "unpermitted_axiom_hard_error": true,
+        "permitted_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
       },
       "files": [
         {
-          "rel": "audits_and_manifests/lefttosolve_submissions/proofs/mo-433240.lean",
-          "bytes": 517190,
-          "lines": 8419,
-          "sha256": "34b36d3159b23da948f11842ab210cd65c1e91c5233114de9c13ddf789be3fef"
+          "rel": "audits_and_manifests/lefttosolve_submissions/proofs/mo-186183.lean",
+          "bytes": 135865,
+          "lines": 2710,
+          "sha256": "c278a17737c907b9cccfe48064b4bdf1a795fce0d918f3a7b7ea6659cf9d704e"
         },
         {
-          "rel": "audits_and_manifests/lefttosolve_submissions/MO433240_FLAGSHIP_REPORT.md",
-          "bytes": 9375,
-          "lines": 64,
-          "sha256": "218ce4ebe1ae43e709e509d0deb8e7e0b371c2175990fe6e200dde76412f4e50"
+          "rel": "audits_and_manifests/lefttosolve_submissions/MO186183_FLAGSHIP_REPORT.md",
+          "bytes": 8997,
+          "lines": 55,
+          "sha256": "e39ae2da4e9eca6c9b45f62ca6ecc7d50dd49c17dcef8c03b738b283d5e60695"
         }
       ]
     }
   },
-  "untouched_assets_in_v2_21": {
+  "untouched_assets_in_v2_22": {
+    "audits_and_manifests/lefttosolve_submissions/proofs/mo-433240.lean": "34b36d3159b23da948f11842ab210cd65c1e91c5233114de9c13ddf789be3fef",
     "audits_and_manifests/lefttosolve_submissions/proofs/mo-258206.lean": "89f550d5e95fedeba7a9dc82a8c648deaf18683c7549f7f7665d6d8730f05d85",
     "audits_and_manifests/lefttosolve_submissions/proofs/mo-426338.lean": "35dfd6f39b60398e5092561a3c92e8e92908a8eaed4026243fed290e417281b8",
     "audits_and_manifests/lefttosolve_submissions/proofs/mo-386537.lean": "779d7dec471013900c86d5734a96c5d1e15abe537a2ee07ac5658c6df3d4e393",

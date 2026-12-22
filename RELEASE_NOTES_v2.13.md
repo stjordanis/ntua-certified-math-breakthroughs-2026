@@ -43,7 +43,7 @@ Priority Release `v2.13` adds **`+8` standalone zero-`sorry` Lean `4.33.1` modul
 | **#251** | [`33_wave18_tier1_closer/HesseGroupLawKernelCore.lean`](lean4_modules/33_wave18_tier1_closer/HesseGroupLawKernelCore.lean) | `260` / `12` (`4319b2d2...`) | *(Dual-kernel core)* | — | — | Lean `4.33.1` PASS + Rust `nanoda_bin v0.4.33` PASS (`2,482` decls, `98.4 MB` RSS) |
 | **#252** | [`33_wave18_tier1_closer/TeorthC103aHeilbronnWR.lean`](lean4_modules/33_wave18_tier1_closer/TeorthC103aHeilbronnWR.lean) | `676` / `40` (`8929a599...`) | *(Pure-kernel WR)* | — | — | Lean `4.33.1` PASS + Rust `nanoda_bin v0.4.33` PASS (`1,946` decls, `29.5 MB` RSS, $C_{103a} \ge 1/5558$) |
 
-All `6 / 6` live PR files match their live GitHub PR blobs byte-for-byte (`6 / 6` SHA-256 verified), have `0` `sorry`/`admit`/`native_decide`/custom `axiom`, `0` `"`, `0` `set_option maxHeartbeats`, and `max_col <= 100`. Full `252`-module guide *(updated in `v2.15`)*: [`lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_21.md`](lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_21.md).
+All `6 / 6` live PR files match their live GitHub PR blobs byte-for-byte (`6 / 6` SHA-256 verified), have `0` `sorry`/`admit`/`native_decide`/custom `axiom`, `0` `"`, `0` `set_option maxHeartbeats`, and `max_col <= 100`. Full `252`-module guide *(updated in `v2.15`)*: [`lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_22.md`](lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_22.md).
 
 ---
 
