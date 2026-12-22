@@ -1,9 +1,9 @@
 {
   "repository": "ntua-certified-math-breakthroughs-2026",
-  "version": "2.22.0",
-  "release_tag_target": "v2.22",
-  "release_type": "jacobi_theta_singular_moduli_algebraicity_milestone_priority_github_release_wave28_29",
-  "staging_status": "STAGED_LOCALLY_COMMITTED_PENDING_EDITORIAL_REFEREE_52_ACCEPT_NO_PUSH",
+  "version": "2.23.0",
+  "release_tag_target": "v2.23",
+  "release_type": "morrey_nirenberg_robin_boundary_analyticity_milestone_priority_github_release_wave43",
+  "staging_status": "STAGED_LOCALLY_COMMITTED_PENDING_EDITORIAL_REFEREE_53_ACCEPT_NO_PUSH",
   "author": "Stylianos Iordanis",
   "email": "stjordanis@mail.ntua.gr",
   "affiliation": "National Technical University of Athens (NTUA)",
@@ -13,12 +13,15 @@
     "https://github.com/stjordanis/certified-math-stack",
     "https://github.com/stjordanis/hesse-elliptic-abelian-variety-lean4"
   ],
+  "github_v2_22_live_commit": "ded5b3611eb5c8ffe6556f3f2573d28be743c873",
+  "github_v2_22_live_tag_sha": "02088f6f85acecd4676af3d361d0a49a1de56daa",
+  "github_v2_22_ci_run_id": 50958608768,
+  "github_v2_22_ci_url": "https://github.com/stjordanis/ntua-certified-math-breakthroughs-2026/actions/runs/50958608768",
+  "github_v2_22_ci_status": "completed",
+  "github_v2_22_ci_conclusion": "success",
+  "github_v2_22_editorial_referee": "Referee #52 (8/8 ACCEPT (GO), 0 blocking defects, CI Run 50958608768 completed/success)",
   "github_v2_21_live_commit": "41db58fa3648cc9775410f7ccc755f9280d52f76",
   "github_v2_21_live_tag_sha": "68119c58d8bf2a3e3c6795b96a5f7d20c3e5e377",
-  "github_v2_21_ci_run_id": 50955619807,
-  "github_v2_21_ci_url": "https://github.com/stjordanis/ntua-certified-math-breakthroughs-2026/actions/runs/50955619807",
-  "github_v2_21_ci_status": "completed",
-  "github_v2_21_ci_conclusion": "success",
   "github_v2_21_editorial_referee": "Referee #51 (8/8 ACCEPT (GO), 0 blocking defects, CI Run 50955619807 completed/success)",
   "github_v2_20_live_commit": "0aad680db49de938d79e6b377259a276292c8f4d",
   "github_v2_20_live_tag_sha": "9688d1d93739e645ea8a0a930206637c8b69dec6",
@@ -28,8 +31,9 @@
   "github_v2_19_editorial_referee": "Referee #49 (8/8 ACCEPT (GO), 0 blocking defects, CI Run 50936786729 completed/success)",
   "zenodo_v1_7_doi": "10.5281/zenodo.25316224",
   "zenodo_concept_doi": "10.5281/zenodo.25161966",
-  "generated_utc": "2026-12-22T02:44:49+00:00",
-  "portfolio_totals_v2_22": {
+  "generated_utc": "2026-12-22T11:57:13+00:00",
+  "live_pr_reconciliation_snapshot_utc": "2026-12-22T11:51:03+00:00",
+  "portfolio_totals_v2_23": {
     "teorth_world_records_historically_certified": 100,
     "teorth_distinct_constants": 80,
     "teorth_both_sides_constants": 14,
@@ -56,14 +60,26 @@
     "lean4_standalone_decls": 5705,
     "lean4_print_axioms_inline": 1540,
     "lean4_print_axioms_total_with_w13_external": 1626,
-    "lefttosolve_pr_lean_files": 109,
-    "lefttosolve_pr_lean_lines": 103912,
-    "total_lean4_files_all": 362,
-    "total_lean4_lines_all": 277317,
-    "lefttosolve_unique_live_submitted_prs": 108,
-    "lefttosolve_unique_live_ci_green_prs": 108,
+    "lefttosolve_pr_lean_files": 110,
+    "lefttosolve_pr_lean_lines": 112353,
+    "total_lean4_files_all": 363,
+    "total_lean4_lines_all": 285758,
+    "lefttosolve_total_prs_opened_by_author": 111,
+    "lefttosolve_unique_live_submitted_prs": 109,
+    "lefttosolve_unique_live_ci_green_prs": 109,
     "lefttosolve_live_merged_prs": 88,
-    "lefttosolve_live_open_prs": 20,
+    "lefttosolve_live_open_ci_green_prs": 21,
+    "lefttosolve_live_open_in_progress_non_ci_green_prs": [
+      {
+        "pr_number": 334276,
+        "problem": "mo-500179",
+        "state": "open",
+        "created_utc": "2026-12-22T05:28:25Z",
+        "latest_ci_run_id": 51049215261,
+        "latest_ci_conclusion": "failure",
+        "reason": "Concurrent in-progress PR not yet CI-green at v2.23 snapshot (2026-12-22T11:51Z); excluded from 109/109 live CI-green count and not archived in v2.23"
+      }
+    ],
     "lefttosolve_live_rejected_prs": 0,
     "lefttosolve_self_closed_superseded_prs": [
       {
@@ -81,83 +97,73 @@
     "hardened_py_verifiers_miplib": 34,
     "hardened_py_verifiers_total": 150,
     "miplib_sha256sums_entries": 369,
-    "total_tracked_files": 1703,
-    "root_sha256sums_entries": 1702
+    "total_tracked_files": 1706,
+    "root_sha256sums_entries": 1705,
+    "total_sha256_verified_entries": 2074
   },
-  "v2_22_flagship_milestones": {
-    "mo_186183_jacobi_theta_singular_moduli_flagship_tier1_proof": {
-      "problem": "mo-186183",
-      "title": "Algebraicity of a ratio of Jacobi theta constants (theta3 q != 0 and IsAlgebraic Q (theta2 q / theta3 q) for q = -exp(-pi*sqrt(n)), MathOverflow #186183)",
+  "v2_23_flagship_milestones": {
+    "mo_93456_morrey_nirenberg_robin_boundary_analyticity_flagship_tier1_proof": {
+      "problem": "mo-93456",
+      "title": "Analytic extension of harmonic functions with Robin boundary data (Morrey-Nirenberg boundary analyticity in arbitrary dimension d > 0, MathOverflow #93456)",
       "classification": "Tier 1: Certified General Proof",
-      "epistemic_novelty_note": "First-ever dual-kernel machine-checked Lean 4.33.1 + Rust nanoda_bin v0.4.33 formalization of the classical singular-moduli / Jacobi theta ratio algebraicity theorem (MathOverflow #186183; zero prior formalization in Mathlib or lefttosolve2/open-math-agents; 0-open-PR uncontested target at submission).",
-      "pr_number": 333778,
-      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/333778",
-      "pr_head_commit": "3c93ff203f2fd1b15fa87100db42aba5fced2c15",
-      "remote_git_blob_sha1": "c8241920fe82c1baa3b746a3d8713f7723db032d",
-      "upstream_statement_blob_sha1": "eaac95110ac52513397d7636e133da40a5b1405c",
-      "upstream_statement_sha256": "a922a299cf120b8c1b057d42e56f81ab397aa15909958c70e60db62cc404d263",
+      "epistemic_novelty_note": "First-ever machine-checked Lean 4.33.1 / Mathlib v4.33.1 formalization of Morrey-Nirenberg boundary analyticity for harmonic functions with Robin boundary data in arbitrary dimension d > 0 (MathOverflow #93456; zero prior formalization in Mathlib or lefttosolve2/open-math-agents; 0-open-PR uncontested target at submission; accepted on Shot #1 in 3m51s).",
+      "pr_number": 334930,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/334930",
+      "pr_head_commit": "627c3a8713cbcdd9ef383bbc579e9524325c3db0",
+      "remote_git_blob_sha1": "6507eed2226fbf0fa3964952eb7cd9a4785ac240",
+      "upstream_statement_blob_sha1": "2542871824e24202ccd4a82bc4de174245bb32d3",
+      "upstream_statement_sha256": "540d41fb7a0dee6738885b5260ce61a71149da11f7bbbe0f06657d3e57c4a612",
       "bit_identical_to_remote_pr": true,
-      "upstream_ci_run_id": 50954642637,
-      "upstream_ci_job_id": 157302230589,
-      "upstream_ci_artifact_id": 17503457135,
-      "upstream_ci_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/50954642637",
+      "upstream_ci_run_id": 51046232958,
+      "upstream_ci_job_id": 157606630616,
+      "upstream_ci_artifact_id": 17542375849,
+      "upstream_ci_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/51046232958",
       "upstream_ci_status": "completed",
       "upstream_ci_conclusion": "success",
+      "upstream_ci_shot": 1,
+      "upstream_ci_run_duration": "3m 51s",
+      "upstream_ci_job_duration": "3m 44s",
       "upstream_verdict": "accepted",
       "oma_guard": "OMA guard: ok",
+      "oma_audit_token": "OMA_AUDIT_bd5122862ab2f1b5841fe1bf86b7cbe8",
       "axioms": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "max_synth_pending_depths_verified": [
-        1,
-        2
-      ],
-      "max_heartbeats": 200000,
       "errors": 0,
-      "warnings": 0,
-      "proved_declarations": 139,
-      "proved_theorems": 10,
-      "proved_lemmas": 129,
-      "auxiliary_defs_structures_instances": {
-        "def": 30,
-        "structure": 1,
-        "instance": 1
+      "non_blocking_linter_warnings_note": "Non-blocking Mathlib linter warnings (unusedSimpArgs, unusedVariables, deprecated push_neg) logged in upstream verdict.json tail.",
+      "proved_declarations": 173,
+      "proved_theorems": 6,
+      "proved_lemmas": 167,
+      "auxiliary_defs_abbrevs_structures_instances": {
+        "def": 29,
+        "abbrev": 79,
+        "structure": 3,
+        "instance": 0
       },
       "rust_nanoda_bin_v0_4_33": {
-        "status": "PASS",
-        "declarations_checked": 72267,
-        "names_exported": 451769,
-        "levels_exported": 3644,
-        "expressions_exported": 9575602,
-        "typechecker_errors": 0,
-        "elapsed_seconds": 130.9,
-        "peak_rss_mib": 573.4,
-        "unpermitted_axiom_hard_error": true,
-        "permitted_axioms": [
-          "propext",
-          "Classical.choice",
-          "Quot.sound"
-        ]
+        "status": "NOT_CLAIMED_EXCEEDS_2GIB_WSL_ENVELOPE",
+        "note": "Full-Mathlib real-analytic + Bochner-integral + measure-theory + Laplacian transitive proof DAG exceeds the safe <= 2 GiB WSL RSS export envelope (matching mo-433240 and mo-386537). Certified by pure Lean 4.33.1 kernel inside upstream sandboxed CI Run 51046232958, #oma_guard, and axiom audit; honestly NOT claimed as dual-kernel verified."
       },
       "files": [
         {
-          "rel": "audits_and_manifests/lefttosolve_submissions/proofs/mo-186183.lean",
-          "bytes": 135865,
-          "lines": 2710,
-          "sha256": "c278a17737c907b9cccfe48064b4bdf1a795fce0d918f3a7b7ea6659cf9d704e"
+          "rel": "audits_and_manifests/lefttosolve_submissions/proofs/mo-93456.lean",
+          "bytes": 516010,
+          "lines": 8441,
+          "sha256": "4350fea18d4fe6b027cb7480c67c8df11ff770e6bd693eb83b2f27db362ec628"
         },
         {
-          "rel": "audits_and_manifests/lefttosolve_submissions/MO186183_FLAGSHIP_REPORT.md",
-          "bytes": 8997,
-          "lines": 55,
-          "sha256": "e39ae2da4e9eca6c9b45f62ca6ecc7d50dd49c17dcef8c03b738b283d5e60695"
+          "rel": "audits_and_manifests/lefttosolve_submissions/MO93456_FLAGSHIP_REPORT.md",
+          "bytes": 11899,
+          "lines": 74,
+          "sha256": "1ac6684838369a44fa882b74af4147350183f86f79a07cf65c27d132ce271e5b"
         }
       ]
     }
   },
-  "untouched_assets_in_v2_22": {
+  "untouched_assets_in_v2_23": {
+    "audits_and_manifests/lefttosolve_submissions/proofs/mo-186183.lean": "c278a17737c907b9cccfe48064b4bdf1a795fce0d918f3a7b7ea6659cf9d704e",
     "audits_and_manifests/lefttosolve_submissions/proofs/mo-433240.lean": "34b36d3159b23da948f11842ab210cd65c1e91c5233114de9c13ddf789be3fef",
     "audits_and_manifests/lefttosolve_submissions/proofs/mo-258206.lean": "89f550d5e95fedeba7a9dc82a8c648deaf18683c7549f7f7665d6d8730f05d85",
     "audits_and_manifests/lefttosolve_submissions/proofs/mo-426338.lean": "35dfd6f39b60398e5092561a3c92e8e92908a8eaed4026243fed290e417281b8",

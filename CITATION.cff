@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "Certified Mathematical Breakthroughs Archive (v2.22 — The Jacobi Theta & Singular Moduli Algebraicity Milestone): 108/108 Unique Live CI-Green lefttosolve PRs (88 Merged, 20 Open, 0 Rejected; Adding 2,710-Line Dual-Kernel Tier-1 Proof mo-186183 PR #333778 Algebraicity of a Ratio of Jacobi Theta Constants, Rust nanoda_bin 72,267 Decls 0 Errors) + 253 Standalone Lean 4.33.1 Modules; 100/100 Dual-Verified teorth/optimizationproblems World Records Across 80 Distinct Constants (14 Both-Sides, 12 Still-Live Uncontested WRs, 0 Retractions), Paper 11, & MIPLIB 2017 Closures"
+title: "Certified Mathematical Breakthroughs Archive (v2.23 — The Morrey-Nirenberg Robin Boundary Analyticity Milestone): 109/109 Unique Live CI-Green lefttosolve PRs (88 Merged, 21 Open CI-Green, 0 Rejected; Adding 8,441-Line Elliptic PDE Tier-1 Proof mo-93456 PR #334930 Boundary Analyticity of Harmonic Functions with Robin Data, Shot #1 CI-Green 3m51s) + 253 Standalone Lean 4.33.1 Modules; 100/100 Dual-Verified teorth/optimizationproblems World Records Across 80 Distinct Constants (14 Both-Sides, 12 Still-Live Uncontested WRs, 0 Retractions), Paper 11, & MIPLIB 2017 Closures"
 message: "If you use these proofs, certificates, Lean 4 modules, verification scripts, or manuscripts, please cite the archive below."
 type: dataset
 authors:
@@ -8,7 +8,7 @@ authors:
     email: "stjordanis@mail.ntua.gr"
     affiliation: "National Technical University of Athens (NTUA)"
     orcid: "https://orcid.org/0000-0002-1217-5591"
-version: "2.22.0"
+version: "2.23.0"
 date-released: "2026-12-22"
 doi: "10.5281/zenodo.25161966"
 url: "https://doi.org/10.5281/zenodo.25161966"
@@ -41,6 +41,11 @@ keywords:
   - Lean 4
   - formal verification
   - nanoda_lib
+  - Morrey-Nirenberg theorem
+  - Robin boundary condition
+  - harmonic functions
+  - boundary analyticity
+  - tangential difference quotients
   - Jacobi theta constants
   - singular moduli
   - cyclotomic Galois invariance
@@ -126,23 +131,29 @@ abstract: >-
   records dual zero-float verified on Windows python-flint Arb (python3 -B -O, 0
   asserts) and WSL Linux Julia 1.12.7 Arblib.jl (peak RSS 387.28-705.65 MiB) with
   10/10 adversarial negative controls rejected on both engines (60/60 total); THE
-  JACOBI THETA & SINGULAR MODULI ALGEBRAICITY MILESTONE in v2.22 advancing to 108/108
-  unique LIVE CI-green lefttosolve2/open-math-agents PRs (88 MERGED, 20 open, 0
-  rejected; 1 self-closed superseded draft #333194 replaced cleanly by #333501; plus
-  queued PR #6 = 109 PR .lean files totaling 103,912 lines) alongside 253 untouched
+  MORREY-NIRENBERG ROBIN BOUNDARY ANALYTICITY MILESTONE in v2.23 advancing to 109/109
+  unique LIVE CI-green lefttosolve2/open-math-agents PRs (88 MERGED, 21 open CI-green,
+  0 rejected; plus 1 concurrent open in-progress non-CI-green PR #334276 mo-500179
+  excluded and 1 self-closed superseded draft #333194 replaced cleanly by #333501; plus
+  queued PR #6 = 110 PR .lean files totaling 112,353 lines) alongside 253 untouched
   zero-sorry zero-native_decide standalone Lean 4.33.1 modules (173,405 lines, 5,705
-  proved declarations; 362 total .lean files / 277,317 lines) — adding +2,710 lines
-  via Dual-Kernel Flagship Tier-1 Proof mo-186183 (2,710 lines, 135,865 B, 139 proved
-  decls, PR #333778 CI Run 50954642637 completed/success, OMA guard ok, 0 errors / 0
-  warnings, [propext, Classical.choice, Quot.sound], pure-kernel Lean 4.33.1
-  maxSynthPendingDepth=1,2 AND zero-shared-code Rust nanoda_bin v0.4.33 Checked 72,267
-  declarations with 0 errors across 9,575,602 expressions in 130.9 s at 573.4 MiB RSS),
-  delivering the first-ever dual-kernel machine-checked Lean 4.33.1 + Rust nanoda_bin
-  formalization of the classical algebraicity theorem for ratios of Jacobi theta
-  constants theta2(q)/theta3(q) at CM nomes q = -exp(-pi*sqrt(n)) via Jacobi theta
-  identities, modular polynomials Phi_n(X, Y) over Q (cyclotomic Galois invariance +
-  HNF Hecke orbits), and CM algebraicity of j(i*sqrt(n)), atop v2.21 Pseudo-Riemannian
-  PDE Flagship Tier-1 Proof mo-433240 (8,419 lines, PR #333663 CI Run 50951092588,
+  proved declarations; 363 total .lean files / 285,758 lines) — adding +8,441 lines
+  via Elliptic PDE Flagship Tier-1 Proof mo-93456 (8,441 lines, 516,010 B = 503.92 KiB,
+  173 proved decls, PR #334930 CI Run 51046232958 completed/success on Shot #1 in 3m51s,
+  OMA guard ok, 0 errors, [propext, Classical.choice, Quot.sound], pure-kernel Lean
+  4.33.1; nanoda_bin full-Mathlib PDE/Bochner DAG exceeds <=2 GiB WSL RSS cap matching
+  mo-433240 & mo-386537 and is NOT claimed as dual-kernel verified), delivering the
+  first-ever machine-checked Lean 4.33.1 formalization of Morrey-Nirenberg boundary
+  analyticity for harmonic functions with Robin boundary data in arbitrary dimension
+  d > 0 via analytic boundary flattening, iterated tangential difference quotients,
+  concentric Caccioppoli induction, elliptic normal-derivative bootstrap, and Sobolev
+  L2-to-Linfty Cauchy estimates, atop v2.22 Dual-Kernel Flagship Tier-1 Proof mo-186183
+  (2,710 lines, 135,865 B, 139 proved decls, PR #333778 CI Run 50954642637
+  completed/success, OMA guard ok, 0 errors / 0 warnings, [propext, Classical.choice,
+  Quot.sound], pure-kernel Lean 4.33.1 maxSynthPendingDepth=1,2 AND zero-shared-code
+  Rust nanoda_bin v0.4.33 Checked 72,267 declarations with 0 errors across 9,575,602
+  expressions in 130.9 s at 573.4 MiB RSS), v2.21 Pseudo-Riemannian PDE Flagship Tier-1
+  Proof mo-433240 (8,419 lines, PR #333663 CI Run 50951092588,
   maxSynthPendingDepth=1,2,3; nanoda_bin DAG exceeds <=2 GiB WSL RSS cap matching
   mo-386537), v2.20 Dual-Kernel Flagship Tier-1 Proof mo-258206 (6,904 lines, PR
   #333612 CI Run 50940236669, resolving Tito Piezas III's unanswered 2016 MathOverflow
@@ -159,5 +170,5 @@ abstract: >-
   five certified MIPLIB 2017 closures; srg(85,42,20,21) strict-LRAT manifests; 68
   whitelisted .jl + 150 hardened Python -O verifiers (116 teorth + 34 MIPLIB); and
   links to three companion public NTUA GitHub repositories. Builds atop LIVE GitHub
-  v2.21 (41db58fa, Editorial Referee #51 8/8 ACCEPT, CI Run 50955619807 success). Zero
+  v2.22 (ded5b361, Editorial Referee #52 8/8 ACCEPT, CI Run 50958608768 success). Zero
   proprietary source code is included.
