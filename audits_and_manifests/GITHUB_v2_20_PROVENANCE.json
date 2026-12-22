@@ -1,9 +1,9 @@
 {
   "repository": "ntua-certified-math-breakthroughs-2026",
-  "version": "2.19.0",
-  "release_tag_target": "v2.19",
-  "release_type": "dual_flagship_lean4_milestone_priority_github_release_wave28_29",
-  "staging_status": "STAGED_LOCALLY_COMMITTED_PENDING_EDITORIAL_REFEREE_49_ACCEPT_NO_PUSH",
+  "version": "2.20.0",
+  "release_tag_target": "v2.20",
+  "release_type": "ramanujan_sato_hypergeometric_algebraicity_milestone_priority_github_release_wave28_29",
+  "staging_status": "STAGED_LOCALLY_COMMITTED_PENDING_EDITORIAL_REFEREE_50_ACCEPT_NO_PUSH",
   "author": "Stylianos Iordanis",
   "email": "stjordanis@mail.ntua.gr",
   "affiliation": "National Technical University of Athens (NTUA)",
@@ -13,16 +13,16 @@
     "https://github.com/stjordanis/certified-math-stack",
     "https://github.com/stjordanis/hesse-elliptic-abelian-variety-lean4"
   ],
+  "github_v2_19_live_commit": "314f5dff7523a80f06f08ef00ac9cc9fc0ab3f41",
+  "github_v2_19_live_tag_sha": "805373f133f89441ffdea6f1e523fa57b82d97fb",
+  "github_v2_19_editorial_referee": "Referee #49 (8/8 ACCEPT (GO), 0 blocking defects, CI Run 50936786729 completed/success)",
   "github_v2_18_live_commit": "8a8e36c446badac38d4604b0ddc912e51857b2e8",
   "github_v2_18_live_tag_sha": "e7853c8ca7d1510887f72e1f3bccfa81a6109638",
   "github_v2_18_editorial_referee": "Referee #48 Pass-2 (8/8 ACCEPT (GO), 0 blocking defects, CI Run 50862634049 completed/success)",
-  "github_v2_17_live_commit": "421b80b43a18ba4d742bcf0d0ed5a62a2771e9f1",
-  "github_v2_17_live_tag_sha": "3bef0a72e75243041e4b24906f2e48f0c2927d85",
-  "github_v2_17_editorial_referee": "Referee #47 (8/8 ACCEPT (GO), 17th consecutive first-pass, 0 blocking defects, CI Run 50832489869 completed/success)",
   "zenodo_v1_7_doi": "10.5281/zenodo.25316224",
   "zenodo_concept_doi": "10.5281/zenodo.25161966",
-  "generated_utc": "2026-12-22T00:21:28+00:00",
-  "portfolio_totals_v2_19": {
+  "generated_utc": "2026-12-22T01:13:25+00:00",
+  "portfolio_totals_v2_20": {
     "teorth_world_records_historically_certified": 100,
     "teorth_distinct_constants": 80,
     "teorth_both_sides_constants": 14,
@@ -49,14 +49,14 @@
     "lean4_standalone_decls": 5705,
     "lean4_print_axioms_inline": 1540,
     "lean4_print_axioms_total_with_w13_external": 1626,
-    "lefttosolve_pr_lean_files": 106,
-    "lefttosolve_pr_lean_lines": 85879,
-    "total_lean4_files_all": 359,
-    "total_lean4_lines_all": 259284,
-    "lefttosolve_unique_live_submitted_prs": 105,
-    "lefttosolve_unique_live_ci_green_prs": 105,
+    "lefttosolve_pr_lean_files": 107,
+    "lefttosolve_pr_lean_lines": 92783,
+    "total_lean4_files_all": 360,
+    "total_lean4_lines_all": 266188,
+    "lefttosolve_unique_live_submitted_prs": 106,
+    "lefttosolve_unique_live_ci_green_prs": 106,
     "lefttosolve_live_merged_prs": 88,
-    "lefttosolve_live_open_prs": 17,
+    "lefttosolve_live_open_prs": 18,
     "lefttosolve_live_rejected_prs": 0,
     "lefttosolve_self_closed_superseded_prs": [
       {
@@ -74,23 +74,24 @@
     "hardened_py_verifiers_miplib": 34,
     "hardened_py_verifiers_total": 150,
     "miplib_sha256sums_entries": 369,
-    "total_tracked_files": 1694,
-    "root_sha256sums_entries": 1693
+    "total_tracked_files": 1697,
+    "root_sha256sums_entries": 1696
   },
-  "v2_19_flagship_milestones": {
-    "mo_426338_dual_kernel_flagship_tier1_proof": {
-      "problem": "mo-426338",
-      "title": "Rank-one elliptic curves of prime conductor have trivial rational torsion",
+  "v2_20_flagship_milestones": {
+    "mo_258206_dual_kernel_flagship_tier1_proof": {
+      "problem": "mo-258206",
+      "title": "Algebraicity of the three Ramanujan-Sato hypergeometric series 2F1(a, a; a + 1/2; -alpha) for a in {1/3, 1/4, 1/6} and all integers N > 1",
       "classification": "Tier 1: Certified General Proof",
-      "epistemic_novelty_note": "First-ever machine-checked Lean 4.33.1 formalization of this known MathOverflow-answered theorem (zero prior formalization in Mathlib or lefttosolve2/open-math-agents; 0-open-PR uncontested target at submission).",
-      "pr_number": 333501,
-      "supersedes_self_closed_pr": 333194,
-      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/333501",
-      "pr_head_commit": "4ce7893aa27cdee14ceae9c2deacaa22be709cc5",
-      "remote_git_blob_sha1": "cffd7f62f39ea8961fd5d83facd126c9e5700d1e",
+      "epistemic_novelty_note": "Resolves Tito Piezas III's unanswered 2016 MathOverflow question #258206 (unanswered on MathOverflow as of December 2026; upstream statement notes arXiv:2607.16331 characterizes CM exceptional sets for its own Hauptmoduln without identifying Tito Piezas III's explicit -alpha parametrizations, so the conjectures as stated remained unsettled; 0-open-PR uncontested target at submission).",
+      "pr_number": 333612,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/333612",
+      "pr_head_commit": "a94a552a1fc74b90701a096f35bdaaa63ef0eec1",
+      "remote_git_blob_sha1": "1f13cdb0489ce4d31baff17e514047575759a000",
+      "upstream_statement_blob_sha1": "147bbba03f0d909b13b4718f7a93a82ab07d4f3d",
+      "upstream_statement_sha256": "156ee77b410d5dad17bab4f4516454e92a495246300eb71fcdffa6bb6c302a4b",
       "bit_identical_to_remote_pr": true,
-      "upstream_ci_run_id": 50931321826,
-      "upstream_ci_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/50931321826",
+      "upstream_ci_run_id": 50940236669,
+      "upstream_ci_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/50940236669",
       "upstream_ci_status": "completed",
       "upstream_ci_conclusion": "success",
       "upstream_verdict": "accepted",
@@ -104,85 +105,39 @@
       "max_heartbeats": 200000,
       "errors": 0,
       "warnings": 0,
-      "proved_declarations": 239,
+      "proved_declarations": 209,
       "rust_nanoda_bin_v0_4_33": {
         "status": "PASS",
-        "declarations_checked": 38743,
-        "expressions_checked": 8402566,
+        "declarations_checked": 67252,
+        "expressions_checked": 8996759,
         "errors": 0,
-        "elapsed_s": 81.87,
-        "peak_rss_kbytes": 720584,
-        "peak_rss_mib": 703.7
+        "elapsed_s": 139.4,
+        "peak_rss_kbytes": 622884,
+        "peak_rss_mib": 608.3
       },
       "files": [
         {
-          "rel": "audits_and_manifests/lefttosolve_submissions/proofs/mo-426338.lean",
-          "bytes": 523586,
-          "lines": 9194,
-          "sha256": "35dfd6f39b60398e5092561a3c92e8e92908a8eaed4026243fed290e417281b8"
+          "rel": "audits_and_manifests/lefttosolve_submissions/proofs/mo-258206.lean",
+          "bytes": 395845,
+          "lines": 6904,
+          "sha256": "89f550d5e95fedeba7a9dc82a8c648deaf18683c7549f7f7665d6d8730f05d85"
         },
         {
-          "rel": "audits_and_manifests/lefttosolve_submissions/MO426338_FLAGSHIP_REPORT.md",
-          "bytes": 7950,
-          "lines": 62,
-          "sha256": "6ae6d826948d9cfe263deff625f35b633c88416ebf60c61df17a3409e6f3d62a"
+          "rel": "audits_and_manifests/lefttosolve_submissions/MO258206_FLAGSHIP_REPORT.md",
+          "bytes": 7893,
+          "lines": 57,
+          "sha256": "67c32eb18447783a7bad749e2e7ab72bfdf9135e10bb06c2f0898cdb2e4ac701"
         }
       ]
     },
-    "mo_386537_riemannian_flagship_tier1_proof": {
-      "problem": "mo-386537",
-      "title": "Stability of minimizing geodesics does not imply geodesic convexity (Hedicke-Minguzzi-Schinnerl-Steinbauer-Suhr, arXiv:2105.08998)",
-      "classification": "Tier 1: Certified General Proof",
-      "epistemic_novelty_note": "First-ever machine-checked Lean 4.33.1 formalization of this known MathOverflow-answered theorem (zero prior formalization in Mathlib or lefttosolve2/open-math-agents; 0-open-PR uncontested target at submission).",
-      "pr_number": 333335,
-      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/333335",
-      "pr_head_commit": "f461377bfdffe0569270a42edbd380259f65d42a",
-      "remote_git_blob_sha1": "dc349c558dec8316efe705fe5863af43b078904b",
-      "bit_identical_to_remote_pr": true,
-      "upstream_ci_run_id": 50913215773,
-      "upstream_ci_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/50913215773",
-      "upstream_ci_status": "completed",
-      "upstream_ci_conclusion": "success",
-      "upstream_verdict": "accepted",
-      "oma_guard": "OMA guard: ok",
-      "axioms": [
-        "propext",
-        "Classical.choice",
-        "Quot.sound"
-      ],
-      "max_synth_pending_depths_verified": [
-        1,
-        2,
-        3
-      ],
-      "max_heartbeats": 200000,
-      "errors": 0,
-      "warnings": 0,
-      "proved_declarations": 108,
-      "rust_nanoda_bin_v0_4_33": {
-        "status": "BOUNDED_NDJSON_DAG_LIMIT",
-        "transitive_constants": 3560,
-        "ndjson_bytes_before_bound": 335998976,
-        "ndjson_mb_before_bound": 320.4,
-        "disclosure": "Smooth-manifold + ODE + Bochner-integral transitive DAG NDJSON export reached 320.4 MB and was bounded cleanly within the <= 2 GiB WSL RAM envelope; NOT claimed as nanoda_bin dual-kernel verified. Certified by pure Lean 4.33.1 kernel (maxSynthPendingDepth=1, 2, 3: 0 errs / 0 warns / 0 sorry), upstream sandboxed CI, #oma_guard, and standard axiom audit."
-      },
-      "files": [
-        {
-          "rel": "audits_and_manifests/lefttosolve_submissions/proofs/mo-386537.lean",
-          "bytes": 355650,
-          "lines": 6206,
-          "sha256": "779d7dec471013900c86d5734a96c5d1e15abe537a2ee07ac5658c6df3d4e393"
-        },
-        {
-          "rel": "audits_and_manifests/lefttosolve_submissions/MO386537_FLAGSHIP_REPORT.md",
-          "bytes": 7688,
-          "lines": 59,
-          "sha256": "711c81bbcac75905bf9d9a46ffc2cb40a55becfcdaab117e8bc246f0831b947e"
-        }
-      ]
+    "referee_49_hygiene_closure": {
+      "advisory": "R49-N1",
+      "resolution": "Updated 64-point Euclidean-domain grid checker reference in README.md, RELEASE_NOTES_v2.19.md, and MO426338_FLAGSHIP_REPORT.md to cite exact bundled identifier CR.g64 (grid64Check, minified as CR.g64 at proofs/mo-426338.lean:6678)."
     }
   },
-  "untouched_assets_in_v2_19": {
+  "untouched_assets_in_v2_20": {
+    "audits_and_manifests/lefttosolve_submissions/proofs/mo-426338.lean": "35dfd6f39b60398e5092561a3c92e8e92908a8eaed4026243fed290e417281b8",
+    "audits_and_manifests/lefttosolve_submissions/proofs/mo-386537.lean": "779d7dec471013900c86d5734a96c5d1e15abe537a2ee07ac5658c6df3d4e393",
     "audits_and_manifests/lefttosolve_submissions/proofs/mo-447394.lean": "ae38b0d2997a0c83554a6f614e00408a41815bf8821d260e1a8d7dc181769371",
     "audits_and_manifests/lefttosolve_submissions/proofs/mo-508919.lean": "7e3eed251e9641f21c0a5bf5452472c02a5af5d429c5930bb0d043636714ff34",
     "lean4_modules/34_wave27_29_flagship_lean4/TeorthWR_C88b_rescued.lean": "4c8cfc5d40df812045d79d181b0a2f06c334ffaa606141d06bb2f45d5560518e",

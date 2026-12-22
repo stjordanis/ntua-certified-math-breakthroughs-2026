@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "Certified Mathematical Breakthroughs Archive (v2.19 — The Dual-Flagship Lean 4 Milestone): 105/105 Unique Live CI-Green lefttosolve PRs (88 Merged, 17 Open, 0 Rejected; Adding 9,194-Line Dual-Kernel Elliptic-Curve Proof mo-426338 PR #333501 & 6,206-Line Riemannian Geodesic Proof mo-386537 PR #333335, +15,400 L) + 253 Standalone Lean 4.33.1 Modules; 100/100 Dual-Verified teorth/optimizationproblems World Records Across 80 Distinct Constants (14 Both-Sides, 12 Still-Live Uncontested WRs, 0 Retractions), Paper 11, & MIPLIB 2017 Closures"
+title: "Certified Mathematical Breakthroughs Archive (v2.20 — The Ramanujan-Sato Hypergeometric Algebraicity Milestone): 106/106 Unique Live CI-Green lefttosolve PRs (88 Merged, 18 Open, 0 Rejected; Adding 6,904-Line Dual-Kernel Proof mo-258206 PR #333612 Resolving Tito Piezas III's Unanswered 2016 MathOverflow Question, Rust nanoda_bin 67,252 Decls 0 Errors) + 253 Standalone Lean 4.33.1 Modules; 100/100 Dual-Verified teorth/optimizationproblems World Records Across 80 Distinct Constants (14 Both-Sides, 12 Still-Live Uncontested WRs, 0 Retractions), Paper 11, & MIPLIB 2017 Closures"
 message: "If you use these proofs, certificates, Lean 4 modules, verification scripts, or manuscripts, please cite the archive below."
 type: dataset
 authors:
@@ -8,7 +8,7 @@ authors:
     email: "stjordanis@mail.ntua.gr"
     affiliation: "National Technical University of Athens (NTUA)"
     orcid: "https://orcid.org/0000-0002-1217-5591"
-version: "2.19.0"
+version: "2.20.0"
 date-released: "2026-12-22"
 doi: "10.5281/zenodo.25161966"
 url: "https://doi.org/10.5281/zenodo.25161966"
@@ -41,6 +41,10 @@ keywords:
   - Lean 4
   - formal verification
   - nanoda_lib
+  - Ramanujan-Sato hypergeometric series
+  - complex multiplication
+  - modular polynomials
+  - Dedekind eta ratios
   - elliptic curves of prime conductor
   - rational torsion
   - cubic number-field 2-descent
@@ -114,33 +118,32 @@ abstract: >-
   records dual zero-float verified on Windows python-flint Arb (python3 -B -O, 0
   asserts) and WSL Linux Julia 1.12.7 Arblib.jl (peak RSS 387.28-705.65 MiB) with
   10/10 adversarial negative controls rejected on both engines (60/60 total); THE
-  DUAL-FLAGSHIP LEAN 4 MILESTONE in v2.19 advancing to 105/105 unique LIVE CI-green
-  lefttosolve2/open-math-agents PRs (88 MERGED, 17 open, 0 rejected; 1 self-closed
-  superseded draft #333194 replaced cleanly by #333501; plus queued PR #6 = 106 PR
-  .lean files totaling 85,879 lines) alongside 253 untouched zero-sorry zero-native_decide
-  standalone Lean 4.33.1 modules (173,405 lines, 5,705 proved declarations; 359 total
-  .lean files / 259,284 lines) — adding +15,400 lines of first-ever machine-checked
-  Lean 4.33.1 formalizations of known MathOverflow-answered theorems: (1) Dual-Kernel
-  Flagship Tier-1 Proof mo-426338 (9,194 lines, 523,586 B, 239 decls, PR #333501 CI Run
-  50931321826 completed/success, OMA guard ok, [propext, Classical.choice, Quot.sound],
-  rank-one elliptic curves of prime conductor have trivial rational torsion via
-  Mazur-free Hasse bounds, Tate normal forms, Setzer-Neumann 2-descent, explicit 3-/5-isogenies
-  to 11a3/19a3/37b3, & monogenic cubic-field 2-descent; independent Rust nanoda_bin
-  v0.4.33 Checked 38,743 declarations with 0 errors in 81.87 s at 703.7 MiB RSS), and
-  (2) Riemannian Geometry Flagship Tier-1 Proof mo-386537 (6,206 lines, 355,650 B, 108
-  decls, PR #333335 CI Run 50913215773 completed/success, OMA guard ok, [propext,
-  Classical.choice, Quot.sound], stability of minimizing geodesics vs. geodesic
-  convexity [arXiv:2105.08998] via 2D conformal catenoid counterexample & smooth
-  Riemannian ODE flow / Gauss lemma / local non-branching; Lean 4.33.1 maxSynthPendingDepth=1,2,3
-  0 errs/0 warns; nanoda_bin NDJSON export honestly bounded at 320.4 MB smooth-manifold
-  DAG limit) atop v2.18 flagships mo-447394 (9,058 lines, PR #332607), mo-508919 (PR
-  #332374, [propext] ONLY, Rust nanoda_bin 1,323 decls), & rescued Tier-2 standalone
-  TeorthWR_C88b_rescued.lean (2,145 lines, Rust nanoda_bin 2,183 decls, NOT counted as a
-  new WR, keeping teorth WRs strictly 100/100); Paper 11 (26 pp., PDF + LaTeX + BibTeX,
-  0 leaks) + 10 prior papers and DAIDALOS v2.2; MIPLIB 2017 open-v31 ns1690781
-  exact-rational dual lower bound WR (-932.6852757600417, 0.31995% gap; global optimality
-  strictly open) and five certified MIPLIB 2017 closures; srg(85,42,20,21) strict-LRAT
-  manifests; 68 whitelisted .jl + 150 hardened Python -O verifiers (116 teorth + 34
-  MIPLIB); and links to three companion public NTUA GitHub repositories. Builds atop LIVE
-  GitHub v2.18 (8a8e36c4, Editorial Referee #48 Pass-2 8/8 ACCEPT, CI Run 50862634049
-  success). Zero proprietary source code is included.
+  RAMANUJAN-SATO HYPERGEOMETRIC ALGEBRAICITY MILESTONE in v2.20 advancing to 106/106
+  unique LIVE CI-green lefttosolve2/open-math-agents PRs (88 MERGED, 18 open, 0
+  rejected; 1 self-closed superseded draft #333194 replaced cleanly by #333501; plus
+  queued PR #6 = 107 PR .lean files totaling 92,783 lines) alongside 253 untouched
+  zero-sorry zero-native_decide standalone Lean 4.33.1 modules (173,405 lines, 5,705
+  proved declarations; 360 total .lean files / 266,188 lines) — adding +6,904 lines
+  via Dual-Kernel Flagship Tier-1 Proof mo-258206 (6,904 lines, 395,845 B, 209 decls,
+  PR #333612 CI Run 50940236669 completed/success, OMA guard ok, [propext,
+  Classical.choice, Quot.sound], resolving Tito Piezas III's unanswered 2016
+  MathOverflow question on the algebraicity of the three Ramanujan-Sato hypergeometric
+  series 2F1(a, a; a+1/2; -alpha) for a in {1/3, 1/4, 1/6} and all integers N > 1 via
+  Euler integral Picard-Fuchs ODE / Wronskian uniqueness, computable integer q-expansions,
+  Ramanujan's differential identities, Gamma0(2)/Gamma0(3) Sturm bounds, Galois-free
+  HNF modular polynomials & CM algebraicity of j-values and Dedekind eta ratios;
+  independent Rust nanoda_bin v0.4.33 Checked 67,252 declarations with 0 errors in
+  139.4 s at 608.3 MiB RSS) atop v2.19 dual-flagships mo-426338 (9,194 lines, PR
+  #333501, Rust nanoda_bin 38,743 decls 0 errs) & mo-386537 (6,206 lines, PR #333335,
+  maxSynthPendingDepth=1,2,3; nanoda_bin bounded at 320.4 MB DAG), v2.18 flagships
+  mo-447394 (9,058 lines, PR #332607), mo-508919 (PR #332374, [propext] ONLY, Rust
+  nanoda_bin 1,323 decls), & rescued Tier-2 standalone TeorthWR_C88b_rescued.lean
+  (2,145 lines, Rust nanoda_bin 2,183 decls, NOT counted as a new WR, keeping teorth
+  WRs strictly 100/100); Paper 11 (26 pp., PDF + LaTeX + BibTeX, 0 leaks) + 10 prior
+  papers and DAIDALOS v2.2; MIPLIB 2017 open-v31 ns1690781 exact-rational dual lower
+  bound WR (-932.6852757600417, 0.31995% gap; global optimality strictly open) and five
+  certified MIPLIB 2017 closures; srg(85,42,20,21) strict-LRAT manifests; 68 whitelisted
+  .jl + 150 hardened Python -O verifiers (116 teorth + 34 MIPLIB); and links to three
+  companion public NTUA GitHub repositories. Builds atop LIVE GitHub v2.19 (314f5dff,
+  Editorial Referee #49 8/8 ACCEPT, CI Run 50936786729 success). Zero proprietary source
+  code is included.
