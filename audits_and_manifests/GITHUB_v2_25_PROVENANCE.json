@@ -1,9 +1,9 @@
 {
   "repository": "ntua-certified-math-breakthroughs-2026",
-  "version": "2.24.0",
-  "release_tag_target": "v2.24",
-  "release_type": "the_110_pr_milestone_and_fractional_harmonic_analyticity_priority_github_release_wave44",
-  "staging_status": "STAGED_LOCALLY_COMMITTED_PENDING_EDITORIAL_REFEREE_54_ACCEPT_NO_PUSH",
+  "version": "2.25.0",
+  "release_tag_target": "v2.25",
+  "release_type": "the_111_pr_milestone_killing_cartan_e8_root_posets_and_coherent_antichain_duality_mo_331431_wave45",
+  "staging_status": "STAGED_LOCALLY_COMMITTED_PENDING_EDITORIAL_REFEREE_55_ACCEPT_NO_PUSH",
   "author": "Stylianos Iordanis",
   "email": "stjordanis@mail.ntua.gr",
   "affiliation": "National Technical University of Athens (NTUA)",
@@ -13,12 +13,15 @@
     "https://github.com/stjordanis/certified-math-stack",
     "https://github.com/stjordanis/hesse-elliptic-abelian-variety-lean4"
   ],
+  "github_v2_24_live_commit": "da40b70b8ef30027bda9558a6f3aa0998352798e",
+  "github_v2_24_live_tag_sha": "ab7c5a9a157722c6ecb42e446eeea867f142e5fa",
+  "github_v2_24_ci_run_id": 51069536601,
+  "github_v2_24_ci_url": "https://github.com/stjordanis/ntua-certified-math-breakthroughs-2026/actions/runs/51069536601",
+  "github_v2_24_ci_status": "completed",
+  "github_v2_24_ci_conclusion": "success",
+  "github_v2_24_editorial_referee": "Referee #54 (8/8 ACCEPT (GO), 0 blocking defects, 0 nits, CI Run 51069536601 completed/success)",
   "github_v2_23_live_commit": "01e5f8b0dbc2d32b0e4ec41fce2738c82e1c9ea2",
   "github_v2_23_live_tag_sha": "ab66fa7be18794695c440c676974d75c0e94243f",
-  "github_v2_23_ci_run_id": 51055922542,
-  "github_v2_23_ci_url": "https://github.com/stjordanis/ntua-certified-math-breakthroughs-2026/actions/runs/51055922542",
-  "github_v2_23_ci_status": "completed",
-  "github_v2_23_ci_conclusion": "success",
   "github_v2_23_editorial_referee": "Referee #53 (8/8 ACCEPT (GO), 0 blocking defects, CI Run 51055922542 completed/success)",
   "github_v2_22_live_commit": "ded5b3611eb5c8ffe6556f3f2573d28be743c873",
   "github_v2_22_live_tag_sha": "02088f6f85acecd4676af3d361d0a49a1de56daa",
@@ -34,9 +37,9 @@
   "github_v2_19_editorial_referee": "Referee #49 (8/8 ACCEPT (GO), 0 blocking defects, CI Run 50936786729 completed/success)",
   "zenodo_v1_7_doi": "10.5281/zenodo.25316224",
   "zenodo_concept_doi": "10.5281/zenodo.25161966",
-  "generated_utc": "2026-12-22T13:09:21+00:00",
-  "live_pr_reconciliation_snapshot_utc": "2026-12-22T13:02:23+00:00",
-  "portfolio_totals_v2_24": {
+  "generated_utc": "2026-12-22T14:17:26+00:00",
+  "live_pr_reconciliation_snapshot_utc": "2026-12-22T14:09:19+00:00",
+  "portfolio_totals_v2_25": {
     "teorth_world_records_historically_certified": 100,
     "teorth_distinct_constants": 80,
     "teorth_both_sides_constants": 14,
@@ -63,15 +66,15 @@
     "lean4_standalone_decls": 5705,
     "lean4_print_axioms_inline": 1540,
     "lean4_print_axioms_total_with_w13_external": 1626,
-    "lefttosolve_pr_lean_files": 111,
-    "lefttosolve_pr_lean_lines": 120306,
-    "total_lean4_files_all": 364,
-    "total_lean4_lines_all": 293711,
-    "lefttosolve_total_prs_opened_by_author": 111,
-    "lefttosolve_unique_live_submitted_prs": 110,
-    "lefttosolve_unique_live_ci_green_prs": 110,
+    "lefttosolve_pr_lean_files": 112,
+    "lefttosolve_pr_lean_lines": 123877,
+    "total_lean4_files_all": 365,
+    "total_lean4_lines_all": 297282,
+    "lefttosolve_total_prs_opened_by_author": 113,
+    "lefttosolve_unique_live_submitted_prs": 111,
+    "lefttosolve_unique_live_ci_green_prs": 111,
     "lefttosolve_live_merged_prs": 88,
-    "lefttosolve_live_open_ci_green_prs": 22,
+    "lefttosolve_live_open_ci_green_prs": 23,
     "lefttosolve_live_open_in_progress_non_ci_green_prs": [],
     "lefttosolve_live_rejected_prs": 0,
     "lefttosolve_self_closed_superseded_prs": [
@@ -81,89 +84,123 @@
         "superseded_by_pr": 333501,
         "closed_utc": "2026-12-21T23:26:14Z",
         "reason": "Self-closed draft replaced 48 seconds later by clean 1-commit, 1-file PR #333501"
+      },
+      {
+        "pr_number": 335181,
+        "problem": "mo-331431",
+        "superseded_by_pr": 335227,
+        "closed_utc": "2026-12-22T13:46:57Z",
+        "reason": "Self-closed draft after transient upstream HTTP 429 checkout flake; replaced 30 seconds later by clean 1-commit, 1-file PR #335227"
       }
     ],
     "lefttosolve_queued_prs": 1,
+    "wave28_rust_nanoda_bin_flagship_declarations_total": 212807,
     "bundled_pdfs": 12,
     "whitelisted_jl_verifiers": 68,
     "hardened_py_verifiers_teorth": 116,
     "hardened_py_verifiers_miplib": 34,
     "hardened_py_verifiers_total": 150,
     "miplib_sha256sums_entries": 369,
-    "total_tracked_files": 1710,
-    "root_sha256sums_entries": 1709,
-    "total_sha256_verified_entries": 2078
+    "total_tracked_files": 1714,
+    "root_sha256sums_entries": 1713,
+    "total_sha256_verified_entries": 2082
   },
-  "v2_24_flagship_milestones": {
-    "mo_500179_fractional_harmonic_analyticity_flagship_tier1_proof": {
-      "problem": "mo-500179",
-      "title": "Real analyticity of weakly s-harmonic functions on open balls (fractional Laplacian interior elliptic regularity in arbitrary dimension n > 0 and order 0 < s < 1, MathOverflow #500179)",
+  "v2_25_flagship_milestones": {
+    "mo_331431_panyushev_coherent_antichain_duality_flagship_tier1_proof": {
+      "problem": "mo-331431",
+      "title": "Panyushev's Conjecture 6.1 (2004) / Defant-Hopkins Conjecture 2.11 (2021): Coherent duality for root-poset antichains across all finite reduced crystallographic root systems A_n..E_8 and all parabolic subsystems (MathOverflow #331431)",
       "classification": "Tier 1: Certified General Proof",
-      "epistemic_novelty_note": "First-ever machine-checked Lean 4.33.1 / Mathlib v4.33.1 formalization of the classical interior real-analyticity theorem for weakly s-harmonic functions on open balls in arbitrary positive dimension n > 0 and order 0 < s < 1 (MathOverflow #500179; zero prior formalization in Mathlib or lefttosolve2/open-math-agents; sole proof PR ever opened on mo-500179 \u2014 0 competing open PRs).",
-      "pr_number": 334276,
-      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/334276",
-      "pr_head_commit": "598795fce068d8776de58fc0ebf3f3e927acb99d",
-      "pr_commits_count": 28,
+      "epistemic_novelty_note": "First-ever dual-kernel machine-checked (Lean 4.33.1 / Mathlib v4.33.1 + Rust nanoda_bin v0.4.33) proof of the exact verbatim upstream statement OMA.S_mo_331431.main across all finite reduced crystallographic root systems A_n, B_n, C_n, D_n, G_2, F_4, E_6, E_7, E_8 and all parabolic subsystems (0 competing open PRs). Literature & constructivity provenance: Defant-Hopkins (2021, Thm 1.4, arXiv:2101.02329) gave an explicit combinatorial involution (rowvacuation) for classical types A_n, B_n, C_n, D_n and noted G_2 works while rowvacuation fails cardinality complementarity on F_4, E_6, E_7, E_8. Our proof closes the exact formal existence statement OMA.S_mo_331431.main for all types via from-scratch Killing-Cartan classification, classical models, 41 zero-native_decide pure-kernel rfl DP generating-polynomial certificates over G_2, F_4 (54 nodes), E_8 (120 roots, 1,078 nodes), E_7, E_6, and strong-recursive F.intrinsicDual; interior free antichains are paired non-constructively via Classical.choice (F.hQ) and WellOrderingRel, so an explicit uniform case-free combinatorial formula on F_4, E_6, E_7, E_8 remains beyond the formal existence quantifier.",
+      "pr_number": 335227,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/335227",
+      "pr_head_commit": "df851a23d199140c67312def96f26febcf36a096",
+      "pr_commits_count": 1,
       "pr_changed_files": 1,
-      "remote_git_blob_sha1": "ff14e420658e877989c95a210cdf8c849a310d87",
-      "upstream_statement_blob_sha1": "5d32f849826b829a11403448323f7432ea901d7d",
-      "upstream_statement_sha256": "1df10c901015f5c8c66886ce61e9295a28203b5e8748745197f422af0121d7cf",
+      "remote_git_blob_sha1": "8d525441bfdec772b9356ca4971915e897baea1f",
+      "upstream_statement_blob_sha1": "c522d989deaa93e319d4a44ec9b85beb157cf338",
+      "upstream_statement_sha256": "8edb14e43e9deb3273428aa7b599836c4bcee3f9213440c32e9095e5991d3abb",
       "bit_identical_to_remote_pr": true,
-      "upstream_ci_run_id": 51062465731,
-      "upstream_ci_job_id": 157662027591,
-      "upstream_ci_artifact_id": 17547968478,
-      "upstream_ci_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/51062465731",
+      "upstream_ci_run_id": 51075093302,
+      "upstream_ci_job_id": 157705347098,
+      "upstream_ci_artifact_id": 17553577773,
+      "upstream_ci_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/51075093302",
       "upstream_ci_status": "completed",
       "upstream_ci_conclusion": "success",
       "upstream_ci_job_steps_success": "14/14",
-      "upstream_ci_run_duration": "4m 21s",
-      "upstream_ci_job_duration": "4m 12s",
+      "upstream_ci_run_duration": "6m 42s",
+      "upstream_ci_job_duration": "6m 34s",
       "upstream_verdict": "accepted",
       "oma_guard": "OMA guard: ok",
-      "oma_audit_token": "OMA_AUDIT_a24241d162bb8d6e8188544a4719446e",
+      "oma_audit_token": "OMA_AUDIT_030a22a3bf025524222655c1f12d147b",
       "axioms": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
       "errors": 0,
-      "non_blocking_linter_warnings_note": "Non-blocking Mathlib deprecation and linter warnings (ContinuousLinearMap.smul_apply, ContinuousMultilinearMap.smul_apply, ContinuousMultilinearMap.sum_apply, ofReal_norm_eq_enorm, Set.mem_setOf_eq, unusedSimpArgs, unusedVariables h12) logged verbatim in archived pr_334276_verdict.json.",
-      "proved_declarations": 134,
-      "proved_theorems": 17,
-      "proved_lemmas": 117,
-      "auxiliary_defs_abbrevs_structures_instances": {
-        "def": 28,
-        "abbrev": 1,
-        "structure": 0,
+      "non_blocking_linter_warnings_note": "Non-blocking Mathlib linter warnings (unusedSectionVars, unusedSimpArgs, unreachableTactic, unusedTactic, unusedVariables V/I/W at L3569) logged verbatim in archived pr_335227_verdict.json.",
+      "lean4_strict_compile_depths": [
+        1,
+        2
+      ],
+      "lean4_strict_compile_seconds": {
+        "depth_1": 494.87,
+        "depth_2": 559.77
+      },
+      "proved_declarations": 303,
+      "proved_theorems": 46,
+      "proved_lemmas": 257,
+      "auxiliary_defs_abbrevs_structures_inductives_instances": {
+        "def": 181,
+        "abbrev": 16,
+        "structure": 5,
+        "inductive": 2,
         "instance": 0
       },
       "rust_nanoda_bin_v0_4_33": {
-        "status": "NOT_CLAIMED_EXCEEDS_2GIB_WSL_ENVELOPE",
-        "note": "Full-Mathlib real-analytic + Bochner-integral + spherical-measure + mollifier transitive proof DAG exceeds the safe <= 2 GiB WSL RSS export envelope (matching mo-93456, mo-433240, and mo-386537). Certified by pure Lean 4.33.1 kernel inside upstream sandboxed CI Run 51062465731, #oma_guard, and axiom audit; honestly NOT claimed as dual-kernel verified."
+        "status": "PASS_ZERO_ERRORS",
+        "verdict": "Checked 34545 declarations with no typechecker errors",
+        "declarations": 34545,
+        "names": 211956,
+        "levels": 2021,
+        "expressions": 6366602,
+        "ndjson_export_seconds": 316.91,
+        "check_seconds": 232.49,
+        "peak_rss_kb": 891876,
+        "peak_rss_mib": 871.0,
+        "permitted_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "unpermitted_axiom_hard_error": true,
+        "cumulative_wave28_flagship_declarations": 212807
       },
       "files": [
         {
-          "rel": "audits_and_manifests/lefttosolve_submissions/proofs/mo-500179.lean",
-          "bytes": 523373,
-          "lines": 7953,
-          "sha256": "a2784c8448b5bf65240a574dcd9f2e918ca571d865d4211a02f655d5b530d7e4"
+          "rel": "audits_and_manifests/lefttosolve_submissions/proofs/mo-331431.lean",
+          "bytes": 523389,
+          "lines": 3571,
+          "sha256": "12890c5c3eb707a4528448294e523d881fcaf326bd32569763d3bca16e9f38ec"
         },
         {
-          "rel": "audits_and_manifests/lefttosolve_submissions/pr_334276_verdict.json",
-          "bytes": 6517,
+          "rel": "audits_and_manifests/lefttosolve_submissions/pr_335227_verdict.json",
+          "bytes": 6572,
           "lines": 1,
-          "sha256": "25c0876a153bea224c17c87bc3a20ec6ec92f00e7a9e604cc99b4e11c62b4e79"
+          "sha256": "dd121ee912e4af37dd82a89995ccf016ae6182d2781c9773ebf54b4f14d6c1a9"
         },
         {
-          "rel": "audits_and_manifests/lefttosolve_submissions/MO500179_FLAGSHIP_REPORT.md",
-          "bytes": 12074,
-          "lines": 73,
-          "sha256": "ae5033f0dbeebfb4512daf2be6a939aeedcb8a9e7956ba7348e664e0faa1b22b"
+          "rel": "audits_and_manifests/lefttosolve_submissions/MO331431_FLAGSHIP_REPORT.md",
+          "bytes": 14736,
+          "lines": 84,
+          "sha256": "10d12c490b9cb6e42b8a7963709593529c8a5fddfe6334204cc6a89e75ca7726"
         }
       ]
     }
   },
-  "untouched_assets_in_v2_24": {
+  "untouched_assets_in_v2_25": {
+    "audits_and_manifests/lefttosolve_submissions/proofs/mo-500179.lean": "a2784c8448b5bf65240a574dcd9f2e918ca571d865d4211a02f655d5b530d7e4",
+    "audits_and_manifests/lefttosolve_submissions/pr_334276_verdict.json": "25c0876a153bea224c17c87bc3a20ec6ec92f00e7a9e604cc99b4e11c62b4e79",
     "audits_and_manifests/lefttosolve_submissions/proofs/mo-93456.lean": "4350fea18d4fe6b027cb7480c67c8df11ff770e6bd693eb83b2f27db362ec628",
     "audits_and_manifests/lefttosolve_submissions/proofs/mo-186183.lean": "c278a17737c907b9cccfe48064b4bdf1a795fce0d918f3a7b7ea6659cf9d704e",
     "audits_and_manifests/lefttosolve_submissions/proofs/mo-433240.lean": "34b36d3159b23da948f11842ab210cd65c1e91c5233114de9c13ddf789be3fef",
