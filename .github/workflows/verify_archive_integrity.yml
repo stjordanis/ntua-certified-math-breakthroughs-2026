@@ -1,4 +1,4 @@
-name: Verify Certified Archive Integrity (v2.28)
+name: Verify Certified Archive Integrity (v2.29)
 
 on:
   push:

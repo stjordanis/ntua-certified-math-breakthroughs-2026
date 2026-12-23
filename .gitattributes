@@ -187,3 +187,7 @@ research_notes/wave50_fibonacci_means_a111035/verify_a111035_catalogs.py -text
 research_notes/wave50_open_conjecture_findings/data/a385658_least_primes_501_640.csv -text
 research_notes/wave50_open_conjecture_findings/data/a385658_reverification_receipt.json -text
 research_notes/wave50_open_conjecture_findings/data/mse3257042_lindep_receipts.json -text
+# Preserve exact raw bytes of the v2.29 proof-discovery methodology spec and the
+# portable Apache-2.0 agent-skill bundle across OS checkouts (installable verbatim)
+methodology/certified_math_proof_discovery_v2/**/*.md -text
+methodology/certified_math_proof_discovery_v2/**/*.sh -text

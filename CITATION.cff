@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "Certified Mathematical Breakthroughs Archive (v2.28 — Original Pure-Mathematics Research Notes: OEIS A111035 / Luca-Marques Question 1.20 (five structure theorems, 37-member class-1 catalogue to 7.2e16, 322 (odd,even) pairs, 719 square pairs, exhaustive bounds to 1e10; Q1.20 REMAINS OPEN, 0 Lean 4 claim), three Wave-50 open-conjecture findings (mse-3257042, oeis-a385658 extended by 140 exact least primes to n=640, mo-403860/mo-401706 partial obstruction), and the Jon McBee primary-source attribution (DOI 10.5281/zenodo.25108867) for the Brualdi v2.27 formalization): 119/119 Unique Live CI-Green lefttosolve PRs (111 Merged, 8 Open CI-Green as observed at that instant; 7/7 brualdi PRs merged) as of census snapshot 2026-12-23T19:35:29Z, 374 Lean 4.33.1 Files / 336,494 Lines, 100/100 teorth World Records, 5 MIPLIB 2017 Closures, 11 Papers"
+title: "Certified Mathematical Breakthroughs Archive (v2.29 — The Unified 8-Step Zero-Hallucination Dual-Kernel-Verified Proof-Discovery Methodology (Google Cogentic arXiv:2609.40324v2 / Aletheia arXiv:2602.10177 / LEAP arXiv:2606.03303 x a 26-base + 20-frontier certified engine stack) and the Open Portable Apache-2.0 Certified-Math Agent-Skill Bundle for 7 coding agents, adding 0 Lean 4 files and 0 new counts; carried forward from v2.28 — Original Pure-Mathematics Research Notes: OEIS A111035 / Luca-Marques Question 1.20 (five structure theorems, 37-member class-1 catalogue to 7.2e16, 322 (odd,even) pairs, 719 square pairs, exhaustive bounds to 1e10; Q1.20 REMAINS OPEN, 0 Lean 4 claim), three Wave-50 open-conjecture findings (mse-3257042, oeis-a385658 extended by 140 exact least primes to n=640, mo-403860/mo-401706 partial obstruction), and the Jon McBee primary-source attribution (DOI 10.5281/zenodo.25108867) for the Brualdi v2.27 formalization): 119/119 Unique Live CI-Green lefttosolve PRs (111 Merged, 8 Open CI-Green as observed at that instant; 7/7 brualdi PRs merged) as of census snapshot 2026-12-23T22:07:06Z, 374 Lean 4.33.1 Files / 336,494 Lines, 100/100 teorth World Records, 5 MIPLIB 2017 Closures, 11 Papers"
 message: "If you use these proofs, certificates, Lean 4 modules, verification scripts, or manuscripts, please cite the archive below."
 type: dataset
 authors:
@@ -8,8 +8,8 @@ authors:
     email: "stjordanis@mail.ntua.gr"
     affiliation: "National Technical University of Athens (NTUA)"
     orcid: "https://orcid.org/0000-0002-1217-5591"
-version: "2.28.0"
-date-released: "2026-12-23"
+version: "2.29.0"
+date-released: "2026-12-24"
 doi: "10.5281/zenodo.25161966"
 url: "https://doi.org/10.5281/zenodo.25161966"
 identifiers:
@@ -39,6 +39,19 @@ license:
   - MIT
 keywords:
   - Lean 4
+  - proof discovery
+  - multi-agent orchestration
+  - Cogentic
+  - Aletheia
+  - LEAP
+  - AND-OR proof DAG
+  - adversarial verification
+  - abstention calibration
+  - verified-lemma ledger
+  - dual-kernel verification
+  - agent skills
+  - agentskills.io
+  - research methodology
   - formal verification
   - nanoda_lib
   - conformal geometry
@@ -123,7 +136,40 @@ keywords:
   - LRAT
   - strongly regular graphs
 abstract: >-
-  V2.28 ADDS ORIGINAL PURE-MATHEMATICS RESEARCH NOTES AND A PRIMARY-SOURCE
+  V2.29 ADDS A PUBLICATION-GRADE PROOF-DISCOVERY METHODOLOGY AND AN OPEN,
+  APACHE-2.0, ZERO-LEAK PORTABLE AGENT-SKILL BUNDLE, AND ADDS NO LEAN 4 CONTENT,
+  NO NEW PULL REQUESTS, NO NEW WORLD RECORDS AND NO NEW COUNTS WHATSOEVER.
+  The new self-contained public directory
+  methodology/certified_math_proof_discovery_v2/ publishes (a) PROOF_DISCOVERY_METHODOLOGY_COGENTIC_CERTIFIED_STACK.md,
+  a specification of how the 26 base + 20 frontier certified mathematical engines
+  (Lean 4.33.1, Rust nanoda_bin, PARI/GP, python-flint, msolve, flatter,
+  RoundingSat, CakePB, nauty, LeanCert, LeanHammer, lean-smt, Sollya,
+  ClusteredLowRankSolver.jl, RadiiPolynomial.jl, BallArithmetic.jl) integrate the
+  December 2026 Google Research proof-discovery advances (Cogentic
+  arXiv:2609.40324v2; Aletheia arXiv:2602.10177; LEAP arXiv:2606.03303;
+  google-deepmind/superhuman) into ONE 8-STEP, ZERO-HALLUCINATION, DUAL-KERNEL
+  VERIFIED PROTOCOL: (1) pre-search computational falsification and Checks-API
+  liveness gating, which prevents duplicate or contested submissions and aborts on
+  RH- and transcendence-equivalent reductions; (2) Cogentic round-based
+  orchestration with an explicit Verified-Lemma Ledger and Dead-End Record and a
+  hard no-mathematical-opinions rule for controllers; (3) dual adversarial
+  verification by a solo-read verifier AND a comparative all-drafts verifier;
+  (4) Aletheia abstention calibration against the 6.5% meaningful-correctness
+  base rate measured over 700 open Erdos problems, with the MATH-INV-01 four-tier
+  epistemic classification; (5) LEAP AND-OR subgoal DAG decomposition mapped
+  directly onto Lean 4.33.1 reduction/proof trees under the <= 512 KiB upstream
+  payload cap; (6) zero-shared-code Rust nanoda_bin dual-kernel certification under
+  the [propext, Classical.choice, Quot.sound] axiom gate; (7) knowledge-graph
+  bridge mining over the live 1,414,206-node / 3,602,527-edge cross-domain
+  mathematical knowledge graph; and (8) a consolidation audit plus attribution
+  gate with autonomy and significance labelling. (b) portable_agent_skills/, the
+  complete Apache-2.0 agentskills.io bundle (certified-math-stack SKILL.md,
+  references/google-proof-discovery-protocol.md,
+  references/cli-and-lakefile-recipes.md, the runnable scripts/audit_dual_verify.sh
+  dual-kernel gate, and math-reasoning-trace-methodology/SKILL.md) with one-line
+  installation instructions for seven coding agents: Antigravity, Claude Code,
+  Codex CLI, Cursor, GitHub Copilot, Gemini CLI and OpenCode.
+  V2.28 ADDED ORIGINAL PURE-MATHEMATICS RESEARCH NOTES AND A PRIMARY-SOURCE
   ATTRIBUTION, AND ADDS NO LEAN 4 CONTENT AND NO NEW COUNTS WHATSOEVER.
   (a) PRIMARY-SOURCE ATTRIBUTION: the mathematical proof of Brualdi 1985
   cohesiveness for C_n = J_n - I_n + E_00, all n >= 4 — the v2.27 flagship — is due
@@ -164,7 +210,7 @@ abstract: >-
   CARRY-FORWARD COUNTS, ALL STRICTLY UNCHANGED FROM v2.27: 254 standalone Lean
   4.33.1 modules + 120 bundled PR .lean files = 374 .lean files / 336,494
   zero-sorry lines; 119/119 unique live CI-green lefttosolve PRs (111 merged, 8
-  open CI-green at census snapshot 2026-12-23T19:35:29Z, taken before the census
+  open CI-green at census snapshot 2026-12-23T22:07:06Z, taken before the census
   query); 100/100 teorth world records; 5 MIPLIB 2017 closures; and the cumulative
   Wave-28 Rust nanoda_bin flagship total UNCHANGED at 212,807 declarations (the
   Brualdi tree is single-kernel certified and is NOT claimed as dual-kernel).
