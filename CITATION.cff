@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "Certified Mathematical Breakthroughs Archive (v2.26 — Landmark Differential-Geometry / PDE Disproof: Conformal Normalization of Mean Curvatures of Small Geodesic Spheres — mo-440115): 117/117 Unique Live CI-Green lefttosolve PRs (109 Merged, 8 Open CI-Green), 366 Lean 4.33.1 Files / 301,523 Lines, 100/100 teorth World Records, 5 MIPLIB 2017 Closures, 11 Papers"
+title: "Certified Mathematical Breakthroughs Archive (v2.27 — Landmark Combinatorial-Analysis Proof: Brualdi's 1985 Cohesiveness Conjecture / Minc's Problem 14 for the Almost-All-Ones Matrix C_n, all n >= 4, via a complete 7-PR reduction/proof tree): 119/119 Unique Live CI-Green lefttosolve PRs (110 Merged, 9 Open CI-Green as observed at that instant; 7/7 brualdi PRs merged since) as of census snapshot 2026-12-23T04:50:26Z, 374 Lean 4.33.1 Files / 336,494 Lines, 100/100 teorth World Records, 5 MIPLIB 2017 Closures, 11 Papers"
 message: "If you use these proofs, certificates, Lean 4 modules, verification scripts, or manuscripts, please cite the archive below."
 type: dataset
 authors:
@@ -8,7 +8,7 @@ authors:
     email: "stjordanis@mail.ntua.gr"
     affiliation: "National Technical University of Athens (NTUA)"
     orcid: "https://orcid.org/0000-0002-1217-5591"
-version: "2.26.0"
+version: "2.27.0"
 date-released: "2026-12-23"
 doi: "10.5281/zenodo.25161966"
 url: "https://doi.org/10.5281/zenodo.25161966"
