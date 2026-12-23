@@ -9,7 +9,7 @@
 - **SHA-256 (Disk == Remote Blob):** `12890c5c3eb707a4528448294e523d881fcaf326bd32569763d3bca16e9f38ec`
 - **Archived Official CI Verdict Artifact:** [`pr_335227_verdict.json`](pr_335227_verdict.json) (`6,572` bytes, SHA-256 `dd121ee912e4af37dd82a89995ccf016ae6182d2781c9773ebf54b4f14d6c1a9`, bit-identical to upstream Artifact `17553577773` `verdict.json`)
 - **Upstream Statement SHA-256 (`statements/mo-331431.lean`, blob `c522d989...`):** `8edb14e43e9deb3273428aa7b599836c4bcee3f9213440c32e9095e5991d3abb` (`4,104` bytes)
-- **Size & Structure:** `3,571` lines (`523,389` bytes = `511.12` KiB ≤ `512.0` KiB upstream cap, Unix LF), `303` proved declarations (`46` `theorem` + `257` `lemma`, plus `181` `def`, `16` `abbrev`, `5` `structure`, `2` `inductive`, `0` `instance`), `0` `set_option`, `0` double quotes (`"`).
+- **Size & Structure:** `3,571` lines (`523,389` bytes = `511.12` KiB ≤ `512.0` KiB upstream cap, Unix LF), `303` proved declarations (`46` `theorem` + `257` `lemma`, plus `181` `def`, `16` `abbrev`, `5` `structure`, `2` `inductive`, and **`2` anonymous top-level `instance` declarations** [`L442`: `instance (C:Matrix (Fin n) (Fin n) ℤ):DecidableRel (gh C)`; `L2546`: `instance:BEq Set4`]), `0` `set_option`, `0` double quotes (`"`). *(Corrected in `v2.26`, closing Referee #55 non-blocking nit `R55-N1`, which observed that the original `v2.25` figure of `0 instance` came from a named-instance regex and missed these two anonymous declarations. Lines, bytes, SHA-256, proved-declaration counts, axioms, soundness and CI are unaffected.)*
 
 ---
 
