@@ -1,21 +1,42 @@
-# Quickstart Verification Guide — GitHub Repository (`v2.27` Landmark Combinatorial-Analysis Proof: Brualdi's 1985 Cohesiveness Conjecture / Minc's Problem 14 for the Almost-All-Ones Matrix `C_n`, December 23, 2026)
+# Quickstart Verification Guide — GitHub Repository (`v2.28` Original Pure-Mathematics Research Notes + Jon McBee Primary-Source Attribution, December 23, 2026)
+
+> **:warning: PRIMARY-SOURCE ATTRIBUTION.** The mathematical proof of Brualdi's 1985 cohesiveness conjecture for `C_n = J_n − I_n + E_00`, all `n ≥ 4` — the `v2.27` flagship verified below — is due to **Jon McBee**, *Permanent minimization on Brualdi's family of faces*, Hexagon preprint, **11 December 2026**, DOI [`10.5281/zenodo.25108867`](https://doi.org/10.5281/zenodo.25108867). What this archive holds is an independent end-to-end pure-kernel Lean `4.33.1` **formalization** of that result — a formalization, not a discovery. As McBee records, **Minc's Problem 14 in general remains OPEN**; nothing here closes it.
+
+> **:warning: `v2.28` RESEARCH NOTES CARRY `0` LEAN 4 CLAIMS.** The two new [`research_notes/`](research_notes/) packages (OEIS A111035 / Luca–Marques Question 1.20, and three Wave-50 open-conjecture findings) contain **no** `.lean` files, no reductions and no upstream submissions, and every upstream statement they touch still carries `sorry`. **Question 1.20 remains strictly OPEN.** Verify both facts directly with step 2 below.
 
 1. **Verify Cryptographic Integrity (`SHA-256`):**
    ```bash
    sha256sum -c audits_and_manifests/SHA256SUMS.txt
    (cd miplib2017_zib_package && sha256sum -c SHA256SUMS.txt)
    ```
-2. **NEW `v2.27` LANDMARK COMBINATORIAL-ANALYSIS PROOF — `119 / 119` UNIQUE LIVE CI-GREEN `lefttosolve` PRs as of census snapshot `2026-12-23T04:50:26Z` (merged/open split as observed at that instant; `#338458` merged `97` s later at `04:52:03Z`, so a live re-query returns `111`/`8` — the `119` total is invariant under later merges) (`110` MERGED, `9` Open CI-Green, `0` Rejected, `0` Pending-CI; `2` Self-Closed Superseded Drafts `#333194` → `#333501` & `#335181` → `#335227`; **all `119` live payloads bundled** + queued PR #6 = `120` PR `.lean` Files, `163,065` L) & `254` Standalone Lean `4.33.1` Modules (`173,429` Lines · `5,706` Decls · `0` `sorry` · `0` `native_decide`):**
+2. **NEW `v2.28` — Independently Re-Verify Every Bundled OEIS A111035 Entry, and Confirm the `0`-Lean-Claim Statement:**
    ```bash
-   # NEW v2.27 Combinatorial-Analysis Flagship Tier-1 PROOF TREE: Brualdi 1985 / Minc Problem 14, all n >= 4
-   # (7 PRs, +34,947 L, 900 proved decls, 7/7 upstream CI-green on attempt 1, 6/7 merged, 91/91 steps):
+   # two independent O(log k) Fibonacci engines re-decide m | F_{m+2} - 1 for every
+   # bundled entry and every neighbour; 0 assert statements, so -O changes nothing
+   cd research_notes/wave50_fibonacci_means_a111035
+   python3 -O verify_a111035_catalogs.py
+   #  -> 37 class-1 members / 322 pairs (279 new, 125 non-square) / 719 square pairs
+   #  -> 373 class-15 members / 0 (even, odd) pairs / 0 consecutive triples
+   #  -> membership decisions made : 3431 | engine disagreements : 0 | failures : 0
+   #  -> VERDICT: PASS
+
+   # the research notes make no Lean 4 claim at all:
+   find research_notes -name '*.lean' | wc -l      # -> 0
+   ```
+   *(Epistemic framing first: [`REPORT_LUCA_MARQUES_Q1_20_A111035.md`](research_notes/wave50_fibonacci_means_a111035/REPORT_LUCA_MARQUES_Q1_20_A111035.md) · theorems: [`FIVE_STRUCTURE_THEOREMS.md`](research_notes/wave50_fibonacci_means_a111035/FIVE_STRUCTURE_THEOREMS.md) · bounds: [`SEARCH_BOUNDS.json`](research_notes/wave50_fibonacci_means_a111035/SEARCH_BOUNDS.json) · the three Wave-50 findings, each at its honest `MATH-INV-01` tier: [`research_notes/wave50_open_conjecture_findings/`](research_notes/wave50_open_conjecture_findings/))*
+3. **LIVE `v2.27` COMBINATORIAL-ANALYSIS FORMALIZATION OF JON McBEE'S THEOREM — `119 / 119` UNIQUE LIVE CI-GREEN `lefttosolve` PRs as of the `v2.28` census snapshot `2026-12-23T19:35:29Z`, taken before the census query (the merged/open split is the state observed AT that instant, and merging an already-CI-green open PR only moves it between buckets, so the `119` total is invariant under later merges) (`111` MERGED, `8` Open CI-Green, `0` Rejected, `0` Pending-CI; `2` Self-Closed Superseded Drafts `#333194` → `#333501` & `#335181` → `#335227`; **all `119` live payloads bundled** + queued PR #6 = `120` PR `.lean` Files, `163,065` L) & `254` Standalone Lean `4.33.1` Modules (`173,429` Lines · `5,706` Decls · `0` `sorry` · `0` `native_decide`):**
+   ```bash
+   # LIVE v2.27 Combinatorial-Analysis Flagship Tier-1 FORMALIZATION of Jon McBee's theorem
+   # (Brualdi 1985 / Minc Problem 14, all n >= 4; mathematics: McBee 2026-12-11,
+   #  DOI 10.5281/zenodo.25108867; Minc's Problem 14 in general REMAINS OPEN)
+   # (7 PRs, +34,947 L, 900 proved decls, 7/7 upstream CI-green on attempt 1, 7/7 MERGED, 91/91 steps):
    #   PR #337875 MERGED      (R1,           2,786 L, Run 51232645874 2m15s): audits_and_manifests/lefttosolve_submissions/reductions/minc-brualdi-cohesiveness-almost-all-ones-matrix.R1.lean
    #   PR #337951 MERGED      (R1.H2.R1,       432 L, Run 51234075559 2m27s): audits_and_manifests/lefttosolve_submissions/reductions/minc-brualdi-cohesiveness-almost-all-ones-matrix.R1.H2.R1.lean
    #   PR #338003 MERGED      (R1.H1,        6,615 L, Run 51236363326 3m27s): audits_and_manifests/lefttosolve_submissions/proofs/minc-brualdi-cohesiveness-almost-all-ones-matrix.R1.H1.lean
    #   PR #338071 MERGED      (R1.H3,        4,926 L, Run 51237798708 3m16s): audits_and_manifests/lefttosolve_submissions/proofs/minc-brualdi-cohesiveness-almost-all-ones-matrix.R1.H3.lean
    #   PR #338106 MERGED      (R1.H2.R1.H2,  4,829 L, Run 51238779216 2m57s): audits_and_manifests/lefttosolve_submissions/proofs/minc-brualdi-cohesiveness-almost-all-ones-matrix.R1.H2.R1.H2.lean
    #   PR #338357 MERGED      (R1.H2.R1.H1,  6,911 L, Run 51244868244 7m34s): audits_and_manifests/lefttosolve_submissions/proofs/minc-brualdi-cohesiveness-almost-all-ones-matrix.R1.H2.R1.H1.lean
-   #   PR #338458 OPEN CI-GREEN (R1.H4,      8,448 L, Run 51248341180 5m20s): audits_and_manifests/lefttosolve_submissions/proofs/minc-brualdi-cohesiveness-almost-all-ones-matrix.R1.H4.lean
+   #   PR #338458 MERGED        (R1.H4,      8,448 L, Run 51248341180 5m20s): audits_and_manifests/lefttosolve_submissions/proofs/minc-brualdi-cohesiveness-almost-all-ones-matrix.R1.H4.lean
    # LIVE v2.26 Differential-Geometry / PDE Flagship Tier-1 DISPROOF lefttosolve PR (+4,241 L):
    #   PR #338057 MERGED (mo-440115, 4,241 L, Run 51237454632 12m01s, OMA.disproof, 13/13 steps, single-kernel): audits_and_manifests/lefttosolve_submissions/proofs/mo-440115.lean
    # LIVE v2.25 Dual-Kernel Lie-Theory / Combinatorics Flagship Tier-1 lefttosolve PR (+3,571 L):
@@ -47,8 +68,8 @@
    #   PR #332607 (mo-447394, 9,058 L, Run 50846931924): audits_and_manifests/lefttosolve_submissions/proofs/mo-447394.lean
    #   PR #332374 (mo-508919, 30 L, Run 50832012635, [propext] ONLY, Rust nanoda_bin 1,323 decls): audits_and_manifests/lefttosolve_submissions/proofs/mo-508919.lean
    ```
-   *(Complete `254`-module & `120`-PR manifest: [`lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_27.md`](lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_27.md) · `minc-brualdi` flagship report: [`audits_and_manifests/lefttosolve_submissions/MINC_BRUALDI_FLAGSHIP_REPORT.md`](audits_and_manifests/lefttosolve_submissions/MINC_BRUALDI_FLAGSHIP_REPORT.md) · `mo-440115` flagship report: [`audits_and_manifests/lefttosolve_submissions/MO440115_FLAGSHIP_REPORT.md`](audits_and_manifests/lefttosolve_submissions/MO440115_FLAGSHIP_REPORT.md) · `mo-331431` flagship report: [`audits_and_manifests/lefttosolve_submissions/MO331431_FLAGSHIP_REPORT.md`](audits_and_manifests/lefttosolve_submissions/MO331431_FLAGSHIP_REPORT.md) & official CI verdict: [`pr_335227_verdict.json`](audits_and_manifests/lefttosolve_submissions/pr_335227_verdict.json) · `mo-500179` flagship report: [`audits_and_manifests/lefttosolve_submissions/MO500179_FLAGSHIP_REPORT.md`](audits_and_manifests/lefttosolve_submissions/MO500179_FLAGSHIP_REPORT.md) & official CI verdict: [`pr_334276_verdict.json`](audits_and_manifests/lefttosolve_submissions/pr_334276_verdict.json) · `mo-93456` flagship report: [`audits_and_manifests/lefttosolve_submissions/MO93456_FLAGSHIP_REPORT.md`](audits_and_manifests/lefttosolve_submissions/MO93456_FLAGSHIP_REPORT.md) · `mo-186183` flagship report: [`audits_and_manifests/lefttosolve_submissions/MO186183_FLAGSHIP_REPORT.md`](audits_and_manifests/lefttosolve_submissions/MO186183_FLAGSHIP_REPORT.md) · `mo-433240` flagship report: [`audits_and_manifests/lefttosolve_submissions/MO433240_FLAGSHIP_REPORT.md`](audits_and_manifests/lefttosolve_submissions/MO433240_FLAGSHIP_REPORT.md) · `mo-258206` flagship report: [`audits_and_manifests/lefttosolve_submissions/MO258206_FLAGSHIP_REPORT.md`](audits_and_manifests/lefttosolve_submissions/MO258206_FLAGSHIP_REPORT.md) · `mo-426338` flagship report: [`audits_and_manifests/lefttosolve_submissions/MO426338_FLAGSHIP_REPORT.md`](audits_and_manifests/lefttosolve_submissions/MO426338_FLAGSHIP_REPORT.md) · `mo-386537` flagship report: [`audits_and_manifests/lefttosolve_submissions/MO386537_FLAGSHIP_REPORT.md`](audits_and_manifests/lefttosolve_submissions/MO386537_FLAGSHIP_REPORT.md) · `mo-447394` report: [`audits_and_manifests/lefttosolve_submissions/MO447394_FLAGSHIP_REPORT.md`](audits_and_manifests/lefttosolve_submissions/MO447394_FLAGSHIP_REPORT.md) · `mo-508919` & `C_88b` report: [`audits_and_manifests/lefttosolve_submissions/WAVE27_MO508919_AND_C88B_REPORT.md`](audits_and_manifests/lefttosolve_submissions/WAVE27_MO508919_AND_C88B_REPORT.md) · `v2.25` release notes: [`RELEASE_NOTES_v2.25.md`](RELEASE_NOTES_v2.25.md).)*
-3. **LIVE `v2.17` CENTURY MILESTONE WRs #98–#100 (`100 / 100` Across `80` Constants, `14` Both-Sides, `12` Live Uncontested WRs): Verify `C_41a` (3,000d, 80th Constant!), `C_55a` (1,000d UB), & `C_80a` (1,000d BOTH Sides!; ALL THREE Strictly Ahead of Live `main` `5196f843`, `0` Open PRs!):**
+   *(Complete `254`-module & `120`-PR manifest: [`lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_28.md`](lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_28.md) · `minc-brualdi` flagship report: [`audits_and_manifests/lefttosolve_submissions/MINC_BRUALDI_FLAGSHIP_REPORT.md`](audits_and_manifests/lefttosolve_submissions/MINC_BRUALDI_FLAGSHIP_REPORT.md) · `mo-440115` flagship report: [`audits_and_manifests/lefttosolve_submissions/MO440115_FLAGSHIP_REPORT.md`](audits_and_manifests/lefttosolve_submissions/MO440115_FLAGSHIP_REPORT.md) · `mo-331431` flagship report: [`audits_and_manifests/lefttosolve_submissions/MO331431_FLAGSHIP_REPORT.md`](audits_and_manifests/lefttosolve_submissions/MO331431_FLAGSHIP_REPORT.md) & official CI verdict: [`pr_335227_verdict.json`](audits_and_manifests/lefttosolve_submissions/pr_335227_verdict.json) · `mo-500179` flagship report: [`audits_and_manifests/lefttosolve_submissions/MO500179_FLAGSHIP_REPORT.md`](audits_and_manifests/lefttosolve_submissions/MO500179_FLAGSHIP_REPORT.md) & official CI verdict: [`pr_334276_verdict.json`](audits_and_manifests/lefttosolve_submissions/pr_334276_verdict.json) · `mo-93456` flagship report: [`audits_and_manifests/lefttosolve_submissions/MO93456_FLAGSHIP_REPORT.md`](audits_and_manifests/lefttosolve_submissions/MO93456_FLAGSHIP_REPORT.md) · `mo-186183` flagship report: [`audits_and_manifests/lefttosolve_submissions/MO186183_FLAGSHIP_REPORT.md`](audits_and_manifests/lefttosolve_submissions/MO186183_FLAGSHIP_REPORT.md) · `mo-433240` flagship report: [`audits_and_manifests/lefttosolve_submissions/MO433240_FLAGSHIP_REPORT.md`](audits_and_manifests/lefttosolve_submissions/MO433240_FLAGSHIP_REPORT.md) · `mo-258206` flagship report: [`audits_and_manifests/lefttosolve_submissions/MO258206_FLAGSHIP_REPORT.md`](audits_and_manifests/lefttosolve_submissions/MO258206_FLAGSHIP_REPORT.md) · `mo-426338` flagship report: [`audits_and_manifests/lefttosolve_submissions/MO426338_FLAGSHIP_REPORT.md`](audits_and_manifests/lefttosolve_submissions/MO426338_FLAGSHIP_REPORT.md) · `mo-386537` flagship report: [`audits_and_manifests/lefttosolve_submissions/MO386537_FLAGSHIP_REPORT.md`](audits_and_manifests/lefttosolve_submissions/MO386537_FLAGSHIP_REPORT.md) · `mo-447394` report: [`audits_and_manifests/lefttosolve_submissions/MO447394_FLAGSHIP_REPORT.md`](audits_and_manifests/lefttosolve_submissions/MO447394_FLAGSHIP_REPORT.md) · `mo-508919` & `C_88b` report: [`audits_and_manifests/lefttosolve_submissions/WAVE27_MO508919_AND_C88B_REPORT.md`](audits_and_manifests/lefttosolve_submissions/WAVE27_MO508919_AND_C88B_REPORT.md) · `v2.25` release notes: [`RELEASE_NOTES_v2.25.md`](RELEASE_NOTES_v2.25.md).)*
+4. **LIVE `v2.17` CENTURY MILESTONE WRs #98–#100 (`100 / 100` Across `80` Constants, `14` Both-Sides, `12` Live Uncontested WRs): Verify `C_41a` (3,000d, 80th Constant!), `C_55a` (1,000d UB), & `C_80a` (1,000d BOTH Sides!; ALL THREE Strictly Ahead of Live `main` `5196f843`, `0` Open PRs!):**
    ```bash
    # WR #98 — C_41a (Moving Sofa Constant, 3,000d: 100% Unconditional Tier-1 LB +2,995d over [Gerver1992] + disclosed cond. [Baek2024] UB):
    cd teorth_world_records/wave26_wr98_c41a_moving_sofa_3000digits
@@ -66,7 +87,7 @@
    julia --startup-file=no verify_c80a_engine2.jl cert_c80a.json # Engine 2 (Julia Arblib.jl, 10/10 NCs)
    ```
    *(Exact endpoints & receipts: [`wave26_wr98_c41a_moving_sofa_3000digits/README.md`](teorth_world_records/wave26_wr98_c41a_moving_sofa_3000digits/README.md) · [`wave26_wr99_c55a_acyclic_chromatic_1000digits/README.md`](teorth_world_records/wave26_wr99_c55a_acyclic_chromatic_1000digits/README.md) · [`wave26_wr100_c80a_ising_perceptron_1000digits/README.md`](teorth_world_records/wave26_wr100_c80a_ising_perceptron_1000digits/README.md) · Full `100/100` guide: [`teorth_world_records/REVIEWER_INSTRUCTIONS_TEORTH_100_WORLD_RECORDS_v2_17.md`](teorth_world_records/REVIEWER_INSTRUCTIONS_TEORTH_100_WORLD_RECORDS_v2_17.md) · `v2.17` release notes: [`RELEASE_NOTES_v2.17.md`](RELEASE_NOTES_v2.17.md).)*
-4. **LIVE `v2.16` WRs #94–#97: Verify `C_51a` (2,100d Unconditional LB), `C_21c` (1,000d: Unconditional Rouché LB + Disclosed Cond. `[Ray2026f]` Thm 2.2 UB), `C_48a` (3,000d Unconditional Two-Sided), & `C_59a` (1,000d Unconditional UB; ALL FOUR Strictly Ahead of Live `main` `5196f843`, `0` Open PRs!):**
+5. **LIVE `v2.16` WRs #94–#97: Verify `C_51a` (2,100d Unconditional LB), `C_21c` (1,000d: Unconditional Rouché LB + Disclosed Cond. `[Ray2026f]` Thm 2.2 UB), `C_48a` (3,000d Unconditional Two-Sided), & `C_59a` (1,000d Unconditional UB; ALL FOUR Strictly Ahead of Live `main` `5196f843`, `0` Open PRs!):**
    ```bash
    # WR #94 — C_51a (Erdos #513 Maximum-Term Constant, +2,000d over [Tir2026-51a-v2] LB & +2,083d over [Du2026-51a]):
    cd teorth_world_records/wave24_wr94_c51a_erdos513_2100digits
@@ -89,7 +110,7 @@
    julia --startup-file=no verify_c59a_engine2.jl cert_c59a.json # Engine 2 (Julia Arblib.jl, 10/10 NCs)
    ```
    *(Exact endpoints & receipts: [`wave24_wr94_c51a_erdos513_2100digits/README.md`](teorth_world_records/wave24_wr94_c51a_erdos513_2100digits/README.md) · [`wave24_wr95_c21c_davenport_heilbronn_1000digits/README.md`](teorth_world_records/wave24_wr95_c21c_davenport_heilbronn_1000digits/README.md) · [`wave25_wr96_c48a_subgaussian_3000digits/README.md`](teorth_world_records/wave25_wr96_c48a_subgaussian_3000digits/README.md) · [`wave25_wr97_c59a_bidisc_bohr_1000digits/README.md`](teorth_world_records/wave25_wr97_c59a_bidisc_bohr_1000digits/README.md) · `v2.16` release notes: [`RELEASE_NOTES_v2.16.md`](RELEASE_NOTES_v2.16.md).)*
-5. **LIVE `v2.15` WRs #92 & #93: Verify `C_16a` (2,058 Shared Frac Digits, Width `3 × 10^-2060`, 100% Unconditional Tier 1) & `C_21b` (1,000 Certified Digits, Width `10^-1000`, Unconditional Tier-1 Rouché LB + Disclosed Conditional 2D Krawczyk UB; BOTH Strictly Ahead of Live `main` `5196f843`, `0` Open PRs!):**
+6. **LIVE `v2.15` WRs #92 & #93: Verify `C_16a` (2,058 Shared Frac Digits, Width `3 × 10^-2060`, 100% Unconditional Tier 1) & `C_21b` (1,000 Certified Digits, Width `10^-1000`, Unconditional Tier-1 Rouché LB + Disclosed Conditional 2D Krawczyk UB; BOTH Strictly Ahead of Live `main` `5196f843`, `0` Open PRs!):**
    ```bash
    # WR #92 — C_16a (Brezis-Gallouet-Wainger on T^2, +1,938d over [Tir2026-16a-v2] LB & +2,008d over [Du2026-16a] UB):
    cd teorth_world_records/wave23_wr92_c16a_bgw_2058digits
@@ -102,7 +123,7 @@
    julia --startup-file=no verify_c21b_engine2.jl cert_c21b.json # Engine 2 (Julia Arblib.jl, 10/10 NCs)
    ```
    *(Exact endpoints & receipts: [`wave23_wr92_c16a_bgw_2058digits/README.md`](teorth_world_records/wave23_wr92_c16a_bgw_2058digits/README.md) · [`wave23_wr93_c21b_epstein_1000digits/README.md`](teorth_world_records/wave23_wr93_c21b_epstein_1000digits/README.md) · `v2.15` release notes: [`RELEASE_NOTES_v2.15.md`](RELEASE_NOTES_v2.15.md).)*
-6. **LIVE `v2.14` WR #91: Verify `C_83a` (Wirsing Constant — 1,087 Shared Certified Decimal Digits, Width `252 × 10^-1090`, 100% Unconditional Tier 1, Strictly Ahead of Live `main` `5196f843` `[Tir2026-83a-v2]` by `+483` Digits / `≈ 6.311 × 10^482 ×` Narrower, `0` Open PRs!):**
+7. **LIVE `v2.14` WR #91: Verify `C_83a` (Wirsing Constant — 1,087 Shared Certified Decimal Digits, Width `252 × 10^-1090`, 100% Unconditional Tier 1, Strictly Ahead of Live `main` `5196f843` `[Tir2026-83a-v2]` by `+483` Digits / `≈ 6.311 × 10^482 ×` Narrower, `0` Open PRs!):**
    ```bash
    cd teorth_world_records/wave20_wr91_c83a_wirsing_1087digits
    # Engine 1 (Zero-Float, Zero-Assert python-flint Arb under -B -O; 10/10 NCs):
@@ -111,7 +132,7 @@
    julia --startup-file=no verify_c83a_engine2.jl cert_c83a.json
    ```
    *(Certificate SHA-256 `4482ee4d0cc3ea4e6873fdf530aac7a550e51f12cdf04a2796c5007be9d62248`; summary with exact 1,090-digit endpoints: [`teorth_world_records/wave20_wr91_c83a_wirsing_1087digits/README.md`](teorth_world_records/wave20_wr91_c83a_wirsing_1087digits/README.md) · `v2.14` release notes: [`RELEASE_NOTES_v2.14.md`](RELEASE_NOTES_v2.14.md).)*
-7. **Verify Hunter Nu Pass-2 World Records (`100 / 100` Certified `teorth` WRs Across `80` Constants [`14` Both Sides]; Zero Floats, Zero `assert`s, Zero-Import Julia; `WR #87` `C_36a` STILL STRICTLY LIVE WR AHEAD OF `5196f843`!):**
+8. **Verify Hunter Nu Pass-2 World Records (`100 / 100` Certified `teorth` WRs Across `80` Constants [`14` Both Sides]; Zero Floats, Zero `assert`s, Zero-Import Julia; `WR #87` `C_36a` STILL STRICTLY LIVE WR AHEAD OF `5196f843`!):**
    ```bash
    cd teorth_world_records/wave18_hunter_nu_pass2_wrs87_90
    python3 -B -O wr87_c36a/verify_c36a_ub_independent.py wr87_c36a/c36a_ub_cert.json # stdout SHA-256: c1d8c0cb... (LIVE WR vs 5196f843!)
@@ -124,7 +145,7 @@
    julia --startup-file=no wr90_c90a/verify_c90a_ub_engine2.jl wr90_c90a/c90a_ub_cert.json
    ```
    *(Referee #40 Pass 2 `4/4 SOUND_VERIFIED`: `6/6` Pass-1 defects `R40-B1`–`R40-B6` closed, `80/80` NIST SHA-256 vectors, `194/194` built-in NCs, `158/158` hostile PoC & deep-JSON regressions REJECTED with `0 B` stderr, `4/4` 3-way cross-OS bit-identical, peak WSL RSS `813.5 MiB <= 2,048 MiB`. Referee #40 Pass-2 verdict: [`teorth_world_records/wave18_hunter_nu_pass2_wrs87_90/REFEREE40_PASS2_VERDICT.md`](teorth_world_records/wave18_hunter_nu_pass2_wrs87_90/REFEREE40_PASS2_VERDICT.md).)*
-8. **Verify Prior Tier-1 & Batch-21 Lean 4.33.1 Modules (`254` Total Standalone Modules · `173,429` Lines · `5,706` Decls · `0 sorry` · `0 native_decide`) & `119 / 119` UNIQUE LIVE CI-Green `lefttosolve` PRs (`110` MERGED, `9` Open CI-Green, `0` Rejected, `0` Pending-CI; `120` PR `.lean` Files):**
+9. **Verify Prior Tier-1 & Batch-21 Lean 4.33.1 Modules (`254` Total Standalone Modules · `173,429` Lines · `5,706` Decls · `0 sorry` · `0 native_decide`) & `119 / 119` UNIQUE LIVE CI-Green `lefttosolve` PRs (`110` MERGED, `9` Open CI-Green, `0` Rejected, `0` Pending-CI; `120` PR `.lean` Files):**
    ```bash
    # Tier-1 Breakthrough Closures (#250-#252; PR #329437 CI Run 50725437832 accepted):
    lake env lean lean4_modules/33_wave18_tier1_closer/Mo389948AbelianPushforward.lean
@@ -138,8 +159,8 @@
    lake env lean lean4_modules/32_wave18_lefttosolve_batch21/OeisA329415LexSevenWindowPrimeSumsReduction.lean
    lake env lean lean4_modules/32_wave18_lefttosolve_batch21/OeisA217016SmoothGapGoldbachBroadhurstReduction.lean
    ```
-   *(All `119 / 119` unique live CI-green `lefttosolve2/open-math-agents` PR files **as of census snapshot `2026-12-23T04:50:26Z`** `#304537`..`#338458` [`110` MERGED, `9` Open CI-Green, `119 / 119` LIVE CI-GREEN, `0` Rejected, `0` Pending-CI; merged/open split as observed at the snapshot instant (`#338458` merged `97` s later; the `119` total is invariant under later merges); **all `119` live payloads bundled here — `0` deferred**; `2` self-closed superseded drafts `#333194` → `#333501` & `#335181` → `#335227`] and queued PR #6 `oeis-a362006.R1.H1.lean` are bundled under [`audits_and_manifests/lefttosolve_submissions/`](audits_and_manifests/lefttosolve_submissions/). Full `254`-module & `120`-PR guide: [`lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_27.md`](lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_27.md) · Tier-1 report: [`audits_and_manifests/lefttosolve_submissions/TIER1_CLOSER_REPORT.md`](audits_and_manifests/lefttosolve_submissions/TIER1_CLOSER_REPORT.md) · Batch 21 report: [`audits_and_manifests/lefttosolve_submissions/AUTONOMOUS_BATCH_21_REPORT.md`](audits_and_manifests/lefttosolve_submissions/AUTONOMOUS_BATCH_21_REPORT.md).)*
-9. **Verify Wave-18S Hunter Mu World Records (`WR #83` – `WR #86`: `C_9a`, `C_22c`, `C_18a`, `C_102a`, LIVE in `v2.7`):**
+   *(All `119 / 119` unique live CI-green `lefttosolve2/open-math-agents` PR files **as of the `v2.28` census snapshot `2026-12-23T19:35:29Z`, taken before the census query** `#304537`..`#338458` [`111` MERGED, `8` Open CI-Green, `119 / 119` LIVE CI-GREEN, `0` Rejected, `0` Pending-CI; merged/open split as observed at the snapshot instant (`#338458` merged `97` s later; the `119` total is invariant under later merges); **all `119` live payloads bundled here — `0` deferred**; `2` self-closed superseded drafts `#333194` → `#333501` & `#335181` → `#335227`] and queued PR #6 `oeis-a362006.R1.H1.lean` are bundled under [`audits_and_manifests/lefttosolve_submissions/`](audits_and_manifests/lefttosolve_submissions/). Full `254`-module & `120`-PR guide: [`lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_28.md`](lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_28.md) · Tier-1 report: [`audits_and_manifests/lefttosolve_submissions/TIER1_CLOSER_REPORT.md`](audits_and_manifests/lefttosolve_submissions/TIER1_CLOSER_REPORT.md) · Batch 21 report: [`audits_and_manifests/lefttosolve_submissions/AUTONOMOUS_BATCH_21_REPORT.md`](audits_and_manifests/lefttosolve_submissions/AUTONOMOUS_BATCH_21_REPORT.md).)*
+10. **Verify Wave-18S Hunter Mu World Records (`WR #83` – `WR #86`: `C_9a`, `C_22c`, `C_18a`, `C_102a`, LIVE in `v2.7`):**
    ```bash
    cd teorth_world_records/wave18_hunter_mu_wrs83_86
    python3 -B -O c9a_lb/verify_c9a_lb_independent.py     c9a_lb/c9a_lb_cert.json     # stdout SHA-256: f5a1919e...
@@ -147,7 +168,7 @@
    python3 -B -O c18a_ub/verify_c18a_ub_independent.py   c18a_ub/c18a_ub_cert.json   # stdout SHA-256: 1329acc4...
    python3 -B -O c102a_ub/verify_c102a_ub_independent.py c102a_ub/c102a_ub_cert.json # stdout SHA-256: 37e96827...
    ```
-10. **Verify Wave-18P Hunter Lambda (`WR #79`–`#82`) & Wave-18N Hunter Kappa (`WR #75`–`#78`):**
+11. **Verify Wave-18P Hunter Lambda (`WR #79`–`#82`) & Wave-18N Hunter Kappa (`WR #75`–`#78`):**
    ```bash
    cd teorth_world_records/wave18_hunter_lambda_wrs79_82
    python3 -B -O c84b_ub/verify_c84b_ub_independent.py c84b_ub/c84b_ub_cert.json
@@ -155,7 +176,7 @@
    python3 -B -O c13a_ub/verify_c13a_ub_independent.py c13a_ub/c13a_ub_cert.json
    python3 -B -O c94a_ub/verify_c94a_ub_independent.py c94a_ub/c94a_ub_cert.json
    ```
-11. **Verify MIPLIB 2017 `ns1690781` Exact-Rational Dual Bound World Record (`-932.6852757600417`, `0.31995%` Gap) & `1,403 / 1,404` `viprchk` Certification:**
+12. **Verify MIPLIB 2017 `ns1690781` Exact-Rational Dual Bound World Record (`-932.6852757600417`, `0.31995%` Gap) & `1,403 / 1,404` `viprchk` Certification:**
    Download official `ns1690781.mps.gz` from `https://miplib.zib.de/` (SHA-256 `73491752fd5ef563322b8a26c4040b1925c80b56e8ef33f76c9c19e362b693e1`) and run:
    ```bash
    python3 -B -O miplib2017_zib_package/ns1690781_exact_wr_v1_4/verify_ns169_closure6_all.py \
@@ -165,7 +186,7 @@
      --check-manifest
    ```
    *(Full guide: [`miplib2017_zib_package/REVIEWER_INSTRUCTIONS_MIPLIB_v2_1.md`](miplib2017_zib_package/REVIEWER_INSTRUCTIONS_MIPLIB_v2_1.md).)*
-12. **Verify Paper 11 (`Frontier Certified Math Software Stack`, `26` pp.):**
+13. **Verify Paper 11 (`Frontier Certified Math Software Stack`, `26` pp.):**
    ```bash
    pdftotext papers/paper11_frontier_certified_math_stack/paper11_frontier_certified_math_stack.pdf - | head -n 40
    ```

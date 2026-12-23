@@ -1,0 +1,58 @@
+{
+  "target": "oeis-a385658",
+  "release": "v2.28",
+  "date_utc": "2026-12-23",
+  "epistemic_tier": "MATH-INV-01 / exact finite computational verification",
+  "lean4_claim": "NONE. 0 Lean files, 0 submissions; the upstream statement still carries sorry. A counterexample would have been the only Lean-closable outcome and none exists through n = 640.",
+  "conjecture": "Zhi-Wei Sun (2025): for every n > 1 there is a prime p < 2n(n+1) with P_n(x) = sum_{k=1..n} tau(k) x^(n-k) irreducible mod p",
+  "status_of_conjecture": "OPEN - extending a verification range is not a proof",
+  "published_bfile_range": [
+    2,
+    500
+  ],
+  "bfile_recertification_failures": 0,
+  "leastness_spotcheck_range_vs_oeis": [
+    2,
+    60
+  ],
+  "leastness_spotcheck_mismatches": 0,
+  "fresh_range": [
+    501,
+    640
+  ],
+  "fresh_values": 140,
+  "max_least_prime_in_fresh_range": 33721,
+  "max_least_prime_attained_at_n": 610,
+  "max_bound_2n_n_plus_1_in_fresh_range": 820480,
+  "counterexamples": 0,
+  "discovery_run": {
+    "tau_method": "Delta = q * E^24 with E expanded by the pentagonal number theorem, truncated squarings",
+    "irreducibility_method": "distinct-degree factorisation with early exit + Rabin test (python-flint 0.9, pow_mod / compose_mod Frobenius binary exponentiation)",
+    "elapsed_sec": 1237.5
+  },
+  "independent_reverification_for_v2_28": {
+    "tau_method": "Niebur convolution formula (independent of the eta-product route)",
+    "tau_formula": "tau(n) = n^4*sigma(n) - 24*sum_{i=1..n-1} (35 i^4 - 52 i^3 n + 18 i^2 n^2) sigma(i) sigma(n-i)",
+    "tau_a000594_match_first10": true,
+    "irreducibility_engine": "full flint nmod_poly.factor() -- single simple factor of full degree (independent of the original DDF+Rabin routine)",
+    "primality_engine": "deterministic Miller-Rabin over the first 12 prime bases",
+    "rows_checked": 140,
+    "irreducibility_reverified": 140,
+    "leastness_sampled_n": [
+      501,
+      502,
+      503,
+      504,
+      505,
+      506,
+      507,
+      508
+    ],
+    "leastness_reverified": 8,
+    "failures": 0,
+    "verdict": "PASS",
+    "elapsed_sec": 144.7,
+    "scope_disclosure": "irreducibility at a(n) was re-decided for ALL 140 values; least-ness was re-decided for a bounded sample of 8 values (n = 501..508), because least-ness requires testing every prime below a(n). The remaining 132 least-ness claims rest on the discovery run alone."
+  },
+  "credit": "Conjecture and the published b-file (n <= 500): Zhi-Wei Sun. Sequence: OEIS A385658; tau from OEIS A000594. The n <= 500 re-certification, the 140 new values and the independent re-verification: this work."
+}

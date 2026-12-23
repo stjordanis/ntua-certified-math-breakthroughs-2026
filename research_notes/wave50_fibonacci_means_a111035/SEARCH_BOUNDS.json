@@ -1,0 +1,116 @@
+{
+  "sequence": "OEIS A111035 = { m >= 1 : m | F_{m+2} - 1 }",
+  "question": "Luca-Marques / Mandal-Mohan Question 1.20 (arXiv:2611.32519): do three consecutive integers all have an integral Fibonacci mean?",
+  "release": "v2.28",
+  "date_utc": "2026-12-23",
+  "epistemic_tier": "MATH-INV-01",
+  "status_of_question_1_20": "STRICTLY OPEN - no triple found, no disproof found, 0 Lean 4 content for this question anywhere in this release",
+  "triples_found_total": 0,
+  "even_odd_gateway_pairs_found_total": 0,
+  "heuristic_first_even_odd_pair_magnitude": "near 1e25 or beyond (HEURISTIC estimate from a fitted density model, NOT a theorem)",
+  "heuristic_answer_direction": "YES (triples expected to exist) under the Carmichael-analogue heuristic N1(x) = x^theta(x), theta -> 1, which makes the expected pair count diverge; this is a heuristic, not a proof",
+  "exhaustive_bounds": {
+    "full_membership_sieve": {
+      "bound": 262000000,
+      "bound_text": "2.62e8",
+      "members_found": 61719,
+      "triples": 0,
+      "even_odd_pairs": 0,
+      "method": "exhaustive C __int128 fast-doubling membership sieve over every m"
+    },
+    "class_1_stride_sieve": {
+      "bound": 10000000000,
+      "bound_text": "1e10",
+      "congruence": "m = 1 (mod 24)",
+      "members_found": 8,
+      "triples": 0,
+      "previous_published_bound": 500000000,
+      "method": "exhaustive stride sieve restricted to the residue class"
+    },
+    "class_15_stride_sieve": {
+      "bound": 10000000000,
+      "bound_text": "1e10",
+      "congruence": "m = 15 (mod 24)",
+      "members_found": 373,
+      "triples": 0,
+      "previous_published_bound": 262000000,
+      "method": "exhaustive stride sieve restricted to the residue class"
+    },
+    "square_family": {
+      "lambda_bound": 100000000,
+      "M_bound_text": "1e16",
+      "congruence": "lambda = 0 (mod 12), M = lambda^2",
+      "left_pairs_found": 719,
+      "right_pairs_found": 0,
+      "triples": 0,
+      "max_M_found": 9894119361379344,
+      "method": "exhaustive sweep over lambda, testing M-1, M, M+1 for membership"
+    },
+    "smooth_even_member_engine": {
+      "complete_to": 100000000000000,
+      "complete_to_text": "1e14",
+      "partial_sweeps": [
+        "1e15",
+        "1e16"
+      ],
+      "even_members_found_to_1e14": 4010000,
+      "approx_gateway_trials": 16000000,
+      "odd_even_pairs_found": 322,
+      "even_odd_pairs_found": 0,
+      "triples": 0,
+      "method": "generator over 22-prime pi-smooth candidate set with M = 0 (mod 24)",
+      "note": "the 1e15 and 1e16 sweeps are partial (wall-clock limited); pairs were flushed immediately so no hit could be lost"
+    }
+  },
+  "catalogues": {
+    "class1_members_37.csv": {
+      "rows": 37,
+      "max_member": 72097704167160097,
+      "max_member_text": "7.2e16",
+      "prior_literature_count": 2,
+      "claim": "largest class-1 catalogue assembled; prior records held 2 members"
+    },
+    "oddeven_pairs_322.csv": {
+      "rows": 322,
+      "new_beyond_2.62e8": 279,
+      "new_nonsquare": 125,
+      "largest_new_nonsquare_pair": [
+        5359506067565999,
+        5359506067566000
+      ],
+      "largest_new_nonsquare_text": "5.36e15",
+      "previous_nonsquare_pair_record": 250000000
+    },
+    "square_pairs_719.csv": {
+      "rows": 719,
+      "lambda_min": 108,
+      "lambda_max": 99469188,
+      "max_M": 9894119361379344
+    },
+    "class15_members_373.csv": {
+      "rows": 373,
+      "from_exhaustive_range": 88,
+      "new_from_stride_sieve": 285
+    }
+  },
+  "verification": {
+    "script": "verify_a111035_catalogs.py",
+    "engines": [
+      "Fibonacci matrix Q = [[1,1],[1,0]] binary powering mod m",
+      "fast-doubling recursion mod m"
+    ],
+    "membership_decisions": 3431,
+    "engine_disagreements": 0,
+    "failures": 0,
+    "verdict": "PASS",
+    "note": "the original discovery runs used a different engine pair again (C __int128 fast doubling plus PARI/GP matrix powers, and an independent pure-Python fast doubling), so every bundled entry has been decided by at least three independent implementations"
+  },
+  "theorems_proved": [
+    "Theorem 1 - odd-root rigidity: F_r = 1 (mod p^a) with r odd iff r = +-1 (mod pi(p^a))",
+    "Theorem 2 - complete root classification: {1, -1, 2} union {pi/2 - 2 iff z(p^a) != 2 (mod 4)}, census-confirmed over 2261 primes <= 20000 (1508 carry the fourth root)",
+    "Theorem 3 - no odd square > 1 lies in A111035, killing the mirror of the 719-member square-pair family",
+    "Theorem 4 - two-channel criterion and the channel-width hierarchy, re-deriving the Mandal-Mohan odd-class exclusions",
+    "Theorem 5 - pair asymmetry: (odd, even) pairs admit a single-modulus coincidence, (even, odd) pairs provably cannot"
+  ],
+  "lean4_claim": "NONE. 0 Lean 4 files, 0 proofs, 0 reductions and 0 partial formalisations of Question 1.20 or of Theorems 1-5 exist in this release. The upstream statement remains sorry."
+}

@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "Certified Mathematical Breakthroughs Archive (v2.27 — Landmark Combinatorial-Analysis Proof: Brualdi's 1985 Cohesiveness Conjecture / Minc's Problem 14 for the Almost-All-Ones Matrix C_n, all n >= 4, via a complete 7-PR reduction/proof tree): 119/119 Unique Live CI-Green lefttosolve PRs (110 Merged, 9 Open CI-Green as observed at that instant; 7/7 brualdi PRs merged since) as of census snapshot 2026-12-23T04:50:26Z, 374 Lean 4.33.1 Files / 336,494 Lines, 100/100 teorth World Records, 5 MIPLIB 2017 Closures, 11 Papers"
+title: "Certified Mathematical Breakthroughs Archive (v2.28 — Original Pure-Mathematics Research Notes: OEIS A111035 / Luca-Marques Question 1.20 (five structure theorems, 37-member class-1 catalogue to 7.2e16, 322 (odd,even) pairs, 719 square pairs, exhaustive bounds to 1e10; Q1.20 REMAINS OPEN, 0 Lean 4 claim), three Wave-50 open-conjecture findings (mse-3257042, oeis-a385658 extended by 140 exact least primes to n=640, mo-403860/mo-401706 partial obstruction), and the Jon McBee primary-source attribution (DOI 10.5281/zenodo.25108867) for the Brualdi v2.27 formalization): 119/119 Unique Live CI-Green lefttosolve PRs (111 Merged, 8 Open CI-Green as observed at that instant; 7/7 brualdi PRs merged) as of census snapshot 2026-12-23T19:35:29Z, 374 Lean 4.33.1 Files / 336,494 Lines, 100/100 teorth World Records, 5 MIPLIB 2017 Closures, 11 Papers"
 message: "If you use these proofs, certificates, Lean 4 modules, verification scripts, or manuscripts, please cite the archive below."
 type: dataset
 authors:
@@ -8,7 +8,7 @@ authors:
     email: "stjordanis@mail.ntua.gr"
     affiliation: "National Technical University of Athens (NTUA)"
     orcid: "https://orcid.org/0000-0002-1217-5591"
-version: "2.27.0"
+version: "2.28.0"
 date-released: "2026-12-23"
 doi: "10.5281/zenodo.25161966"
 url: "https://doi.org/10.5281/zenodo.25161966"
@@ -123,6 +123,51 @@ keywords:
   - LRAT
   - strongly regular graphs
 abstract: >-
+  V2.28 ADDS ORIGINAL PURE-MATHEMATICS RESEARCH NOTES AND A PRIMARY-SOURCE
+  ATTRIBUTION, AND ADDS NO LEAN 4 CONTENT AND NO NEW COUNTS WHATSOEVER.
+  (a) PRIMARY-SOURCE ATTRIBUTION: the mathematical proof of Brualdi 1985
+  cohesiveness for C_n = J_n - I_n + E_00, all n >= 4 — the v2.27 flagship — is due
+  to Jon McBee, "Permanent minimization on Brualdi's family of faces", Hexagon
+  preprint, 11 December 2026, DOI 10.5281/zenodo.25108867 (concept DOI
+  10.5281/zenodo.25108866). This archive contributes an independent end-to-end
+  pure-kernel Lean 4.33.1 FORMALIZATION of that result (34,947 L, 7/7 upstream
+  CI-green PRs, now 7/7 merged on upstream main), completed 12 days after the
+  preprint — a formalization, not a discovery. As McBee records, the general
+  characterization in Minc's Problem 14 REMAINS OPEN; nothing here closes it.
+  (b) ORIGINAL NUMBER THEORY on OEIS A111035 and the Luca-Marques / Mandal-Mohan
+  Question 1.20 (arXiv:2611.32519): five structure theorems (odd-root rigidity;
+  complete root classification, census-confirmed across 2,261 primes <= 20000; no
+  odd square > 1 in A111035, killing the mirror of the 719-member square-pair
+  family; the channel-width hierarchy, which reproduces every observed class
+  abundance and re-derives the Mandal-Mohan odd-class exclusions; and the pair
+  asymmetry theorem), the 37-member class-1 catalogue up to 7.2e16 (prior
+  literature: 2), 322 explicit (odd,even) pairs (279 new, 125 non-square,
+  extending the non-square pair record from 2.5e8 to 5.36e15), the 719 square
+  pairs to 1e16, a 373-member class-15 catalogue, and new exhaustive bounds
+  (2.62e8 full; 1e10 for class 1 and class 15). Every bundled entry is re-decided
+  from scratch by two independent O(log k) Fibonacci engines (3,431 membership
+  decisions, 0 disagreements, 0 failures). QUESTION 1.20 REMAINS STRICTLY OPEN: 0
+  triples found, 0 disproof, first (even,odd) gateway pair heuristically near
+  1e25+, and 0 Lean 4 content for Q1.20 anywhere in this release.
+  (c) THREE WAVE-50 OPEN-CONJECTURE FINDINGS, each at its honest MATH-INV-01 tier
+  and each with 0 Lean 4 claim: mse-3257042 resolved negatively at conjecture
+  level (300-digit PARI/GP lindep plus an independent 1024-bit Arb cross-check
+  show the only Q-relation among the 8 formalized constants has Cl_8 coefficient =
+  0; identity residual 2^-1007; coefficient heights <~ 1e25 excluded); oeis-a385658
+  re-certified for n <= 500 with 0 failures and extended by 140 new exact
+  Rabin-verified least primes for n = 501..640 (max 33,721, 0 counterexamples),
+  re-verified here by an independent Niebur-formula tau recomputation plus a full
+  flint factorisation (140/140, 0 failures); and a proved delta-matroid /
+  alternating-path partial obstruction ruling out pure two-mode unweighted {0,1}
+  bipartite gadgets for mo-403860 (pm + 1) and mo-401706 (pm(G) + pm(H)), with
+  both MathOverflow questions remaining open.
+  CARRY-FORWARD COUNTS, ALL STRICTLY UNCHANGED FROM v2.27: 254 standalone Lean
+  4.33.1 modules + 120 bundled PR .lean files = 374 .lean files / 336,494
+  zero-sorry lines; 119/119 unique live CI-green lefttosolve PRs (111 merged, 8
+  open CI-green at census snapshot 2026-12-23T19:35:29Z, taken before the census
+  query); 100/100 teorth world records; 5 MIPLIB 2017 closures; and the cumulative
+  Wave-28 Rust nanoda_bin flagship total UNCHANGED at 212,807 declarations (the
+  Brualdi tree is single-kernel certified and is NOT claimed as dual-kernel).
   Self-contained, cryptographically checksummed archive of independently verified
   mathematical breakthroughs produced at the National Technical University of Athens
   (NTUA): HISTORIC CENTURY MILESTONE of 100/100 historically certified

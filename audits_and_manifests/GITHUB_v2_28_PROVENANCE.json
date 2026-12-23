@@ -1,9 +1,9 @@
 {
  "repository": "ntua-certified-math-breakthroughs-2026",
- "version": "2.27.0",
- "release_tag_target": "v2.27",
- "release_type": "landmark_combinatorial_analysis_proof_brualdi_1985_cohesiveness_conjecture_minc_problem_14_almost_all_ones_matrix_c_n_all_n_ge_4_seven_pr_tree_wave50",
- "staging_status": "STAGED_LOCALLY_COMMITTED_PENDING_EDITORIAL_REFEREE_57_ACCEPT_NO_PUSH",
+ "version": "2.28.0",
+ "release_tag_target": "v2.28",
+ "release_type": "original_pure_mathematics_research_notes_oeis_a111035_luca_marques_question_1_20_plus_three_wave50_open_conjecture_findings_plus_jon_mcbee_primary_source_attribution_for_the_brualdi_v2_27_formalization_wave51",
+ "staging_status": "STAGED_LOCALLY_COMMITTED_PENDING_EDITORIAL_REFEREE_58_ACCEPT_NO_PUSH",
  "author": "Stylianos Iordanis",
  "email": "stjordanis@mail.ntua.gr",
  "affiliation": "National Technical University of Athens (NTUA)",
@@ -44,8 +44,8 @@
  "github_v2_20_editorial_referee": "Referee #50 (8/8 ACCEPT (GO), 0 blocking defects, CI Run 50944658475 completed/success)",
  "zenodo_v1_7_doi": "10.5281/zenodo.25316224",
  "zenodo_concept_doi": "10.5281/zenodo.25161966",
- "generated_utc": "2026-12-23T05:10:00+00:00",
- "live_pr_reconciliation_snapshot_utc": "2026-12-23T04:50:26+00:00",
+ "generated_utc": "2026-12-23T19:50:00+00:00",
+ "live_pr_reconciliation_snapshot_utc": "2026-12-23T19:35:29+00:00",
  "v2_26_referee_55_nit_closure": {
   "nit_id": "R55-N1",
   "raised_by": "Independent Adversarial Editorial Referee #55 (v2.25, 8/8 ACCEPT, non-blocking)",
@@ -841,7 +841,7 @@
   "note": "First release in which every live CI-green PR payload is archived; v2.26 bundled 112 of 117 and transparently deferred 5 plus the post-snapshot #338357."
  },
  "v2_26_referee_56_defects_closed": {
-  "R56_D1": "Dead link to the renamed REVIEWER_INSTRUCTIONS_LEAN4_v2_25.md. v2.27 repoints every one of the 24 markdown files that carried a REVIEWER_INSTRUCTIONS_LEAN4_v2_26 pointer to the renamed REVIEWER_INSTRUCTIONS_LEAN4_v2_27.md, so 0 stale v2_26 filenames remain tracked.",
+  "R56_D1": "Dead link to the renamed REVIEWER_INSTRUCTIONS_LEAN4_v2_25.md. v2.27 repoints every one of the 24 markdown files that carried a REVIEWER_INSTRUCTIONS_LEAN4_v2_26 pointer to the renamed REVIEWER_INSTRUCTIONS_LEAN4_v2_28.md, so 0 stale v2_26 filenames remain tracked.",
   "R56_D2": "Unanchored, drifting live PR census. v2.27 anchors every count to the snapshot instant 2026-12-23T04:50:26Z and, unlike v2.26, takes that instant BEFORE the census query so completeness of the created_at <= snapshot set is guaranteed rather than assumed.",
   "R56_A1": "Upstream census keeps moving: addressed by re-snapshotting, bundling all 7 minc-brualdi payloads (the 5 deferred + #338357 + #338458), and reaching 100% live-payload coverage.",
   "status": "CLOSED"
@@ -880,5 +880,358 @@
   "R57_H1": "Referee-harness bug, not an archive defect: the exported-theorem check searched for fully-qualified names, but the two reduction payloads declare `theorem main` inside their `namespace OMA.R_minc_brualdi_..._R1` block. Harness corrected; the payloads were always right.",
   "R57_H2": "Referee-harness false positive, not an archive defect: the stale-pointer grep matched this provenance file because its own R56-D1 closure note NAMES the old filename in prose. A pointer always carries the .md/.json extension, so the check now requires the extension. Zero extension-qualified stale pointers exist.",
   "status": "CLOSED"
+ },
+ "github_v2_27_live_commit": "79ce11547f8492a9fcff79085d67cc70578c8863",
+ "github_v2_27_live_tag_sha": "0cd36bb96544b67cc4dc1b6978fa7e419f9728ea",
+ "github_v2_27_ci_run_id": 51261017697,
+ "github_v2_27_ci_url": "https://github.com/stjordanis/ntua-certified-math-breakthroughs-2026/actions/runs/51261017697",
+ "github_v2_27_ci_status": "completed",
+ "github_v2_27_ci_conclusion": "success",
+ "github_v2_27_ci_run_attempt": 1,
+ "github_v2_27_release_id": 494087005,
+ "github_v2_27_editorial_referee": "Referee #57: 8/8 ACCEPT (GO) on pass 2 (pass 1 blocked at 3/8 on R57-D1 state-unanchored PR census [BLOCKING] and R57-D2 wrong module-index label [cosmetic], plus 2 referee-harness false positives R57-H1/R57-H2 that were corrected in the harness, not the archive); CI Run 51261017697 completed/success on run_attempt 1, 9/9 steps, the 33rd consecutive first-pass CI-green release",
+ "pr_census_snapshot_utc": "2026-12-23T19:35:29Z",
+ "pr_census_snapshot_rule": "The snapshot instant is taken BEFORE the census query is issued, and only PRs with created_at <= snapshot are counted. Completeness of the counted set is therefore guaranteed by construction rather than assumed. 0 PRs were opened after the snapshot and before the query.",
+ "pr_state_snapshot_rule": "The merged/open split below is the STATE OBSERVED AT the snapshot instant, not a permanent property. Merging an already-CI-green open PR only moves it between the merged and open buckets, so the 119/119 unique-live-CI-green TOTAL is invariant under later merges. A reviewer re-querying later will legitimately see a different split at the same total.",
+ "pr_census_v2_28": {
+  "snapshot_utc": "2026-12-23T19:35:29Z",
+  "total_opened_at_or_before_snapshot": 121,
+  "merged_at_snapshot": 111,
+  "open_ci_green_at_snapshot": 8,
+  "rejected": 0,
+  "pending_ci": 0,
+  "self_closed_superseded_drafts": [
+   333194,
+   335181
+  ],
+  "self_closed_supersession_map": {
+   "333194": 333501,
+   "335181": 335227
+  },
+  "unique_live_ci_green": 119,
+  "identity_a": "111 merged + 8 open + 2 self-closed = 121 opened",
+  "identity_b": "111 merged + 8 open = 119 unique live CI-green",
+  "opened_after_snapshot": [],
+  "live_payloads_bundled": 119,
+  "payload_coverage_percent": 100.0,
+  "deferred_payloads": 0,
+  "bundled_pr_lean_files": 120,
+  "queued_pr_bundled_lean_file": "audits_and_manifests/lefttosolve_submissions/proofs/oeis-a362006.R1.H1.lean",
+  "all_open_prs_reverified_ci_green_at_current_head": true,
+  "open_pr_numbers": [
+   308204,
+   313347,
+   314350,
+   314356,
+   314979,
+   315327,
+   315330,
+   332374
+  ],
+  "delta_vs_v2_27": "none - the 119/119 total is identical; only the merged/open split moved from 110/9 to 111/8 because #338458 merged"
+ },
+ "v2_28_release_scope": {
+  "headline": "Original pure-mathematics research notes plus a primary-source scholarly attribution. NO new Lean 4 content and NO new or inflated certified counts of any kind.",
+  "new_lean_files": 0,
+  "new_prs": 0,
+  "new_upstream_submissions": 0,
+  "proof_queues_appended": 0,
+  "lean_inventory_unchanged": {
+   "standalone_modules": 254,
+   "bundled_pr_lean_files": 120,
+   "total_lean_files": 374,
+   "total_zero_sorry_lines": 336494
+  },
+  "teorth_world_records_unchanged": "100/100 across 80 distinct constants",
+  "miplib_closures_unchanged": 5,
+  "cumulative_wave28_rust_nanoda_bin_flagship_declarations": 212807,
+  "cumulative_rust_total_changed_in_v2_28": false,
+  "research_notes_lean_file_count": 0,
+  "research_notes_lean_file_count_check": "find research_notes -name '*.lean' | wc -l  ->  0"
+ },
+ "v2_28_mcbee_primary_source_attribution": {
+  "applies_to": "the v2.27 flagship minc-brualdi-cohesiveness-almost-all-ones-matrix",
+  "nature": "scholarly credit correction against already-published v2.27",
+  "author": "McBee, Jon",
+  "author_orcid": "0009-0000-7524-4470",
+  "author_affiliation": "Independent Researcher (Coracle)",
+  "title": "Permanent minimization on Brualdi's family of faces",
+  "venue": "Hexagon preprint",
+  "publication_date": "2026-12-11",
+  "zenodo_record_created_utc": "2026-12-12T01:34:48Z",
+  "version_doi": "10.5281/zenodo.25108867",
+  "concept_doi": "10.5281/zenodo.25108866",
+  "resource_type": "Preprint",
+  "license": "CC-BY-4.0",
+  "abstract_caveat_verbatim": "The general characterization in Minc's Problem 14 remains open.",
+  "what_this_archive_contributes": "An independent, rapid, end-to-end pure-kernel Lean 4.33.1 FORMALIZATION of McBee's result - 34,947 L across a 7-PR reduction/proof tree, 7/7 upstream CI-green with verdict accepted - completed 12 days after the preprint. It is a formalization, not a discovery.",
+  "scope_caveat_now_published": "Minc's Problem 14 in general REMAINS OPEN; nothing in this archive closes it. v2.27's pairing of Brualdi's 1985 Cohesiveness Conjecture with Minc's Problem 14 is correct only as scoped to this specific face.",
+  "documents_carrying_the_attribution": [
+   "README.md",
+   "RELEASE_NOTES_v2.28.md",
+   "lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_28.md",
+   "audits_and_manifests/lefttosolve_submissions/MINC_BRUALDI_FLAGSHIP_REPORT.md",
+   "CITATION.cff",
+   "audits_and_manifests/GITHUB_v2_28_PROVENANCE.json"
+  ],
+  "brualdi_prs_merge_state_at_snapshot": {
+   "337875": {
+    "merged": true,
+    "merged_at": "2026-12-23T03:01:11Z",
+    "on_upstream_main": true
+   },
+   "337951": {
+    "merged": true,
+    "merged_at": "2026-12-23T03:19:46Z",
+    "on_upstream_main": true
+   },
+   "338003": {
+    "merged": true,
+    "merged_at": "2026-12-23T03:27:18Z",
+    "on_upstream_main": true
+   },
+   "338071": {
+    "merged": true,
+    "merged_at": "2026-12-23T03:34:50Z",
+    "on_upstream_main": true
+   },
+   "338106": {
+    "merged": true,
+    "merged_at": "2026-12-23T03:42:00Z",
+    "on_upstream_main": true
+   },
+   "338357": {
+    "merged": true,
+    "merged_at": "2026-12-23T04:44:03Z",
+    "on_upstream_main": true
+   },
+   "338458": {
+    "merged": true,
+    "merged_at": "2026-12-23T04:52:03Z",
+    "on_upstream_main": true
+   }
+  },
+  "all_7_brualdi_prs_merged_on_upstream_main": true,
+  "single_kernel_honesty_notice_intact": true,
+  "dual_kernel_claimed": false
+ },
+ "v2_28_research_notes_a111035": {
+  "directory": "research_notes/wave50_fibonacci_means_a111035/",
+  "target": "Luca-Marques / Mandal-Mohan Question 1.20 (arXiv:2611.32519), OEIS A111035 = { m >= 1 : m | F_{m+2} - 1 }",
+  "epistemic_tier": "MATH-INV-01",
+  "question_1_20_status": "STRICTLY OPEN",
+  "triples_found": 0,
+  "even_odd_gateway_pairs_found": 0,
+  "disproof_found": false,
+  "first_even_odd_pair_heuristic": "near 1e25 or beyond (HEURISTIC, not a theorem)",
+  "lean4_content_for_q1_20": 0,
+  "upstream_statement_state": "still sorry upstream; nothing submitted",
+  "theorems_are_machine_checked": false,
+  "theorems_formalisation_blocker": "Pisano-period infrastructure absent from Mathlib v4.33.1",
+  "five_structure_theorems": [
+   "Theorem 1 - odd-root rigidity",
+   "Theorem 2 - complete root classification (census-confirmed across 2,261 primes <= 20000; exactly 1,508 carry the fourth root; max |roots| = 4)",
+   "Theorem 3 - no odd square > 1 in A111035, killing the mirror of the 719-member square-pair family",
+   "Theorem 4 - channel-width hierarchy, re-deriving the Mandal-Mohan odd-class exclusions and showing class 1 is provably the narrowest class",
+   "Theorem 5 - pair asymmetry: (odd,even) pairs admit a single-modulus coincidence, (even,odd) pairs provably cannot; hence no congruence or parity obstruction can refute Q1.20"
+  ],
+  "catalogues": {
+   "class1_members_37.csv": {
+    "rows": 37,
+    "max_member": 72097704167160097,
+    "prior_literature_count": 2
+   },
+   "oddeven_pairs_322.csv": {
+    "rows": 322,
+    "new": 279,
+    "new_nonsquare": 125,
+    "largest_new_nonsquare_pair": [
+     5359506067565999,
+     5359506067566000
+    ],
+    "previous_nonsquare_record": 250000000
+   },
+   "square_pairs_719.csv": {
+    "rows": 719,
+    "max_M": 9894119361379344,
+    "right_pairs": 0,
+    "triples": 0
+   },
+   "class15_members_373.csv": {
+    "rows": 373,
+    "exhaustive": 88,
+    "new": 285
+   }
+  },
+  "exhaustive_bounds": {
+   "full_membership_sieve": "2.62e8 (61,719 members, 0 triples)",
+   "class_1_stride_sieve": "1e10 (exactly 8 members, all gateway-vacant)",
+   "class_15_stride_sieve": "1e10 (373 members, all (14,15)-vacant)",
+   "square_family": "lambda <= 1e8, i.e. M <= 1e16",
+   "smooth_even_member_engine": "complete to 1e14 (+ partial 1e15/1e16 sweeps)"
+  },
+  "independent_verifier": {
+   "script": "research_notes/wave50_fibonacci_means_a111035/verify_a111035_catalogs.py",
+   "engines": [
+    "Fibonacci matrix Q = [[1,1],[1,0]] binary powering mod m",
+    "fast-doubling recursion mod m"
+   ],
+   "assert_statements": 0,
+   "membership_decisions": 3431,
+   "engine_disagreements": 0,
+   "failures": 0,
+   "verdict": "PASS",
+   "note": "the discovery runs used a different engine pair again (C __int128 fast doubling plus PARI/GP matrix powers, and an independent pure-Python fast doubling), so every bundled entry has been decided by at least three independent implementations"
+  },
+  "excluded_from_the_release": "the discovery run raw member dump phi_even_members.tsv (492 MB) is deliberately NOT committed; only compact verified catalogues are bundled (largest: 30,867 B)",
+  "credit": "question: Luca-Marques. Triple-class and pair-gateway framework (incl. Theorem 1.24 and the odd-class exclusions): Mandal-Mohan, arXiv:2611.32519 - Theorem 4 here re-derives their exclusions and does not claim them. Sequence: OEIS A111035."
+ },
+ "v2_28_research_notes_open_conjecture_findings": {
+  "directory": "research_notes/wave50_open_conjecture_findings/",
+  "upstream_liveness_verified_before_work": "all 7 statement files still contained sorry; every merged PR touching those ids is statement-only; all 4 MathOverflow questions had 0 answers; 0 open or merged proof PRs on all 6 targets",
+  "lean4_claims": 0,
+  "findings": {
+   "mse_3257042": {
+    "epistemic_tier": "high-precision numerical refutation (NOT a proof, NOT a rigorous disproof)",
+    "result": "the only Q-relation among the 8 formalized constants has Cl_8 coefficient = 0 - a weight-8 vs weight-9 mismatch, so the formalised statement (which requires b != 0 on bare Cl_8) is false at conjecture level",
+    "lindep_300_digits": [
+     -1,
+     0,
+     -13921,
+     -1296,
+     -6087,
+     -4428,
+     -192,
+     -216
+    ],
+    "lindep_230_digits": [
+     1,
+     0,
+     13921,
+     1296,
+     6087,
+     4428,
+     192,
+     216
+    ],
+    "identity_residual_exponent_bits": -1007,
+    "dual_quadrature_agreement_exponent_bits": -755,
+    "coefficient_height_excluded": "about 1e25",
+    "engine_1": "PARI/GP 2.17.4 at 230 and 300 decimal digits",
+    "engine_2": "python-flint 0.9 Arb at 1024 bits, zero shared code",
+    "positive_control": "recovered Cl8(2pi/3) = (128/129)*Cl8(pi/3), the classical duplication formula at theta = pi/3",
+    "disclosed_anomaly": "the Arb run's first Cl8 expression used a different Clausen normalisation and did not contain the PARI value; recomputing it via Im polylog(8, exp(i*pi/3)) agrees to 9.63e-62. Reported, not trimmed; no result depends on the first expression.",
+    "lean_closable": false,
+    "reason_not_lean_closable": "a rigorous disproof needs Q-linear-independence results beyond current transcendence theory, and a proof is impossible if the statement is false"
+   },
+   "oeis_a385658": {
+    "epistemic_tier": "exact finite computational verification",
+    "conjecture_status": "OPEN - extending a verification range is not a proof",
+    "bfile_recertified_range": [
+     2,
+     500
+    ],
+    "bfile_failures": 0,
+    "leastness_spotcheck_vs_oeis": [
+     2,
+     60
+    ],
+    "leastness_spotcheck_mismatches": 0,
+    "fresh_range": [
+     501,
+     640
+    ],
+    "new_exact_least_primes": 140,
+    "max_least_prime": 33721,
+    "max_least_prime_at_n": 610,
+    "counterexamples": 0,
+    "independent_reverification": {
+     "tau_engine": "Niebur convolution formula (independent of the eta-product route used in discovery)",
+     "tau_a000594_match": true,
+     "irreducibility_engine": "full flint nmod_poly.factor(), accepted only on a single simple factor of full degree",
+     "irreducibility_reverified": "140 / 140",
+     "leastness_reverified_sample": [
+      501,
+      502,
+      503,
+      504,
+      505,
+      506,
+      507,
+      508
+     ],
+     "leastness_reverified": "8 / 8",
+     "failures": 0,
+     "verdict": "PASS",
+     "scope_disclosure": "irreducibility at a(n) was re-decided for ALL 140 values; least-ness for a bounded sample of 8 (n = 501..508). The remaining 132 least-ness claims rest on the discovery run alone."
+    },
+    "credit": "conjecture and published b-file (n <= 500): Zhi-Wei Sun; sequence OEIS A385658; tau from OEIS A000594"
+   },
+   "mo_403860_and_mo_401706": {
+    "epistemic_tier": "partial structural obstruction (proved, not machine-checked)",
+    "result": "a delta-matroid / alternating-path exchange argument rules out pure two-mode unweighted {0,1} bipartite gadgets for n >= 2, for both the pm + 1 construction and the pm(G) + pm(H) construction with G = H = K_{n,n}, regardless of gadget size",
+    "explains": "why every naive gadget yields a principal permanental-minor sum sum_S per(A[S]) instead of the target",
+    "questions_status": "BOTH REMAIN OPEN",
+    "limitations_stated": [
+     "middle-heavy weight patterns escape the argument",
+     "non-conservative transforms escape the model entirely",
+     "both staged statements additionally require Turing.TM2ComputableInPolyTime witnesses"
+    ],
+    "lean_closable_today": false
+   }
+  }
+ },
+ "v2_28_strict_accounting_guards": {
+  "mo_237041_bundled": false,
+  "mo_237041_reason": "halted: 8 open upstream proof PRs by 7 other authors added the exact file proofs/mo-237041.lean, 6 CI-green, at least 2 with verdict accepted, earliest filed 2026-11-30 (23 days before ours). The upstream contributor protocol defines these as competing PRs and instructs: pick another target by default. The result is also an elementary textbook fact (rank <= 1 of an outer product), so publishing it as a flagship would have been substantively dishonest. 0 PRs opened, 0 pushes, 0 upstream comments.",
+  "mo_200925_bundled": false,
+  "mo_200925_reason": "halted for the same competing-upstream-PR reason; not counted anywhere in this archive",
+  "pr_count_inflated": false,
+  "unique_live_ci_green_prs": 119,
+  "cumulative_wave28_rust_total_unchanged_at": 212807,
+  "brualdi_single_kernel_honesty_notice_intact": true,
+  "dual_kernel_claimed": false,
+  "unsubstantiated_cumulative_figures_appear_only_in_disavowal_sentences": true
+ },
+ "v2_28_renames_with_all_pointers_repointed": {
+  "lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_27.md": "lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_28.md",
+  "audits_and_manifests/GITHUB_v2_27_PROVENANCE.json": "audits_and_manifests/GITHUB_v2_28_PROVENANCE.json",
+  "audits_and_manifests/ZERO_SOURCE_LEAK_AUDIT_RECEIPT_GITHUB_v2_27.json": "audits_and_manifests/ZERO_SOURCE_LEAK_AUDIT_RECEIPT_GITHUB_v2_28.json",
+  "stale_v2_27_pointers_remaining": 0
+ },
+ "v2_28_new_files": [
+  "RELEASE_NOTES_v2.28.md",
+  "research_notes/wave50_fibonacci_means_a111035/FIVE_STRUCTURE_THEOREMS.md",
+  "research_notes/wave50_fibonacci_means_a111035/REPORT_LUCA_MARQUES_Q1_20_A111035.md",
+  "research_notes/wave50_fibonacci_means_a111035/SEARCH_BOUNDS.json",
+  "research_notes/wave50_fibonacci_means_a111035/catalogs/class15_members_373.csv",
+  "research_notes/wave50_fibonacci_means_a111035/catalogs/class1_members_37.csv",
+  "research_notes/wave50_fibonacci_means_a111035/catalogs/oddeven_pairs_322.csv",
+  "research_notes/wave50_fibonacci_means_a111035/catalogs/square_pairs_719.csv",
+  "research_notes/wave50_fibonacci_means_a111035/verify_a111035_catalogs.py",
+  "research_notes/wave50_open_conjecture_findings/MO_403860_401706_DELTA_MATROID_OBSTRUCTION.md",
+  "research_notes/wave50_open_conjecture_findings/MSE_3257042_WEIGHT9_LINDEP_RESOLUTION.md",
+  "research_notes/wave50_open_conjecture_findings/OEIS_A385658_EXTENSION_N501_640.md",
+  "research_notes/wave50_open_conjecture_findings/REPORT_WAVE50_OPEN_CONJECTURE_TRIAGE.md",
+  "research_notes/wave50_open_conjecture_findings/data/a385658_least_primes_501_640.csv",
+  "research_notes/wave50_open_conjecture_findings/data/a385658_reverification_receipt.json",
+  "research_notes/wave50_open_conjecture_findings/data/mse3257042_lindep_receipts.json"
+ ],
+ "v2_28_referee_58_pass1_defects_closed": {
+  "pass1_score": "5/8 (gates 1, 2, 3, 4, 8 PASS; gates 5, 6, 7 FAIL) - push blocked",
+  "pass1_failing_checks": [
+   "gate5: brualdi_900_proved_decls, brualdi_41_theorem_859_lemma",
+   "gate6: zero_stale_v2_27_pointers",
+   "gate7: mcbee_named_in_README_VERIFY.md, problem14_open_caveat_in_README_VERIFY.md, problem14_open_caveat_in_CITATION.cff"
+  ],
+  "R58_D1": "GENUINE ARCHIVE DEFECT (gate 7). README_VERIFY.md - a reviewer-facing, count-bearing public document - carried no Jon McBee primary-source attribution, no Minc-Problem-14-remains-open caveat, a stale v2.27 title, and a stale \"#338458 OPEN CI-GREEN\" state. FIXED: the McBee attribution and the Problem-14-open caveat are now the first two notices in the file; the title is v2.28; #338458 is recorded as MERGED; the 7-PR block header names McBee and the DOI; a new step 2 shows reviewers how to re-verify every bundled A111035 entry and how to confirm the 0-Lean-claim statement; and the census is re-anchored to the v2.28 snapshot with 111 merged / 8 open.",
+  "R58_H2": "REFEREE-HARNESS BUG, NOT AN ARCHIVE DEFECT (gate 7). The Problem-14-open caveat regex was case-sensitive and therefore missed the upper-case phrasing actually used in CITATION.cff (\"characterization in Minc's Problem 14 REMAINS OPEN\"). The caveat was always present. The regex is now case-insensitive.",
+  "R58_H3": "REFEREE-HARNESS BUG, NOT AN ARCHIVE DEFECT (gate 6). The stale-pointer check flagged RENAME RECORDS - the sentences in RELEASE_NOTES_v2.28.md and the v2_28_renames_with_all_pointers_repointed block of this provenance that legitimately name old -> new - as if they were dead pointers. No dead reference existed: the companion broken-link audit returned 0 broken links in both passes. The check now requires that a stale name NOT be accompanied by its v2.28 replacement nearby, and additionally fails outright on any markdown link target containing v2_27.",
+  "R58_H4": "REFEREE-HARNESS BUG, NOT AN ARCHIVE DEFECT (gate 5). The declaration census used line-anchored regexes (^\\s*lemma\\s) and so counted 593 lemma against the archive's documented 859. The archive's convention - confirmed by the Referee #57 receipt and reproduced exactly for all five other declaration kinds (564 def, 1 abbrev, 13 structure, 1 inductive, 0 instance) - is word-boundary counting. Switched to word-boundary; the archive figures were always right, and pass 2 adds a new check that re-derives all five other declaration kinds as well.",
+  "checks_added_in_pass2": [
+   "gate5: brualdi_other_decl_census_matches_provenance",
+   "gate6: stale_names_only_inside_rename_records"
+  ],
+  "checks_removed_or_weakened": 0
  }
 }

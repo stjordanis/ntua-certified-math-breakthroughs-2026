@@ -16,6 +16,7 @@
 *.sh text eol=lf
 *.tex text eol=lf
 *.bib text eol=lf
+*.csv text eol=lf
 *.pdf binary
 *.gz binary
 *.bin binary
@@ -174,3 +175,15 @@ audits_and_manifests/lefttosolve_submissions/pr_338071_verdict.json -text
 audits_and_manifests/lefttosolve_submissions/pr_338106_verdict.json -text
 audits_and_manifests/lefttosolve_submissions/pr_338357_verdict.json -text
 audits_and_manifests/lefttosolve_submissions/pr_338458_verdict.json -text
+
+# v2.28 research notes: byte-exact dual-verified catalogues, receipts and the
+# independent A111035 verifier (hashes recorded in audits_and_manifests/SHA256SUMS.txt)
+research_notes/wave50_fibonacci_means_a111035/catalogs/class1_members_37.csv -text
+research_notes/wave50_fibonacci_means_a111035/catalogs/oddeven_pairs_322.csv -text
+research_notes/wave50_fibonacci_means_a111035/catalogs/square_pairs_719.csv -text
+research_notes/wave50_fibonacci_means_a111035/catalogs/class15_members_373.csv -text
+research_notes/wave50_fibonacci_means_a111035/SEARCH_BOUNDS.json -text
+research_notes/wave50_fibonacci_means_a111035/verify_a111035_catalogs.py -text
+research_notes/wave50_open_conjecture_findings/data/a385658_least_primes_501_640.csv -text
+research_notes/wave50_open_conjecture_findings/data/a385658_reverification_receipt.json -text
+research_notes/wave50_open_conjecture_findings/data/mse3257042_lindep_receipts.json -text

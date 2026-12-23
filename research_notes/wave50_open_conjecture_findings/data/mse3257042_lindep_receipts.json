@@ -1,0 +1,104 @@
+{
+  "target": "mse-3257042",
+  "release": "v2.28",
+  "date_utc": "2026-12-23",
+  "epistemic_tier": "MATH-INV-01 / high-precision numerical refutation (NOT a proof, NOT a rigorous disproof)",
+  "lean4_claim": "NONE. 0 Lean files, 0 submissions; the upstream statement still carries sorry.",
+  "basis_order": [
+    "(2^10*9*Pi/7!)*Ls8(pi/3)",
+    "Cl8(pi/3)",
+    "zeta(9)",
+    "zeta(2)*zeta(7)",
+    "zeta(3)*zeta(6)",
+    "zeta(4)*zeta(5)",
+    "zeta(3)^3",
+    "S9"
+  ],
+  "engine_1": {
+    "software": "PARI/GP 2.17.4",
+    "precision_digits": [
+      230,
+      300
+    ],
+    "log_sine_quadratures": 2,
+    "dual_quadrature_agreement_exponent_bits": -755,
+    "note": "two independent quadratures: direct DE on [0, pi/3], and the substitution u = 2*sin(t/2)"
+  },
+  "engine_2": {
+    "software": "python-flint 0.9 (Arb)",
+    "precision_bits": 1024,
+    "shared_code_with_engine_1": false
+  },
+  "result_1_known_identity": {
+    "identity": "(2^10*9*Pi/5040)*Ls8(pi/3) = -216*S9 - 13921*zeta(9) - 1296*zeta(2)*zeta(7) - 6087*zeta(3)*zeta(6) - 4428*zeta(4)*zeta(5) - 192*zeta(3)^3",
+    "residual_exponent_bits_at_300_digits": -1007,
+    "status": "CONFIRMED"
+  },
+  "result_2_decisive": {
+    "lindep_230_digits": [
+      1,
+      0,
+      13921,
+      1296,
+      6087,
+      4428,
+      192,
+      216
+    ],
+    "lindep_300_digits": [
+      -1,
+      0,
+      -13921,
+      -1296,
+      -6087,
+      -4428,
+      -192,
+      -216
+    ],
+    "clausen_coefficient": 0,
+    "formalised_statement_requires": "b != 0 on bare Cl8(pi/3)",
+    "coefficient_height_excluded_up_to": "about 1e25 (conservative, from 300-digit lattice reduction)",
+    "verdict": "the formalised statement is FALSE at conjecture level: weight-8 constant vs weight-9 span"
+  },
+  "result_3_supporting": {
+    "pi_times_Cl8_in_weight9_span": false,
+    "pi_Cl8_pseudo_relation_coeff_height": "about 1e27",
+    "pi_Cl8_residual_exponent_bits": -528,
+    "Ls8_reduces_over_Q_to_depth1_basis": false,
+    "Ls8_depth1_basis": [
+      "Cl8(pi/3)",
+      "Pi*zeta(7)",
+      "Pi^3*zeta(5)",
+      "Pi^5*zeta(3)"
+    ],
+    "Ls8_lindep_coeff_height_digits_at_300": 50,
+    "structural_reason": "a depth-2 constant enters at weight 8, level 6, so the m=2,4,6 reduction pattern does not continue to m=8"
+  },
+  "internal_control": {
+    "recovered_identity": "Cl8(2*pi/3) = (128/129)*Cl8(pi/3)",
+    "lindep_vector": [
+      0,
+      -128,
+      129,
+      0,
+      0,
+      0
+    ],
+    "classical_source": "duplication formula Cl8(2*theta) = 2^7*[Cl8(theta) + Cl8(theta+pi)] at theta = pi/3",
+    "purpose": "positive control: the lattice pipeline recovers a true closed-form identity it was not told about"
+  },
+  "cross_engine_values_300_digits": {
+    "Ls8_pi_over_3": "-5040.09632874785209831333776915655517613675639658364021796753",
+    "Cl8_pi_over_3": "0.869393074526904164202237515853591461258221413703846302474904",
+    "S9": "0.500328117739175224738248393531513628755473654225188468792048",
+    "zeta_9": "1.00200839282608221441785276923241206048560585139488875654860"
+  },
+  "cross_engine_ball_containment": {
+    "S9": true,
+    "Ls8_implied_by_b0_identity": true,
+    "Cl8_via_polylog8_route": true,
+    "Cl8_first_arb_expression": false,
+    "disclosure": "the Arb run's FIRST Cl8 expression used a different Clausen normalisation and did not contain the PARI value; recomputing it as Im polylog(8, exp(i*pi/3)) -- the definition PARI uses -- agrees to 9.63e-62. Reported rather than trimmed; none of results 1-3 depends on that first expression."
+  },
+  "honest_verdict": "No depth-1 triple relation exists for m = 8; the complete weight-9 relation has no Clausen term. A rigorous disproof needs Q-linear-independence results beyond current transcendence theory, and a proof is impossible if the statement is false. Not Lean-closable in principle; retired with receipts."
+}
