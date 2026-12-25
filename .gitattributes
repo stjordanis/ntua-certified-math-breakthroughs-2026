@@ -201,3 +201,12 @@ lean4_modules/36_wave56_wowii_graph_conjecture_100/*.lean -text
 lean4_modules/36_wave56_wowii_graph_conjecture_100/*.json -text
 lean4_modules/36_wave56_wowii_graph_conjecture_100/*.txt -text
 lean4_modules/36_wave56_wowii_graph_conjecture_100/*.md -text
+# v2.32 Wave-56 OEIS A141057 conjecture2 & WOWII GraphConjecture198a pure-kernel Lean 4.33.1 + Rust nanoda_bin modules & receipts
+lean4_modules/37_wave56_oeis_a141057_conjecture2/*.lean -text
+lean4_modules/37_wave56_oeis_a141057_conjecture2/*.json -text
+lean4_modules/37_wave56_oeis_a141057_conjecture2/*.txt -text
+lean4_modules/37_wave56_oeis_a141057_conjecture2/*.md -text
+lean4_modules/38_wave56_wowii_graph_conjecture_198a/*.lean -text
+lean4_modules/38_wave56_wowii_graph_conjecture_198a/*.json -text
+lean4_modules/38_wave56_wowii_graph_conjecture_198a/*.txt -text
+lean4_modules/38_wave56_wowii_graph_conjecture_198a/*.md -text
