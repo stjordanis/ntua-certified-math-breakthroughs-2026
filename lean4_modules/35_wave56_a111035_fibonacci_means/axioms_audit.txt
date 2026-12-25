@@ -1,0 +1,71 @@
+'FibonacciMeansA111035.sum_Icc_fib' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FibonacciMeansA111035.inA111035_iff_dvd_fib_sub_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FibonacciMeansA111035.inA111035_iff_int_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FibonacciMeansA111035.inA111035_iff_zmod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FibonacciMeansA111035.inA111035_iff_prime_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FibonacciMeansA111035.fib_4k_sub_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FibonacciMeansA111035.fib_4k_add_1_sub_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FibonacciMeansA111035.fib_4k_add_2_sub_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FibonacciMeansA111035.fib_4k_add_3_sub_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FibonacciMeansA111035.fib_state_eq_iff_pisanoPeriod_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FibonacciMeansA111035.wall_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FibonacciMeansA111035.vinson_odd_prime_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FibonacciMeansA111035.fibUnitMod_half_pisano_eq_neg_one_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FibonacciMeansA111035.pisanoPeriod_prime_dvd_sub_or_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FibonacciMeansA111035.pisanoPeriod_prime_sq_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FibonacciMeansA111035.pisanoPeriod_prime_pow_of_not_wss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FibonacciMeansA111035.pisanoPeriod_two_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FibonacciMeansA111035.pisanoPeriod_three_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FibonacciMeansA111035.pisanoPeriod_five_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FibonacciMeansA111035.theorem1_odd_root_rigidity_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FibonacciMeansA111035.theorem1_odd_root_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FibonacciMeansA111035.theorem2_complete_root_classification_ge_five' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FibonacciMeansA111035.theorem2_complete_root_classification_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FibonacciMeansA111035.theorem2_mod_nine_exact_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FibonacciMeansA111035.theorem2_three_anomaly_all_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FibonacciMeansA111035.corollary2_1_even_channels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FibonacciMeansA111035.corollary2_2_class0_automatic_two_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FibonacciMeansA111035.corollary2_3_class2_14_anatomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FibonacciMeansA111035.theorem3_i_no_odd_phi_numbers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FibonacciMeansA111035.theorem3_unconditional_odd_prime_even_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FibonacciMeansA111035.theorem3_odd_square_forces_two_wss_primes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FibonacciMeansA111035.theorem3_ii_no_odd_square_in_A111035' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FibonacciMeansA111035.corollary3_mirror_square_pair_dead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FibonacciMeansA111035.theorem4_odd_two_channel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FibonacciMeansA111035.corollary4_1_five_not_dvd_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FibonacciMeansA111035.corollary4_1_class1_prime_constraints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FibonacciMeansA111035.corollary4_1_class1_forbidden_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FibonacciMeansA111035.corollary4_1_odd_class_3_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FibonacciMeansA111035.corollary4_1_odd_class_9_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FibonacciMeansA111035.corollary4_1_odd_class_15_forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FibonacciMeansA111035.corollary4_2_odd_channel_width_hierarchy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FibonacciMeansA111035.even_inA111035_mod_24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FibonacciMeansA111035.theorem5a_oddeven_single_modulus_coincidence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FibonacciMeansA111035.theorem5a_oddeven_class0_single_modulus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FibonacciMeansA111035.theorem5b_evenodd_disjoint_moduli_asymmetry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FibonacciMeansA111035.theorem5c_triple_gateway_classification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FibonacciMeansA111035.witness_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FibonacciMeansA111035.witness_twentyfour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FibonacciMeansA111035.witness_class1_30049' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FibonacciMeansA111035.witness_square_pair_11663_11664' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FibonacciMeansA111035.witness_oddeven_pair_6479_6480' depends on axioms: [propext, Classical.choice, Quot.sound]

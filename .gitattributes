@@ -191,3 +191,8 @@ research_notes/wave50_open_conjecture_findings/data/mse3257042_lindep_receipts.j
 # portable Apache-2.0 agent-skill bundle across OS checkouts (installable verbatim)
 methodology/certified_math_proof_discovery_v2/**/*.md -text
 methodology/certified_math_proof_discovery_v2/**/*.sh -text
+# v2.30 Wave-56 A111035 pure-kernel Lean 4.33.1 + Rust nanoda_bin module & receipts
+lean4_modules/35_wave56_a111035_fibonacci_means/*.lean -text
+lean4_modules/35_wave56_a111035_fibonacci_means/*.json -text
+lean4_modules/35_wave56_a111035_fibonacci_means/*.txt -text
+lean4_modules/35_wave56_a111035_fibonacci_means/*.md -text

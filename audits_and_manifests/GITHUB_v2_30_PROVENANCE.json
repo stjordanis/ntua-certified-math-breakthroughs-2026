@@ -1,9 +1,9 @@
 {
  "repository": "ntua-certified-math-breakthroughs-2026",
- "version": "2.29.0",
- "release_tag_target": "v2.29",
- "release_type": "unified_8_step_zero_hallucination_dual_kernel_verified_proof_discovery_methodology_cogentic_aletheia_leap_plus_open_portable_apache2_certified_math_agent_skill_bundle_for_7_agents",
- "staging_status": "STAGED_LOCALLY_COMMITTED_PENDING_EDITORIAL_REFEREE_59_ACCEPT_NO_PUSH",
+ "version": "2.30.0",
+ "release_tag_target": "v2.30",
+ "release_type": "dual_kernel_lean4_and_rust_nanoda_formalization_of_all_five_original_oeis_a111035_structure_theorems",
+ "staging_status": "REFEREE_60_8_OF_8_ACCEPT_READY_FOR_V2_30_PUBLISH",
  "author": "Stylianos Iordanis",
  "email": "stjordanis@mail.ntua.gr",
  "affiliation": "National Technical University of Athens (NTUA)",
@@ -44,8 +44,8 @@
  "github_v2_20_editorial_referee": "Referee #50 (8/8 ACCEPT (GO), 0 blocking defects, CI Run 50944658475 completed/success)",
  "zenodo_v1_7_doi": "10.5281/zenodo.25316224",
  "zenodo_concept_doi": "10.5281/zenodo.25161966",
- "generated_utc": "2026-12-24T00:30:00+00:00",
- "live_pr_reconciliation_snapshot_utc": "2026-12-23T22:07:06+00:00",
+ "generated_utc": "2026-12-25T01:59:42Z",
+ "live_pr_reconciliation_snapshot_utc": "2026-12-25T01:59:42Z",
  "v2_26_referee_55_nit_closure": {
   "nit_id": "R55-N1",
   "raised_by": "Independent Adversarial Editorial Referee #55 (v2.25, 8/8 ACCEPT, non-blocking)",
@@ -841,7 +841,7 @@
   "note": "First release in which every live CI-green PR payload is archived; v2.26 bundled 112 of 117 and transparently deferred 5 plus the post-snapshot #338357."
  },
  "v2_26_referee_56_defects_closed": {
-  "R56_D1": "Dead link to the renamed REVIEWER_INSTRUCTIONS_LEAN4_v2_25.md. v2.27 repoints every one of the 24 markdown files that carried a REVIEWER_INSTRUCTIONS_LEAN4_v2_26 pointer to the renamed REVIEWER_INSTRUCTIONS_LEAN4_v2_29.md, so 0 stale v2_26 filenames remain tracked.",
+  "R56_D1": "Dead link to the renamed REVIEWER_INSTRUCTIONS_LEAN4_v2_25.md. v2.27 repoints every one of the 24 markdown files that carried a REVIEWER_INSTRUCTIONS_LEAN4_v2_26 pointer to the renamed REVIEWER_INSTRUCTIONS_LEAN4_v2_30.md, so 0 stale v2_26 filenames remain tracked.",
   "R56_D2": "Unanchored, drifting live PR census. v2.27 anchors every count to the snapshot instant 2026-12-23T04:50:26Z and, unlike v2.26, takes that instant BEFORE the census query so completeness of the created_at <= snapshot set is guaranteed rather than assumed.",
   "R56_A1": "Upstream census keeps moving: addressed by re-snapshotting, bundling all 7 minc-brualdi payloads (the 5 deferred + #338357 + #338458), and reaching 100% live-payload coverage.",
   "status": "CLOSED"
@@ -890,9 +890,9 @@
  "github_v2_27_ci_run_attempt": 1,
  "github_v2_27_release_id": 494087005,
  "github_v2_27_editorial_referee": "Referee #57: 8/8 ACCEPT (GO) on pass 2 (pass 1 blocked at 3/8 on R57-D1 state-unanchored PR census [BLOCKING] and R57-D2 wrong module-index label [cosmetic], plus 2 referee-harness false positives R57-H1/R57-H2 that were corrected in the harness, not the archive); CI Run 51261017697 completed/success on run_attempt 1, 9/9 steps, the 33rd consecutive first-pass CI-green release",
- "pr_census_snapshot_utc": "2026-12-23T22:07:06Z",
- "pr_census_snapshot_rule": "Every PR count in v2.29 counts ONLY PRs opened at or before the census snapshot instant 2026-12-23T22:07:06Z. The instant was stamped BEFORE the census query ran, so the counted set is provably complete rather than assumed complete.",
- "pr_state_snapshot_rule": "The merged/open split reported in v2.29 is the STATE OBSERVED AT the census snapshot instant 2026-12-23T22:07:06Z. Merging an already-CI-green open PR is total-preserving: it moves a PR from the open column to the merged column and leaves unique_live_ci_green unchanged.",
+ "pr_census_snapshot_utc": "2026-12-25T01:59:42Z",
+ "pr_census_snapshot_rule": "Every PR count in v2.30 counts ONLY PRs opened at or before the census snapshot instant 2026-12-25T01:59:42Z. The instant was stamped BEFORE the census query ran, so the counted set is provably complete rather than assumed complete.",
+ "pr_state_snapshot_rule": "The merged/open split reported in v2.30 is the STATE OBSERVED AT the census snapshot instant 2026-12-25T01:59:42Z. Merging an already-CI-green open PR is total-preserving: it moves a PR from the open column to the merged column and leaves unique_live_ci_green unchanged.",
  "pr_census_v2_28": {
   "snapshot_utc": "2026-12-23T19:35:29Z",
   "total_opened_at_or_before_snapshot": 121,
@@ -969,10 +969,10 @@
   "documents_carrying_the_attribution": [
    "README.md",
    "RELEASE_NOTES_v2.28.md",
-   "lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_29.md",
+   "lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_30.md",
    "audits_and_manifests/lefttosolve_submissions/MINC_BRUALDI_FLAGSHIP_REPORT.md",
    "CITATION.cff",
-   "audits_and_manifests/GITHUB_v2_29_PROVENANCE.json"
+   "audits_and_manifests/GITHUB_v2_30_PROVENANCE.json"
   ],
   "brualdi_prs_merge_state_at_snapshot": {
    "337875": {
@@ -1411,5 +1411,187 @@
   "R59_H2": "REFEREE-HARNESS ROBUSTNESS (no gate, pass 1). Eight-way concurrent GitHub fetches tripped a socket timeout mid-census. Transport failures are not evidence about the archive and must not decide a gate, so the concurrent fetcher now uses four workers and retries each GET up to four times with backoff.",
   "disclosed_classification_published_solver_brand": "A full-repository scan under the STRICTEST possible reading of the 19 forbidden token families reports 530 occurrences across 85 carried-forward files. They fall into three groups, none of which is a leak. (1) 479 are the author's OWN PUBLISHED SOLVER BRAND, which is deliberate public attribution: it names two bundled, Zenodo-deposited papers (Paper05 and Paper08, both listed in papers/) and appears in the explicit Sovereign Solver Attribution notice in papers/papers_README.md. (2) 47 are a pilot codename carried in two historical internal reports and in papers/papers_README.md, published in the same attribution context. (3) 4 are lowercase AUDIT FIELDS inside referee receipts that assert the ABSENCE of a brand and whose recorded value is 0 - the same disavowal-sentence pattern Referee #58 gate 7 already models. The public firewall - enforced by the live CI zero-leak step and replayed verbatim by Referee #59 gate 8 - correctly targets the PRIVATE fork directory names and the clean-room module names, which return 0 across the entire repository. v2.29 introduces 0 new occurrences of any family: its own methodology/ directory is brand-free, and the only brand-bearing file in this diff is the regenerated SHA-256 manifest, whose brand-bearing lines name exactly the same paths as v2.28.",
   "disclosed_preexisting_broken_links": "A full-repository relative-link audit reports 2,885 dead links in carried-forward historical referee reports, all pointing at private-workspace wave output paths that were never bundled. These are inherited verbatim from releases at or before v2.18 and are unchanged by v2.29. Referee #59 gate 6 therefore scopes its zero-broken-link requirement to the v2.29 diff plus the new methodology directory, exactly as Referee #58 did; v2.29 introduces 0 new broken links and repairs 3 that its own renames would otherwise have created."
+ },
+ "github_v2_29_live_commit": "410ac6a9ba5a5f001cee98cdaf407ea6efee835e",
+ "github_v2_29_live_tag_sha": "671a0d57b183c66c60443d0c422eb64fced3df60",
+ "github_v2_29_ci_run_id": 51462786110,
+ "github_v2_29_ci_url": "https://github.com/stjordanis/ntua-certified-math-breakthroughs-2026/actions/runs/51462786110",
+ "github_v2_29_ci_status": "completed",
+ "github_v2_29_ci_conclusion": "success",
+ "github_v2_29_ci_run_attempt": 1,
+ "github_v2_29_release_id": 495369445,
+ "github_v2_29_editorial_referee": "Referee #59: 8/8 ACCEPT (GO) on pass 4 (191/191 checks); CI Run 51462786110 completed/success on run_attempt 1, 9/9 steps, 35th consecutive first-pass CI-green release",
+ "pr_census_v2_30": {
+  "snapshot_utc": "2026-12-25T01:59:42Z",
+  "total_opened_at_or_before_snapshot": 121,
+  "merged_at_snapshot": 111,
+  "open_ci_green_at_snapshot": 8,
+  "rejected": 0,
+  "pending_ci": 0,
+  "self_closed_superseded_drafts": [
+   333194,
+   335181
+  ],
+  "self_closed_supersession_map": {
+   "333194": 333501,
+   "335181": 335227
+  },
+  "unique_live_ci_green": 119,
+  "identity_a": "111 merged + 8 open + 2 self-closed = 121 opened",
+  "identity_b": "111 merged + 8 open = 119 unique live CI-green",
+  "opened_after_snapshot": [],
+  "live_payloads_bundled": 119,
+  "payload_coverage_percent": 100.0,
+  "deferred_payloads": 0,
+  "bundled_pr_lean_files": 120,
+  "queued_pr_bundled_lean_file": "audits_and_manifests/lefttosolve_submissions/proofs/oeis-a362006.R1.H1.lean",
+  "all_open_prs_reverified_ci_green_at_current_head": true,
+  "open_pr_numbers": [
+   308204,
+   313347,
+   314350,
+   314356,
+   314979,
+   315327,
+   315330,
+   332374
+  ],
+  "delta_vs_v2_29": "none - identical in every column (121 opened / 111 merged / 8 open CI-green / 2 self-closed / 119 unique live); v2.30 opens 0 new PRs"
+ },
+ "v2_30_release_scope": {
+  "headline": "Dual-kernel pure-kernel Lean 4.33.1 + Rust nanoda_bin v0.4.33 formalization of ALL FIVE original Wave-50 OEIS A111035 structure theorems (FibonacciMeansA111035.lean, +1 standalone module #255, +3,107 lines, +116 proved decls, +14,953 Rust-checked decls). Luca-Marques / Mandal-Mohan Question 1.20 itself remains STRICTLY OPEN.",
+  "new_standalone_lean_files": 1,
+  "new_standalone_lean_lines": 3107,
+  "new_standalone_proved_declarations": 116,
+  "new_prs": 0,
+  "new_upstream_submissions": 0,
+  "new_world_records": 0,
+  "new_miplib_closures": 0,
+  "lean_inventory_v2_30": {
+   "standalone_modules": 255,
+   "standalone_lines": 176536,
+   "standalone_proved_declarations": 5822,
+   "bundled_pr_lean_files": 120,
+   "bundled_pr_lines": 163065,
+   "total_lean_files": 375,
+   "total_zero_sorry_lines": 339601
+  },
+  "teorth_world_records_unchanged": "100/100 across 80 distinct constants",
+  "miplib_closures_unchanged": 5,
+  "cumulative_rust_nanoda_bin_declarations_v2_30": 227760,
+  "cumulative_rust_nanoda_bin_breakdown": {
+   "mo_426338_v2_19": 38743,
+   "mo_258206_v2_20": 67252,
+   "mo_186183_v2_22": 72267,
+   "mo_331431_v2_25": 34545,
+   "wave56_a111035_v2_30": 14953,
+   "sum": 227760,
+   "brualdi_v2_27_rust_claimed": 0
+  }
+ },
+ "v2_30_wave56_a111035_dual_kernel_formalization": {
+  "directory": "lean4_modules/35_wave56_a111035_fibonacci_means",
+  "module_index": 255,
+  "source_file": "lean4_modules/35_wave56_a111035_fibonacci_means/FibonacciMeansA111035.lean",
+  "source_sha256": "8dadbe2de56dbaa2eb4505244b1cafb44d9b598ae19deb9fc56908d2b4fca3a4",
+  "source_lines": 3107,
+  "source_bytes": 153167,
+  "declaration_counts": {
+   "theorem": 81,
+   "lemma": 35,
+   "total_proved": 116,
+   "public_proved": 104,
+   "private_proved": 12,
+   "def": 10,
+   "abbrev": 1,
+   "instance": 0
+  },
+  "comment_stripped_forbidden_tokens": {
+   "sorry": 0,
+   "admit": 0,
+   "native_decide": 0,
+   "Lean.ofReduceBool": 0,
+   "Lean.trustCompiler": 0,
+   "set_option": 0,
+   "axiom": 0
+  },
+  "engine1_lean_4_33_1": {
+   "rc": 0,
+   "errors": 0,
+   "warnings": 0,
+   "seconds": 73.91,
+   "strict_mathlib_linter": true
+  },
+  "axioms_audit": {
+   "key_theorems_checked": 51,
+   "all_public_proved_decls_checked_by_referee60": 104,
+   "axioms_union": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "disallowed_axioms": []
+  },
+  "engine2_rust_nanoda_bin_v0_4_33": {
+   "rc": 0,
+   "checked_declarations": 14953,
+   "export_names": 94099,
+   "export_levels": 635,
+   "export_exprs": 1358201,
+   "ndjson_bytes": 77083375,
+   "ndjson_sha256": "5f4338144618bf78091194d96b47494a07cd1050f0ccb0f9762de936e80b591c",
+   "wall_seconds": 15.77,
+   "peak_rss_kb": 97376,
+   "peak_rss_mib": 95.09,
+   "unpermitted_axiom_hard_error": true,
+   "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  "four_formalization_upgrades": [
+   "Theorem 3A unconditional (p^(2e) not in A111035 for all odd primes p and e >= 1, zero WSS assumption) and Theorem 3B (odd square k^2 > 1 in A111035 forces every prime factor Wall-Sun-Sun and 2 <= omega(k))",
+   "Exact {1, 19} mod 24 (2,3)-channel-width symmetry in Corollary 4.2 separating congruence budgets from empirical density counts",
+   "Kernel correction z(61) = 15 (with pi(61) = 4*15 = 60) fixing a v2.28 Corollary 4.1(2) slip while preserving 61 not dividing class-1 members",
+   "Universal p = 3 extra even root r = 2 + 16*3^(a-2) strictly outside {1, -1, 2, pi(3^a)/2 - 2} for all a >= 2"
+  ],
+  "epistemic_caveat": "Luca-Marques / Mandal-Mohan Question 1.20 itself remains STRICTLY OPEN; this module formalizes the five structure theorems and five concrete witnesses without exhibiting or refuting any consecutive triple."
+ },
+ "v2_30_strict_accounting_guards": {
+  "new_standalone_lean_files": 1,
+  "new_prs": 0,
+  "pr_count_inflated": false,
+  "unique_live_ci_green_prs": 119,
+  "teorth_wrs_strictly_100_of_100": true,
+  "miplib_closures_strictly_5": true,
+  "cumulative_rust_nanoda_bin_declarations": 227760,
+  "dual_kernel_claimed_for_brualdi": false,
+  "brualdi_single_kernel_honesty_notice_intact": true,
+  "mcbee_primary_source_attribution_intact": true,
+  "minc_problem14_still_labelled_open": true,
+  "q1_20_still_labelled_strictly_open": true,
+  "research_notes_lean_files_unchanged_at": 0
+ },
+ "v2_30_renames_with_all_pointers_repointed": {
+  "lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_29.md": "lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_30.md",
+  "audits_and_manifests/GITHUB_v2_29_PROVENANCE.json": "audits_and_manifests/GITHUB_v2_30_PROVENANCE.json",
+  "audits_and_manifests/ZERO_SOURCE_LEAK_AUDIT_RECEIPT_GITHUB_v2_29.json": "audits_and_manifests/ZERO_SOURCE_LEAK_AUDIT_RECEIPT_GITHUB_v2_30.json",
+  "stale_v2_29_pointers_remaining": 0
+ },
+ "v2_30_new_files": [
+  "RELEASE_NOTES_v2.30.md",
+  "lean4_modules/35_wave56_a111035_fibonacci_means/FibonacciMeansA111035.lean",
+  "lean4_modules/35_wave56_a111035_fibonacci_means/README.md",
+  "lean4_modules/35_wave56_a111035_fibonacci_means/axioms_audit.txt",
+  "lean4_modules/35_wave56_a111035_fibonacci_means/dual_kernel_receipt.json",
+  "lean4_modules/35_wave56_a111035_fibonacci_means/nanoda_console.txt"
+ ],
+ "untouched_assets_in_v2_30": "Every carried-forward .lean file (254 standalone + 120 PR = 374), certificate, research note (research_notes/wave50_fibonacci_means_a111035/ and research_notes/wave50_open_conjecture_findings/), methodology file (methodology/certified_math_proof_discovery_v2/), PDF, verifier and receipt from v2.29 is 100% byte-identical.",
+ "v2_30_referee_60_audit": {
+  "verdict": "8/8 ACCEPT (GO)",
+  "prestage_all_public_axioms_checked": "104/104 public proved declarations strictly in {propext, Classical.choice, Quot.sound}",
+  "non_blocking_observation_R60_N1": "Line 2172 docstring on theorem2_mod_nine_exact_roots mentions 2 + 8 * 3^(a-2), whereas the proved theorem theorem2_three_anomaly_all_powers immediately below at line 2187 states and proves the exact witness 2 + 16 * 3^(a-2). Source kept bit-identical to dual-kernel SHA-256 8dadbe2d... without post-certification edits.",
+  "local_path_scrubbing_verified": "nanoda_console.txt local binary path scrubbed before staging; 0 zero-leak violations across all added/modified files and live CI pattern set."
  }
 }

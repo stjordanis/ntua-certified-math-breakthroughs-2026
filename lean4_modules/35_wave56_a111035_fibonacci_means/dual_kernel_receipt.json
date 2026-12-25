@@ -1,0 +1,68 @@
+{
+  "module": "MathResearch.Wave56A111035.FibonacciMeansA111035",
+  "source_lines": 3107,
+  "source_bytes": 153167,
+  "source_sha256": "8dadbe2de56dbaa2eb4505244b1cafb44d9b598ae19deb9fc56908d2b4fca3a4",
+  "declaration_counts": {
+    "theorem": 81,
+    "lemma": 35,
+    "def": 10,
+    "abbrev": 1
+  },
+  "forbidden_token_raw_hits": {
+    "sorry": 1,
+    "admit": 0,
+    "native_decide": 4,
+    "Lean.ofReduceBool": 0,
+    "Lean.trustCompiler": 0,
+    "set_option": 0,
+    "axiom ": 0
+  },
+  "key_declarations_count": 51,
+  "lean_build_rc": 0,
+  "lean_build_seconds": 73.91,
+  "lean_build_stdout": "",
+  "lean_build_stderr": "",
+  "axioms_rc": 0,
+  "axioms_seconds": 33.78,
+  "axioms_union": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "axioms_disallowed": [],
+  "export_rc": 0,
+  "export_seconds": 1718.44,
+  "export_stdout": "EXPORT_OK decls=14953 names=94099 levels=635 exprs=1358201",
+  "export_stderr": "",
+  "export_ndjson_bytes": 77083375,
+  "export_ndjson_mb": 73.51,
+  "export_ndjson_sha256": "5f4338144618bf78091194d96b47494a07cd1050f0ccb0f9762de936e80b591c",
+  "export_decls": 14953,
+  "export_names": 94099,
+  "export_levels": 635,
+  "export_exprs": 1358201,
+  "nanoda_rc": 0,
+  "nanoda_seconds": 16.27,
+  "nanoda_checked_declarations": 14953,
+  "nanoda_peak_rss_kb": 97376,
+  "forbidden_token_comment_stripped_hits": {
+    "sorry": 0,
+    "admit": 0,
+    "native_decide": 0,
+    "Lean.ofReduceBool": 0,
+    "Lean.trustCompiler": 0,
+    "set_option": 0,
+    "axiom": 0
+  },
+  "axioms_checked_declarations": 51,
+  "nanoda_peak_rss_mib": 95.09,
+  "verdict": "PASS_DUAL_KERNEL",
+  "axioms_all_public_declarations_referee60_checked": 104,
+  "axioms_all_public_declarations_referee60_union": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "axioms_all_public_declarations_referee60_disallowed": []
+}
