@@ -1,0 +1,142 @@
+{
+  "module": "OeisA3161_3162",
+  "declarations": [
+    "OeisA3161.conjecture",
+    "OeisA3162.conjecture"
+  ],
+  "lean_toolchain": "leanprover/lean4:v4.33.1",
+  "upstream_references": [
+    "formal-conjectures/FormalConjectures/OEIS/3161.lean",
+    "formal-conjectures/FormalConjectures/OEIS/3162.lean"
+  ],
+  "upstream_live_main_sha": "2413e93dbd558c851e41a1e31b7f39c20568e909",
+  "upstream_live_category": "BOTH @[category research solved, AMS 11] (crediting Wentao Li, VictorLiwentao/lean-oeis-proofs, commit 41f7b2ba, Oct 2026)",
+  "verbatim_upstream_signature_verified": true,
+  "verbatim_definitional_equality_rfl_checked": [
+    "OeisA3161.a",
+    "OeisA3161.b",
+    "OeisA3162.a",
+    "OeisA3162.b"
+  ],
+  "source_lines": 2235,
+  "source_non_empty_lines": 2148,
+  "source_code_lines": 1999,
+  "source_bytes": 117427,
+  "source_sha256": "d6e1d83013b21a8aee4d58df67a445b662a00393b1471c4172e023d1e355063d",
+  "pass1_source_sha256_pre_docstring_remediation": "a15708416a11a42c5b4d47f2e3e29107ddf3c10050232fc563abe2156ca22636",
+  "declaration_counts": {
+    "theorem": 2,
+    "lemma": 49,
+    "def": 9,
+    "abbrev": 0,
+    "instance": 0,
+    "total_proved": 51,
+    "public_proved": 2,
+    "private_proved": 49,
+    "public_def": 4,
+    "private_def": 5
+  },
+  "forbidden_token_raw_hits": {
+    "sorry": 0,
+    "admit": 0,
+    "native_decide": 0,
+    "Lean.ofReduceBool": 0,
+    "Lean.trustCompiler": 0,
+    "set_option": 0,
+    "axiom": 0,
+    "unsafe": 0,
+    "implemented_by": 0,
+    "extern": 0,
+    "partial": 0,
+    "opaque": 0,
+    "sorryAx": 0
+  },
+  "forbidden_token_comment_stripped_hits": {
+    "sorry": 0,
+    "admit": 0,
+    "native_decide": 0,
+    "Lean.ofReduceBool": 0,
+    "Lean.trustCompiler": 0,
+    "set_option": 0,
+    "axiom": 0,
+    "unsafe": 0,
+    "implemented_by": 0,
+    "extern": 0,
+    "partial": 0,
+    "opaque": 0,
+    "sorryAx": 0
+  },
+  "lean_build_rc": 0,
+  "lean_build_errors": 0,
+  "lean_build_warnings": 0,
+  "lean_build_seconds_referee63_isolated": 138.65,
+  "lean_build_flags": [
+    "-D autoImplicit=false",
+    "-D relaxedAutoImplicit=false",
+    "-D pp.unicode.fun=true",
+    "-D maxHeartbeats=400000"
+  ],
+  "lean_build_stdout": "",
+  "lean_build_stderr": "",
+  "axioms_rc": 0,
+  "axioms_checked_declarations": 2,
+  "axioms_union": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "axioms_disallowed": [],
+  "export_tool_sha256": "c27cd00501aeac6242871842bddf8584d5303af2b6614fd52d82ccf634b652fe",
+  "nanoda_accounting_rule": "Conservative deduplicated joint union: OeisA3161.conjecture (15,001 decls) and OeisA3162.conjecture (15,045 decls) share 15,000 transitive declarations inside OeisA3161_3162.lean. Only the exact deduplicated joint union count (15,046 declarations, 0 double-counting) is added to the archive's cumulative Rust nanoda_bin total; both individual per-theorem checks are also recorded below for full reproducibility.",
+  "nanoda_joint_union_counted_in_cumulative_total": {
+    "declarations": [
+      "OeisA3161.conjecture",
+      "OeisA3162.conjecture"
+    ],
+    "export_stdout": "EXPORT_OK decls=15046 names=84591 levels=228 exprs=1307378",
+    "export_ndjson_bytes": 73464718,
+    "export_ndjson_mb": 70.06,
+    "export_ndjson_sha256": "b020ee5d7d4d4781bc9e5056897e97c624f93407c3a4cfb42b39ed33ce932e02",
+    "export_decls": 15046,
+    "export_names": 84591,
+    "export_levels": 228,
+    "export_exprs": 1307378,
+    "nanoda_rc": 0,
+    "nanoda_seconds": 10.74,
+    "nanoda_elapsed_wall": "0:10.33",
+    "nanoda_checked_declarations": 15046,
+    "nanoda_peak_rss_kb": 99092,
+    "nanoda_peak_rss_mib": 96.77,
+    "unpermitted_axiom_hard_error": true,
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "nanoda_individual_crosschecks_not_double_counted": {
+    "OeisA3161.conjecture": {
+      "export_stdout": "EXPORT_OK decls=15001 names=84341 levels=228 exprs=1303618",
+      "export_ndjson_bytes": 73248684,
+      "export_ndjson_sha256": "cf5344aaf1fd818788a1b13c96d120ae0c5b36be7407a28647c34c8ee52ffc5f",
+      "nanoda_checked_declarations": 15001,
+      "nanoda_seconds": 10.77,
+      "nanoda_peak_rss_kb": 94980,
+      "nanoda_peak_rss_mib": 92.75,
+      "nanoda_rc": 0
+    },
+    "OeisA3162.conjecture": {
+      "export_stdout": "EXPORT_OK decls=15045 names=84590 levels=228 exprs=1307284",
+      "export_ndjson_bytes": 73472250,
+      "export_ndjson_sha256": "ee8aa4997656f5ebb865830b55f4637a979df7c488bc15ccf31a48da5f9a0fd1",
+      "nanoda_checked_declarations": 15045,
+      "nanoda_seconds": 11.5,
+      "nanoda_peak_rss_kb": 99224,
+      "nanoda_peak_rss_mib": 96.9,
+      "nanoda_rc": 0
+    }
+  },
+  "exact_python_spotcheck": "41/41 integrality checks for A003162 (n=0..40) and 24/24 exact supercongruence checks for BOTH A003161 and A003162 across p in {5, 7, 11}, k in {1, 2}, including p | n cases: 0 failures.",
+  "prior_art_attribution": "In live google-deepmind/formal-conjectures (main 2413e93d), BOTH OeisA3161.conjecture and OeisA3162.conjecture are already marked @[category research solved, AMS 11], crediting Wentao Li (VictorLiwentao/lean-oeis-proofs, commit 41f7b2ba, Oct 2026: LeanOeisProofs/NewFormalization/A003161.lean#L1717 and A003162.lean#L115), and attributing both OEIS conjectures to Peter Bala (A003161: Mar 20, 2023; A003162: Mar 26, 2023; correcting an earlier upstream Zhi-Wei Sun docstring attribution). Verified contribution here: an independent, unified, single-file pure-integer Lean 4.33.1 formalization (0 set_option overrides, 0 warnings, first-order WZ reduction to OEIS A112029 + p-adic block-coarsening induction) plus independent zero-shared-code Rust nanoda_bin v0.4.33 dual-kernel certification (15,046 deduplicated union declarations, 0 errors).",
+  "verdict": "PASS_DUAL_KERNEL"
+}

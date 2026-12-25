@@ -1,0 +1,2 @@
+'OeisA3161.conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OeisA3162.conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]

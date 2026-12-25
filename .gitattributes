@@ -210,3 +210,12 @@ lean4_modules/38_wave56_wowii_graph_conjecture_198a/*.lean -text
 lean4_modules/38_wave56_wowii_graph_conjecture_198a/*.json -text
 lean4_modules/38_wave56_wowii_graph_conjecture_198a/*.txt -text
 lean4_modules/38_wave56_wowii_graph_conjecture_198a/*.md -text
+# v2.33 Wave-57 Ballantine-Beck-Merca Conjecture 1(ii) (arXiv:2408.13346) & OEIS A003161/A003162 pure-kernel Lean 4.33.1 + Rust nanoda_bin modules & receipts
+lean4_modules/39_wave57_arxiv_2408_13346_ballantine_beck_merca/*.lean -text
+lean4_modules/39_wave57_arxiv_2408_13346_ballantine_beck_merca/*.json -text
+lean4_modules/39_wave57_arxiv_2408_13346_ballantine_beck_merca/*.txt -text
+lean4_modules/39_wave57_arxiv_2408_13346_ballantine_beck_merca/*.md -text
+lean4_modules/40_wave57_oeis_a003161_a003162_supercongruences/*.lean -text
+lean4_modules/40_wave57_oeis_a003161_a003162_supercongruences/*.json -text
+lean4_modules/40_wave57_oeis_a003161_a003162_supercongruences/*.txt -text
+lean4_modules/40_wave57_oeis_a003161_a003162_supercongruences/*.md -text
