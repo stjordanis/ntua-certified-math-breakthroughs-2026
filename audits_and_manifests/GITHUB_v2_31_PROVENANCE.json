@@ -1,9 +1,9 @@
 {
  "repository": "ntua-certified-math-breakthroughs-2026",
- "version": "2.30.0",
- "release_tag_target": "v2.30",
- "release_type": "dual_kernel_lean4_and_rust_nanoda_formalization_of_all_five_original_oeis_a111035_structure_theorems",
- "staging_status": "REFEREE_60_8_OF_8_ACCEPT_READY_FOR_V2_30_PUBLISH",
+ "version": "2.31.0",
+ "release_tag_target": "v2.31",
+ "release_type": "dual_kernel_lean4_and_rust_nanoda_formalization_of_written_on_the_wall_ii_graph_conjecture_100",
+ "staging_status": "REFEREE_61_8_OF_8_ACCEPT_READY_FOR_V2_31_PUBLISH",
  "author": "Stylianos Iordanis",
  "email": "stjordanis@mail.ntua.gr",
  "affiliation": "National Technical University of Athens (NTUA)",
@@ -44,8 +44,8 @@
  "github_v2_20_editorial_referee": "Referee #50 (8/8 ACCEPT (GO), 0 blocking defects, CI Run 50944658475 completed/success)",
  "zenodo_v1_7_doi": "10.5281/zenodo.25316224",
  "zenodo_concept_doi": "10.5281/zenodo.25161966",
- "generated_utc": "2026-12-25T01:59:42Z",
- "live_pr_reconciliation_snapshot_utc": "2026-12-25T01:59:42Z",
+ "generated_utc": "2026-12-25T02:21:45Z",
+ "live_pr_reconciliation_snapshot_utc": "2026-12-25T02:21:45Z",
  "v2_26_referee_55_nit_closure": {
   "nit_id": "R55-N1",
   "raised_by": "Independent Adversarial Editorial Referee #55 (v2.25, 8/8 ACCEPT, non-blocking)",
@@ -841,7 +841,7 @@
   "note": "First release in which every live CI-green PR payload is archived; v2.26 bundled 112 of 117 and transparently deferred 5 plus the post-snapshot #338357."
  },
  "v2_26_referee_56_defects_closed": {
-  "R56_D1": "Dead link to the renamed REVIEWER_INSTRUCTIONS_LEAN4_v2_25.md. v2.27 repoints every one of the 24 markdown files that carried a REVIEWER_INSTRUCTIONS_LEAN4_v2_26 pointer to the renamed REVIEWER_INSTRUCTIONS_LEAN4_v2_30.md, so 0 stale v2_26 filenames remain tracked.",
+  "R56_D1": "Dead link to the renamed REVIEWER_INSTRUCTIONS_LEAN4_v2_25.md. v2.27 repoints every one of the 24 markdown files that carried a REVIEWER_INSTRUCTIONS_LEAN4_v2_26 pointer to the renamed REVIEWER_INSTRUCTIONS_LEAN4_v2_31.md, so 0 stale v2_26 filenames remain tracked.",
   "R56_D2": "Unanchored, drifting live PR census. v2.27 anchors every count to the snapshot instant 2026-12-23T04:50:26Z and, unlike v2.26, takes that instant BEFORE the census query so completeness of the created_at <= snapshot set is guaranteed rather than assumed.",
   "R56_A1": "Upstream census keeps moving: addressed by re-snapshotting, bundling all 7 minc-brualdi payloads (the 5 deferred + #338357 + #338458), and reaching 100% live-payload coverage.",
   "status": "CLOSED"
@@ -890,9 +890,9 @@
  "github_v2_27_ci_run_attempt": 1,
  "github_v2_27_release_id": 494087005,
  "github_v2_27_editorial_referee": "Referee #57: 8/8 ACCEPT (GO) on pass 2 (pass 1 blocked at 3/8 on R57-D1 state-unanchored PR census [BLOCKING] and R57-D2 wrong module-index label [cosmetic], plus 2 referee-harness false positives R57-H1/R57-H2 that were corrected in the harness, not the archive); CI Run 51261017697 completed/success on run_attempt 1, 9/9 steps, the 33rd consecutive first-pass CI-green release",
- "pr_census_snapshot_utc": "2026-12-25T01:59:42Z",
- "pr_census_snapshot_rule": "Every PR count in v2.30 counts ONLY PRs opened at or before the census snapshot instant 2026-12-25T01:59:42Z. The instant was stamped BEFORE the census query ran, so the counted set is provably complete rather than assumed complete.",
- "pr_state_snapshot_rule": "The merged/open split reported in v2.30 is the STATE OBSERVED AT the census snapshot instant 2026-12-25T01:59:42Z. Merging an already-CI-green open PR is total-preserving: it moves a PR from the open column to the merged column and leaves unique_live_ci_green unchanged.",
+ "pr_census_snapshot_utc": "2026-12-25T02:21:45Z",
+ "pr_census_snapshot_rule": "Every PR count in v2.31 counts ONLY PRs opened at or before the census snapshot instant 2026-12-25T02:21:45Z. The instant was stamped BEFORE the census query ran, so the counted set is provably complete rather than assumed complete.",
+ "pr_state_snapshot_rule": "The merged/open split reported in v2.31 is the STATE OBSERVED AT the census snapshot instant 2026-12-25T02:21:45Z. Merging an already-CI-green open PR is total-preserving: it moves a PR from the open column to the merged column and leaves unique_live_ci_green unchanged.",
  "pr_census_v2_28": {
   "snapshot_utc": "2026-12-23T19:35:29Z",
   "total_opened_at_or_before_snapshot": 121,
@@ -969,10 +969,10 @@
   "documents_carrying_the_attribution": [
    "README.md",
    "RELEASE_NOTES_v2.28.md",
-   "lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_30.md",
+   "lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_31.md",
    "audits_and_manifests/lefttosolve_submissions/MINC_BRUALDI_FLAGSHIP_REPORT.md",
    "CITATION.cff",
-   "audits_and_manifests/GITHUB_v2_30_PROVENANCE.json"
+   "audits_and_manifests/GITHUB_v2_31_PROVENANCE.json"
   ],
   "brualdi_prs_merge_state_at_snapshot": {
    "337875": {
@@ -1592,6 +1592,195 @@
   "verdict": "8/8 ACCEPT (GO)",
   "prestage_all_public_axioms_checked": "104/104 public proved declarations strictly in {propext, Classical.choice, Quot.sound}",
   "non_blocking_observation_R60_N1": "Line 2172 docstring on theorem2_mod_nine_exact_roots mentions 2 + 8 * 3^(a-2), whereas the proved theorem theorem2_three_anomaly_all_powers immediately below at line 2187 states and proves the exact witness 2 + 16 * 3^(a-2). Source kept bit-identical to dual-kernel SHA-256 8dadbe2d... without post-certification edits.",
+  "local_path_scrubbing_verified": "nanoda_console.txt local binary path scrubbed before staging; 0 zero-leak violations across all added/modified files and live CI pattern set."
+ },
+ "github_v2_30_live_commit": "62d1fd4c5724fc2e9ffe74d87506b37bcff17849",
+ "github_v2_30_live_tag_sha": "2b5958c356020a66399f25f8fb7fa6649d84a478",
+ "github_v2_30_ci_run_id": 51707570668,
+ "github_v2_30_ci_url": "https://github.com/stjordanis/ntua-certified-math-breakthroughs-2026/actions/runs/51707570668",
+ "github_v2_30_ci_status": "completed",
+ "github_v2_30_ci_conclusion": "success",
+ "github_v2_30_ci_run_attempt": 1,
+ "github_v2_30_release_id": 496833699,
+ "github_v2_30_editorial_referee": "Referee #60: 8/8 ACCEPT (GO) on pass 1 (0 blocking defects, 1 non-blocking docstring nit R60-N1); CI Run 51707570668 completed/success on run_attempt 1, 9/9 steps, 36th consecutive first-pass CI-green release",
+ "pr_census_v2_31": {
+  "snapshot_utc": "2026-12-25T02:21:45Z",
+  "total_opened_at_or_before_snapshot": 121,
+  "merged_at_snapshot": 111,
+  "open_ci_green_at_snapshot": 8,
+  "rejected": 0,
+  "pending_ci": 0,
+  "self_closed_superseded_drafts": [
+   333194,
+   335181
+  ],
+  "self_closed_supersession_map": {
+   "333194": 333501,
+   "335181": 335227
+  },
+  "unique_live_ci_green": 119,
+  "identity_a": "111 merged + 8 open + 2 self-closed = 121 opened",
+  "identity_b": "111 merged + 8 open = 119 unique live CI-green",
+  "opened_after_snapshot": [],
+  "live_payloads_bundled": 119,
+  "payload_coverage_percent": 100.0,
+  "deferred_payloads": 0,
+  "bundled_pr_lean_files": 120,
+  "queued_pr_bundled_lean_file": "audits_and_manifests/lefttosolve_submissions/proofs/oeis-a362006.R1.H1.lean",
+  "all_open_prs_reverified_ci_green_at_current_head": true,
+  "open_pr_numbers": [
+   308204,
+   313347,
+   314350,
+   314356,
+   314979,
+   315327,
+   315330,
+   332374
+  ],
+  "delta_vs_v2_30": "none - identical in every column (121 opened / 111 merged / 8 open CI-green / 2 self-closed / 119 unique live); v2.31 opens 0 new PRs"
+ },
+ "v2_31_release_scope": {
+  "headline": "Dual-kernel pure-kernel Lean 4.33.1 + Rust nanoda_bin v0.4.33 formalization of WrittenOnTheWallII.GraphConjecture100.conjecture100 (GraphConjecture100.lean, +1 standalone module #256, +524 total / 502 non-empty lines, +10 proved decls, +14,812 Rust-checked decls). Explicitly credits Kias Henry's prior/concurrent informal Zenodo proof.",
+  "new_standalone_lean_files": 1,
+  "new_standalone_lean_lines_total": 524,
+  "new_standalone_lean_lines_non_empty": 502,
+  "new_standalone_proved_declarations": 10,
+  "new_prs": 0,
+  "new_upstream_submissions": 0,
+  "new_world_records": 0,
+  "new_miplib_closures": 0,
+  "lean_inventory_v2_31": {
+   "standalone_modules": 256,
+   "standalone_lines": 177060,
+   "standalone_proved_declarations": 5832,
+   "bundled_pr_lean_files": 120,
+   "bundled_pr_lines": 163065,
+   "total_lean_files": 376,
+   "total_zero_sorry_lines": 340125
+  },
+  "teorth_world_records_unchanged": "100/100 across 80 distinct constants",
+  "miplib_closures_unchanged": 5,
+  "cumulative_rust_nanoda_bin_declarations_v2_31": 242572,
+  "cumulative_rust_nanoda_bin_breakdown": {
+   "mo_426338_v2_19": 38743,
+   "mo_258206_v2_20": 67252,
+   "mo_186183_v2_22": 72267,
+   "mo_331431_v2_25": 34545,
+   "wave56_a111035_v2_30": 14953,
+   "wave56_wowii_graph_conjecture_100_v2_31": 14812,
+   "sum": 242572,
+   "brualdi_v2_27_rust_claimed": 0
+  }
+ },
+ "v2_31_wave56_wowii_graph_conjecture_100": {
+  "directory": "lean4_modules/36_wave56_wowii_graph_conjecture_100",
+  "module_index": 256,
+  "source_file": "lean4_modules/36_wave56_wowii_graph_conjecture_100/GraphConjecture100.lean",
+  "source_sha256": "06c596e49d0a252337b0725125b45a11d883912e22b6b3bb061bef826d02a10d",
+  "source_lines_total": 524,
+  "source_lines_non_empty": 502,
+  "source_bytes": 27790,
+  "upstream_reference": "formal-conjectures/FormalConjectures/WrittenOnTheWallII/GraphConjecture100.lean",
+  "verbatim_upstream_signature_verified": true,
+  "declaration_counts": {
+   "theorem": 1,
+   "lemma": 9,
+   "total_proved": 10,
+   "public_proved": 1,
+   "private_proved": 9,
+   "def": 2,
+   "abbrev": 0,
+   "instance": 0
+  },
+  "comment_stripped_forbidden_tokens": {
+   "sorry": 0,
+   "admit": 0,
+   "native_decide": 0,
+   "Lean.ofReduceBool": 0,
+   "Lean.trustCompiler": 0,
+   "set_option": 0,
+   "axiom": 0
+  },
+  "engine1_lean_4_33_1": {
+   "rc": 0,
+   "errors": 0,
+   "warnings": 0,
+   "seconds_referee61_recheck": 75.29,
+   "flags": [
+    "-D autoImplicit=false",
+    "-D relaxedAutoImplicit=false",
+    "-D pp.unicode.fun=true",
+    "-D maxHeartbeats=400000"
+   ]
+  },
+  "axioms_audit": {
+   "declarations_checked": 1,
+   "declaration": "WrittenOnTheWallII.GraphConjecture100.conjecture100",
+   "axioms_union": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "disallowed_axioms": []
+  },
+  "engine2_rust_nanoda_bin_v0_4_33": {
+   "rc": 0,
+   "checked_declarations": 14812,
+   "export_names": 88565,
+   "export_levels": 335,
+   "export_exprs": 1137249,
+   "ndjson_bytes": 65695668,
+   "ndjson_sha256": "0c4470a4ec362b9cf05712935ca16d97525f4de6db61f9bbf85bbca27966f437",
+   "wall_seconds": 11.86,
+   "inner_elapsed_wall": "0:11.32",
+   "peak_rss_kb": 83752,
+   "peak_rss_mib": 81.79,
+   "unpermitted_axiom_hard_error": true,
+   "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  "prior_art_attribution": "Explicitly credits Kias Henry's prior/concurrent informal Zenodo proof (maximum independent sets, crossing-edge double counting, and Cauchy-Schwarz / AM-GM). Verified contribution here: independent algebraic discriminant-SOS rediscovery covering 2 <= alpha(G) <= 15 uniformly with strict R-term tie-breaking (128 > 0) at (4, 2) plus the pure-kernel Lean 4.33.1 and independent Rust nanoda_bin dual-verified machine-checked formalization of the verbatim upstream formal-conjectures statement."
+ },
+ "v2_31_strict_accounting_guards": {
+  "new_standalone_lean_files": 1,
+  "new_prs": 0,
+  "pr_count_inflated": false,
+  "unique_live_ci_green_prs": 119,
+  "teorth_wrs_strictly_100_of_100": true,
+  "miplib_closures_strictly_5": true,
+  "cumulative_rust_nanoda_bin_declarations": 242572,
+  "dual_kernel_claimed_for_brualdi": false,
+  "brualdi_single_kernel_honesty_notice_intact": true,
+  "mcbee_primary_source_attribution_intact": true,
+  "minc_problem14_still_labelled_open": true,
+  "q1_20_still_labelled_strictly_open": true,
+  "kias_henry_prior_art_attribution_present": true,
+  "research_notes_lean_files_unchanged_at": 0
+ },
+ "v2_31_renames_with_all_pointers_repointed": {
+  "lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_30.md": "lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_31.md",
+  "audits_and_manifests/GITHUB_v2_30_PROVENANCE.json": "audits_and_manifests/GITHUB_v2_31_PROVENANCE.json",
+  "audits_and_manifests/ZERO_SOURCE_LEAK_AUDIT_RECEIPT_GITHUB_v2_30.json": "audits_and_manifests/ZERO_SOURCE_LEAK_AUDIT_RECEIPT_GITHUB_v2_31.json",
+  "stale_v2_30_pointers_remaining": 0
+ },
+ "v2_31_new_files": [
+  "RELEASE_NOTES_v2.31.md",
+  "lean4_modules/36_wave56_wowii_graph_conjecture_100/GraphConjecture100.lean",
+  "lean4_modules/36_wave56_wowii_graph_conjecture_100/README.md",
+  "lean4_modules/36_wave56_wowii_graph_conjecture_100/axioms_audit.txt",
+  "lean4_modules/36_wave56_wowii_graph_conjecture_100/dual_kernel_receipt.json",
+  "lean4_modules/36_wave56_wowii_graph_conjecture_100/nanoda_console.txt"
+ ],
+ "untouched_assets_in_v2_31": "Every carried-forward .lean file (255 standalone + 120 PR = 375), certificate, research note (research_notes/wave50_fibonacci_means_a111035/ and research_notes/wave50_open_conjecture_findings/), methodology file (methodology/certified_math_proof_discovery_v2/), PDF, verifier and receipt from v2.30 is 100% byte-identical.",
+ "v2_31_referee_61_audit": {
+  "verdict": "8/8 ACCEPT (GO)",
+  "independent_lean_recheck": "rc_compile=0, 0 warnings, rc_check=0 (_verify_exact_sig verbatim), axioms=[propext, Classical.choice, Quot.sound], 75.29 s",
+  "independent_symbolic_and_graph_spotchecks": "Exact 15x15 rational bivariate polynomial identity True; discriminant max -19.3137 <= -12; all 771 labeled connected graphs n=2..5 pass with min strict slack 0.224745; K_{2,4} slack 0.541104; C_8 slack 1.535534",
+  "non_blocking_observation_R61_N1": "GraphConjecture100.lean has 502 non-empty lines and 524 total lines (including 22 blank separator lines); repository CI counts total lines via splitlines(), so standalone/total Lean line counts are reported at their exact CI values (177,060 / 340,125) with both 524 total and 502 non-empty disclosed transparently.",
   "local_path_scrubbing_verified": "nanoda_console.txt local binary path scrubbed before staging; 0 zero-leak violations across all added/modified files and live CI pattern set."
  }
 }

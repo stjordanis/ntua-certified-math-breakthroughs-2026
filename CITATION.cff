@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "Certified Mathematical Breakthroughs Archive (v2.30 — Dual-Kernel Pure-Kernel Lean 4.33.1 + Rust nanoda_bin v0.4.33 Formalization of ALL FIVE Original OEIS A111035 Structure Theorems [FibonacciMeansA111035.lean, 3,107 L, 116 proved decls, 14,953 Rust-checked decls, strengthened unconditional Theorem 3; Luca-Marques / Mandal-Mohan Question 1.20 REMAINS STRICTLY OPEN]; atop v2.29 8-Step Proof-Discovery Methodology & Portable Agent-Skill Bundle, v2.28 Research Notes & Jon McBee primary-source attribution DOI 10.5281/zenodo.25108867 for the Brualdi v2.27 formalization [Minc Problem 14 REMAINS OPEN]): 119/119 Unique Live CI-Green lefttosolve PRs (111 Merged, 8 Open CI-Green as of census snapshot 2026-12-25T01:59:42Z), 375 Lean 4.33.1 Files / 339,601 Lines (255 Standalone + 120 PR), 227,760 Cumulative Rust nanoda_bin Declarations, 100/100 teorth World Records, 5 MIPLIB 2017 Closures, 11 Papers"
+title: "Certified Mathematical Breakthroughs Archive (v2.31 — Dual-Kernel Pure-Kernel Lean 4.33.1 + Rust nanoda_bin v0.4.33 Formalization of WrittenOnTheWallII.GraphConjecture100 [GraphConjecture100.lean, 524 total / 502 non-empty L, 10 proved decls, 14,812 Rust-checked decls, verbatim formal-conjectures signature; crediting Kias Henry prior/concurrent informal Zenodo proof]; atop v2.30 OEIS A111035 5/5 Structure Theorems [Question 1.20 REMAINS STRICTLY OPEN], v2.29 8-Step Proof-Discovery Methodology & Portable Agent-Skill Bundle, v2.28 Research Notes & Jon McBee primary-source attribution DOI 10.5281/zenodo.25108867 for the Brualdi v2.27 formalization [Minc Problem 14 REMAINS OPEN]): 119/119 Unique Live CI-Green lefttosolve PRs (111 Merged, 8 Open CI-Green as of census snapshot 2026-12-25T02:21:45Z), 376 Lean 4.33.1 Files / 340,125 Lines (256 Standalone + 120 PR), 242,572 Cumulative Rust nanoda_bin Declarations, 100/100 teorth World Records, 5 MIPLIB 2017 Closures, 11 Papers"
 message: "If you use these proofs, certificates, Lean 4 modules, verification scripts, or manuscripts, please cite the archive below."
 type: dataset
 authors:
@@ -8,7 +8,7 @@ authors:
     email: "stjordanis@mail.ntua.gr"
     affiliation: "National Technical University of Athens (NTUA)"
     orcid: "https://orcid.org/0000-0002-1217-5591"
-version: "2.30.0"
+version: "2.31.0"
 date-released: "2026-12-25"
 doi: "10.5281/zenodo.25161966"
 url: "https://doi.org/10.5281/zenodo.25161966"
@@ -39,6 +39,14 @@ license:
   - MIT
 keywords:
   - Lean 4
+  - Written on the Wall II
+  - Graffiti.pc
+  - GraphConjecture100
+  - formal-conjectures
+  - graph independence number
+  - complement degree norm
+  - Cauchy-Schwarz
+  - sum of squares
   - OEIS A111035
   - integral Fibonacci means
   - Pisano period
@@ -141,6 +149,32 @@ keywords:
   - LRAT
   - strongly regular graphs
 abstract: >-
+  V2.31 ADDS A DUAL-KERNEL PURE-KERNEL LEAN 4.33.1 + RUST NANODA_BIN v0.4.33
+  FORMALIZATION OF WrittenOnTheWallII.GraphConjecture100.conjecture100
+  (GraphConjecture100.lean, 524 total / 502 non-empty lines, 27,790 B, SHA-256
+  06c596e4..., 10 proved declarations [1 public theorem + 9 private lemmas] +
+  2 verbatim defs indepNeighborsCard and degreeL2Norm, 0 sorry, 0 admit, 0
+  native_decide, 0 set_option, 0 custom axioms, 0 errors, 0 warnings, strictly
+  within {propext, Classical.choice, Quot.sound}; independent zero-shared-code
+  Rust nanoda_bin v0.4.33: Checked 14,812 declarations with no errors in 11.86
+  s at 81.79 MiB peak RSS). HONEST ATTRIBUTION: explicitly credits Kias Henry's
+  prior/concurrent informal Zenodo proof (maximum independent sets, crossing-
+  edge double counting, and Cauchy-Schwarz/AM-GM); our verified contribution is
+  an independent algebraic discriminant-SOS rediscovery uniformly covering 2 <=
+  alpha(G) <= 15 with strict R-term tie-breaking (128 > 0) at (4, 2) plus the
+  pure-kernel Lean 4.33.1 and independent Rust nanoda_bin dual-verified
+  machine-checked formalization of the verbatim upstream formal-conjectures
+  statement. Updated certified totals: 256 standalone Lean 4.33.1 modules
+  (177,060 L, 5,832 proved decls) + 120 bundled PR .lean files (163,065 L) =
+  376 .lean files / 340,125 zero-sorry lines; 119/119 unique live CI-green
+  lefttosolve PRs (111 merged, 8 open CI-green as of pre-query census snapshot
+  2026-12-25T02:21:45Z); 100/100 teorth world records; 5 MIPLIB 2017 closures;
+  and 242,572 cumulative Rust nanoda_bin dual-kernel verified declarations
+  (212,807 Wave-28 flagship PRs + 14,953 Wave-56 A111035 + 14,812 Wave-56
+  GraphConjecture100; Brualdi tree remains strictly single-kernel certified
+  with 0 Rust declarations claimed and Jon McBee primary-source attribution
+  DOI 10.5281/zenodo.25108867 intact; Minc Problem 14 in general REMAINS OPEN;
+  Luca-Marques / Mandal-Mohan Question 1.20 REMAINS STRICTLY OPEN).
   V2.30 ADDS A 100% ORIGINAL DUAL-KERNEL PURE-KERNEL LEAN 4.33.1 + RUST
   NANODA_BIN v0.4.33 FORMALIZATION OF ALL FIVE WAVE-50 OEIS A111035 STRUCTURE
   THEOREMS (FibonacciMeansA111035.lean, 3,107 lines, 153,167 B, SHA-256

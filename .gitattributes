@@ -196,3 +196,8 @@ lean4_modules/35_wave56_a111035_fibonacci_means/*.lean -text
 lean4_modules/35_wave56_a111035_fibonacci_means/*.json -text
 lean4_modules/35_wave56_a111035_fibonacci_means/*.txt -text
 lean4_modules/35_wave56_a111035_fibonacci_means/*.md -text
+# v2.31 Wave-56 WOWII GraphConjecture100 pure-kernel Lean 4.33.1 + Rust nanoda_bin module & receipts
+lean4_modules/36_wave56_wowii_graph_conjecture_100/*.lean -text
+lean4_modules/36_wave56_wowii_graph_conjecture_100/*.json -text
+lean4_modules/36_wave56_wowii_graph_conjecture_100/*.txt -text
+lean4_modules/36_wave56_wowii_graph_conjecture_100/*.md -text
