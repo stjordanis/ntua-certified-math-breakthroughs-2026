@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "Certified Mathematical Breakthroughs Archive (v2.33 — WORLD-FIRST End-to-End Dual-Kernel Proof of Ballantine-Beck-Merca Conjecture 1(ii) arXiv:2408.13346 [All n >= 21, 6 Modules, 8,019 L, 269 proved decls, 21,506 Rust decls; crediting n1ghtr1der365 PR #11798 for asymptotic n >= 100,000 + external Python] & Independent Dual-Kernel OEIS A003161/A003162 [2,235 L, 51 proved decls, 15,046 deduplicated union Rust decls; crediting Peter Bala & Wentao Li]; atop v2.32 A141057/198a, v2.31 GraphConjecture100 [Kias Henry], v2.30 OEIS A111035 [Q1.20 STRICTLY OPEN], v2.29 Methodology & Skills, v2.28 Research Notes & Jon McBee DOI 10.5281/zenodo.25108867 for Brualdi v2.27 [Minc Problem 14 OPEN]): 119/119 Unique Live CI-Green lefttosolve PRs (111 Merged, 8 Open CI-Green as of census snapshot 2026-12-25T09:42:16Z), 385 Lean 4.33.1 Files / 353,546 Lines (265 Standalone + 120 PR), 298,466 Cumulative Rust nanoda_bin Declarations, 100/100 teorth World Records, 5 MIPLIB 2017 Closures, 11 Papers"
+title: "Certified Mathematical Breakthroughs Archive (v2.34 — Independent Dual-Kernel Disproof of Matt DeVos's Rainbow Directed Cycle Question SandsSauerWoodrow.sands_sauer_woodrow.variants.rainbow_cycle [321 L, 13 proved decls, 4,086 Rust decls; crediting Jose Antonio Ponce Ceron & AccelerateHumanity/open-math-swarm for prior single-kernel Lean 4 refutations]; atop v2.33 WORLD-FIRST End-to-End Ballantine-Beck-Merca Conjecture 1(ii) arXiv:2408.13346 [All n >= 21] & OEIS A003161/A003162, v2.32 A141057/198a, v2.31 GraphConjecture100 [Kias Henry], v2.30 OEIS A111035 [Q1.20 STRICTLY OPEN], v2.29 Methodology & Skills, v2.28 Research Notes & Jon McBee DOI 10.5281/zenodo.25108867 for Brualdi v2.27 [Minc Problem 14 OPEN]): 119/119 Unique Live CI-Green lefttosolve PRs (111 Merged, 8 Open CI-Green as of census snapshot 2026-12-25T10:30:29Z), 386 Lean 4.33.1 Files / 353,867 Lines (266 Standalone + 120 PR), 302,552 Cumulative Rust nanoda_bin Declarations, 100/100 teorth World Records, 5 MIPLIB 2017 Closures, 11 Papers"
 message: "If you use these proofs, certificates, Lean 4 modules, verification scripts, or manuscripts, please cite the archive below."
 type: dataset
 authors:
@@ -8,7 +8,7 @@ authors:
     email: "stjordanis@mail.ntua.gr"
     affiliation: "National Technical University of Athens (NTUA)"
     orcid: "https://orcid.org/0000-0002-1217-5591"
-version: "2.33.0"
+version: "2.34.0"
 date-released: "2026-12-25"
 doi: "10.5281/zenodo.25161966"
 url: "https://doi.org/10.5281/zenodo.25161966"
@@ -39,6 +39,10 @@ license:
   - MIT
 keywords:
   - Lean 4
+  - Sands-Sauer-Woodrow problem
+  - Matt DeVos rainbow directed cycle question
+  - edge-coloured tournaments
+  - monochromatic reachability
   - Ballantine-Beck-Merca Conjecture 1(ii)
   - arXiv:2408.13346
   - elementary symmetric partitions
@@ -165,6 +169,43 @@ keywords:
   - LRAT
   - strongly regular graphs
 abstract: >-
+  V2.34 ADDS AN INDEPENDENT DUAL-KERNEL PURE-KERNEL LEAN 4.33.1 + FIRST
+  ZERO-SHARED-CODE RUST NANODA_BIN v0.4.33 DISPROOF OF MATT DEVOS'S 2008
+  RAINBOW DIRECTED CYCLE QUESTION (SandsSauerWoodrow.sands_sauer_woodrow.variants.rainbow_cycle,
+  +1 standalone module #266, +321 zero-sorry lines, +13 proved declarations,
+  +4,086 Rust-checked declarations -> 302,552 cumulative Rust nanoda_bin
+  declarations, crossing 300,000+): SandsSauerWoodrowRainbowCycle.lean (321
+  total / 280 non-empty / 230 code L, 13,656 B, SHA-256 ee505182..., 13 proved
+  declarations, 0 sorry, 0 admit, 0 native_decide, 0 set_option, 0 errors, 0
+  warnings, strictly within {propext, Classical.choice, Quot.sound}; Gate 1
+  verbatim rfl check vs live google-deepmind/formal-conjectures main b8e02458;
+  Rust nanoda_bin v0.4.33 Checked 4,086 declarations with no errors in 1.44 s
+  at 39.59 MiB peak RSS, bit-identical NDJSON SHA-256 bed99fc2...) refuting
+  the verbatim @[category research open, question, AMS 5] statement via an
+  explicit 6-vertex, 4-coloured (15-arc) tournament with 0 rainbow directed
+  cycles of any length and closed bitmask monochromatic reachability
+  (miss = [2, 3, 4, 0, 5, 1]). HONEST ATTRIBUTION (NO world-first disproof
+  claim): explicitly credits Jose Antonio Ponce Ceron
+  (jose-ponce-1/ssw-rainbow-cycle-lean, 2026-12-24T15:47:39Z, Lean 4.36.0 —
+  earliest public Lean 4 refutation) and AccelerateHumanity/open-math-swarm
+  (2026-12-25T07:06:22Z) for prior public single-kernel Lean 4 refutations
+  using the isomorphic tournament class previously appearing (without remark
+  on longer rainbow cycles) in vibemathing/problem-opg-1808-monochromatic-reachability#8
+  (2026-09-06) and K. Buehler (kbuehler17/ssw-four-colours-lean, 2026-12-20),
+  differing in 1 arc colour from Galeana-Sanchez & Rojas-Monroy (2004). Strict
+  epistemic separation: n=6, C=4 disproof is Tier-1 dual-kernel certified;
+  n=5, C=4 vertex-minimality (kissat UNSAT without symmetry breaking in
+  1.56 s / 1.71 s) is separate computational SAT evidence not formalized in
+  Lean; original 3-colour sands_sauer_woodrow remains strictly OPEN. Updated
+  certified totals: 266 standalone Lean 4.33.1 modules (190,802 L, 6,229
+  proved decls) + 120 bundled PR .lean files (163,065 L) = 386 .lean files /
+  353,867 zero-sorry lines; 119/119 unique live CI-green lefttosolve PRs (111
+  merged, 8 open CI-green as of pre-query census snapshot 2026-12-25T10:30:29Z);
+  100/100 teorth world records; 5 MIPLIB 2017 closures; and 302,552 cumulative
+  Rust nanoda_bin dual-kernel verified declarations (0 double-counting;
+  Brualdi remains strictly single-kernel with 0 Rust decls claimed and Jon
+  McBee DOI 10.5281/zenodo.25108867 intact; Minc Problem 14 OPEN; Luca-Marques
+  Q1.20 STRICTLY OPEN).
   V2.33 DELIVERS A WORLD-FIRST END-TO-END DUAL-KERNEL PURE-KERNEL LEAN 4.33.1 +
   RUST NANODA_BIN v0.4.33 PROOF OF BALLANTINE-BECK-MERCA CONJECTURE 1(ii)
   (arXiv:2408.13346, ALL n >= 21) PLUS AN INDEPENDENT DUAL-KERNEL FORMALIZATION

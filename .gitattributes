@@ -219,3 +219,8 @@ lean4_modules/40_wave57_oeis_a003161_a003162_supercongruences/*.lean -text
 lean4_modules/40_wave57_oeis_a003161_a003162_supercongruences/*.json -text
 lean4_modules/40_wave57_oeis_a003161_a003162_supercongruences/*.txt -text
 lean4_modules/40_wave57_oeis_a003161_a003162_supercongruences/*.md -text
+# v2.34 Wave-57 Sands-Sauer-Woodrow / DeVos rainbow_cycle pure-kernel Lean 4.33.1 + Rust nanoda_bin module & receipts
+lean4_modules/41_wave57_sands_sauer_woodrow_rainbow_cycle/*.lean -text
+lean4_modules/41_wave57_sands_sauer_woodrow_rainbow_cycle/*.json -text
+lean4_modules/41_wave57_sands_sauer_woodrow_rainbow_cycle/*.txt -text
+lean4_modules/41_wave57_sands_sauer_woodrow_rainbow_cycle/*.md -text
