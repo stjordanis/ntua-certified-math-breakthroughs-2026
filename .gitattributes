@@ -229,3 +229,8 @@ lean4_modules/42_wave57_erdos811_axenovich_clemen_cliques/*.lean -text
 lean4_modules/42_wave57_erdos811_axenovich_clemen_cliques/*.json -text
 lean4_modules/42_wave57_erdos811_axenovich_clemen_cliques/*.txt -text
 lean4_modules/42_wave57_erdos811_axenovich_clemen_cliques/*.md -text
+# v2.36 Wave-59 Luzar-Sotak Problem 5.2 (arXiv:2511.02892) G22 pure-kernel Lean 4.33.1 + Rust nanoda_bin module & receipts
+lean4_modules/43_wave59_arxiv2511_02892_homogeneous_colouring/*.lean -text
+lean4_modules/43_wave59_arxiv2511_02892_homogeneous_colouring/*.json -text
+lean4_modules/43_wave59_arxiv2511_02892_homogeneous_colouring/*.txt -text
+lean4_modules/43_wave59_arxiv2511_02892_homogeneous_colouring/*.md -text
