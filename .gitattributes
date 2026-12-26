@@ -234,3 +234,9 @@ lean4_modules/43_wave59_arxiv2511_02892_homogeneous_colouring/*.lean -text
 lean4_modules/43_wave59_arxiv2511_02892_homogeneous_colouring/*.json -text
 lean4_modules/43_wave59_arxiv2511_02892_homogeneous_colouring/*.txt -text
 lean4_modules/43_wave59_arxiv2511_02892_homogeneous_colouring/*.md -text
+# v2.37 Wave-59 Luzar-Sotak Problems 5.1 & 5.2 (arXiv:2511.02892) Girth-5 GP(7,2), Order-10 Multiplicity & Multi-Terminal Propagator pure-kernel Lean 4.33.1 + Rust nanoda_bin module & receipts
+lean4_modules/44_wave59_arxiv2511_02892_girth5_gp72_multiterminal/*.lean -text
+lean4_modules/44_wave59_arxiv2511_02892_girth5_gp72_multiterminal/*.py -text
+lean4_modules/44_wave59_arxiv2511_02892_girth5_gp72_multiterminal/*.json -text
+lean4_modules/44_wave59_arxiv2511_02892_girth5_gp72_multiterminal/*.txt -text
+lean4_modules/44_wave59_arxiv2511_02892_girth5_gp72_multiterminal/*.md -text

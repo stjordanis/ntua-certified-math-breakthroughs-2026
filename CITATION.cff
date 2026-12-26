@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "Certified Mathematical Breakthroughs Archive (v2.36 — Dual-Kernel Tier-2 Structural Advance on Luzar-Sotak Problem 5.2 arXiv:2511.02892 [793 L, 37 proved decls, 4,722 Rust decls; certified 22-vertex bridgeless cubic obstruction G22 = Star + 3*Prism3 advancing lower bound 22 <= N past prior n <= 16 frontier + Universal Freedom Lemma; Problem 5.2 remains STRICTLY OPEN]; atop v2.35 Erdos #811 Cliques [Kitamura & Zhang et al.], v2.34 DeVos Rainbow Directed Cycle Disproof [Ponce Ceron & AccelerateHumanity], v2.33 WORLD-FIRST End-to-End Ballantine-Beck-Merca Conjecture 1(ii) arXiv:2408.13346 [All n >= 21] & OEIS A003161/A003162, v2.32 A141057/198a, v2.31 GraphConjecture100 [Kias Henry], v2.30 OEIS A111035 [Q1.20 STRICTLY OPEN], v2.29 Methodology & Skills, v2.28 Research Notes & Jon McBee DOI 10.5281/zenodo.25108867 for Brualdi v2.27 [Minc Problem 14 OPEN]): 119/119 Unique Live CI-Green lefttosolve PRs (111 Merged, 8 Open CI-Green as of census snapshot 2026-12-25T10:30:29Z), 388 Lean 4.33.1 Files / 356,738 Lines (268 Standalone + 120 PR), 317,592 Cumulative Rust nanoda_bin Declarations, 100/100 teorth World Records, 5 MIPLIB 2017 Closures, 11 Papers"
+title: "Certified Mathematical Breakthroughs Archive (v2.37 — Dual-Kernel Tier-2 Certification of Girth-5 Obstruction GP(7,2), Complete Diamond-Free Order-10 Multiplicity G10a/G10b/G10c, & Multi-Terminal Propagator Algebra on Luzar-Sotak Problems 5.1 & 5.2 arXiv:2511.02892 [1,868 L, 56 proved decls, 5,041 Rust decls; Problems 5.1 & 5.2 remain STRICTLY OPEN]; atop v2.36 Luzar-Sotak G22 [22 <= N], v2.35 Erdos #811 Cliques [Kitamura & Zhang et al.], v2.34 DeVos Rainbow Directed Cycle Disproof [Ponce Ceron & AccelerateHumanity], v2.33 WORLD-FIRST End-to-End Ballantine-Beck-Merca Conjecture 1(ii) arXiv:2408.13346 [All n >= 21] & OEIS A003161/A003162, v2.32 A141057/198a, v2.31 GraphConjecture100 [Kias Henry], v2.30 OEIS A111035 [Q1.20 STRICTLY OPEN], v2.29 Methodology & Skills, v2.28 Research Notes & Jon McBee DOI 10.5281/zenodo.25108867 for Brualdi v2.27 [Minc Problem 14 OPEN]): 119/119 Unique Live CI-Green lefttosolve PRs (111 Merged, 8 Open CI-Green as of census snapshot 2026-12-25T10:30:29Z), 389 Lean 4.33.1 Files / 358,606 Lines (269 Standalone + 120 PR), 322,633 Cumulative Rust nanoda_bin Declarations, 100/100 teorth World Records, 5 MIPLIB 2017 Closures, 11 Papers"
 message: "If you use these proofs, certificates, Lean 4 modules, verification scripts, or manuscripts, please cite the archive below."
 type: dataset
 authors:
@@ -8,7 +8,7 @@ authors:
     email: "stjordanis@mail.ntua.gr"
     affiliation: "National Technical University of Athens (NTUA)"
     orcid: "https://orcid.org/0000-0002-1217-5591"
-version: "2.36.0"
+version: "2.37.0"
 date-released: "2026-12-26"
 doi: "10.5281/zenodo.25161966"
 url: "https://doi.org/10.5281/zenodo.25161966"
@@ -39,6 +39,9 @@ license:
   - MIT
 keywords:
   - Lean 4
+  - Generalized Petersen graph GP(7,2)
+  - girth-5 triangle-free cubic graphs
+  - diamond-free graphs
   - 2-homogeneous colouring
   - bridgeless cubic graphs
   - Luzar-Sotak Problem 5.2
@@ -177,6 +180,47 @@ keywords:
   - LRAT
   - strongly regular graphs
 abstract: >-
+  V2.37 ADDS A 100% 5-CHANNEL R65-CLEAN DUAL-KERNEL PURE-KERNEL LEAN 4.33.1 +
+  RUST NANODA_BIN v0.4.33 TIER-2 CERTIFICATION OF GIRTH-5 OBSTRUCTION GP(7,2),
+  COMPLETE DIAMOND-FREE ORDER-10 MULTIPLICITY (G10a/G10b/G10c), AND ARBITRARY-
+  ARITY MULTI-TERMINAL PROPAGATOR ALGEBRA ON LUZAR-SOTAK PROBLEMS 5.1 & 5.2
+  (Arxiv.«2511.02892».Track9, strictly disjoint from v2.36 module #268 G22; +1
+  standalone module #269, +1,868 zero-sorry lines, +56 proved declarations,
+  +5,041 Rust-checked declarations -> 322,633 cumulative Rust nanoda_bin
+  declarations): GirthFiveAndMultiTerminalObstructions.lean (1,868 total / 1,753
+  non-empty / 1,655 code L, 125,352 B, SHA-256 7c00eba3..., 56 proved
+  declarations [38 public theorems + 18 private lemmas], 0 sorry, 0 admit, 0
+  native_decide, 0 set_option, 0 errors, 0 warnings, strictly within {propext,
+  Classical.choice, Quot.sound} across all 38/38 public theorems; Gate 1
+  verbatim rfl check on BOTH Problem 5.1 and Problem 5.2 vs live
+  google-deepmind/formal-conjectures main 685248b9; Rust nanoda_bin v0.4.33
+  Checked 5,041 declarations with no errors in 8.51 s at 94.46 MiB peak RSS)
+  paired with standalone -O-safe verifier verify_wave59_track9.py (0 AST
+  asserts). Certifies: (i) world-first dual-kernel machine-checked girth-5
+  triangle-free bridgeless cubic obstruction GP72 = GP(7,2) on Fin 14
+  (CliqueFree 3, IsFourCycleFree, IsDiamondFree, explicit 5-cycle 0-1-2-9-7-0,
+  arbitrary-colour GP72_no_2hom, exists_girthFive_bridgeless_cubic_no_2hom,
+  homogeneous_colouring_bridgeless_girthFive_threshold_ge_14); (ii) complete
+  order-10 multiplicity (G10a, G10b, G10c: G10b & G10c diamond-free and
+  no_2hom, pairwise IsEmpty (_ ≃g _) via orderedTriangleCount 18/12/6); and
+  (iii) multi_terminal_no_forced_outer_pair_eq (any arity k >= 2) and universal
+  3-terminal L21 = G22 - w propagator forcing L21_three_terminal_hubs_pairwise_ne,
+  backed by a separate exhaustive 556,471-graph n <= 20 cubic census (0/556,471
+  P5.1 counterexamples; 0/39,866 at n=18 & 0/497,856 at n=20 for P5.2). STRICT
+  EPISTEMIC HONESTY (MATH-INV-01): Tier-2 structural certification only —
+  Luzar-Sotak Problems 5.1 & 5.2 remain STRICTLY OPEN; explicitly credits
+  Luzar-Sotak (arXiv:2511.02892), Janicova-Madaras-Sotak-Luzar (2017),
+  Hao-Liu-Romaniello (arXiv:2611.16649), unsolvedscience.org, Sarvesh Kapre
+  (sarveshkapre/math-frontier, Nov 26, 2026 — informal written notes & Python
+  checks through n <= 16, verified 0 .lean files), and our own v2.36 module #268
+  (G22, 22 <= N). Updated certified totals: 269 standalone Lean 4.33.1 modules
+  (195,541 L, 6,380 proved decls) + 120 bundled PR .lean files (163,065 L) =
+  389 .lean files / 358,606 zero-sorry lines; 119/119 unique live CI-green
+  lefttosolve PRs (111 merged, 8 open CI-green as of pre-query census snapshot
+  2026-12-25T10:30:29Z); 100/100 teorth world records; 5 MIPLIB 2017 closures;
+  and 322,633 cumulative Rust nanoda_bin dual-kernel verified declarations
+  (0 double-counting; Brualdi remains strictly single-kernel with 0 Rust decls
+  claimed).
   V2.36 ADDS A 100% 5-CHANNEL R65-CLEAN DUAL-KERNEL PURE-KERNEL LEAN 4.33.1 +
   RUST NANODA_BIN v0.4.33 TIER-2 STRUCTURAL ADVANCE ON LUZAR-SOTAK PROBLEM 5.2
   (Arxiv.«2511.02892».homogeneous_colouring_bridgeless, +1 standalone module

@@ -1,0 +1,54 @@
+'Arxiv.«2511.02892».Track9.homogeneousColouringFour_statement_align' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Arxiv.«2511.02892».Track9.homogeneousColouringBridgeless_statement_align' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Arxiv.«2511.02892».Track9.local_nb3_not_all_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2511.02892».Track9.local_nb3_trichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2511.02892».Track9.local_nb3_eq_forces_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2511.02892».Track9.multi_terminal_no_forced_outer_pair_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Arxiv.«2511.02892».Track9.local_prism3_subgadget_neq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2511.02892».Track9.L21_three_terminal_hubs_pairwise_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Arxiv.«2511.02892».Track9.orderedTriangleCount_iso_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Arxiv.«2511.02892».Track9.cliqueFree_three_of_no_adj_triangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Arxiv.«2511.02892».Track9.G10b_connected' depends on axioms: [propext, Quot.sound]
+'Arxiv.«2511.02892».Track9.G10b_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2511.02892».Track9.G10b_bridgeless' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2511.02892».Track9.G10c_connected' depends on axioms: [propext, Quot.sound]
+'Arxiv.«2511.02892».Track9.G10c_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2511.02892».Track9.G10c_bridgeless' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2511.02892».Track9.GP72_connected' depends on axioms: [propext, Quot.sound]
+'Arxiv.«2511.02892».Track9.GP72_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2511.02892».Track9.GP72_bridgeless' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2511.02892».Track9.G10b_no_2hom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2511.02892».Track9.G10c_no_2hom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2511.02892».Track9.GP72_no_2hom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2511.02892».Track9.G10a_orderedTriangleCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2511.02892».Track9.G10b_orderedTriangleCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2511.02892».Track9.G10c_orderedTriangleCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2511.02892».Track9.GP72_orderedTriangleCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2511.02892».Track9.G10a_not_diamondFree' depends on axioms: [propext, Quot.sound]
+'Arxiv.«2511.02892».Track9.G10b_diamondFree' depends on axioms: [propext, Quot.sound]
+'Arxiv.«2511.02892».Track9.G10c_diamondFree' depends on axioms: [propext, Quot.sound]
+'Arxiv.«2511.02892».Track9.G10a_not_iso_G10b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2511.02892».Track9.G10a_not_iso_G10c' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2511.02892».Track9.G10b_not_iso_G10c' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2511.02892».Track9.GP72_cliqueFree_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2511.02892».Track9.GP72_fourCycleFree' depends on axioms: [propext, Quot.sound]
+'Arxiv.«2511.02892».Track9.GP72_diamondFree' depends on axioms: [propext, Quot.sound]
+'Arxiv.«2511.02892».Track9.GP72_has_five_cycle' depends on axioms: [propext, Quot.sound]
+'Arxiv.«2511.02892».Track9.exists_girthFive_bridgeless_cubic_no_2hom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Arxiv.«2511.02892».Track9.homogeneous_colouring_bridgeless_girthFive_threshold_ge_14' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
