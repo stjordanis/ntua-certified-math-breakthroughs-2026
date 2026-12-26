@@ -1,0 +1,7 @@
+'Erdos811.erdos_811.variants.cliques_conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos811Proof.not_hasRainbowProperty_of_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos811Proof.not_hasRainbowProperty_ge_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos811Proof.not_hasRainbowProperty_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos811Proof.not_hasRainbowProperty_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos811Proof.not_hasRainbowProperty_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos811Proof.not_hasRainbowProperty_five' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -224,3 +224,8 @@ lean4_modules/41_wave57_sands_sauer_woodrow_rainbow_cycle/*.lean -text
 lean4_modules/41_wave57_sands_sauer_woodrow_rainbow_cycle/*.json -text
 lean4_modules/41_wave57_sands_sauer_woodrow_rainbow_cycle/*.txt -text
 lean4_modules/41_wave57_sands_sauer_woodrow_rainbow_cycle/*.md -text
+# v2.35 Wave-57 Erdos 811 Axenovich-Clemen Cliques Conjecture pure-kernel Lean 4.33.1 + Rust nanoda_bin module & receipts
+lean4_modules/42_wave57_erdos811_axenovich_clemen_cliques/*.lean -text
+lean4_modules/42_wave57_erdos811_axenovich_clemen_cliques/*.json -text
+lean4_modules/42_wave57_erdos811_axenovich_clemen_cliques/*.txt -text
+lean4_modules/42_wave57_erdos811_axenovich_clemen_cliques/*.md -text

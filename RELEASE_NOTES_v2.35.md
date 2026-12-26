@@ -1,0 +1,67 @@
+# Release Notes — `v2.35`: Deterministic Dual-Kernel Pure-Kernel Lean `4.33.1` + Rust `nanoda_bin v0.4.33` Proof of the Axenovich–Clemen Cliques Conjecture (`Erdos811.erdos_811.variants.cliques_conjecture`, `+1` Standalone Module `#267`, `+2,078` Lines, `+58` Proved Declarations, `+10,318` Rust-Checked Declarations → **`312,870` Cumulative Rust `nanoda_bin` Declarations**)
+
+**Author:** Stylianos Iordanis — Ph.D. Candidate & Researcher, Laboratory for Maritime Transport (LMT), National Technical University of Athens (NTUA · [`stjordanis@mail.ntua.gr`](mailto:stjordanis@mail.ntua.gr)) · ORCID [`0000-0002-1217-5591`](https://orcid.org/0000-0002-1217-5591)
+**Date:** 26 December 2026 · **Parent release:** [`v2.34`](RELEASE_NOTES_v2.34.md) (release commit `8ad7d9c5` / CI Run [`51772914667`](https://github.com/stjordanis/ntua-certified-math-breakthroughs-2026/actions/runs/51772914667), `main` HEAD `59ec1832` / CI Run [`51860820031`](https://github.com/stjordanis/ntua-certified-math-breakthroughs-2026/actions/runs/51860820031) `success`, `9 / 9` steps, `run_attempt = 1`, `40 / 40` CI-green releases)
+
+---
+
+## :warning: Strict `MATH-INV-01` Honest Prior-Art Attribution & Milestone Summary — Read First
+
+1. **DETERMINISTIC DUAL-KERNEL PROOF — The Axenovich–Clemen All-Cliques Conjecture in Erdős Problem #811 (`Erdos811.erdos_811.variants.cliques_conjecture` · Module `#267`):**
+   - **Live Upstream Status (`2026-12-26`, `google-deepmind/formal-conjectures` `main` `dcfa7ca3`):** Still marked **`@[category research open, AMS 5]`** in `FormalConjectures/ErdosProblems/811.lean` (added Dec 17, 2026 in PR `#8423`; only $K_4$ linked via PR `#10891`, `0` upstream PRs for `cliques_conjecture`).
+   - **Explicit Prior-Art Credit (`R65-B1`, NO "world-first proof of Conjecture 1.3" claim):** Our Hostile Referee #65 R64 GitHub-wide & literature search identified prior public proofs of Axenovich–Clemen Conjecture 1.3 ($\forall q \ge 4$):
+     1. **Kenta Kitamura** ([`KitaKen1/erdos-811-lean`](https://github.com/KitaKen1/erdos-811-lean), created `2026-09-15T03:21:55Z`; [`erdosproblems.com/forum/thread/811#post-9045`](https://www.erdosproblems.com/forum/thread/811#post-9045); [`google-deepmind/formal-conjectures#956`](https://github.com/google-deepmind/formal-conjectures/issues/956)) — **earliest public proof and single-kernel Lean 4 formalization** (`Lean 4.27.0` / `4.34.0-rc1`), using custom pre-`formal-conjectures` definitions (`CompleteEdgeColoring`), `250+` staged LRAT certificate files + `maxHeartbeats 0` for $q = 9$ ($K_{73}$), and non-constructive first-moment probabilistic pairing of cyclic distance classes on $K_{4m+1}$ for $q \ge 12$.
+     2. **Ansatz / Junyi Zhang, Eric Hanchen Jiang, Terence Tao, Wei Wang et al.** ([`uclanlp/continual-graph-memory`](https://github.com/uclanlp/continual-graph-memory), `2026-09-25`; [`arXiv:2610.02945`](https://arxiv.org/abs/2610.02945), Oct 2 / Nov 6, 2026, Appendix B / Supp. Note 9) — companion mathematical report giving the same 3-regime $R_q \in \{m+1, 2m+1, 4m+1\}$ construction via random cyclic-distance pairing for $q \ge 12$ (without Lean formalization).
+     3. **Foundational & Special-Case Works:** **Erdős & Tuza** (*Ann. Discrete Math.* 55 (1993), 81–88); **Axenovich & Clemen** (*J. Graph Theory* 106 (2024), 57–66, `arXiv:2209.13867`, odd $m = \binom{q}{2}$ for $q \ge 10$ [$q \equiv 2, 3 \pmod 4$] and density-1 cliques); **Clemen & Wagner** (*Electron. J. Combin.* 30 (2023), P3.17, `arXiv:2303.15476`, $q = 4$ on $K_{13^k}$) formalized against `formal-conjectures` by **Gonzalo Olivares Velázquez** ([`GurdjieffTrader/lean-aportes`](https://github.com/GurdjieffTrader/lean-aportes), `PALOMAR-2026-12-19-000293`, PR `#10891`); **`6l5uar`** ([`6l5uar/erdos-811`](https://github.com/6l5uar/erdos-811), Zenodo `10.5281/zenodo.24894621`, Dec 2026, Lean 4 exclusions for $q \ge 10$); and **Samson Fraser** ([`samsonmaximus/c6-proof`](https://github.com/samsonmaximus/c6-proof), Zenodo `10.5281/zenodo.24987537`, Dec 8, 2026, Lean exclusions for $q \in \{5, 6\}$).
+   - **Our Genuine Verified Contributions:**
+     1. **New Constructive Deterministic Universal Quadratic Coloring `sqColor` on $(\mathbb{Z}/(m-1)\mathbb{Z})^2$ ($N = (m-1)^2$, ALL $q \ge 6$):** Eliminates non-constructive probabilistic pairing on $K_{4m+1}$ ($q \ge 12$), parity case-splits ($q \in \{6,7,10,11\}$ vs $q \in \{8,9\}$), and `250+` staged LRAT files ($q = 9$) via a single explicit 3-line deterministic coloring on $\mathbb{Z}/(m-1)\mathbb{Z} \times \mathbb{Z}/(m-1)\mathbb{Z}$ that is balanced of exact degree $m - 2$ for **both even and odd $m = \binom{q}{2}$**, closing **all $q \ge 8$ analytically** in 150 lines of elementary Sidon-sum difference counting (`sidon_sum_card_bound`: $q^2 - 9q + 10 \le 0$) and $q \in \{6, 7\}$ via tiny unit-scaled skip-bounded sublist DFS checks (paired with explicit finite bases $K_{13}$ for $q = 4$ and $\mathbb{Z}_7$-invariant $K_{21}$ for $q = 5$) — **all in one self-contained `2,078`-line file** (`0` `set_option` overrides, `0` LRAT files).
+     2. **First Formalization of the Official Verbatim `google-deepmind/formal-conjectures` Declaration `Erdos811.erdos_811.variants.cliques_conjecture`:** Proves the exact verbatim declaration from `FormalConjectures/ErdosProblems/811.lean` (`rfl` definitional equality verified on `SimpleGraph.IsRainbow`, `Erdos811.IsBalanced`, and `Erdos811.HasRainbowProperty` against live `dcfa7ca3`; `#print axioms` strictly `[propext, Classical.choice, Quot.sound]` across all `7 / 7` public theorems).
+     3. **First Zero-Shared-Code Dual-Kernel Certification via Rust `nanoda_bin v0.4.33`:** **`Checked 10318 declarations with no errors`** (`15.12 s`, `372.02` MiB peak RSS under `2` GiB cap; bit-identical NDJSON SHA-256 `b8b4e4cb...`), lifting the archive's cumulative Rust `nanoda_bin` dual-kernel total from `302,552` to **`312,870` declarations** (`0` errors, `0` double-counting)!
+   - **Strict Epistemic Scope (`MATH-INV-01`):** `Erdos811.erdos_811.variants.cliques_conjecture` ($\forall q \ge 4, \neg \mathrm{HasRainbowProperty}(K_q)$) is **Tier 1 (Dual-Kernel Certified General Proof)**. The full graph-classification problem **Erdős Problem #811 (`Erdos811.erdos_811`) remains strictly OPEN**.
+2. **Standing Carry-Forward Caveats:** `v2.35` opens `0` new upstream `lefttosolve` PRs, adds `0` new `teorth` world records, and adds `0` new MIPLIB closures (`ns1690781` global optimality remains explicitly in progress and NOT Closure #6). All prior-art credits (`SandsSauerWoodrow.rainbow_cycle`: Jose Antonio Ponce Cerón & `AccelerateHumanity/open-math-swarm`, **3-colour `sands_sauer_woodrow` strictly OPEN**; `arXiv:2408.13346`: `n1ghtr1der365` / PR `#11798`; `A003161`/`A003162`: Peter Bala & Wentao Li; `A141057`: Epoch Research / Jack Burrus / Jensen Kohlmeyer & Liam Kruer / Wentao Li; `198a`: Ben Cohen / Luke Kabbash / Enzo Cage / R. Stong; `GraphConjecture100`: Kias Henry; `Brualdi`: Jon McBee DOI [`10.5281/zenodo.25108867`](https://doi.org/10.5281/zenodo.25108867) single-kernel with `0` Rust decls claimed and **Minc Problem 14 in general OPEN**; **Luca–Marques / Mandal–Mohan Question 1.20 strictly OPEN**) remain 100% intact.
+
+Exact certified accounting delta from `v2.34` to `v2.35`:
+
+| Certified Inventory Metric | `v2.34` | `v2.35` | Delta |
+| :--- | ---: | ---: | ---: |
+| Standalone Lean `4.33.1` modules (`lean4_modules/`) | `266` | **`267`** | **`+1`** (`#267`) |
+| Standalone Lean `4.33.1` zero-`sorry` lines *(CI `splitlines()`)* | `190,802` | **`192,880`** | **`+2,078`** |
+| Standalone Lean `4.33.1` proved declarations | `6,229` | **`6,287`** | **`+58`** |
+| Bundled upstream PR `.lean` files / lines | `120` / `163,065` | `120` / `163,065` | **`0`** |
+| **Total `.lean` files / zero-`sorry` lines** | `386` / `353,867` | **`387` / `355,945`** | **`+1` / `+2,078`** |
+| Unique live CI-green `lefttosolve` PRs (census `2026-12-25T10:30:29Z`) | `119 / 119` (`111` merged, `8` open) | `119 / 119` (`111` merged, `8` open) | **`0`** |
+| `teorth/optimizationproblems` world records (`80` constants) | `100 / 100` | `100 / 100` | **`0`** |
+| MIPLIB 2017 closures | `5` | `5` | **`0`** |
+| **Cumulative Rust `nanoda_bin v0.4.33` dual-kernel declarations** | `302,552` | **`312,870`** | **`+10,318`** |
+
+*Conservative Rust `nanoda_bin` cumulative accounting (ZERO double-counting):* `212,807` (Wave-28 flagship PRs) + `14,953` (`#255` `A111035`) + `14,812` (`#256` `GraphConjecture100`) + `7,891` (`#257` `A141057`) + `11,451` (`#258` `GraphConjecture198a`) + `21,506` (`#259`–`#264` `arXiv:2408.13346`) + `15,046` (`#265` deduplicated joint union of `OeisA3161.conjecture` & `OeisA3162.conjecture`) + `4,086` (`#266` `SandsSauerWoodrowRainbowCycle`) + `10,318` (`#267` `Erdos811CliquesConjecture`) = **`312,870`** dual-kernel verified declarations (`0` errors). The `v2.27` Brualdi `7`-PR tree remains **explicitly single-kernel certified** (`0` Rust declarations claimed for it).
+
+---
+
+## 1. New Standalone Dual-Kernel Module (`#267`): `Erdos811CliquesConjecture.lean`
+
+New directory: [`lean4_modules/42_wave57_erdos811_axenovich_clemen_cliques/`](lean4_modules/42_wave57_erdos811_axenovich_clemen_cliques/) (`5` files, `0` leaks, `-text` pinned in `.gitattributes`):
+- [`Erdos811CliquesConjecture.lean`](lean4_modules/42_wave57_erdos811_axenovich_clemen_cliques/Erdos811CliquesConjecture.lean) — `2078` L (`1969` non-empty, `1877` code), `104,289` B, SHA-256 `0c2690bb5667b633ff1ba52f56721262bd90166a73d4f2af0a41d19c1eb3e787`, `58` proved declarations (`7` public `theorem`s + `51` private `lemma`s) + `26` `def`s (`15` public + `11` private), `0` raw/stripped forbidden tokens.
+- **Engine 1 (Lean `4.33.1`):** Fresh isolated compile `EXIT=0`, `0` errors, `0` warnings under `-D warningAsError=true` (`76.69 s`); Gate 1 verbatim live upstream `rfl` check (`dcfa7ca3`, `21.46 s`, `rc = 0`); `#print axioms` on all `7 / 7` public theorems strictly `[propext, Classical.choice, Quot.sound]` ([`axioms_audit.txt`](lean4_modules/42_wave57_erdos811_axenovich_clemen_cliques/axioms_audit.txt)).
+- **Engine 2 (Zero-Shared-Code Rust `nanoda_bin v0.4.33`):** `EXPORT_OK decls=10318 names=63349 levels=319 exprs=846087` (`47,920,564` B, bit-identical SHA-256 `b8b4e4cb05b583d5e30ef73d1f600ec23b2b65f5d663ee6912ca4f1b750e53a9`), **`Checked 10318 declarations with no errors`** (`15.12 s` / `0:14.83` wall, `372.02` MiB peak RSS; [`nanoda_console.txt`](lean4_modules/42_wave57_erdos811_axenovich_clemen_cliques/nanoda_console.txt), [`dual_kernel_receipt.json`](lean4_modules/42_wave57_erdos811_axenovich_clemen_cliques/dual_kernel_receipt.json), [`README.md`](lean4_modules/42_wave57_erdos811_axenovich_clemen_cliques/README.md)).
+
+---
+
+## 2. Archive Mechanics & Editorial Audit
+
+- **New directory (`5` files, `-text` pinned in `.gitattributes`):** [`lean4_modules/42_wave57_erdos811_axenovich_clemen_cliques/`](lean4_modules/42_wave57_erdos811_axenovich_clemen_cliques/) (`5` files).
+- **Renamed, with every internal pointer repointed (`0` stale `v2_34` pointers remain, `0` new broken links):** `lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_34.md` → [`lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_35.md`](lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_35.md) · `audits_and_manifests/GITHUB_v2_34_PROVENANCE.json` → [`audits_and_manifests/GITHUB_v2_35_PROVENANCE.json`](audits_and_manifests/GITHUB_v2_35_PROVENANCE.json) · `audits_and_manifests/ZERO_SOURCE_LEAK_AUDIT_RECEIPT_GITHUB_v2_34.json` → [`audits_and_manifests/ZERO_SOURCE_LEAK_AUDIT_RECEIPT_GITHUB_v2_35.json`](audits_and_manifests/ZERO_SOURCE_LEAK_AUDIT_RECEIPT_GITHUB_v2_35.json).
+- **Updated:** [`README.md`](README.md), [`README_VERIFY.md`](README_VERIFY.md), [`CITATION.cff`](CITATION.cff) (`2.35.0`, `2026-12-26`), [`.github/workflows/verify_archive_integrity.yml`](.github/workflows/verify_archive_integrity.yml) (`v2.35`, `267` standalone modules + `120` PR files = `387`), [`.gitattributes`](.gitattributes), and a fully regenerated [`audits_and_manifests/SHA256SUMS.txt`](audits_and_manifests/SHA256SUMS.txt) (`1,809` root entries across `1,810` tracked files + `369` MIPLIB = `2,178` exact SHA-256 hashes, verified on disk, on git blobs, and via `sha256sum -c`).
+- **Editorial gate:** Independent 8-Gate Adversarial Hostile Referee **#65** (`8 / 8` ACCEPT (GO) on Pass 2 after Pass-1 R64 prior-art catch & remediation `R65-B1`: live GitHub-wide & literature search uncovered prior all-cliques proofs by Kenta Kitamura `KitaKen1/erdos-811-lean` [Sept 15, 2026] and Ansatz / Junyi Zhang et al. `arXiv:2610.02945` [Oct 2, 2026] plus partial Lean results by `6l5uar`, Samson Fraser, and Gonzalo Olivares Velázquez; retracted all "world-first conjecture proof" claims, added explicit scholarly attribution to `Erdos811CliquesConjecture.lean` docstring and all manifests/release notes, and freshly re-verified cold Lean `4.33.1` + Gate 1 `rfl` + Rust `nanoda_bin v0.4.33` reproducing bit-identical NDJSON SHA-256 `b8b4e4cb...`, alongside from-scratch Python brute-force verification of $K_{13}$, $K_{21}$, and $p = 14, 20$ almost-Sidon sets).
+
+---
+
+## 3. Carry-Forward Assets (`100%` Untouched)
+
+Every carried-forward `.lean` file (`266` standalone + `120` PR = `386`), certificate, research note, methodology file, PDF, verifier and receipt from `v2.34` is **byte-identical**.
+
+---
+
+## 4. Citation
+
+See [`CITATION.cff`](CITATION.cff). Zenodo concept DOI [`10.5281/zenodo.25161966`](https://doi.org/10.5281/zenodo.25161966). **Zero proprietary source code is included.**

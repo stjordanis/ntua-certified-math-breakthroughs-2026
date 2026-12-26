@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "Certified Mathematical Breakthroughs Archive (v2.34 — Independent Dual-Kernel Disproof of Matt DeVos's Rainbow Directed Cycle Question SandsSauerWoodrow.sands_sauer_woodrow.variants.rainbow_cycle [321 L, 13 proved decls, 4,086 Rust decls; crediting Jose Antonio Ponce Ceron & AccelerateHumanity/open-math-swarm for prior single-kernel Lean 4 refutations]; atop v2.33 WORLD-FIRST End-to-End Ballantine-Beck-Merca Conjecture 1(ii) arXiv:2408.13346 [All n >= 21] & OEIS A003161/A003162, v2.32 A141057/198a, v2.31 GraphConjecture100 [Kias Henry], v2.30 OEIS A111035 [Q1.20 STRICTLY OPEN], v2.29 Methodology & Skills, v2.28 Research Notes & Jon McBee DOI 10.5281/zenodo.25108867 for Brualdi v2.27 [Minc Problem 14 OPEN]): 119/119 Unique Live CI-Green lefttosolve PRs (111 Merged, 8 Open CI-Green as of census snapshot 2026-12-25T10:30:29Z), 386 Lean 4.33.1 Files / 353,867 Lines (266 Standalone + 120 PR), 302,552 Cumulative Rust nanoda_bin Declarations, 100/100 teorth World Records, 5 MIPLIB 2017 Closures, 11 Papers"
+title: "Certified Mathematical Breakthroughs Archive (v2.35 — Deterministic Dual-Kernel Proof of the Axenovich-Clemen Cliques Conjecture Erdos811.erdos_811.variants.cliques_conjecture [2,078 L, 58 proved decls, 10,318 Rust decls via universal quadratic coloring sqColor on (Z/(m-1)Z)^2; crediting Kenta Kitamura KitaKen1/erdos-811-lean & Ansatz/Zhang et al. arXiv:2610.02945 for prior all-cliques proofs; general Erdos #811 OPEN]; atop v2.34 DeVos Rainbow Directed Cycle Disproof [crediting Ponce Ceron & AccelerateHumanity], v2.33 WORLD-FIRST End-to-End Ballantine-Beck-Merca Conjecture 1(ii) arXiv:2408.13346 [All n >= 21] & OEIS A003161/A003162, v2.32 A141057/198a, v2.31 GraphConjecture100 [Kias Henry], v2.30 OEIS A111035 [Q1.20 STRICTLY OPEN], v2.29 Methodology & Skills, v2.28 Research Notes & Jon McBee DOI 10.5281/zenodo.25108867 for Brualdi v2.27 [Minc Problem 14 OPEN]): 119/119 Unique Live CI-Green lefttosolve PRs (111 Merged, 8 Open CI-Green as of census snapshot 2026-12-25T10:30:29Z), 387 Lean 4.33.1 Files / 355,945 Lines (267 Standalone + 120 PR), 312,870 Cumulative Rust nanoda_bin Declarations, 100/100 teorth World Records, 5 MIPLIB 2017 Closures, 11 Papers"
 message: "If you use these proofs, certificates, Lean 4 modules, verification scripts, or manuscripts, please cite the archive below."
 type: dataset
 authors:
@@ -8,8 +8,8 @@ authors:
     email: "stjordanis@mail.ntua.gr"
     affiliation: "National Technical University of Athens (NTUA)"
     orcid: "https://orcid.org/0000-0002-1217-5591"
-version: "2.34.0"
-date-released: "2026-12-25"
+version: "2.35.0"
+date-released: "2026-12-26"
 doi: "10.5281/zenodo.25161966"
 url: "https://doi.org/10.5281/zenodo.25161966"
 identifiers:
@@ -39,6 +39,10 @@ license:
   - MIT
 keywords:
   - Lean 4
+  - Erdos Problem 811
+  - Axenovich-Clemen cliques conjecture
+  - balanced rainbow edge-coloring
+  - Sidon-sum difference counting
   - Sands-Sauer-Woodrow problem
   - Matt DeVos rainbow directed cycle question
   - edge-coloured tournaments
@@ -169,6 +173,46 @@ keywords:
   - LRAT
   - strongly regular graphs
 abstract: >-
+  V2.35 ADDS A DETERMINISTIC DUAL-KERNEL PURE-KERNEL LEAN 4.33.1 + FIRST
+  ZERO-SHARED-CODE RUST NANODA_BIN v0.4.33 PROOF OF THE AXENOVICH-CLEMEN
+  CLIQUES CONJECTURE IN ERDOS PROBLEM #811
+  (Erdos811.erdos_811.variants.cliques_conjecture, +1 standalone module #267,
+  +2,078 zero-sorry lines, +58 proved declarations, +10,318 Rust-checked
+  declarations -> 312,870 cumulative Rust nanoda_bin declarations):
+  Erdos811CliquesConjecture.lean (2078 total / 1969 non-empty /
+  1877 code L, 104,289 B, SHA-256 0c2690bb..., 58 proved
+  declarations, 0 sorry, 0 admit, 0 native_decide, 0 set_option, 0 errors, 0
+  warnings, strictly within {propext, Classical.choice, Quot.sound} across all
+  7/7 public theorems; Gate 1 verbatim rfl check vs live
+  google-deepmind/formal-conjectures main dcfa7ca3; Rust nanoda_bin v0.4.33
+  Checked 10,318 declarations with no errors in 15.12 s at 372.02 MiB
+  peak RSS, bit-identical NDJSON SHA-256 b8b4e4cb...) proving the official
+  verbatim @[category research open, AMS 5] declaration via a new constructive,
+  deterministic, parity-uniform 3-line quadratic coloring sqColor on
+  (Z/(m-1)Z)^2 covering all q >= 6 uniformly (closing all q >= 8 analytically
+  via elementary Sidon-sum difference counting q^2 - 9q + 10 <= 0 with zero
+  probabilistic pairing and zero LRAT files, plus unit-scaled sublist DFS for
+  q in {6, 7} and finite bases K_13 for q = 4 and Z_7-invariant K_21 for
+  q = 5). HONEST ATTRIBUTION (R65-B1, NO world-first conjecture resolution
+  claim): explicitly credits Kenta Kitamura (KitaKen1/erdos-811-lean,
+  2026-09-15T03:21:55Z — earliest public single-kernel Lean 4 proof, using
+  pre-formal-conjectures custom definitions, 250+ staged LRAT files for q = 9,
+  and probabilistic pairing on K_{4m+1} for q >= 12) and Ansatz / Junyi Zhang,
+  Eric Hanchen Jiang, Terence Tao, Wei Wang et al. (arXiv:2610.02945, Oct 2,
+  2026, Appendix B), alongside Axenovich-Clemen (arXiv:2209.13867), Clemen-
+  Wagner (arXiv:2303.15476) / Gonzalo Olivares Velazquez
+  (PALOMAR-2026-12-19-000293, PR #10891), 6l5uar (6l5uar/erdos-811), and Samson
+  Fraser (samsonmaximus/c6-proof). General graph classification in Erdos
+  Problem #811 (Erdos811.erdos_811) remains strictly OPEN. Updated certified
+  totals: 267 standalone Lean 4.33.1 modules (192,880 L, 6,287 proved decls) +
+  120 bundled PR .lean files (163,065 L) = 387 .lean files / 355,945
+  zero-sorry lines; 119/119 unique live CI-green lefttosolve PRs (111 merged,
+  8 open CI-green as of pre-query census snapshot 2026-12-25T10:30:29Z);
+  100/100 teorth world records; 5 MIPLIB 2017 closures; and 312,870 cumulative
+  Rust nanoda_bin dual-kernel verified declarations (0 double-counting;
+  Brualdi remains strictly single-kernel with 0 Rust decls claimed and Jon
+  McBee DOI 10.5281/zenodo.25108867 intact; Minc Problem 14 OPEN; Luca-Marques
+  Q1.20 STRICTLY OPEN; 3-colour Sands-Sauer-Woodrow STRICTLY OPEN).
   V2.34 ADDS AN INDEPENDENT DUAL-KERNEL PURE-KERNEL LEAN 4.33.1 + FIRST
   ZERO-SHARED-CODE RUST NANODA_BIN v0.4.33 DISPROOF OF MATT DEVOS'S 2008
   RAINBOW DIRECTED CYCLE QUESTION (SandsSauerWoodrow.sands_sauer_woodrow.variants.rainbow_cycle,
