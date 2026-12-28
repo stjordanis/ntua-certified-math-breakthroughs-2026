@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "Certified Mathematical Breakthroughs Archive (v2.39 — 100% 6-Channel-Clean Dual-Kernel Tier-2 Structural & Infinite-Family Advances on Ryser-Woodall Combinatorial Designs arXiv:1907.12482 & Hajebi-Li-Spirkl Forest Eta-Boundedness arXiv:2302.04986 [2,627 L, 62 proved decls / 38 public theorems, +17,609 Rust decls; overarching conjectures remain STRICTLY OPEN]; atop v2.38 Fang-Xia Transposition Tilings & Triangular Disk Packings, v2.37 Luzar-Sotak GP(7,2) & Order-10 Multiplicity, v2.36 Luzar-Sotak G22 [22 <= N], v2.35 Erdos #811 Cliques [Kitamura & Zhang et al.], v2.34 DeVos Rainbow Directed Cycle Disproof [Ponce Ceron & AccelerateHumanity], v2.33 WORLD-FIRST End-to-End Ballantine-Beck-Merca Conjecture 1(ii) arXiv:2408.13346 [All n >= 21] & OEIS A003161/A003162, v2.32 A141057/198a, v2.31 GraphConjecture100 [Kias Henry], v2.30 OEIS A111035 [Q1.20 STRICTLY OPEN], v2.29 Methodology & Skills, v2.28 Research Notes & Jon McBee DOI 10.5281/zenodo.25108867 for Brualdi v2.27 [Minc Problem 14 OPEN]): 119/119 Unique Live CI-Green lefttosolve PRs (111 Merged, 8 Open CI-Green as of census snapshot 2026-12-25T10:30:29Z), 393 Lean 4.33.1 Files / 363,686 Lines (273 Standalone [200,621 L] + 120 PR), 368,746 Cumulative Rust nanoda_bin Declarations, 100/100 teorth World Records, 5 MIPLIB 2017 Closures, 11 Papers"
+title: "Certified Mathematical Breakthroughs Archive (v2.40 — Dual-Kernel Tier-2 Structural & Infinite-Family Advances on Kourovka Problem 19.12 Conjugacy-Expansive Groups & van Dam-Haemers Spectral Graphs arXiv:2309.09788 [2,400 L, 73 proved decls / 38 public theorems, +29,055 Rust decls; overarching conjectures remain STRICTLY OPEN]; atop v2.39 Ryser-Woodall Combinatorial Designs & Hajebi-Li-Spirkl Forest Eta-Boundedness, v2.38 Fang-Xia Transposition Tilings & Triangular Disk Packings, v2.37 Luzar-Sotak GP(7,2) & Order-10 Multiplicity, v2.36 Luzar-Sotak G22 [22 <= N], v2.35 Erdos #811 Cliques [Kitamura & Zhang et al.], v2.34 DeVos Rainbow Directed Cycle Disproof [Ponce Ceron & AccelerateHumanity], v2.33 WORLD-FIRST End-to-End Ballantine-Beck-Merca Conjecture 1(ii) arXiv:2408.13346 [All n >= 21] & OEIS A003161/A003162, v2.32 A141057/198a, v2.31 GraphConjecture100 [Kias Henry], v2.30 OEIS A111035 [Q1.20 STRICTLY OPEN], v2.29 Methodology & Skills, v2.28 Research Notes & Jon McBee DOI 10.5281/zenodo.25108867 for Brualdi v2.27 [Minc Problem 14 OPEN]): 119/119 Unique Live CI-Green lefttosolve PRs (111 Merged, 8 Open CI-Green as of census snapshot 2026-12-25T10:30:29Z), 395 Lean 4.33.1 Files / 366,086 Lines (275 Standalone [203,021 L] + 120 PR), 397,801 Cumulative Rust nanoda_bin Declarations, 100/100 teorth World Records, 5 MIPLIB 2017 Closures, 11 Papers"
 message: "If you use these proofs, certificates, Lean 4 modules, verification scripts, or manuscripts, please cite the archive below."
 type: dataset
 authors:
@@ -8,7 +8,7 @@ authors:
     email: "stjordanis@mail.ntua.gr"
     affiliation: "National Technical University of Athens (NTUA)"
     orcid: "https://orcid.org/0000-0002-1217-5591"
-version: "2.39.0"
+version: "2.40.0"
 date-released: "2026-12-28"
 doi: "10.5281/zenodo.25161966"
 url: "https://doi.org/10.5281/zenodo.25161966"
@@ -39,6 +39,15 @@ license:
   - MIT
 keywords:
   - Lean 4
+  - Kourovka Problem 19.12
+  - conjugacy-expansive groups
+  - products of conjugacy classes
+  - finite simple groups
+  - van Dam-Haemers conjecture
+  - determined by spectrum
+  - cospectral graphs
+  - Collatz-Sinogowitz Saltire pair
+  - arXiv:2309.09788
   - Ryser-Woodall design conjecture
   - lambda-designs
   - Woodall two-replication theorem
@@ -198,6 +207,58 @@ keywords:
   - LRAT
   - strongly regular graphs
 abstract: >-
+  V2.40 ADDS TWO DUAL-KERNEL PURE-KERNEL LEAN 4.33.1 + RUST NANODA_BIN v0.4.33
+  TIER-2 STRUCTURAL & INFINITE-FAMILY ADVANCES (+2 standalone modules #274-#275,
+  +2,400 zero-sorry lines -> 203,021 standalone Lean lines, +73 proved
+  declarations [38 public theorems + 35 private lemmas], +29,055 Rust-checked
+  declarations -> 397,801 cumulative Rust nanoda_bin declarations): (1)
+  ConjugacyExpansiveGroups.lean (#274, Kourovka.«19.12».Track12, 100% 6-channel
+  R65+-clean with 0 third-party Lean 4 formalizations worldwide, 984 total /
+  928 non-empty / 811 code L, 46,262 B, SHA-256 89211d83..., 31 proved
+  declarations [19 public theorems + 12 private lemmas], 0
+  sorry/admit/native_decide/set_option, 0 errors, 0 warnings, strictly within
+  {propext, Classical.choice, Quot.sound}; Gate 2 verbatim live rfl check vs
+  google-deepmind/formal-conjectures main 017f9f77; Rust nanoda_bin v0.4.33
+  Checked 10,011 declarations with no errors in 0:02.92 wall at 50.78 MiB RSS) +
+  standalone zero-float -O-safe verify_conjugacy_expansive_groups.py (0 AST
+  asserts), certifying normal-set decomposition & isomorphism invariance,
+  universal complement contraction & element-cardinality expansion |N|<=|N*C|
+  across all finite groups, complete resolution for all finite commutative
+  groups & cyclic prime-order simple groups Multiplicative (ZMod p),
+  central-class invariance, single-class / punctured-group / co-minimal-class
+  expansion theorems, left-multiplier stabilizer normal-subgroup & two-class
+  {1} u D simple-group theorem, and normal-coset collapse disproving S_3 and all
+  odd dihedral groups DihedralGroup (2*k+1) for k>=1 (crediting Bezerra, Halasi,
+  Maroti, & Sidki Kourovka Problem 19.12 arXiv:1401.0300v52, Bezerra 2019, and
+  Arad-Herzog 1985; general Problem 19.12 for arbitrary non-abelian finite
+  simple groups remains STRICTLY OPEN); and (2) VanDamHaemersSpectralGraphs.lean
+  (#275, Arxiv.«2309.09788».Track12, 0 third-party Lean 4 formalizations of
+  arXiv:2309.09788 or determinedSpectra worldwide, 1,416 total / 1,327 non-empty /
+  1,206 code L, 68,313 B, SHA-256 e849d3d9..., 42 proved declarations [19 public
+  theorems + 23 private lemmas], 0 sorry/admit/native_decide/set_option, 0
+  errors, 0 warnings, strictly within {propext, Classical.choice, Quot.sound};
+  Gate 2 verbatim live open-scoped-Classical rfl check vs main 017f9f77; Rust
+  nanoda_bin v0.4.33 Checked 19,044 declarations with no errors in 0:13.90 wall
+  at 206.52 MiB RSS) + standalone zero-float -O-safe
+  verify_van_dam_haemers_spectral.py (0 AST asserts), certifying isomorphism
+  invariance, exact top-four principal-minor characteristic polynomial
+  coefficients c_{n-1}=0, c_{n-2}=-|E(G)|, c_{n-3}=-2|K_3(G)|, four infinite
+  spectrum-determined families {bot, top, singleEdgeGraph, (singleEdgeGraph)^c},
+  complete small-order resolution for all graphs on n<=4 vertices (Fin 4
+  separated by (|E|, |K_3|, det A)) with exact determinedSpectra counts
+  1,1,2,4,11, Collatz-Sinogowitz Saltire cospectral pair K_{1,4} vs C_4 u K_1 on
+  Fin 5, and exact universal non-DS threshold equivalence (exists G :
+  SimpleGraph (Fin n), not IsDeterminedBySpectrum G) <-> 5<=n (crediting
+  Collatz-Sinogowitz 1957, van Dam-Haemers 2003/2009, Wang-Xu 2006 /
+  arXiv:2108.01888, Koval-Kwan 2024 / arXiv:2309.09788, and transparently
+  crediting general SimpleGraph spectral libraries in TauCeti, formal-papers,
+  CFSG-applications, and OMA arxiv-2108.01888 [R70-F1]; asymptotic van
+  Dam-Haemers conjecture as n->infty remains STRICTLY OPEN). Updated certified
+  totals: 275 standalone Lean 4.33.1 modules (203,021 L, 6,585 proved decls) +
+  120 bundled PR .lean files (163,065 L) = 395 .lean files / 366,086 zero-sorry
+  lines; 119/119 unique live CI-green lefttosolve PRs; 100/100 teorth world
+  records; 5 MIPLIB 2017 closures; and 397,801 cumulative Rust nanoda_bin
+  dual-kernel verified declarations.
   V2.39 ADDS TWO 100% 6-CHANNEL R65+-CLEAN DUAL-KERNEL PURE-KERNEL LEAN 4.33.1
   + RUST NANODA_BIN v0.4.33 TIER-2 STRUCTURAL & INFINITE-FAMILY ADVANCES (+2
   standalone modules #272-#273, +2,627 zero-sorry lines -> 200,621 standalone

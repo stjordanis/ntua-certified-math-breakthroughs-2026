@@ -262,3 +262,14 @@ lean4_modules/48_wave67_arxiv2302_04986_eta_bounded_forests/*.py -text
 lean4_modules/48_wave67_arxiv2302_04986_eta_bounded_forests/*.json -text
 lean4_modules/48_wave67_arxiv2302_04986_eta_bounded_forests/*.txt -text
 lean4_modules/48_wave67_arxiv2302_04986_eta_bounded_forests/*.md -text
+# v2.40 Wave-68 Kourovka Problem 19.12 Conjugacy-Expansive Groups (Kourovka/19_12.lean) & van Dam-Haemers Spectral Graphs (arXiv:2309.09788) pure-kernel Lean 4.33.1 + Rust nanoda_bin modules & receipts
+lean4_modules/49_wave68_kourovka19_12_conjugacy_expansive/*.lean -text
+lean4_modules/49_wave68_kourovka19_12_conjugacy_expansive/*.py -text
+lean4_modules/49_wave68_kourovka19_12_conjugacy_expansive/*.json -text
+lean4_modules/49_wave68_kourovka19_12_conjugacy_expansive/*.txt -text
+lean4_modules/49_wave68_kourovka19_12_conjugacy_expansive/*.md -text
+lean4_modules/50_wave68_arxiv2309_09788_van_dam_haemers/*.lean -text
+lean4_modules/50_wave68_arxiv2309_09788_van_dam_haemers/*.py -text
+lean4_modules/50_wave68_arxiv2309_09788_van_dam_haemers/*.json -text
+lean4_modules/50_wave68_arxiv2309_09788_van_dam_haemers/*.txt -text
+lean4_modules/50_wave68_arxiv2309_09788_van_dam_haemers/*.md -text

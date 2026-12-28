@@ -1,0 +1,37 @@
+'Kourovka.«19.12».Track12.kourovka1912_statement_align' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka.«19.12».Track12.isNormalSet_iff_carrier_subset_of_mem' depends on axioms: [propext, Quot.sound]
+'Kourovka.«19.12».Track12.isNormalSet_mul_carrier' depends on axioms: [propext, Quot.sound]
+'Kourovka.«19.12».Track12.isConjugacyExpansive_of_mulEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka.«19.12».Track12.ncard_compl_mul_carrier_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka.«19.12».Track12.ncard_le_ncard_mul_carrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka.«19.12».Track12.containedClassCount_eq_ncard_of_commGroup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka.«19.12».Track12.isConjugacyExpansive_of_commGroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka.«19.12».Track12.isSimpleGroup_and_conjugacyExpansive_multiplicative_zmod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka.«19.12».Track12.containedClassCount_mul_central' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka.«19.12».Track12.containedClassCount_le_mul_of_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka.«19.12».Track12.containedClassCount_compl_minClass_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka.«19.12».Track12.containedClassCount_compl_singleton_one_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka.«19.12».Track12.two_le_carrier_ncard_of_center_eq_bot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka.«19.12».Track12.leftStabilizer_normal' depends on axioms: [propext]
+'Kourovka.«19.12».Track12.two_le_containedClassCount_one_union_mul_of_isSimpleGroup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka.«19.12».Track12.not_isConjugacyExpansive_of_normal_coset_collapse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka.«19.12».Track12.not_isConjugacyExpansive_perm_fin3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka.«19.12».Track12.not_isConjugacyExpansive_dihedral_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

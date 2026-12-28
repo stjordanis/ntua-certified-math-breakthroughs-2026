@@ -1,0 +1,45 @@
+'Arxiv.«2309.09788».Track12.vanDamHaemersConjecture_statement_align' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Arxiv.«2309.09788».Track12.adjacencyPolynomial_monic_and_natDegree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Arxiv.«2309.09788».Track12.adjacencyPolynomial_eq_of_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2309.09788».Track12.isDeterminedBySpectrum_of_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2309.09788».Track12.adjacencyPolynomial_coeff_sub_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Arxiv.«2309.09788».Track12.adjacencyPolynomial_coeff_sub_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Arxiv.«2309.09788».Track12.edgeFinset_card_eq_of_adjacencyPolynomial_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Arxiv.«2309.09788».Track12.adjacencyPolynomial_coeff_sub_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Arxiv.«2309.09788».Track12.cliqueFinset_three_card_eq_of_adjacencyPolynomial_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Arxiv.«2309.09788».Track12.isDeterminedBySpectrum_bot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2309.09788».Track12.isDeterminedBySpectrum_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2309.09788».Track12.isDeterminedBySpectrum_singleEdge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Arxiv.«2309.09788».Track12.isDeterminedBySpectrum_compl_singleEdge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Arxiv.«2309.09788».Track12.isDeterminedBySpectrum_of_le_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Arxiv.«2309.09788».Track12.isDeterminedBySpectrum_fin_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2309.09788».Track12.determinedSpectra_ncard_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2309.09788».Track12.determinedSpectra_finite_and_four_le_ncard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Arxiv.«2309.09788».Track12.saltire_cospectral_nonisomorphic_fin_five' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Arxiv.«2309.09788».Track12.exists_not_isDeterminedBySpectrum_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
