@@ -240,3 +240,14 @@ lean4_modules/44_wave59_arxiv2511_02892_girth5_gp72_multiterminal/*.py -text
 lean4_modules/44_wave59_arxiv2511_02892_girth5_gp72_multiterminal/*.json -text
 lean4_modules/44_wave59_arxiv2511_02892_girth5_gp72_multiterminal/*.txt -text
 lean4_modules/44_wave59_arxiv2511_02892_girth5_gp72_multiterminal/*.md -text
+# v2.38 Wave-66 Fang-Xia Symmetric-Group Transposition Tiling (arXiv:2506.00360) & Newman-Oler-Graham-Lubachevsky Triangular Disk Packing (arXiv:math/0406252) pure-kernel Lean 4.33.1 + Rust nanoda_bin modules & receipts
+lean4_modules/45_wave66_arxiv2506_00360_tiling_transpositions/*.lean -text
+lean4_modules/45_wave66_arxiv2506_00360_tiling_transpositions/*.py -text
+lean4_modules/45_wave66_arxiv2506_00360_tiling_transpositions/*.json -text
+lean4_modules/45_wave66_arxiv2506_00360_tiling_transpositions/*.txt -text
+lean4_modules/45_wave66_arxiv2506_00360_tiling_transpositions/*.md -text
+lean4_modules/46_wave66_arxiv_math_0406252_triangular_packing/*.lean -text
+lean4_modules/46_wave66_arxiv_math_0406252_triangular_packing/*.py -text
+lean4_modules/46_wave66_arxiv_math_0406252_triangular_packing/*.json -text
+lean4_modules/46_wave66_arxiv_math_0406252_triangular_packing/*.txt -text
+lean4_modules/46_wave66_arxiv_math_0406252_triangular_packing/*.md -text

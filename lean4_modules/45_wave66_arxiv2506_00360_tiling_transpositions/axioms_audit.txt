@@ -1,0 +1,34 @@
+'Arxiv.«2506.00360».Track10.notExistsTilingT_statement_align' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2506.00360».Track10.notExistsTilingTstar_statement_align' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Arxiv.«2506.00360».Track10.isTiling_sum_filter_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2506.00360».Track10.isTiling_card_mul_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2506.00360».Track10.isTiling_ncard_mul_ncard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2506.00360».Track10.card_toFinset_Tstar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2506.00360».Track10.ncard_Tstar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2506.00360».Track10.card_toFinset_T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2506.00360».Track10.ncard_T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2506.00360».Track10.exists_tiling_Tstar_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2506.00360».Track10.not_exists_tiling_T_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2506.00360».Track10.isTiling_Tstar_even_odd_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2506.00360».Track10.isTiling_Tstar_point_equidistribution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Arxiv.«2506.00360».Track10.isTiling_Tstar_dvd_factorial_sub_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Arxiv.«2506.00360».Track10.not_exists_tiling_Tstar_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2506.00360».Track10.not_exists_tiling_Tstar_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2506.00360».Track10.not_exists_tiling_Tstar_of_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2506.00360».Track10.not_exists_tiling_Tstar_infinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2506.00360».Track10.isTiling_T_even_eq_odd_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2506.00360».Track10.isTiling_T_two_mul_card_dvd_factorial_pred' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Arxiv.«2506.00360».Track10.not_exists_tiling_T_of_prime_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2506.00360».Track10.not_exists_tiling_T_four_to_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2506.00360».Track10.not_exists_tiling_T_twelve_to_seventeen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Arxiv.«2506.00360».Track10.not_exists_tiling_T_infinite' depends on axioms: [propext, Classical.choice, Quot.sound]

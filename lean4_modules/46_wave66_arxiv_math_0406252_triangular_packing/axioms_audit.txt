@@ -1,0 +1,16 @@
+'Arxiv.«math.0406252».Track10.triangularPacking_statement_align' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Arxiv.«math.0406252».Track10.IsTriangularPacking.nat_le_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Arxiv.«math.0406252».Track10.triangular_packing_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«math.0406252».Track10.oler_full_rack_le_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«math.0406252».Track10.triangular_packing_sqrt_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«math.0406252».Track10.six_points_disk_exists_dist_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«math.0406252».Track10.triangular_packing_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«math.0406252».Track10.triangular_packing_of_le_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«math.0406252».Track10.exists_full_triangular_rack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«math.0406252».Track10.exists_triangular_packing_sharp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

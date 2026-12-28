@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "Certified Mathematical Breakthroughs Archive (v2.37 — Dual-Kernel Tier-2 Certification of Girth-5 Obstruction GP(7,2), Complete Diamond-Free Order-10 Multiplicity G10a/G10b/G10c, & Multi-Terminal Propagator Algebra on Luzar-Sotak Problems 5.1 & 5.2 arXiv:2511.02892 [1,868 L, 56 proved decls, 5,041 Rust decls; Problems 5.1 & 5.2 remain STRICTLY OPEN]; atop v2.36 Luzar-Sotak G22 [22 <= N], v2.35 Erdos #811 Cliques [Kitamura & Zhang et al.], v2.34 DeVos Rainbow Directed Cycle Disproof [Ponce Ceron & AccelerateHumanity], v2.33 WORLD-FIRST End-to-End Ballantine-Beck-Merca Conjecture 1(ii) arXiv:2408.13346 [All n >= 21] & OEIS A003161/A003162, v2.32 A141057/198a, v2.31 GraphConjecture100 [Kias Henry], v2.30 OEIS A111035 [Q1.20 STRICTLY OPEN], v2.29 Methodology & Skills, v2.28 Research Notes & Jon McBee DOI 10.5281/zenodo.25108867 for Brualdi v2.27 [Minc Problem 14 OPEN]): 119/119 Unique Live CI-Green lefttosolve PRs (111 Merged, 8 Open CI-Green as of census snapshot 2026-12-25T10:30:29Z), 389 Lean 4.33.1 Files / 358,606 Lines (269 Standalone + 120 PR), 322,633 Cumulative Rust nanoda_bin Declarations, 100/100 teorth World Records, 5 MIPLIB 2017 Closures, 11 Papers"
+title: "Certified Mathematical Breakthroughs Archive (v2.38 — Dual-Kernel Tier-2 Structural & Infinite-Family Advances on Fang-Xia Symmetric-Group Transposition Tilings arXiv:2506.00360 & Newman-Oler-Melissen-Graham-Lubachevsky Triangular Disk Packings arXiv:math/0406252 [2,453 L, 70 proved decls / 34 public theorems, +28,504 Rust decls; overarching conjectures remain STRICTLY OPEN]; atop v2.37 Luzar-Sotak GP(7,2) & Order-10 Multiplicity, v2.36 Luzar-Sotak G22 [22 <= N], v2.35 Erdos #811 Cliques [Kitamura & Zhang et al.], v2.34 DeVos Rainbow Directed Cycle Disproof [Ponce Ceron & AccelerateHumanity], v2.33 WORLD-FIRST End-to-End Ballantine-Beck-Merca Conjecture 1(ii) arXiv:2408.13346 [All n >= 21] & OEIS A003161/A003162, v2.32 A141057/198a, v2.31 GraphConjecture100 [Kias Henry], v2.30 OEIS A111035 [Q1.20 STRICTLY OPEN], v2.29 Methodology & Skills, v2.28 Research Notes & Jon McBee DOI 10.5281/zenodo.25108867 for Brualdi v2.27 [Minc Problem 14 OPEN]): 119/119 Unique Live CI-Green lefttosolve PRs (111 Merged, 8 Open CI-Green as of census snapshot 2026-12-25T10:30:29Z), 391 Lean 4.33.1 Files / 361,059 Lines (271 Standalone + 120 PR), 351,137 Cumulative Rust nanoda_bin Declarations, 100/100 teorth World Records, 5 MIPLIB 2017 Closures, 11 Papers"
 message: "If you use these proofs, certificates, Lean 4 modules, verification scripts, or manuscripts, please cite the archive below."
 type: dataset
 authors:
@@ -8,8 +8,8 @@ authors:
     email: "stjordanis@mail.ntua.gr"
     affiliation: "National Technical University of Athens (NTUA)"
     orcid: "https://orcid.org/0000-0002-1217-5591"
-version: "2.37.0"
-date-released: "2026-12-26"
+version: "2.38.0"
+date-released: "2026-12-28"
 doi: "10.5281/zenodo.25161966"
 url: "https://doi.org/10.5281/zenodo.25161966"
 identifiers:
@@ -39,6 +39,14 @@ license:
   - MIT
 keywords:
   - Lean 4
+  - symmetric group tiling by transpositions
+  - Fang-Xia conjecture
+  - arXiv:2506.00360
+  - Schur-Vieta root reflection
+  - triangular disk packing
+  - Oler theorem
+  - planar disk kissing number
+  - arXiv:math/0406252
   - Generalized Petersen graph GP(7,2)
   - girth-5 triangle-free cubic graphs
   - diamond-free graphs
@@ -180,6 +188,49 @@ keywords:
   - LRAT
   - strongly regular graphs
 abstract: >-
+  V2.38 ADDS TWO DUAL-KERNEL PURE-KERNEL LEAN 4.33.1 + RUST NANODA_BIN v0.4.33
+  TIER-2 STRUCTURAL & INFINITE-FAMILY ADVANCES (+2 standalone modules #270-#271,
+  +2,453 zero-sorry lines, +70 proved declarations [34 public theorems + 36
+  private lemmas], +28,504 Rust-checked declarations -> 351,137 cumulative Rust
+  nanoda_bin declarations, crossing 350,000+): (1) TilingTranspositionsObstructions.lean
+  (#270, Arxiv.«2506.00360».Track10, 1,472 total / 1,386 non-empty / 1,265 code
+  L, 69,415 B, SHA-256 64db82d2..., 45 proved declarations [24 public theorems +
+  21 private lemmas], 0 sorry/admit/native_decide/set_option, 0 errors, 0
+  warnings, strictly within {propext, Classical.choice, Quot.sound}; Gate 2
+  verbatim live rfl check vs google-deepmind/formal-conjectures main 017f9f77;
+  Rust nanoda_bin v0.4.33 Checked 9,235 declarations with no errors in 0:03.76
+  wall at 61.68 MiB RSS) + standalone -O-safe verify_tiling_transpositions.py
+  (0 AST asserts), certifying sharp n=3 threshold witness exists_tiling_Tstar_three,
+  signed 1-point stabilizer equidistribution n | (n-2)! and infinite prime family
+  not_exists_tiling_Tstar_of_prime / not_exists_tiling_Tstar_infinite on Tstar n,
+  factor-2 signed divisibility 2*(1 + n*(n-1)/2) | (n-1)! eliminating 4<=n<=10
+  (incl. smooth n=6) and 12<=n<=17 (incl. n=16), and unconditional Schur-Vieta
+  root-reflection infinitude not_exists_tiling_T_infinite (explicitly crediting
+  Fang-Xia arXiv:2506.00360, Rothaus-Thompson 1966, Nomura 1985, companion
+  lefttosolve2/open-math-agents arxiv-2506.00360 reductions by DevinWatson,
+  @bigdegenenergy, @dynamicwebpaige, and Srinivas Kothapalli / @sbkoth, and
+  leanprover/lean-eval FangXiaTiling.lean; both general n>=4 conjectures remain
+  STRICTLY OPEN); and (2) TriangularPackingBounds.lean (#271,
+  Arxiv.«math.0406252».Track10, 100% 5-channel R65-clean with 0 third-party Lean
+  4 formalizations worldwide, 981 total / 930 non-empty / 848 code L, 54,440 B,
+  SHA-256 79474522..., 25 proved declarations [10 public theorems + 15 private
+  lemmas], 0 sorry/admit/native_decide/set_option, 0 errors, 0 warnings,
+  strictly within {propext, Classical.choice, Quot.sound}; Gate 2 verbatim live
+  rfl check vs main 017f9f77; Rust nanoda_bin v0.4.33 Checked 19,269 declarations
+  with no errors in 0:08.41 wall at 121.11 MiB RSS) + standalone zero-float
+  -O-safe verify_triangular_packing.py (0 AST asserts), certifying the
+  m^2-subtriangle barycentric pigeonhole bound IsTriangularPacking.nat_le_side,
+  universal sqrt bound, Oler full-rack optimality for 1<=k<=4, zero-trigonometry
+  6-point planar disk-kissing theorem six_points_disk_exists_dist_le, complete
+  resolution of triangular_packing for 2<=k<=4 including 9-disk k=4, and global
+  hexagonal lattice tightness exists_triangular_packing_sharp for all k>=2
+  (crediting Newman, Oler 1961, Melissen 1993, Graham-Lubachevsky
+  arXiv:math/0406252 2004, and Amore arXiv:2212.12287 2022; general k>=5 remains
+  STRICTLY OPEN). Updated certified totals: 271 standalone Lean 4.33.1 modules
+  (197,994 L, 6,450 proved decls) + 120 bundled PR .lean files (163,065 L) =
+  391 .lean files / 361,059 zero-sorry lines; 119/119 unique live CI-green
+  lefttosolve PRs; 100/100 teorth world records; 5 MIPLIB 2017 closures; and
+  351,137 cumulative Rust nanoda_bin dual-kernel verified declarations.
   V2.37 ADDS A 100% 5-CHANNEL R65-CLEAN DUAL-KERNEL PURE-KERNEL LEAN 4.33.1 +
   RUST NANODA_BIN v0.4.33 TIER-2 CERTIFICATION OF GIRTH-5 OBSTRUCTION GP(7,2),
   COMPLETE DIAMOND-FREE ORDER-10 MULTIPLICITY (G10a/G10b/G10c), AND ARBITRARY-
