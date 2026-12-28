@@ -1,0 +1,30 @@
+'Arxiv.«2302.04986».Track11.etaBoundedOfIsAcyclic_statement_align' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Arxiv.«2302.04986».Track11.eta_eq_zero_of_isEmpty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2302.04986».Track11.eta_pos_of_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2302.04986».Track11.eta_le_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2302.04986».Track11.eta_le_card_sub_indepNum_add_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2302.04986».Track11.isHittingSet_closedNeighborhood' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2302.04986».Track11.eta_le_degree_add_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2302.04986».Track11.eta_le_minDegree_add_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2302.04986».Track11.eta_le_cliqueNum_of_clique_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2302.04986».Track11.isEtaBoundedBy_of_isIndContained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2302.04986».Track11.erdos_szekeres_subset_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2302.04986».Track11.eta_bounded_edgeless' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2302.04986».Track11.eta_bounded_starGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2302.04986».Track11.pathFour_isAcyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2302.04986».Track11.seinsche_cograph_bipartition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2302.04986».Track11.seinsche_disconnected_or_compl_disconnected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Arxiv.«2302.04986».Track11.exists_clique_cover_of_pathFour_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Arxiv.«2302.04986».Track11.eta_le_cliqueNum_of_pathFour_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Arxiv.«2302.04986».Track11.eta_bounded_pathFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2302.04986».Track11.exists_pathFour_free_eta_eq_cliqueNum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

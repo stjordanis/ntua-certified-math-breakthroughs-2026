@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "Certified Mathematical Breakthroughs Archive (v2.38 — Dual-Kernel Tier-2 Structural & Infinite-Family Advances on Fang-Xia Symmetric-Group Transposition Tilings arXiv:2506.00360 & Newman-Oler-Melissen-Graham-Lubachevsky Triangular Disk Packings arXiv:math/0406252 [2,453 L, 70 proved decls / 34 public theorems, +28,504 Rust decls; overarching conjectures remain STRICTLY OPEN]; atop v2.37 Luzar-Sotak GP(7,2) & Order-10 Multiplicity, v2.36 Luzar-Sotak G22 [22 <= N], v2.35 Erdos #811 Cliques [Kitamura & Zhang et al.], v2.34 DeVos Rainbow Directed Cycle Disproof [Ponce Ceron & AccelerateHumanity], v2.33 WORLD-FIRST End-to-End Ballantine-Beck-Merca Conjecture 1(ii) arXiv:2408.13346 [All n >= 21] & OEIS A003161/A003162, v2.32 A141057/198a, v2.31 GraphConjecture100 [Kias Henry], v2.30 OEIS A111035 [Q1.20 STRICTLY OPEN], v2.29 Methodology & Skills, v2.28 Research Notes & Jon McBee DOI 10.5281/zenodo.25108867 for Brualdi v2.27 [Minc Problem 14 OPEN]): 119/119 Unique Live CI-Green lefttosolve PRs (111 Merged, 8 Open CI-Green as of census snapshot 2026-12-25T10:30:29Z), 391 Lean 4.33.1 Files / 361,059 Lines (271 Standalone + 120 PR), 351,137 Cumulative Rust nanoda_bin Declarations, 100/100 teorth World Records, 5 MIPLIB 2017 Closures, 11 Papers"
+title: "Certified Mathematical Breakthroughs Archive (v2.39 — 100% 6-Channel-Clean Dual-Kernel Tier-2 Structural & Infinite-Family Advances on Ryser-Woodall Combinatorial Designs arXiv:1907.12482 & Hajebi-Li-Spirkl Forest Eta-Boundedness arXiv:2302.04986 [2,627 L, 62 proved decls / 38 public theorems, +17,609 Rust decls; overarching conjectures remain STRICTLY OPEN]; atop v2.38 Fang-Xia Transposition Tilings & Triangular Disk Packings, v2.37 Luzar-Sotak GP(7,2) & Order-10 Multiplicity, v2.36 Luzar-Sotak G22 [22 <= N], v2.35 Erdos #811 Cliques [Kitamura & Zhang et al.], v2.34 DeVos Rainbow Directed Cycle Disproof [Ponce Ceron & AccelerateHumanity], v2.33 WORLD-FIRST End-to-End Ballantine-Beck-Merca Conjecture 1(ii) arXiv:2408.13346 [All n >= 21] & OEIS A003161/A003162, v2.32 A141057/198a, v2.31 GraphConjecture100 [Kias Henry], v2.30 OEIS A111035 [Q1.20 STRICTLY OPEN], v2.29 Methodology & Skills, v2.28 Research Notes & Jon McBee DOI 10.5281/zenodo.25108867 for Brualdi v2.27 [Minc Problem 14 OPEN]): 119/119 Unique Live CI-Green lefttosolve PRs (111 Merged, 8 Open CI-Green as of census snapshot 2026-12-25T10:30:29Z), 393 Lean 4.33.1 Files / 363,686 Lines (273 Standalone [200,621 L] + 120 PR), 368,746 Cumulative Rust nanoda_bin Declarations, 100/100 teorth World Records, 5 MIPLIB 2017 Closures, 11 Papers"
 message: "If you use these proofs, certificates, Lean 4 modules, verification scripts, or manuscripts, please cite the archive below."
 type: dataset
 authors:
@@ -8,7 +8,7 @@ authors:
     email: "stjordanis@mail.ntua.gr"
     affiliation: "National Technical University of Athens (NTUA)"
     orcid: "https://orcid.org/0000-0002-1217-5591"
-version: "2.38.0"
+version: "2.39.0"
 date-released: "2026-12-28"
 doi: "10.5281/zenodo.25161966"
 url: "https://doi.org/10.5281/zenodo.25161966"
@@ -39,6 +39,16 @@ license:
   - MIT
 keywords:
   - Lean 4
+  - Ryser-Woodall design conjecture
+  - lambda-designs
+  - Woodall two-replication theorem
+  - Bridges-Kramer theorem
+  - arXiv:1907.12482
+  - hitting maximum stable sets
+  - eta-boundedness
+  - Gyarfas-Sumner programme
+  - Seinsche cograph theorem
+  - arXiv:2302.04986
   - symmetric group tiling by transpositions
   - Fang-Xia conjecture
   - arXiv:2506.00360
@@ -188,6 +198,49 @@ keywords:
   - LRAT
   - strongly regular graphs
 abstract: >-
+  V2.39 ADDS TWO 100% 6-CHANNEL R65+-CLEAN DUAL-KERNEL PURE-KERNEL LEAN 4.33.1
+  + RUST NANODA_BIN v0.4.33 TIER-2 STRUCTURAL & INFINITE-FAMILY ADVANCES (+2
+  standalone modules #272-#273, +2,627 zero-sorry lines -> 200,621 standalone
+  Lean lines [crossing 200,000+], +62 proved declarations [38 public theorems +
+  24 private lemmas], +17,609 Rust-checked declarations -> 368,746 cumulative
+  Rust nanoda_bin declarations): (1) RyserDesignTheory.lean (#272,
+  Arxiv.«1907.12482».Track11, 0 third-party Lean 4 formalizations worldwide,
+  1,460 total / 1,394 non-empty / 1,270 code L, 74,919 B, SHA-256 c92abd08...,
+  29 proved declarations [18 public theorems + 11 private lemmas], 0
+  sorry/admit/native_decide/set_option, 0 errors, 0 warnings, strictly within
+  {propext, Classical.choice, Quot.sound}; Gate 2 verbatim live rfl check vs
+  google-deepmind/formal-conjectures main 017f9f77; Rust nanoda_bin v0.4.33
+  Checked 9,627 declarations with no errors in 0:03.78 wall at 51.55 MiB RSS) +
+  standalone zero-float -O-safe verify_ryser_design_theory.py (0 AST asserts),
+  certifying complementAt_involutive, the symmetric-design complementation
+  dichotomy & converse of Ryser-Woodall, sharp v>=4 threshold, Type-1 off-block
+  2*lam characterization, Sherman-Morrison incidence invertibility over Q, the
+  full Ryser (1968) - Woodall (1970) two-replication-number theorem r_1+r_2=v+1
+  with unit cross-class harmonic sum, Bridges-Kramer near-uniform theorem,
+  de Bruijn-Erdos lam=1 resolution, and infinite near-pencil family for all
+  v>=4 (crediting de Bruijn-Erdos 1948, Ryser 1968, Woodall 1970, Bridges-Kramer
+  1970, Bridges 1970, Kramer 1969/1974, and Parulekar-Sane arXiv:1907.12482
+  2020; general (v, lam) remains STRICTLY OPEN); and (2) EtaBoundedForests.lean
+  (#273, Arxiv.«2302.04986».Track11, 0 third-party Lean 4 formalizations of
+  arXiv:2302.04986 worldwide, 1,167 total / 1,108 non-empty / 1,007 code L,
+  61,337 B, SHA-256 ad05a1b7..., 33 proved declarations [20 public theorems +
+  13 private lemmas], 0 sorry/admit/native_decide/set_option, 0 errors, 0
+  warnings, strictly within {propext, Classical.choice, Quot.sound}; Gate 2
+  live variable-elaborated rfl check vs main 017f9f77 [R69-F1]; Rust nanoda_bin
+  v0.4.33 Checked 7,982 declarations with no errors in 0:02.45 wall at 54.07
+  MiB RSS) + standalone -O-safe verify_eta_bounded_forests.py (0 AST asserts),
+  certifying closed-neighborhood hitting theorem eta(G)<=delta(G)+1, clique-cover
+  perfection bound, pure-kernel Erdos-Szekeres subset bound resolving all
+  edgeless forests and all star forests K_{1,t}, Seinsche's 1974 cograph
+  bipartition & connectivity dichotomy, cograph perfection, sharp linear P_4
+  bound eta(G)<=omega(G), and global tightness eta(K_k)=omega(K_k)=k for all k
+  (crediting Erdos-Szekeres 1935, Seinsche 1974, and Hajebi-Li-Spirkl
+  arXiv:2302.04986 2023/2024; general forest conjecture remains STRICTLY OPEN).
+  Updated certified totals: 273 standalone Lean 4.33.1 modules (200,621 L, 6,512
+  proved decls) + 120 bundled PR .lean files (163,065 L) = 393 .lean files /
+  363,686 zero-sorry lines; 119/119 unique live CI-green lefttosolve PRs;
+  100/100 teorth world records; 5 MIPLIB 2017 closures; and 368,746 cumulative
+  Rust nanoda_bin dual-kernel verified declarations.
   V2.38 ADDS TWO DUAL-KERNEL PURE-KERNEL LEAN 4.33.1 + RUST NANODA_BIN v0.4.33
   TIER-2 STRUCTURAL & INFINITE-FAMILY ADVANCES (+2 standalone modules #270-#271,
   +2,453 zero-sorry lines, +70 proved declarations [34 public theorems + 36

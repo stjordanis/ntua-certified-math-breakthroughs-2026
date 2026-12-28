@@ -1,0 +1,34 @@
+'Arxiv.«1907.12482».Track11.everyRyserDesignTypeOne_statement_align' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Arxiv.«1907.12482».Track11.complementAt_involutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«1907.12482».Track11.isSymmetricDesign_three_le_v' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«1907.12482».Track11.isSymmetricDesign_complementAt_of_two_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Arxiv.«1907.12482».Track11.isRyserDesign_complementAt_of_ne_two_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Arxiv.«1907.12482».Track11.isRyserDesign_complementAt_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«1907.12482».Track11.ryser_block_card_lt_v' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«1907.12482».Track11.ryser_four_le_v' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«1907.12482».Track11.not_exists_ryser_design_le_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«1907.12482».Track11.isTypeOne_iff_exists_off_block_card_two_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Arxiv.«1907.12482».Track11.ryser_incidence_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«1907.12482».Track11.ryser_woodall_point_identities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«1907.12482».Track11.ryser_woodall_distinct_points_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Arxiv.«1907.12482».Track11.ryser_woodall_two_replications' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«1907.12482».Track11.ryser_cross_class_harmonic_sum_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Arxiv.«1907.12482».Track11.every_ryser_design_type_one_of_near_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Arxiv.«1907.12482».Track11.every_ryser_design_type_one_of_lam_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Arxiv.«1907.12482».Track11.exists_ryser_design_lam_one' depends on axioms: [propext, Classical.choice, Quot.sound]

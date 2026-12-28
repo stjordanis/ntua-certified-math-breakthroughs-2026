@@ -251,3 +251,14 @@ lean4_modules/46_wave66_arxiv_math_0406252_triangular_packing/*.py -text
 lean4_modules/46_wave66_arxiv_math_0406252_triangular_packing/*.json -text
 lean4_modules/46_wave66_arxiv_math_0406252_triangular_packing/*.txt -text
 lean4_modules/46_wave66_arxiv_math_0406252_triangular_packing/*.md -text
+# v2.39 Wave-67 Ryser-Woodall Design Theory (arXiv:1907.12482) & Hajebi-Li-Spirkl Forest Eta-Boundedness (arXiv:2302.04986) pure-kernel Lean 4.33.1 + Rust nanoda_bin modules & receipts
+lean4_modules/47_wave67_arxiv1907_12482_ryser_design/*.lean -text
+lean4_modules/47_wave67_arxiv1907_12482_ryser_design/*.py -text
+lean4_modules/47_wave67_arxiv1907_12482_ryser_design/*.json -text
+lean4_modules/47_wave67_arxiv1907_12482_ryser_design/*.txt -text
+lean4_modules/47_wave67_arxiv1907_12482_ryser_design/*.md -text
+lean4_modules/48_wave67_arxiv2302_04986_eta_bounded_forests/*.lean -text
+lean4_modules/48_wave67_arxiv2302_04986_eta_bounded_forests/*.py -text
+lean4_modules/48_wave67_arxiv2302_04986_eta_bounded_forests/*.json -text
+lean4_modules/48_wave67_arxiv2302_04986_eta_bounded_forests/*.txt -text
+lean4_modules/48_wave67_arxiv2302_04986_eta_bounded_forests/*.md -text
