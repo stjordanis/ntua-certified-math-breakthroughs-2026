@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "Certified Mathematical Breakthroughs Archive (v2.40 — Dual-Kernel Tier-2 Structural & Infinite-Family Advances on Kourovka Problem 19.12 Conjugacy-Expansive Groups & van Dam-Haemers Spectral Graphs arXiv:2309.09788 [2,400 L, 73 proved decls / 38 public theorems, +29,055 Rust decls; overarching conjectures remain STRICTLY OPEN]; atop v2.39 Ryser-Woodall Combinatorial Designs & Hajebi-Li-Spirkl Forest Eta-Boundedness, v2.38 Fang-Xia Transposition Tilings & Triangular Disk Packings, v2.37 Luzar-Sotak GP(7,2) & Order-10 Multiplicity, v2.36 Luzar-Sotak G22 [22 <= N], v2.35 Erdos #811 Cliques [Kitamura & Zhang et al.], v2.34 DeVos Rainbow Directed Cycle Disproof [Ponce Ceron & AccelerateHumanity], v2.33 WORLD-FIRST End-to-End Ballantine-Beck-Merca Conjecture 1(ii) arXiv:2408.13346 [All n >= 21] & OEIS A003161/A003162, v2.32 A141057/198a, v2.31 GraphConjecture100 [Kias Henry], v2.30 OEIS A111035 [Q1.20 STRICTLY OPEN], v2.29 Methodology & Skills, v2.28 Research Notes & Jon McBee DOI 10.5281/zenodo.25108867 for Brualdi v2.27 [Minc Problem 14 OPEN]): 119/119 Unique Live CI-Green lefttosolve PRs (111 Merged, 8 Open CI-Green as of census snapshot 2026-12-25T10:30:29Z), 395 Lean 4.33.1 Files / 366,086 Lines (275 Standalone [203,021 L] + 120 PR), 397,801 Cumulative Rust nanoda_bin Declarations, 100/100 teorth World Records, 5 MIPLIB 2017 Closures, 11 Papers"
+title: "Certified Mathematical Breakthroughs Archive (v2.41 — 100% 6-Channel-Clean Dual-Kernel Tier-2 Structural & Infinite-Family Advances on Kourovka Problem 20.12 Unique n-Product Groups & Kourovka Problem 21.114 Weakly Ab-Maximal Groups [2,694 L, 72 proved decls / 47 public theorems, +27,047 Rust decls; overarching conjectures remain STRICTLY OPEN]; atop v2.40 Kourovka Problem 19.12 Conjugacy-Expansive Groups & van Dam-Haemers Spectral Graphs, v2.39 Ryser-Woodall Combinatorial Designs & Hajebi-Li-Spirkl Forest Eta-Boundedness, v2.38 Fang-Xia Transposition Tilings & Triangular Disk Packings, v2.37 Luzar-Sotak GP(7,2) & Order-10 Multiplicity, v2.36 Luzar-Sotak G22 [22 <= N], v2.35 Erdos #811 Cliques [Kitamura & Zhang et al.], v2.34 DeVos Rainbow Directed Cycle Disproof [Ponce Ceron & AccelerateHumanity], v2.33 WORLD-FIRST End-to-End Ballantine-Beck-Merca Conjecture 1(ii) arXiv:2408.13346 [All n >= 21] & OEIS A003161/A003162, v2.32 A141057/198a, v2.31 GraphConjecture100 [Kias Henry], v2.30 OEIS A111035 [Q1.20 STRICTLY OPEN], v2.29 Methodology & Skills, v2.28 Research Notes & Jon McBee DOI 10.5281/zenodo.25108867 for Brualdi v2.27 [Minc Problem 14 OPEN]): 119/119 Unique Live CI-Green lefttosolve PRs (111 Merged, 8 Open CI-Green as of census snapshot 2026-12-25T10:30:29Z), 397 Lean 4.33.1 Files / 368,780 Lines (277 Standalone [205,715 L] + 120 PR), 424,848 Cumulative Rust nanoda_bin Declarations, 100/100 teorth World Records, 5 MIPLIB 2017 Closures, 11 Papers"
 message: "If you use these proofs, certificates, Lean 4 modules, verification scripts, or manuscripts, please cite the archive below."
 type: dataset
 authors:
@@ -8,8 +8,8 @@ authors:
     email: "stjordanis@mail.ntua.gr"
     affiliation: "National Technical University of Athens (NTUA)"
     orcid: "https://orcid.org/0000-0002-1217-5591"
-version: "2.40.0"
-date-released: "2026-12-28"
+version: "2.41.0"
+date-released: "2026-12-29"
 doi: "10.5281/zenodo.25161966"
 url: "https://doi.org/10.5281/zenodo.25161966"
 identifiers:
@@ -39,6 +39,18 @@ license:
   - MIT
 keywords:
   - Lean 4
+  - Kourovka Problem 20.12
+  - unique product groups
+  - two-unique-products property
+  - Strojnowski theorem
+  - Kaplansky unit conjecture
+  - Kaplansky zero-divisor conjecture
+  - left-orderable groups
+  - Heisenberg group
+  - Kourovka Problem 21.114
+  - weakly ab-maximal groups
+  - derived length
+  - finite p-groups
   - Kourovka Problem 19.12
   - conjugacy-expansive groups
   - products of conjugacy classes
@@ -207,6 +219,58 @@ keywords:
   - LRAT
   - strongly regular graphs
 abstract: >-
+  V2.41 ADDS TWO 100% 6-CHANNEL R65+-CLEAN DUAL-KERNEL PURE-KERNEL LEAN 4.33.1 +
+  RUST NANODA_BIN v0.4.33 TIER-2 STRUCTURAL & INFINITE-FAMILY ADVANCES (+2
+  standalone modules #276-#277, +2,694 zero-sorry lines -> 205,715 standalone
+  Lean lines, +72 proved declarations [47 public theorems + 25 private lemmas],
+  +27,047 Rust-checked declarations -> 424,848 cumulative Rust nanoda_bin
+  declarations, crossing 400,000+): (1) UniqueNProductGroups.lean (#276,
+  Kourovka.«20.12».Track13, 100% 6-channel R65+-clean with 0 third-party Lean 4
+  formalizations worldwide, 1,254 total / 1,189 non-empty / 1,091 code L,
+  59,127 B, SHA-256 795b407e..., 38 proved declarations [25 public theorems +
+  13 private lemmas], 0 sorry/admit/native_decide/set_option, 0 errors, 0
+  warnings, strictly within {propext, Classical.choice, Quot.sound}; verbatim
+  live rfl check vs google-deepmind/formal-conjectures main d6154d8a; Rust
+  nanoda_bin v0.4.33 Checked 8,195 declarations with no errors in 3.01 s at
+  42.09 MiB RSS) + standalone zero-float -O-safe verify_unique_n_product_groups.py
+  (0 AST asserts), certifying universal downward monotonicity HasUniqueNProd n G
+  -> HasUniqueNProd 2 G (n >= 2), embedding/isomorphism/opposite/finitely-
+  generated subgroup closure, exact short-exact-sequence extension closure via
+  suffix-product conjugation and arbitrary direct product closure, universal
+  torsion obstruction & complete finite-group resolution, complete left-orderable
+  & right-orderable resolution + free abelian groups & non-abelian integer
+  Heisenberg group H_3(Z), Strojnowski's 1980 two-unique-products (t.u.p.)
+  theorem, and Kaplansky's Zero-Divisor & Unit Conjectures for MonoidAlgebra R G
+  over every domain R (crediting Bergman Kourovka Problem 20.12
+  arXiv:1401.0300v52, Strojnowski 1980, Passman 1977, and Gardam 2021; general
+  Problem 20.12 equivalence u.-n-p. <-> u.-2-p. remains STRICTLY OPEN); and (2)
+  WeaklyAbMaximalGroups.lean (#277, Kourovka.«21.114».Track13, 100% 6-channel
+  R65+-clean with 0 third-party Lean 4 formalizations worldwide, 1,440 total /
+  1,380 non-empty / 1,287 code L, 67,702 B, SHA-256 5a02a00f..., 34 proved
+  declarations [22 public theorems + 12 private lemmas], 0
+  sorry/admit/native_decide/set_option, 0 errors, 0 warnings, strictly within
+  {propext, Classical.choice, Quot.sound}; verbatim live rfl check vs main
+  d6154d8a with transparent Mathlib v4.33.1 _root_.derivedSeries namespace
+  disclosure; Rust nanoda_bin v0.4.33 Checked 18,852 declarations with no errors
+  in 11.41 s at 105.89 MiB RSS) + standalone zero-float -O-safe
+  verify_weakly_ab_maximal_groups.py (0 AST asserts), certifying abelianization
+  identity & isomorphism invariance, commutative resolution & universal
+  element-order / abelian-subgroup obstructions, complete perfect & finite
+  simple group classification, quotient closure modulo K <= [G, G] & exact
+  coprime direct product equivalence, finite p-group bound p^2 <= [G : G'] &
+  unconditional [G : G'] <= 3 rigidity via Sylow 2-subgroups & Cayley regular
+  permutation sign homomorphism, minimal-prime-commutator criterion, infinite
+  prime HeisenbergMod p family (order p^3, derived length 2), sharp D_8
+  certification & universal lower bound 2 <= N, and complete classifications of
+  all finite dihedral (n in {1, 2, 4}), symmetric (n <= 2), and alternating
+  (n <= 3) groups (crediting Sabatini Kourovka Problem 21.114 arXiv:1401.0300v52
+  and Lisi-Sabatini J. Group Theory 27, 2024; general Problem 21.114 uniform
+  derived-length bound N remains STRICTLY OPEN). Updated certified totals: 277
+  standalone Lean 4.33.1 modules (205,715 L, 6,657 proved decls) + 120 bundled
+  PR .lean files (163,065 L) = 397 .lean files / 368,780 zero-sorry lines;
+  119/119 unique live CI-green lefttosolve PRs; 100/100 teorth world records;
+  5 MIPLIB 2017 closures; and 424,848 cumulative Rust nanoda_bin dual-kernel
+  verified declarations.
   V2.40 ADDS TWO DUAL-KERNEL PURE-KERNEL LEAN 4.33.1 + RUST NANODA_BIN v0.4.33
   TIER-2 STRUCTURAL & INFINITE-FAMILY ADVANCES (+2 standalone modules #274-#275,
   +2,400 zero-sorry lines -> 203,021 standalone Lean lines, +73 proved

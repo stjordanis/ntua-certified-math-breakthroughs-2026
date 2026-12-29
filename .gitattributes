@@ -273,3 +273,14 @@ lean4_modules/50_wave68_arxiv2309_09788_van_dam_haemers/*.py -text
 lean4_modules/50_wave68_arxiv2309_09788_van_dam_haemers/*.json -text
 lean4_modules/50_wave68_arxiv2309_09788_van_dam_haemers/*.txt -text
 lean4_modules/50_wave68_arxiv2309_09788_van_dam_haemers/*.md -text
+# v2.41 Wave-72G Kourovka Problem 20.12 Unique n-Product Groups (Kourovka/20_12.lean) & Kourovka Problem 21.114 Weakly Ab-Maximal Groups (Kourovka/21_114.lean) pure-kernel Lean 4.33.1 + Rust nanoda_bin modules & receipts
+lean4_modules/51_wave72_kourovka20_12_unique_n_product/*.lean -text
+lean4_modules/51_wave72_kourovka20_12_unique_n_product/*.py -text
+lean4_modules/51_wave72_kourovka20_12_unique_n_product/*.json -text
+lean4_modules/51_wave72_kourovka20_12_unique_n_product/*.txt -text
+lean4_modules/51_wave72_kourovka20_12_unique_n_product/*.md -text
+lean4_modules/52_wave72_kourovka21_114_weakly_ab_maximal/*.lean -text
+lean4_modules/52_wave72_kourovka21_114_weakly_ab_maximal/*.py -text
+lean4_modules/52_wave72_kourovka21_114_weakly_ab_maximal/*.json -text
+lean4_modules/52_wave72_kourovka21_114_weakly_ab_maximal/*.txt -text
+lean4_modules/52_wave72_kourovka21_114_weakly_ab_maximal/*.md -text

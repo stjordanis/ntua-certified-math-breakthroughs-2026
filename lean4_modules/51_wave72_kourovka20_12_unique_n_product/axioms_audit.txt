@@ -1,0 +1,37 @@
+'Kourovka.«20.12».Track13.kourovka2012_statement_align' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka.«20.12».Track13.hasUniqueNProd_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka.«20.12».Track13.hasUniqueNProd_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka.«20.12».Track13.hasUniqueNProd_two_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka.«20.12».Track13.hasUniqueNProd_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka.«20.12».Track13.hasUniqueNProd_two_of_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka.«20.12».Track13.hasUniqueNProd_of_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka.«20.12».Track13.hasUniqueNProd_of_mulEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka.«20.12».Track13.hasUniqueNProd_mulOpposite_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka.«20.12».Track13.hasUniqueNProd_iff_forall_fg_subgroup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka.«20.12».Track13.hasUniqueNProd_of_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka.«20.12».Track13.hasUniqueNProd_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka.«20.12».Track13.hasUniqueNProd_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka.«20.12».Track13.isOfFinOrder_eq_one_of_hasUniqueNProd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka.«20.12».Track13.hasUniqueNProd_iff_subsingleton_of_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka.«20.12».Track13.kourovka2012_of_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka.«20.12».Track13.hasUniqueNProd_of_leftOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka.«20.12».Track13.hasUniqueNProd_of_rightOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka.«20.12».Track13.kourovka2012_of_leftOrderable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka.«20.12».Track13.hasUniqueNProd_multiplicative_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka.«20.12».Track13.hasUniqueNProd_freeAbelian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka.«20.12».Track13.hasUniqueNProd_heisenbergInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka.«20.12».Track13.two_unique_prods_of_hasUniqueNProd_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka.«20.12».Track13.monoidAlgebra_noZeroDivisors_of_hasUniqueNProd_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka.«20.12».Track13.monoidAlgebra_isUnit_iff_of_hasUniqueNProd_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
