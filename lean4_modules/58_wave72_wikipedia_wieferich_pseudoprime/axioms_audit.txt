@@ -1,0 +1,50 @@
+'WieferichPseudoprime.Track16.wieferich_pseudoprime_statement_align' depends on axioms: [propext]
+'WieferichPseudoprime.Track16.odd_of_isWieferichNumber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WieferichPseudoprime.Track16.fermat_pseudoprime_of_isWieferichNumber' depends on axioms: [propext, Quot.sound]
+'WieferichPseudoprime.Track16.orderOf_two_zmod_prime_pow_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WieferichPseudoprime.Track16.prime_pow_two_mul_dvd_two_pow_orderOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WieferichPseudoprime.Track16.prime_pow_two_mul_dvd_two_pow_sub_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WieferichPseudoprime.Track16.prime_factor_is_wieferich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WieferichPseudoprime.Track16.quartic_wieferich_of_sq_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WieferichPseudoprime.Track16.not_isWieferichNumber_of_dvd_two_pow_sub_one_val' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WieferichPseudoprime.Track16.not_isWieferichNumber_mersenne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WieferichPseudoprime.Track16.not_isWieferichNumber_two_pow_add_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WieferichPseudoprime.Track16.not_isWieferichNumber_fermat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WieferichPseudoprime.Track16.not_isWieferichNumber_wagstaff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WieferichPseudoprime.Track16.isWieferichNumber_mul_iff_of_wieferich_primes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WieferichPseudoprime.Track16.wieferich_1093' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WieferichPseudoprime.Track16.wieferich_3511' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WieferichPseudoprime.Track16.not_cube_wieferich_1093' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WieferichPseudoprime.Track16.not_cube_wieferich_3511' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WieferichPseudoprime.Track16.not_isWieferichNumber_1093_mul_3511' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WieferichPseudoprime.Track16.not_isCompositeWieferichPseudoprime_of_primeFactors_subset_known' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WieferichPseudoprime.Track16.wieferich_primes_le_ten_thousand' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WieferichPseudoprime.Track16.not_isWieferichNumber_of_prime_dvd_le_ten_thousand' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WieferichPseudoprime.Track16.no_composite_wieferich_pseudoprime_le_10930000' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WieferichPseudoprime.Track16.no_composite_wieferich_pseudoprime_le_ten_million' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WieferichPseudoprime.Track16.eliminatedResidue2310_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WieferichPseudoprime.Track16.not_isWieferichNumber_of_mod_2310' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

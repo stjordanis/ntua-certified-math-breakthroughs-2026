@@ -306,3 +306,14 @@ lean4_modules/56_wave72_lihwang_permanent_convexity/*.py -text
 lean4_modules/56_wave72_lihwang_permanent_convexity/*.json -text
 lean4_modules/56_wave72_lihwang_permanent_convexity/*.txt -text
 lean4_modules/56_wave72_lihwang_permanent_convexity/*.md -text
+# v2.44 Wave-72Q Happy Bases (Wikipedia/HappyBase.lean) & Composite Wieferich Pseudoprimes (Wikipedia/WieferichPseudoprime.lean) pure-kernel Lean 4.33.1 + Rust nanoda_bin modules & receipts
+lean4_modules/57_wave72_wikipedia_happy_base/*.lean -text
+lean4_modules/57_wave72_wikipedia_happy_base/*.py -text
+lean4_modules/57_wave72_wikipedia_happy_base/*.json -text
+lean4_modules/57_wave72_wikipedia_happy_base/*.txt -text
+lean4_modules/57_wave72_wikipedia_happy_base/*.md -text
+lean4_modules/58_wave72_wikipedia_wieferich_pseudoprime/*.lean -text
+lean4_modules/58_wave72_wikipedia_wieferich_pseudoprime/*.py -text
+lean4_modules/58_wave72_wikipedia_wieferich_pseudoprime/*.json -text
+lean4_modules/58_wave72_wikipedia_wieferich_pseudoprime/*.txt -text
+lean4_modules/58_wave72_wikipedia_wieferich_pseudoprime/*.md -text

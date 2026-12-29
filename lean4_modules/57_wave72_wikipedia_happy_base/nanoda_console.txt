@@ -1,0 +1,8 @@
+Checked 21575 declarations with no typechecker errors, 1 pretty printer errors: [
+    "Unable to print axioms",
+]
+[ru_maxrss_kb=414816]
+[wall_seconds=18.369]
+[exit_status=0]
+[unpermitted_axiom_hard_error=true]
+[permitted_axioms=propext,Classical.choice,Quot.sound]

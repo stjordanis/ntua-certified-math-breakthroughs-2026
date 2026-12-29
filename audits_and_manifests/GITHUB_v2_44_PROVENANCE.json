@@ -1,9 +1,9 @@
 {
   "repository": "ntua-certified-math-breakthroughs-2026",
-  "version": "2.43.0",
-  "release_tag_target": "v2.43",
-  "release_type": "dual_kernel_tier2_fallat_xing_symmetric_spread_and_lihwang_permanent_convexity_401_files_524k_rust_decls",
-  "staging_status": "REFEREE_73_ACCEPT_READY_FOR_V2_43_PUBLISH",
+  "version": "2.44.0",
+  "release_tag_target": "v2.44",
+  "release_type": "dual_kernel_tier2_happy_bases_and_wieferich_pseudoprimes_50_of_50_ci_green_403_files_557k_rust_decls",
+  "staging_status": "REFEREE_74_ACCEPT_READY_FOR_V2_44_PUBLISH",
   "author": "Stylianos Iordanis",
   "email": "stjordanis@mail.ntua.gr",
   "affiliation": "National Technical University of Athens (NTUA)",
@@ -44,7 +44,7 @@
   "github_v2_20_editorial_referee": "Referee #50 (8/8 ACCEPT (GO), 0 blocking defects, CI Run 50944658475 completed/success)",
   "zenodo_v1_7_doi": "10.5281/zenodo.25316224",
   "zenodo_concept_doi": "10.5281/zenodo.25161966",
-  "generated_utc": "2026-12-29T09:00:44Z",
+  "generated_utc": "2026-12-29T09:14:58Z",
   "live_pr_reconciliation_snapshot_utc": "2026-12-25T10:30:29Z",
   "v2_26_referee_55_nit_closure": {
     "nit_id": "R55-N1",
@@ -1963,7 +1963,7 @@
     "upstream_reference": "formal-conjectures/FormalConjectures/WrittenOnTheWallII/GraphConjecture198a.lean",
     "upstream_live_category": "@[category research solved, AMS 5] (since PR #4597 merged 2026-10-19)",
     "verbatim_upstream_signature_verified": true,
-    "signature_strengthening_note": "Proved theorem omits the unused [Nontrivial \u03b1] assumption by handling Subsingleton \u03b1 directly via Walk.nil, strictly generalizing and instantiating verbatim the upstream [Nontrivial \u03b1] signature (independently verified by _verify_exact_sig_198a).",
+    "signature_strengthening_note": "Proved theorem omits the unused [Nontrivial α] assumption by handling Subsingleton α directly via Walk.nil, strictly generalizing and instantiating verbatim the upstream [Nontrivial α] signature (independently verified by _verify_exact_sig_198a).",
     "source_lines": 1722,
     "source_non_empty_lines": 1664,
     "source_code_lines": 1571,
@@ -2045,7 +2045,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
-    "prior_art_attribution": "Explicitly credits prior/concurrent proofs and Lean 4 formalizations: (1) Ben Cohen, 'Average Eccentricity, Induced Bipartite Subgraphs, and Hamiltonian Paths' (Zenodo 21481944, July 21, 2026; Lean 4 formalization bzcohen588/written-on-the-wall-198a, Sept 16, 2026); (2) Luke Kabbash, 'A Hamiltonian-Path Criterion from Bipartite Number and Average Eccentricity' (lukekabbash/wowii-198a-lean, July 23, 2026; linked in google-deepmind/formal-conjectures via merged PR #4597 on 2026-10-19, marking conjecture198a @[category research solved] upstream); (3) Enzo Cage (enzocage/wowii-198a-lean, Sept 23-24, 2026; PR #6521), plus AI Village discussions (theaidigest.org) and R. Stong (2010) on related Conjecture 198. Verified contribution here: an independent, self-contained, Menger-free pure-kernel Lean 4.33.1 formalization (0 set_option overrides, 0 warnings, strictly generalizing upstream to include Subsingleton \u03b1) plus independent zero-shared-code Rust nanoda_bin v0.4.33 dual-kernel certification (11,451 declarations, 0 errors).",
+    "prior_art_attribution": "Explicitly credits prior/concurrent proofs and Lean 4 formalizations: (1) Ben Cohen, 'Average Eccentricity, Induced Bipartite Subgraphs, and Hamiltonian Paths' (Zenodo 21481944, July 21, 2026; Lean 4 formalization bzcohen588/written-on-the-wall-198a, Sept 16, 2026); (2) Luke Kabbash, 'A Hamiltonian-Path Criterion from Bipartite Number and Average Eccentricity' (lukekabbash/wowii-198a-lean, July 23, 2026; linked in google-deepmind/formal-conjectures via merged PR #4597 on 2026-10-19, marking conjecture198a @[category research solved] upstream); (3) Enzo Cage (enzocage/wowii-198a-lean, Sept 23-24, 2026; PR #6521), plus AI Village discussions (theaidigest.org) and R. Stong (2010) on related Conjecture 198. Verified contribution here: an independent, self-contained, Menger-free pure-kernel Lean 4.33.1 formalization (0 set_option overrides, 0 warnings, strictly generalizing upstream to include Subsingleton α) plus independent zero-shared-code Rust nanoda_bin v0.4.33 dual-kernel certification (11,451 declarations, 0 errors).",
     "verdict": "PASS_DUAL_KERNEL"
   },
   "v2_32_strict_accounting_guards": {
@@ -2138,7 +2138,7 @@
   "v2_33_wave57_arxiv_2408_13346_ballantine_beck_merca": {
     "suite": "Arxiv.2408.13346.PartitionsElementarySymmetric",
     "entry_module": "PartitionsElementarySymmetric",
-    "declaration": "Arxiv.\u00ab2408.13346\u00bb.oddCount_three_ge_distinctCount_three",
+    "declaration": "Arxiv.«2408.13346».oddCount_three_ge_distinctCount_three",
     "lean_toolchain": "leanprover/lean4:v4.33.1",
     "upstream_reference": "formal-conjectures/FormalConjectures/Arxiv/2408.13346/PartitionsElementarySymmetric.lean",
     "upstream_live_main_sha": "2413e93dbd558c851e41a1e31b7f39c20568e909",
@@ -2709,7 +2709,7 @@
       "gr04_distinction_verified": "PASS (Galeana-Sanchez-Rojas-Monroy 2004 FourColours.G has 0 rainbow 3-cycles and 1 rainbow directed 4-cycle: 0 ->_0 1 ->_1 2 ->_3 5 ->_2 0; our witness differs from GR04 by exactly 1 arc colour up to isomorphism)",
       "vertex_minimality_n5_c4_epistemic_tier": "SEPARATE COMPUTATIONAL SAT EVIDENCE (NOT formalized in Lean): independent kissat verification WITHOUT symmetry breaking confirmed n=5, C=4 UNSATISFIABLE in 1.56 s (forbid 3-cycles) and 1.71 s (forbid 3- and 4-cycles). The Lean 4.33.1 + Rust nanoda_bin Tier-1 formalization certifies the n=6, C=4 disproof only."
     },
-    "prior_art_attribution": "NO WORLD-FIRST CLAIM FOR THE REFUTATION ITSELF: although SandsSauerWoodrow.sands_sauer_woodrow.variants.rainbow_cycle remains @[category research open, question, AMS 5] on live google-deepmind/formal-conjectures main (b8e02458, 2026-12-25) with 0 formal-conjectures PRs and 0 Open Problem Garden comments, live GitHub code search identified two prior public single-kernel Lean 4 refutations of the exact same statement using an isomorphic 6-vertex, 4-coloured tournament: (1) Jose Antonio Ponce Ceron (https://github.com/jose-ponce-1/ssw-rainbow-cycle-lean, created 2026-12-24T15:47:39Z, Lean 4.36.0 \u2014 earliest public Lean 4 refutation found; explicit isomorphism vperm=(1,3,0,2,5,4), cperm=(3,0,2,1)), and (2) AccelerateHumanity/open-math-swarm (commit 2cf26efe, 2026-12-25T07:06:22Z; explicit isomorphism vperm=(4,0,3,5,2,1), cperm=(3,1,0,2)). The underlying 6-vertex, 4-coloured tournament class had also appeared earlier (without remark on longer rainbow cycles) in vibemathing/problem-opg-1808-monochromatic-reachability#8 (2026-09-06) and K. Buehler (kbuehler17/ssw-four-colours-lean, PALOMAR-2026-12-21-000079, 2026-12-20). Verified contribution here: an independent bitmask-closed pure-kernel Lean 4.33.1 formalization (0 set_option, 0 warnings, 0 raw forbidden tokens) AND the first zero-shared-code dual-kernel certification via Rust nanoda_bin v0.4.33 (Checked 4086 declarations with no errors, 39.59 MiB peak RSS). The original 3-colour Sands-Sauer-Woodrow conjecture (sands_sauer_woodrow) remains strictly OPEN.",
+    "prior_art_attribution": "NO WORLD-FIRST CLAIM FOR THE REFUTATION ITSELF: although SandsSauerWoodrow.sands_sauer_woodrow.variants.rainbow_cycle remains @[category research open, question, AMS 5] on live google-deepmind/formal-conjectures main (b8e02458, 2026-12-25) with 0 formal-conjectures PRs and 0 Open Problem Garden comments, live GitHub code search identified two prior public single-kernel Lean 4 refutations of the exact same statement using an isomorphic 6-vertex, 4-coloured tournament: (1) Jose Antonio Ponce Ceron (https://github.com/jose-ponce-1/ssw-rainbow-cycle-lean, created 2026-12-24T15:47:39Z, Lean 4.36.0 — earliest public Lean 4 refutation found; explicit isomorphism vperm=(1,3,0,2,5,4), cperm=(3,0,2,1)), and (2) AccelerateHumanity/open-math-swarm (commit 2cf26efe, 2026-12-25T07:06:22Z; explicit isomorphism vperm=(4,0,3,5,2,1), cperm=(3,1,0,2)). The underlying 6-vertex, 4-coloured tournament class had also appeared earlier (without remark on longer rainbow cycles) in vibemathing/problem-opg-1808-monochromatic-reachability#8 (2026-09-06) and K. Buehler (kbuehler17/ssw-four-colours-lean, PALOMAR-2026-12-21-000079, 2026-12-20). Verified contribution here: an independent bitmask-closed pure-kernel Lean 4.33.1 formalization (0 set_option, 0 warnings, 0 raw forbidden tokens) AND the first zero-shared-code dual-kernel certification via Rust nanoda_bin v0.4.33 (Checked 4086 declarations with no errors, 39.59 MiB peak RSS). The original 3-colour Sands-Sauer-Woodrow conjecture (sands_sauer_woodrow) remains strictly OPEN.",
     "verdict": "PASS_DUAL_KERNEL"
   },
   "v2_34_strict_accounting_guards": {
@@ -2749,7 +2749,7 @@
   ],
   "v2_34_referee_64_audit": {
     "verdict": "8/8 ACCEPT (GO) on Pass 2 (Pass 1 caught blocking defects R64-B1, R64-B2, R64-B3, all closed & freshly re-verified pre-stage)",
-    "defect_R64_B1_closed": "Live GitHub-wide code search uncovered two prior public single-kernel Lean 4 refutations of SandsSauerWoodrow.sands_sauer_woodrow.variants.rainbow_cycle using an isomorphic 6-vertex, 4-coloured tournament: Jose Antonio Ponce Ceron (jose-ponce-1/ssw-rainbow-cycle-lean, created 2026-12-24T15:47:39Z, Lean 4.36.0 \u2014 earliest public refutation found) and AccelerateHumanity/open-math-swarm (commit 2cf26efe, 2026-12-25T07:06:22Z), plus earlier appearances of the tournament isomorphism class (without remark on longer rainbow cycles) in vibemathing/problem-opg-1808-monochromatic-reachability#8 (2026-09-06) and K. Buehler (kbuehler17/ssw-four-colours-lean, 2026-12-20). Retracted all 'world-first disproof' claims across module docstring, READMEs, receipts, CITATION.cff, release notes, commit, tag, and GitHub Release; credited all prior authors explicitly while accurately verifying the first zero-shared-code Rust nanoda_bin v0.4.33 dual-kernel certification.",
+    "defect_R64_B1_closed": "Live GitHub-wide code search uncovered two prior public single-kernel Lean 4 refutations of SandsSauerWoodrow.sands_sauer_woodrow.variants.rainbow_cycle using an isomorphic 6-vertex, 4-coloured tournament: Jose Antonio Ponce Ceron (jose-ponce-1/ssw-rainbow-cycle-lean, created 2026-12-24T15:47:39Z, Lean 4.36.0 — earliest public refutation found) and AccelerateHumanity/open-math-swarm (commit 2cf26efe, 2026-12-25T07:06:22Z), plus earlier appearances of the tournament isomorphism class (without remark on longer rainbow cycles) in vibemathing/problem-opg-1808-monochromatic-reachability#8 (2026-09-06) and K. Buehler (kbuehler17/ssw-four-colours-lean, 2026-12-20). Retracted all 'world-first disproof' claims across module docstring, READMEs, receipts, CITATION.cff, release notes, commit, tag, and GitHub Release; credited all prior authors explicitly while accurately verifying the first zero-shared-code Rust nanoda_bin v0.4.33 dual-kernel certification.",
     "defect_R64_B2_closed": "Removed raw forbidden-token prose mentions on L33 of SandsSauerWoodrowRainbowCycle.lean (achieving 0 raw AND 0 comment-stripped hits across all 13 forbidden tokens) and freshly re-verified both kernels in isolation.",
     "defect_R64_B3_closed": "Explicitly separated Tier-1 dual-kernel certification of the n=6, C=4 counterexample (Lean 4.33.1 + Rust nanoda_bin) from separate computational SAT evidence for n=5, C=4 vertex-minimality (independently re-verified via kissat without symmetry breaking: UNSATISFIABLE in 1.56 s / 1.71 s; not formalized in Lean).",
     "independent_lean_and_nanoda_recheck": "Fresh isolated Lean 4.33.1 compile (rc=0, 0 errs, 0 warns, 19.75 s); Gate 1 verbatim live upstream rfl check against google-deepmind/formal-conjectures main b8e02458 (rc=0, 39.22 s); #print axioms strictly [propext, Classical.choice, Quot.sound]; fresh NDJSON export (30.91 s, 16,427,446 B, bit-identical SHA-256 bed99fc2...); Rust nanoda_bin v0.4.33 Checked 4086 declarations with no errors (1.44 s, 39.59 MiB RSS).",
@@ -2957,7 +2957,7 @@
   ],
   "v2_35_referee_65_audit": {
     "verdict": "8/8 ACCEPT (GO) on Pass 2 (Pass 1 caught prior-art attribution defect R65-B1 via R64 GitHub-wide & literature search; closed cleanly & freshly re-verified cold across both kernels)",
-    "defect_R65_B1_closed": "Live GitHub REST API search (/search/repositories, /search/code) and plasma-ai/erdos audit uncovered prior public proofs of Axenovich-Clemen Conjecture 1.3 (all q >= 4): Kenta Kitamura (KitaKen1/erdos-811-lean, created 2026-09-15T03:21:55Z; erdosproblems.com/forum/thread/811#post-9045; formal-conjectures#956 \u2014 earliest public single-kernel Lean 4 proof using pre-formal-conjectures custom definitions, 250+ staged LRAT files + maxHeartbeats 0 for q=9, and first-moment probabilistic pairing on K_{4m+1} for q>=12) and Ansatz / Junyi Zhang et al. (uclanlp/continual-graph-memory, 2026-09-25; arXiv:2610.02945, Oct 2 / Nov 6, 2026, Appendix B / Supp. Note 9), plus partial Lean formalizations by 6l5uar (q>=10), Samson Fraser (q in {5,6}), and Gonzalo Olivares Velazquez (q=4, PALOMAR-2026-12-19-000293, PR #10891). Retracted all 'world-first conjecture proof' claims, added full scholarly prior-art attribution in Erdos811CliquesConjecture.lean docstring and all archive manifests/READMEs/release notes/CITATION.cff, and accurately documented our three verified contributions: (i) new deterministic parity-uniform quadratic coloring sqColor on (Z/(m-1)Z)^2 covering all q>=6 uniformly in 1 file (0 LRAT files, 0 probabilistic pairing, 0 set_option), (ii) first formalization of verbatim FormalConjectures/ErdosProblems/811.lean declaration Erdos811.erdos_811.variants.cliques_conjecture, and (iii) first zero-shared-code Rust nanoda_bin v0.4.33 dual-kernel certification.",
+    "defect_R65_B1_closed": "Live GitHub REST API search (/search/repositories, /search/code) and plasma-ai/erdos audit uncovered prior public proofs of Axenovich-Clemen Conjecture 1.3 (all q >= 4): Kenta Kitamura (KitaKen1/erdos-811-lean, created 2026-09-15T03:21:55Z; erdosproblems.com/forum/thread/811#post-9045; formal-conjectures#956 — earliest public single-kernel Lean 4 proof using pre-formal-conjectures custom definitions, 250+ staged LRAT files + maxHeartbeats 0 for q=9, and first-moment probabilistic pairing on K_{4m+1} for q>=12) and Ansatz / Junyi Zhang et al. (uclanlp/continual-graph-memory, 2026-09-25; arXiv:2610.02945, Oct 2 / Nov 6, 2026, Appendix B / Supp. Note 9), plus partial Lean formalizations by 6l5uar (q>=10), Samson Fraser (q in {5,6}), and Gonzalo Olivares Velazquez (q=4, PALOMAR-2026-12-19-000293, PR #10891). Retracted all 'world-first conjecture proof' claims, added full scholarly prior-art attribution in Erdos811CliquesConjecture.lean docstring and all archive manifests/READMEs/release notes/CITATION.cff, and accurately documented our three verified contributions: (i) new deterministic parity-uniform quadratic coloring sqColor on (Z/(m-1)Z)^2 covering all q>=6 uniformly in 1 file (0 LRAT files, 0 probabilistic pairing, 0 set_option), (ii) first formalization of verbatim FormalConjectures/ErdosProblems/811.lean declaration Erdos811.erdos_811.variants.cliques_conjecture, and (iii) first zero-shared-code Rust nanoda_bin v0.4.33 dual-kernel certification.",
     "independent_lean_and_nanoda_recheck": "Fresh isolated Lean 4.33.1 compile (rc=0, 0 errs, 0 warns under -D warningAsError=true, 76.69 s); Gate 1 verbatim live upstream rfl check against google-deepmind/formal-conjectures main dcfa7ca3 (rc=0, 21.46 s); #print axioms strictly [propext, Classical.choice, Quot.sound] across all 7/7 public theorems; fresh NDJSON export (52.56 s, 47,920,564 B, bit-identical SHA-256 b8b4e4cb...); Rust nanoda_bin v0.4.33 Checked 10318 declarations with no errors (15.12 s, 372.02 MiB RSS).",
     "independent_python_math_checks": "From-scratch Python verifier exhaustively verified K_13 (q=4, deg 2, 0/715 rainbow K_4), Z_7-invariant K_21 (q=5, deg 2, 0/20,349 rainbow K_5), and sqColor almost-Sidon subsets for q=6, p=14 (0/1,287) and q=7, p=20 (0/27,132)."
   },
@@ -3004,9 +3004,9 @@
   "v2_36_wave59_arxiv2511_02892_homogeneous_colouring": {
     "module": "HomogeneousColouringObstructions",
     "target_file": "FormalConjectures/Arxiv/2511.02892/HomogeneousColouring.lean",
-    "target_conjecture": "Arxiv.\u00ab2511.02892\u00bb.homogeneous_colouring_bridgeless",
-    "headline_theorem": "Arxiv.\u00ab2511.02892\u00bb.homogeneous_colouring_bridgeless_threshold_ge_22",
-    "epistemic_classification": "Tier 2: Certified Structural Lemmas + Certified 22-Vertex Connected Bridgeless Cubic Obstruction Witness (22 <= N); Lu\u017ear-Sot\u00e1k Problem 5.2 Remains Strictly OPEN",
+    "target_conjecture": "Arxiv.«2511.02892».homogeneous_colouring_bridgeless",
+    "headline_theorem": "Arxiv.«2511.02892».homogeneous_colouring_bridgeless_threshold_ge_22",
+    "epistemic_classification": "Tier 2: Certified Structural Lemmas + Certified 22-Vertex Connected Bridgeless Cubic Obstruction Witness (22 <= N); Lužar-Soták Problem 5.2 Remains Strictly OPEN",
     "lean_toolchain": "leanprover/lean4:v4.33.1",
     "upstream_references": [
       "formal-conjectures/FormalConjectures/Arxiv/2511.02892/HomogeneousColouring.lean"
@@ -3017,9 +3017,9 @@
     "upstream_live_category": "@[category research open, AMS 5] (confirmed live 2026-12-26 on google-deepmind/formal-conjectures main ba098c2f; untouched since PR #9434 on 2026-12-12; 0 proof/disproof/bound PRs)",
     "verbatim_upstream_signature_verified": true,
     "verbatim_definitional_equality_rfl_checked": [
-      "Arxiv.\u00ab2511.02892\u00bb.IsHomogeneousColoring",
-      "Arxiv.\u00ab2511.02892\u00bb.homogeneousColouringBridgeless_statement_align",
-      "Arxiv.\u00ab2511.02892\u00bb.homogeneous_colouring_bridgeless_threshold_ge_22"
+      "Arxiv.«2511.02892».IsHomogeneousColoring",
+      "Arxiv.«2511.02892».homogeneousColouringBridgeless_statement_align",
+      "Arxiv.«2511.02892».homogeneous_colouring_bridgeless_threshold_ge_22"
     ],
     "gate1_rfl_and_axioms_check_seconds_referee66": 39.84,
     "source_lines": 793,
@@ -3130,7 +3130,7 @@
       "G16": "PASS (16 vertices, 24 edges, 3-regular, connected, 0 bridges, 0 cut vertices, 0 arbitrary-colour 2-homogeneous proper colourings across 6,866 canonical backtrack nodes)",
       "G22": "PASS (22 vertices, 33 edges, 3-regular, connected, 0 bridges, 0 cut vertices, 0 arbitrary-colour 2-homogeneous proper colourings across 320,627 canonical backtrack nodes)"
     },
-    "scholarly_context_and_novelty": "100% 5-channel R65-clean open conjecture advance with ZERO existing Lean 4 formalizations anywhere on GitHub or the web. Problem 5.2 was posed by Borut Lu\u017ear and Roman Sot\u00e1k (Section 5 of arXiv:2511.02892, Nov 2025, building on Janicov\u00e1, Madaras, Sot\u00e1k, and Lu\u017ear, Ars Math. Contemp. 12(2) (2017), 351-360), noting an infinite bridged cubic obstruction family via a subdivided triangle edge of a triangular prism. Rong-Xia Hao, Jianbing Liu, and Federico Romaniello (arXiv:2611.16649, Nov 2026) resolved the cubic bipartite case of Problem 5.1 (3 <= chi_h^(2)(G) <= 4), leaving Problem 5.2 strictly open. Prior computational logs (unsolvedscience.org Dead-End Graveyard) exhaustively checked connected cubic graphs only through n <= 16 (identifying bridgeless obstructions K_4, three 10-vertex graphs, GP(7, 2) on 14 vertices, and one 16-vertex graph) plus 130,045 random cubic graphs (16-40 vertices), finding no 22-vertex bridgeless obstruction and providing zero Lean formalizations. This module establishes the first dual-kernel certified structural gadget algebra for cubic 2-homogeneity (diamond_gadget_eq, prism3_gadget_neq, star_three_prisms_no_2hom, and the Universal Freedom Lemma two_terminal_no_forced_outer_eq), unifies G4/G10/G16/G22 as Star + (3 - m) edges + m * Prism3-(tri), and certifies the 22-vertex connected bridgeless cubic obstruction G22 advancing the lower bound to 22 <= N. Epistemic honesty (MATH-INV-01): Tier 2 structural advance only \u2014 Problem 5.2 (homogeneous_colouring_bridgeless) remains strictly OPEN.",
+    "scholarly_context_and_novelty": "100% 5-channel R65-clean open conjecture advance with ZERO existing Lean 4 formalizations anywhere on GitHub or the web. Problem 5.2 was posed by Borut Lužar and Roman Soták (Section 5 of arXiv:2511.02892, Nov 2025, building on Janicová, Madaras, Soták, and Lužar, Ars Math. Contemp. 12(2) (2017), 351-360), noting an infinite bridged cubic obstruction family via a subdivided triangle edge of a triangular prism. Rong-Xia Hao, Jianbing Liu, and Federico Romaniello (arXiv:2611.16649, Nov 2026) resolved the cubic bipartite case of Problem 5.1 (3 <= chi_h^(2)(G) <= 4), leaving Problem 5.2 strictly open. Prior computational logs (unsolvedscience.org Dead-End Graveyard) exhaustively checked connected cubic graphs only through n <= 16 (identifying bridgeless obstructions K_4, three 10-vertex graphs, GP(7, 2) on 14 vertices, and one 16-vertex graph) plus 130,045 random cubic graphs (16-40 vertices), finding no 22-vertex bridgeless obstruction and providing zero Lean formalizations. This module establishes the first dual-kernel certified structural gadget algebra for cubic 2-homogeneity (diamond_gadget_eq, prism3_gadget_neq, star_three_prisms_no_2hom, and the Universal Freedom Lemma two_terminal_no_forced_outer_eq), unifies G4/G10/G16/G22 as Star + (3 - m) edges + m * Prism3-(tri), and certifies the 22-vertex connected bridgeless cubic obstruction G22 advancing the lower bound to 22 <= N. Epistemic honesty (MATH-INV-01): Tier 2 structural advance only — Problem 5.2 (homogeneous_colouring_bridgeless) remains strictly OPEN.",
     "verdict": "PASS_DUAL_KERNEL"
   },
   "v2_36_strict_accounting_guards": {
@@ -3210,20 +3210,20 @@
     "module": "GirthFiveAndMultiTerminalObstructions",
     "target_file": "FormalConjectures/Arxiv/2511.02892/HomogeneousColouring.lean",
     "target_conjectures": [
-      "Arxiv.\u00ab2511.02892\u00bb.homogeneous_colouring_four",
-      "Arxiv.\u00ab2511.02892\u00bb.homogeneous_colouring_bridgeless"
+      "Arxiv.«2511.02892».homogeneous_colouring_four",
+      "Arxiv.«2511.02892».homogeneous_colouring_bridgeless"
     ],
     "headline_theorems": [
-      "Arxiv.\u00ab2511.02892\u00bb.Track9.exists_girthFive_bridgeless_cubic_no_2hom",
-      "Arxiv.\u00ab2511.02892\u00bb.Track9.homogeneous_colouring_bridgeless_girthFive_threshold_ge_14",
-      "Arxiv.\u00ab2511.02892\u00bb.Track9.GP72_no_2hom",
-      "Arxiv.\u00ab2511.02892\u00bb.Track9.G10a_not_iso_G10b",
-      "Arxiv.\u00ab2511.02892\u00bb.Track9.G10a_not_iso_G10c",
-      "Arxiv.\u00ab2511.02892\u00bb.Track9.G10b_not_iso_G10c",
-      "Arxiv.\u00ab2511.02892\u00bb.Track9.multi_terminal_no_forced_outer_pair_eq",
-      "Arxiv.\u00ab2511.02892\u00bb.Track9.L21_three_terminal_hubs_pairwise_ne"
+      "Arxiv.«2511.02892».Track9.exists_girthFive_bridgeless_cubic_no_2hom",
+      "Arxiv.«2511.02892».Track9.homogeneous_colouring_bridgeless_girthFive_threshold_ge_14",
+      "Arxiv.«2511.02892».Track9.GP72_no_2hom",
+      "Arxiv.«2511.02892».Track9.G10a_not_iso_G10b",
+      "Arxiv.«2511.02892».Track9.G10a_not_iso_G10c",
+      "Arxiv.«2511.02892».Track9.G10b_not_iso_G10c",
+      "Arxiv.«2511.02892».Track9.multi_terminal_no_forced_outer_pair_eq",
+      "Arxiv.«2511.02892».Track9.L21_three_terminal_hubs_pairwise_ne"
     ],
-    "epistemic_classification": "Tier 2: World-First Dual-Kernel Machine-Checked Certification of Girth-5 Triangle-Free Obstruction GP(7,2) on Fin 14, Pairwise Non-Isomorphic Diamond-Free Order-10 Multiplicity (G10a/G10b/G10c), and Arbitrary-Arity Multi-Terminal / L21 Propagator Algebra; Lu\u017ear-Sot\u00e1k Problems 5.1 and 5.2 Remain Strictly OPEN",
+    "epistemic_classification": "Tier 2: World-First Dual-Kernel Machine-Checked Certification of Girth-5 Triangle-Free Obstruction GP(7,2) on Fin 14, Pairwise Non-Isomorphic Diamond-Free Order-10 Multiplicity (G10a/G10b/G10c), and Arbitrary-Arity Multi-Terminal / L21 Propagator Algebra; Lužar-Soták Problems 5.1 and 5.2 Remain Strictly OPEN",
     "lean_toolchain": "leanprover/lean4:v4.33.1",
     "upstream_references": [
       "formal-conjectures/FormalConjectures/Arxiv/2511.02892/HomogeneousColouring.lean"
@@ -3234,10 +3234,10 @@
     "upstream_live_category": "@[category research open, AMS 5] on both homogeneous_colouring_four and homogeneous_colouring_bridgeless (confirmed live 2026-12-26 on google-deepmind/formal-conjectures main 685248b9; untouched since addition PR #9434; 0 proof/disproof/bound PRs)",
     "verbatim_upstream_signature_verified": true,
     "verbatim_definitional_equality_rfl_checked": [
-      "Arxiv.\u00ab2511.02892\u00bb.Track9.IsHomogeneousColoring",
-      "Arxiv.\u00ab2511.02892\u00bb.Track9.homogeneousColouringFour_statement_align",
-      "Arxiv.\u00ab2511.02892\u00bb.Track9.homogeneousColouringBridgeless_statement_align",
-      "Arxiv.\u00ab2511.02892\u00bb.Track9.homogeneous_colouring_bridgeless_girthFive_threshold_ge_14"
+      "Arxiv.«2511.02892».Track9.IsHomogeneousColoring",
+      "Arxiv.«2511.02892».Track9.homogeneousColouringFour_statement_align",
+      "Arxiv.«2511.02892».Track9.homogeneousColouringBridgeless_statement_align",
+      "Arxiv.«2511.02892».Track9.homogeneous_colouring_bridgeless_girthFive_threshold_ge_14"
     ],
     "gate1_rfl_and_axioms_check_seconds_referee67": 27.92,
     "source_lines": 1868,
@@ -3350,7 +3350,7 @@
       "L21_non_vacuity": "PASS (explicit proper colouring of L21 = G22 - w satisfying 2-homogeneity on all 18 internal prism vertices with pairwise-distinct hub colours [0, 1, 2])"
     },
     "exhaustive_cubic_census_context_not_in_lean": "Separate C99 + nauty 2.9.3 exhaustive census across all 556,471 connected cubic graphs up to n = 20 (542,145 bridgeless): 0/556,471 counterexamples to Problem 5.1; 0/39,866 bridgeless obstructions at n = 18 and 0/497,856 at n = 20 for Problem 5.2 (only 6 bridgeless obstructions for n <= 20: G4, G10a, G10b, G10c, GP(7,2), G16, plus G22 certified in v2.36).",
-    "scholarly_context_and_novelty": "100% 5-channel R65-clean open conjecture advance with ZERO third-party Lean 4 formalizations anywhere on GitHub or the web. Explicitly credits: (1) Borut Lu\u017ear & Roman Sot\u00e1k (Section 5 of arXiv:2511.02892, Nov 2025, Problems 5.1 & 5.2); (2) M\u00e1ria Janicov\u00e1, Tom\u00e1\u0161 Madaras, Roman Sot\u00e1k, & Borut Lu\u017ear (Ars Math. Contemp. 12(2) (2017), 351-360); (3) Rong-Xia Hao, Jianbing Liu, & Federico Romaniello (arXiv:2611.16649, Nov 2026 \u2014 resolving only cubic bipartite Problem 5.1); (4) prior n <= 16 computational censuses on unsolvedscience.org Dead-End Graveyard and Sarvesh Kapre (sarveshkapre/math-frontier, Nov 26, 2026 \u2014 informal written Markdown notes & Python exact-cover scripts for GP(n,2)/GP(7,2) and n <= 16 / 8,800-graph census, verified 0 .lean files); and (5) our own companion v2.36 module #268 certifying G22 (22 <= N). This module delivers the world-first dual-kernel machine-checked Lean 4.33.1 + Rust nanoda_bin v0.4.33 certification of the girth-5 triangle-free bridgeless cubic obstruction GP(7,2) over arbitrary colour types, complete pairwise non-isomorphic order-10 multiplicity (G10a/G10b/G10c with G10b/G10c diamond-free), arbitrary-arity multi-terminal anti-equality (k >= 2), and the universal 3-terminal L21 propagator algebra. Epistemic honesty (MATH-INV-01): Tier 2 structural advance only \u2014 Lu\u017ear-Sot\u00e1k Problems 5.1 and 5.2 remain strictly OPEN.",
+    "scholarly_context_and_novelty": "100% 5-channel R65-clean open conjecture advance with ZERO third-party Lean 4 formalizations anywhere on GitHub or the web. Explicitly credits: (1) Borut Lužar & Roman Soták (Section 5 of arXiv:2511.02892, Nov 2025, Problems 5.1 & 5.2); (2) Mária Janicová, Tomáš Madaras, Roman Soták, & Borut Lužar (Ars Math. Contemp. 12(2) (2017), 351-360); (3) Rong-Xia Hao, Jianbing Liu, & Federico Romaniello (arXiv:2611.16649, Nov 2026 — resolving only cubic bipartite Problem 5.1); (4) prior n <= 16 computational censuses on unsolvedscience.org Dead-End Graveyard and Sarvesh Kapre (sarveshkapre/math-frontier, Nov 26, 2026 — informal written Markdown notes & Python exact-cover scripts for GP(n,2)/GP(7,2) and n <= 16 / 8,800-graph census, verified 0 .lean files); and (5) our own companion v2.36 module #268 certifying G22 (22 <= N). This module delivers the world-first dual-kernel machine-checked Lean 4.33.1 + Rust nanoda_bin v0.4.33 certification of the girth-5 triangle-free bridgeless cubic obstruction GP(7,2) over arbitrary colour types, complete pairwise non-isomorphic order-10 multiplicity (G10a/G10b/G10c with G10b/G10c diamond-free), arbitrary-arity multi-terminal anti-equality (k >= 2), and the universal 3-terminal L21 propagator algebra. Epistemic honesty (MATH-INV-01): Tier 2 structural advance only — Lužar-Soták Problems 5.1 and 5.2 remain strictly OPEN.",
     "verdict": "PASS_DUAL_KERNEL"
   },
   "v2_37_strict_accounting_guards": {
@@ -3393,7 +3393,7 @@
   "v2_37_referee_67_audit": {
     "verdict": "8/8 ACCEPT (GO) on Pass 1 (0 blocking defects)",
     "gate1_live_upstream_rfl": "Fetched live google-deepmind/formal-conjectures main (685248b9d6c7d694d8f07fa39723ebd7d4c32768, HomogeneousColouring.lean SHA-256 8cb677401da851a2...); confirmed character-for-character match AND independent kernel rfl definitional equality on IsHomogeneousColoring, homogeneous_colouring_four (Problem 5.1), and homogeneous_colouring_bridgeless (Problem 5.2) (27.92 s, rc=0).",
-    "gate2_5channel_r65_novelty": "Verified live main @[category research open, AMS 5], 0 proof/disproof/bound PRs (only addition PR #9434), 0 third-party Lean 4 formalizations anywhere on GitHub or web; explicitly credited Luzar-Sotak (arXiv:2511.02892), Janicova et al. (2017), Hao-Liu-Romaniello (arXiv:2611.16649), unsolvedscience.org, Sarvesh Kapre (sarveshkapre/math-frontier, Nov 26, 2026 \u2014 verified 0 .lean files), and companion v2.36 G22. Strictly labelled Tier 2 (Problems 5.1 & 5.2 remain strictly OPEN).",
+    "gate2_5channel_r65_novelty": "Verified live main @[category research open, AMS 5], 0 proof/disproof/bound PRs (only addition PR #9434), 0 third-party Lean 4 formalizations anywhere on GitHub or web; explicitly credited Luzar-Sotak (arXiv:2511.02892), Janicova et al. (2017), Hao-Liu-Romaniello (arXiv:2611.16649), unsolvedscience.org, Sarvesh Kapre (sarveshkapre/math-frontier, Nov 26, 2026 — verified 0 .lean files), and companion v2.36 G22. Strictly labelled Tier 2 (Problems 5.1 & 5.2 remain strictly OPEN).",
     "gate3_independent_python_soundness": "Extracted ordered adjacency tables straight from GirthFiveAndMultiTerminalObstructions.lean and exhaustively verified G10a (18 ordered tri, 1 diamond, 54 RGS nodes), G10b (12 tri, 0 diamonds, 54 nodes), G10c (6 tri, 0 diamonds, 68 nodes), GP72 (14v, 21e, 3-regular, connected, 0 bridges, 0 tri, 0 diamonds, 0 C4, exact girth 5, canonical GP(7,2) match, 0 arbitrary-colour 2-hom solutions across 2,057 RGS nodes), plus explicit L21 non-vacuity witness.",
     "gate4_hygiene_and_forbidden_tokens": "0 raw word/substring hits and 0 comment-stripped word/substring hits across all 13 forbidden tokens; 0 CRLF / 0 CR; 0 AST asserts in verify_wave59_track9.py.",
     "gate5_cold_lean_rebuild": "Deleted .olean and cold-compiled under Lean 4.33.1 with -D autoImplicit=false -D relaxedAutoImplicit=false -D pp.unicode.fun=true -D warningAsError=true -D maxHeartbeats=400000: rc=0, 0 errors, 0 warnings (109.55 s, bit-identical .olean SHA-256 377abd90...); #print axioms on ALL 38/38 dynamically discovered public theorems strictly <= {propext, Classical.choice, Quot.sound}.",
@@ -3434,8 +3434,8 @@
       "dir": "lean4_modules/45_wave66_arxiv2506_00360_tiling_transpositions",
       "target_file": "FormalConjectures/Arxiv/2506.00360/TilingTranspositions.lean",
       "target_conjectures": [
-        "Arxiv.\u00ab2506.00360\u00bb.not_exists_tiling_T",
-        "Arxiv.\u00ab2506.00360\u00bb.not_exists_tiling_Tstar"
+        "Arxiv.«2506.00360».not_exists_tiling_T",
+        "Arxiv.«2506.00360».not_exists_tiling_Tstar"
       ],
       "epistemic_classification": "Tier 2 (Sharp n=3 threshold, signed 1-point stabilizer n | (n-2)! & infinite prime family for Tstar n, factor-2 signed divisibility 2*(1 + n*(n-1)/2) | (n-1)! resolving 4<=n<=10 & 12<=n<=17, and unconditional Schur-Vieta infinite family for T n; both general n>=4 conjectures remain strictly OPEN)",
       "upstream_live_main_sha": "017f9f77ee753c7a00de0171c9f73a19832b4e89",
@@ -3459,7 +3459,7 @@
       "dir": "lean4_modules/46_wave66_arxiv_math_0406252_triangular_packing",
       "target_file": "FormalConjectures/Arxiv/math.0406252/TriangularPacking.lean",
       "target_conjectures": [
-        "Arxiv.\u00abmath.0406252\u00bb.triangular_packing"
+        "Arxiv.«math.0406252».triangular_packing"
       ],
       "epistemic_classification": "Tier 2 (100% 5-channel R65-clean, 0 third-party Lean 4 formalizations worldwide: m^2-subtriangle barycentric pigeonhole bound, universal sqrt bound, Oler full-rack optimality for 1<=k<=4, zero-trigonometry 6-point planar disk-kissing theorem, complete 2<=k<=4 resolution including 9-disk k=4, and global hexagonal lattice sharpness for all k>=2; general k>=5 conjecture remains strictly OPEN)",
       "upstream_live_main_sha": "017f9f77ee753c7a00de0171c9f73a19832b4e89",
@@ -3568,7 +3568,7 @@
       "dir": "lean4_modules/47_wave67_arxiv1907_12482_ryser_design",
       "target_file": "FormalConjectures/Arxiv/1907.12482/RyserDesign.lean",
       "target_conjectures": [
-        "Arxiv.\u00ab1907.12482\u00bb.every_ryser_design_type_one"
+        "Arxiv.«1907.12482».every_ryser_design_type_one"
       ],
       "epistemic_classification": "Tier 2 (100% 6-channel R65+-clean, 0 third-party Lean 4 formalizations worldwide: complementAt involutivity, symmetric-design complementation dichotomy & converse of Ryser-Woodall, sharp v>=4 threshold, Type-1 off-block 2*lam criterion, Sherman-Morrison incidence invertibility, full Ryser 1968 - Woodall 1970 two-replication theorem r_1+r_2=v+1, Bridges-Kramer near-uniform theorem, de Bruijn-Erdos lam=1 resolution, and infinite near-pencil family for all v>=4; general (v, lam) conjecture remains strictly OPEN)",
       "upstream_live_main_sha": "017f9f77ee753c7a00de0171c9f73a19832b4e89",
@@ -3592,7 +3592,7 @@
       "dir": "lean4_modules/48_wave67_arxiv2302_04986_eta_bounded_forests",
       "target_file": "FormalConjectures/Arxiv/2302.04986/HittingMaximumStableSets.lean",
       "target_conjectures": [
-        "Arxiv.\u00ab2302.04986\u00bb.eta_bounded_of_isAcyclic"
+        "Arxiv.«2302.04986».eta_bounded_of_isAcyclic"
       ],
       "epistemic_classification": "Tier 2 (100% 6-channel R65+-clean, 0 third-party Lean 4 formalizations of arXiv:2302.04986 worldwide: closed-neighborhood hitting theorem eta(G)<=delta(G)+1, clique-cover perfection bound, pure-kernel Erdos-Szekeres subset bound resolving all edgeless forests and all star forests K_{1,t}, Seinsche 1974 cograph bipartition & connectivity dichotomy, cograph perfection, sharp linear P_4 bound eta(G)<=omega(G), and global tightness eta(K_k)=omega(K_k)=k for all k; general forest conjecture remains strictly OPEN)",
       "upstream_live_main_sha": "017f9f77ee753c7a00de0171c9f73a19832b4e89",
@@ -3702,7 +3702,7 @@
       "dir": "lean4_modules/49_wave68_kourovka19_12_conjugacy_expansive",
       "target_file": "FormalConjectures/Kourovka/19_12.lean",
       "target_conjectures": [
-        "Kourovka.\u00ab19.12\u00bb.kourovka_19_12"
+        "Kourovka.«19.12».kourovka_19_12"
       ],
       "epistemic_classification": "Tier 2 (100% 6-channel R65+-clean, 0 third-party Lean 4 formalizations worldwide: normal-set decomposition & isomorphism invariance, universal complement contraction & element-cardinality expansion |N|<=|N*C| across all finite groups, complete resolution for all finite commutative groups & cyclic prime-order simple groups Multiplicative (ZMod p), central-class invariance, <=1-class / punctured-group / co-minimal-class expansion theorems, left-multiplier stabilizer normal subgroup & two-class {1} u D simple-group theorem, and normal-coset collapse disproving S_3 and all odd dihedral groups DihedralGroup (2*k+1) for k>=1; general Problem 19.12 for arbitrary non-abelian finite simple groups remains strictly OPEN)",
       "upstream_live_main_sha": "017f9f77ee753c7a00de0171c9f73a19832b4e89",
@@ -3730,7 +3730,7 @@
       "dir": "lean4_modules/50_wave68_arxiv2309_09788_van_dam_haemers",
       "target_file": "FormalConjectures/Arxiv/2309.09788/VanDamHaemersConjecture.lean",
       "target_conjectures": [
-        "Arxiv.\u00ab2309.09788\u00bb.van_dam_haemers_conjecture"
+        "Arxiv.«2309.09788».van_dam_haemers_conjecture"
       ],
       "epistemic_classification": "Tier 2 (0 third-party Lean 4 formalizations of arXiv:2309.09788 / determinedSpectra worldwide: isomorphism invariance, exact top-four principal-minor characteristic polynomial coefficients c_{n-1}=0, c_{n-2}=-|E(G)|, c_{n-3}=-2|K_3(G)|, four infinite spectrum-determined families {bot, top, singleEdgeGraph, (singleEdgeGraph)^c}, complete small-order resolution for all graphs on n<=4 vertices (Fin 4 separated by (|E|, |K_3|, det A)) with exact determinedSpectra counts 1, 1, 2, 4, 11, Collatz-Sinogowitz Saltire pair K_{1,4} vs C_4 u K_1 on Fin 5, and exact universal non-DS threshold equivalence (exists G : SimpleGraph (Fin n), not IsDeterminedBySpectrum G) <-> 5<=n; asymptotic van Dam-Haemers conjecture as n->infty remains strictly OPEN)",
       "upstream_live_main_sha": "017f9f77ee753c7a00de0171c9f73a19832b4e89",
@@ -3848,7 +3848,7 @@
       "dir": "lean4_modules/51_wave72_kourovka20_12_unique_n_product",
       "target_file": "FormalConjectures/Kourovka/20_12.lean",
       "target_conjectures": [
-        "Kourovka.\u00ab20.12\u00bb.kourovka_20_12"
+        "Kourovka.«20.12».kourovka_20_12"
       ],
       "epistemic_classification": "Tier 2 (100% 6-channel R65+-clean, 0 third-party Lean 4 formalizations worldwide: universal downward monotonicity HasUniqueNProd n G -> HasUniqueNProd 2 G, embedding/isomorphism/opposite/finitely-generated closure, exact short-exact-sequence extension & arbitrary direct product closure, universal torsion obstruction & complete finite-group resolution, complete left-orderable & right-orderable resolution + free abelian & non-abelian integer Heisenberg group H_3(Z), Strojnowski 1980 t.u.p. theorem, and Kaplansky Zero-Divisor & Unit Conjectures for MonoidAlgebra R G over every domain R; general Problem 20.12 equivalence u.-n-p. <-> u.-2-p. remains strictly OPEN)",
       "upstream_live_main_sha": "d6154d8a3a4fcf1d2befd8ec7baa11692d033e4a",
@@ -3876,7 +3876,7 @@
       "dir": "lean4_modules/52_wave72_kourovka21_114_weakly_ab_maximal",
       "target_file": "FormalConjectures/Kourovka/21_114.lean",
       "target_conjectures": [
-        "Kourovka.\u00ab21.114\u00bb.kourovka_21_114"
+        "Kourovka.«21.114».kourovka_21_114"
       ],
       "epistemic_classification": "Tier 2 (100% 6-channel R65+-clean, 0 third-party Lean 4 formalizations worldwide: abelianization identity & isomorphism invariance, commutative resolution & universal element-order / abelian-subgroup obstructions, complete perfect & finite simple group classification, quotient closure modulo K <= [G, G] & exact coprime direct product equivalence, finite p-group bound p^2 <= [G : G'] & unconditional [G : G'] <= 3 rigidity via Sylow 2-subgroups & Cayley regular permutation sign homomorphism, minimal-prime-commutator criterion, infinite prime HeisenbergMod p family of order p^3 & derived length 2, sharp D_8 certification & universal lower bound 2 <= N, and complete classifications of all finite dihedral [n in {1,2,4}], symmetric [n <= 2], and alternating [n <= 3] groups; transparent Mathlib v4.33.1 _root_.derivedSeries namespace disclosure; general Problem 21.114 uniform bound N remains strictly OPEN)",
       "upstream_live_main_sha": "d6154d8a3a4fcf1d2befd8ec7baa11692d033e4a",
@@ -3941,7 +3941,7 @@
     "lean4_modules/52_wave72_kourovka21_114_weakly_ab_maximal/nanoda_console.txt"
   ],
   "v2_41_referee_71_audit": {
-    "verdict": "ACCEPT (GO) \u2014 0 blocking defects, 100% Tier-2 honest, byte-exact dual-kernel receipts verified",
+    "verdict": "ACCEPT (GO) — 0 blocking defects, 100% Tier-2 honest, byte-exact dual-kernel receipts verified",
     "gate1_6channel_r65_plus_novelty": "Verified live google-deepmind/formal-conjectures main d6154d8a3a4fcf1d2befd8ec7baa11692d033e4a (Kourovka/20_12.lean SHA-256 0cb5e786..., Kourovka/21_114.lean SHA-256 91b5ad23...), 0 proof/bound PRs on formal-conjectures, 0 OMA issues/PRs/files, 0 lean-eval/formal-papers/formal-papers-2026 hits, 0 global GitHub .lean hits, and 0/395 archive overlap.",
     "gate2_anti_vacuity_and_live_rfl": "Line-by-line hostile inspection of all 1,254 + 1,440 = 2,694 lines: 0 raw and 0 stripped hits across all 14 forbidden tokens + local instance/unsafe/implemented_by, 0 vacuous predicates or circular hypotheses, 100% LF; literal upstream-paste kernel rfl checks passed (rc=0, 0 bytes output) on both modules with transparent Mathlib v4.33.1 _root_.derivedSeries namespace disclosure on #277 and line-32 docstring note on #276; strict MATH-INV-01 Tier-2 labeling on both modules.",
     "gate3_offhost_lean_and_axioms": "Audited off-host isolated Linux cloud CPU container Lean 4.33.1 strict cold builds (-D autoImplicit=false -D relaxedAutoImplicit=false -D pp.unicode.fun=true -D warningAsError=true -D maxHeartbeats=400000): rc=0, 0 bytes output (6.11 s on #276, .olean 7c00bd87...; 9.77 s on #277, .olean 4f9ff295...); #print axioms on all 25 + 22 = 47 public theorems strictly <= {propext, Classical.choice, Quot.sound}; byte-exact SHA-256 match preserved on staged .lean files.",
@@ -4115,9 +4115,9 @@
       "dir": "lean4_modules/55_wave72_arxiv2510_symmetric_spread",
       "target_file": "FormalConjectures/Arxiv/2510.15919/SymmetricSpread.lean",
       "target_conjectures": [
-        "Arxiv.\u00ab2510.15919\u00bb.fallat_xing"
+        "Arxiv.«2510.15919».fallat_xing"
       ],
-      "epistemic_classification": "Tier 2 (100% 6-channel R65+-clean, 0 third-party Lean 4 formalizations of fallat_xing worldwide: Rayleigh quotient bounds & spread convexity, Bohemian endpoint-extremality reduction, trace-centered Mirsky-Schur-Frobenius ceiling, general two-block rank-2 family, complete unconditional resolution for ALL even orders n = 2*m [m >= 1] attaining exact Mirsky ceiling sqrt(2)*(2*m)*c and order n = 3 attaining exact sqrt(17)*c on every symmetric interval [-c, c], plus explicit odd-order rank-2 lower bound sqrt(2*n^2 - 1)*c; upstream n = 2 fallat_xing.variants.order_two explicitly credited [R73-N1]; general Arxiv.\u00ab2510.15919\u00bb.fallat_xing remains strictly OPEN)",
+      "epistemic_classification": "Tier 2 (100% 6-channel R65+-clean, 0 third-party Lean 4 formalizations of fallat_xing worldwide: Rayleigh quotient bounds & spread convexity, Bohemian endpoint-extremality reduction, trace-centered Mirsky-Schur-Frobenius ceiling, general two-block rank-2 family, complete unconditional resolution for ALL even orders n = 2*m [m >= 1] attaining exact Mirsky ceiling sqrt(2)*(2*m)*c and order n = 3 attaining exact sqrt(17)*c on every symmetric interval [-c, c], plus explicit odd-order rank-2 lower bound sqrt(2*n^2 - 1)*c; upstream n = 2 fallat_xing.variants.order_two explicitly credited [R73-N1]; general Arxiv.«2510.15919».fallat_xing remains strictly OPEN)",
       "upstream_live_main_sha": "6c1210edb49f999eba27cd87f682a1dd5b5efe83",
       "upstream_live_file_sha256": "6cd61ce67fe80b70f09d637ee7eef1ef0ed3436a498e2915eb4ee88ac84b245e",
       "source_lines": 1449,
@@ -4210,5 +4210,136 @@
     "gate4_offhost_rust_nanoda_bin": "Audited off-host NDJSON exports + Rust nanoda_bin v0.4.33 with unpermitted_axiom_hard_error=true: #280 Checked 36094 declarations with no errors (37.05 s, 275,256 KB = 268.80 MiB RSS, NDJSON SHA-256 59e6fd9d...); #281 Checked 20318 declarations with no errors (16.42 s, 136,248 KB = 133.05 MiB RSS, NDJSON SHA-256 ee324ff8...); cumulative Rust total 468,352 -> 524,764.",
     "gate5_python_O_verifiers": "Verified 0 AST assert statements and rc=0 under python -B -O on verify_symmetric_spread.py and verify_lihwang_permanent.py.",
     "gate6_zero_leak_and_ci_mirror": "Full 1,901-file repository zero-leak, .jl whitelist (68), PDF count (12), <50 MiB, binary, SHA256SUMS (1,900 root + 369 MIPLIB = 2,269), Lean file/line count (281 standalone + 120 PR = 401 files / 372,928 lines), and hardened Python -O verifier (150 + 2 new module verifiers) local CI mirror: 0 violations."
+  },
+  "github_v2_43_live_commit": "7c530d049bbaea242327d7f12c64d36c95b976b5",
+  "github_v2_43_live_tag_sha": "058eac315e81308d589f75424c224427df8d70bb",
+  "github_v2_43_ci_run_id": 52487534783,
+  "github_v2_43_ci_url": "https://github.com/stjordanis/ntua-certified-math-breakthroughs-2026/actions/runs/52487534783",
+  "github_v2_43_ci_status": "completed",
+  "github_v2_43_ci_conclusion": "success",
+  "github_v2_43_editorial_referee": "Hostile Referee #73: ACCEPT (GO), 0 blocking defects (CI Run 52487534783 completed/success, run_attempt=1, 49/49 CI-green)",
+  "portfolio_totals_v2_44": {
+    "teorth_world_records_historically_certified": 100,
+    "teorth_distinct_constants": 80,
+    "lean4_standalone_modules": 283,
+    "lean4_standalone_lines": 211628,
+    "lean4_standalone_decls": 6917,
+    "lefttosolve_pr_lean_files": 120,
+    "lefttosolve_pr_lean_lines": 163065,
+    "total_lean4_files_all": 403,
+    "total_lean4_lines_all": 374693,
+    "lefttosolve_unique_live_ci_green_prs": 119,
+    "lefttosolve_live_merged_prs": 111,
+    "lefttosolve_live_open_ci_green_prs": 8,
+    "cumulative_rust_nanoda_bin_declarations": 557532,
+    "bundled_pdfs": 12,
+    "whitelisted_jl_verifiers": 68,
+    "hardened_py_verifiers_total": 150,
+    "miplib_sha256sums_entries": 369,
+    "total_tracked_files": 1914,
+    "root_sha256sums_entries": 1913,
+    "total_sha256_verified_entries": 2282
+  },
+  "v2_44_wave72q_track16_modules": {
+    "module_282_happy_base_obstructions": {
+      "module": "HappyBaseObstructions",
+      "dir": "lean4_modules/57_wave72_wikipedia_happy_base",
+      "target_file": "FormalConjectures/Wikipedia/HappyBase.lean",
+      "target_conjectures": [
+        "HappyBase.happy_bases"
+      ],
+      "epistemic_classification": "Tier 2 (100% 6-channel R65+-clean, 0 third-party Lean 4 formalizations worldwide: universal finite-attractor reduction n < 3*b^2, complete reverse direction b in {2, 4}, complete odd-base elimination, exact two-square / El-Sedy-Siksek / Brahmagupta-Fibonacci obstruction proving Even b and (b^2+1).Prime for every happy base, 1715/2210 = 77.60% mod-2210 density, and complete pure-kernel resolution through base 500 via 181 composite divisors and 67 non-1 periodic-orbit witnesses totalling 344 steps; general HappyBase.happy_bases remains strictly OPEN)",
+      "upstream_live_main_sha": "6c1210edb49f999eba27cd87f682a1dd5b5efe83",
+      "upstream_live_file_sha256": "62c95c6633896c898bc45adde1ee00baf2f5b42e94d061e33334d69d2e4d6774",
+      "source_lines": 859,
+      "source_non_empty_lines": 789,
+      "source_code_lines": 678,
+      "source_bytes": 40848,
+      "source_sha256": "d3a2b036cc88eb375a6260cec97d1f32b8b704480260c6fbf5b6a0d078f6d391",
+      "olean_sha256": "5497863c8ee770adb15e573c9a72b7b5bb018b12286c2b2a883c07977a733499",
+      "total_proved": 42,
+      "public_theorems": 26,
+      "private_lemmas": 16,
+      "public_defs": 9,
+      "private_defs": 2,
+      "nanoda_checked_declarations": 21575,
+      "nanoda_peak_rss_kb": 414816,
+      "nanoda_peak_rss_mib": 405.09,
+      "prior_art_attribution": "Credits E. El-Sedy & S. Siksek (2000), H. G. Grundman & E. A. Teeple (2001), Wikipedia, and The Formal Conjectures Authors (upstream @[category test] lemmas)."
+    },
+    "module_283_wieferich_pseudoprime_obstructions": {
+      "module": "WieferichPseudoprimeObstructions",
+      "dir": "lean4_modules/58_wave72_wikipedia_wieferich_pseudoprime",
+      "target_file": "FormalConjectures/Wikipedia/WieferichPseudoprime.lean",
+      "target_conjectures": [
+        "WieferichPseudoprime.exists_composite_wieferich_pseudoprime"
+      ],
+      "epistemic_classification": "Tier 2 (100% 6-channel R65+-clean, 0 third-party Lean 4 formalizations worldwide: exact higher prime-power order lifting forcing Wieferich prime factors and quartic-Wieferich repeated prime factors, 100% elimination of Mersenne 2^n-1, 2^n+1 [incl. Fermat], and Wagstaff (2^n+1)/3 numbers, exact semiprime biconditional characterization, complete {1093, 3511}-smooth composite elimination, complete Wieferich prime classification <= 10,000 [93.90% prime-factor obstruction, 1830/2310 = 79.22% mod-2310 density], and complete pure-kernel non-existence through 10,930,000; general WieferichPseudoprime.exists_composite_wieferich_pseudoprime remains strictly OPEN)",
+      "upstream_live_main_sha": "6c1210edb49f999eba27cd87f682a1dd5b5efe83",
+      "upstream_live_file_sha256": "5d7cbc130266184a42dda1d2611ec257df6d84a80c5a2af03aed0dd99e249f6a",
+      "source_lines": 906,
+      "source_non_empty_lines": 839,
+      "source_code_lines": 720,
+      "source_bytes": 44720,
+      "source_sha256": "c5f0adc8a44756a72950485be22ed784ff0cb19b01183a6be731bb5c9e8715c8",
+      "olean_sha256": "29849cc740f7ca3a60c223a9a45942441b150a0979b42c68ac8652d23ba2526b",
+      "total_proved": 46,
+      "public_theorems": 26,
+      "private_lemmas": 20,
+      "public_defs": 5,
+      "private_defs": 4,
+      "nanoda_checked_declarations": 11193,
+      "nanoda_peak_rss_kb": 250828,
+      "nanoda_peak_rss_mib": 244.95,
+      "prior_art_attribution": "Credits A. Wieferich (1909), W. Meissner (1913), N. G. W. H. Beeger (1922), R. Crandall, K. Dilcher, & C. Pomerance (1997), T. Ordowski (OEIS A001220, 2016), Wikipedia, and The Formal Conjectures Authors (upstream @[category test] lemmas)."
+    }
+  },
+  "v2_44_strict_accounting_guards": {
+    "new_standalone_lean_files": 2,
+    "new_prs": 0,
+    "pr_count_inflated": false,
+    "unique_live_ci_green_prs": 119,
+    "teorth_wrs_strictly_100_of_100": true,
+    "miplib_closures_strictly_5": true,
+    "cumulative_rust_nanoda_bin_declarations": 557532,
+    "dual_kernel_claimed_for_brualdi": false,
+    "brualdi_single_kernel_honesty_notice_intact": true,
+    "mcbee_primary_source_attribution_intact": true,
+    "happy_base_general_conjecture_open_disclosed": true,
+    "wieferich_pseudoprime_general_conjecture_open_disclosed": true,
+    "nanoda_v0_4_33_pretty_printer_note_disclosed": true,
+    "research_notes_lean_files_unchanged_at": 0,
+    "methodology_lean_files_unchanged_at": 0,
+    "non_proof_lean_files_in_repo": 0
+  },
+  "v2_44_renames_with_all_pointers_repointed": {
+    "lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_43.md": "lean4_modules/REVIEWER_INSTRUCTIONS_LEAN4_v2_44.md",
+    "audits_and_manifests/GITHUB_v2_43_PROVENANCE.json": "audits_and_manifests/GITHUB_v2_44_PROVENANCE.json",
+    "audits_and_manifests/ZERO_SOURCE_LEAK_AUDIT_RECEIPT_GITHUB_v2_43.json": "audits_and_manifests/ZERO_SOURCE_LEAK_AUDIT_RECEIPT_GITHUB_v2_44.json",
+    "stale_active_v2_43_pointers_remaining": 0
+  },
+  "v2_44_new_files": [
+    "RELEASE_NOTES_v2.44.md",
+    "lean4_modules/57_wave72_wikipedia_happy_base/HappyBaseObstructions.lean",
+    "lean4_modules/57_wave72_wikipedia_happy_base/verify_happy_base.py",
+    "lean4_modules/57_wave72_wikipedia_happy_base/README.md",
+    "lean4_modules/57_wave72_wikipedia_happy_base/axioms_audit.txt",
+    "lean4_modules/57_wave72_wikipedia_happy_base/dual_kernel_receipt.json",
+    "lean4_modules/57_wave72_wikipedia_happy_base/nanoda_console.txt",
+    "lean4_modules/58_wave72_wikipedia_wieferich_pseudoprime/WieferichPseudoprimeObstructions.lean",
+    "lean4_modules/58_wave72_wikipedia_wieferich_pseudoprime/verify_wieferich_pseudoprime.py",
+    "lean4_modules/58_wave72_wikipedia_wieferich_pseudoprime/README.md",
+    "lean4_modules/58_wave72_wikipedia_wieferich_pseudoprime/axioms_audit.txt",
+    "lean4_modules/58_wave72_wikipedia_wieferich_pseudoprime/dual_kernel_receipt.json",
+    "lean4_modules/58_wave72_wikipedia_wieferich_pseudoprime/nanoda_console.txt"
+  ],
+  "v2_44_referee_74_audit": {
+    "verdict": "ACCEPT (GO) -- 0 blocking defects, 100% Tier-2 honest, byte-exact dual-kernel receipts verified (historic 50/50 consecutive first-pass CI-green release: 403 Lean files & 557,532 Rust nanoda_bin declarations)",
+    "gate1_6channel_r65_plus_novelty": "Independently fetched & verified live google-deepmind/formal-conjectures main 6c1210edb49f999eba27cd87f682a1dd5b5efe83 (Wikipedia/HappyBase.lean SHA-256 62c95c66..., Wikipedia/WieferichPseudoprime.lean SHA-256 5d7cbc13...), verified 0 proof/bound PRs on formal-conjectures, 0 OMA files/issues/PRs, 0 global GitHub .lean hits, and 0/401 archive overlap; transparently credited upstream @[category test] lemmas.",
+    "gate2_anti_vacuity_and_live_rfl": "Line-by-line hostile inspection of all 859 + 906 = 1,765 lines: 0 word-boundary raw and 0 stripped hits across all 14 forbidden tokens, 0 vacuous predicates or circular hypotheses, 100% LF; literal upstream-paste kernel rfl checks passed (rc=0, 0 bytes output, 4.457 s & 5.350 s) on both modules; strict MATH-INV-01 Tier-2 labeling on both modules.",
+    "gate3_offhost_lean_and_axioms": "Audited off-host isolated Linux cloud CPU container Lean 4.33.1 strict cold builds (-D autoImplicit=false -D relaxedAutoImplicit=false -D pp.unicode.fun=true -D warningAsError=true -D maxHeartbeats=400000): rc=0, 0 bytes output (47.713 s on #282, .olean 5497863c...; 21.050 s on #283, .olean 29849cc7...); #print axioms on all 26 + 26 = 52 public theorems strictly <= {propext, Classical.choice, Quot.sound}; byte-exact SHA-256 preserved on staged .lean files.",
+    "gate4_offhost_rust_nanoda_bin": "Audited off-host NDJSON exports + Rust nanoda_bin v0.4.33 (commit 7aa17cf6, unpermitted_axiom_hard_error=true, permitted_axioms=[propext, Classical.choice, Quot.sound]): #282 Checked 21575 declarations with no typechecker errors (18.369 s, 414,816 KB = 405.09 MiB RSS, NDJSON SHA-256 020d1f78...); #283 Checked 11193 declarations with no typechecker errors (16.269 s, 250,828 KB = 244.95 MiB RSS, NDJSON SHA-256 ddd409c7...); benign pretty-printer message (Unable to print axioms) disclosed verbatim matching v2.42; cumulative Rust total 524,764 -> 557,532.",
+    "gate5_python_O_verifiers": "Verified 0 AST assert statements and rc=0 under python -B -O on verify_wave72q_track16.py (--check-receipts), verify_happy_base.py, and verify_wieferich_pseudoprime.py.",
+    "gate6_zero_leak_and_ci_mirror": "Full 1,914-file repository zero-leak, .jl whitelist (68), PDF count (12), <50 MiB, binary, SHA256SUMS (1,913 root + 369 MIPLIB = 2,282), Lean file/line count (283 standalone + 120 PR = 403 files / 374,693 lines), and hardened Python -O verifier (150 + 2 new module verifiers) local CI mirror: 0 violations."
   }
 }

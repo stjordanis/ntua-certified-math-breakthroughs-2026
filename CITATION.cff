@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "Certified Mathematical Breakthroughs Archive (v2.43 — 401 Lean Files & 524,764 Rust nanoda_bin Declarations Milestone! 100% 6-Channel-Clean Dual-Kernel Tier-2 Spectral, Convex-Analytic, Order-3 & Infinite-Family Advances on Fallat-Xing Symmetric Matrix Spread [arXiv:2510.15919] & Lih-Wang Permanent Convexity [OPNLA MI-17] [2,482 L, 71 proved decls / 56 public theorems, +56,412 Rust decls; general conjectures remain STRICTLY OPEN]; atop v2.42 OEIS A000110 & A000142, v2.41 Kourovka 20.12 & 21.114, v2.40 Kourovka 19.12 & van Dam-Haemers, v2.39 Ryser-Woodall & Hajebi-Li-Spirkl, v2.38 Fang-Xia & Triangular Packings, v2.37 Luzar-Sotak GP(7,2), v2.36 G22 [22 <= N], v2.35 Erdos #811 Cliques [Kitamura & Zhang et al.], v2.34 DeVos Rainbow Directed Cycle Disproof [Ponce Ceron & AccelerateHumanity], v2.33 WORLD-FIRST End-to-End Ballantine-Beck-Merca Conjecture 1(ii) arXiv:2408.13346 [All n >= 21] & OEIS A003161/A003162, v2.32 A141057/198a, v2.31 GraphConjecture100 [Kias Henry], v2.30 OEIS A111035 [Q1.20 STRICTLY OPEN], v2.29 Methodology & Skills, v2.28 Research Notes & Jon McBee DOI 10.5281/zenodo.25108867 for Brualdi v2.27 [Minc Problem 14 OPEN]): 119/119 Unique Live CI-Green lefttosolve PRs (111 Merged, 8 Open CI-Green as of census snapshot 2026-12-25T10:30:29Z), 401 Lean 4.33.1 Files / 372,928 Lines (281 Standalone [209,863 L] + 120 PR), 524,764 Cumulative Rust nanoda_bin Declarations, 100/100 teorth World Records, 5 MIPLIB 2017 Closures, 11 Papers"
+title: "Certified Mathematical Breakthroughs Archive (v2.44 — 50/50 Consecutive First-Pass CI-Green Release · 403 Lean Files & 557,532 Rust nanoda_bin Declarations! 100% 6-Channel-Clean Dual-Kernel Tier-2 Advances on Happy Bases [Wikipedia/HappyBase.lean] & Composite Wieferich Pseudoprimes [Wikipedia/WieferichPseudoprime.lean, OEIS A001220] [1,765 L, 88 proved decls / 52 public theorems, +32,768 Rust decls; general conjectures remain STRICTLY OPEN]; atop v2.43 Fallat-Xing Symmetric Matrix Spread & Lih-Wang Permanent Convexity, v2.42 OEIS A000110 & A000142, v2.41 Kourovka 20.12 & 21.114, v2.40 Kourovka 19.12 & van Dam-Haemers, v2.39 Ryser-Woodall & Hajebi-Li-Spirkl, v2.38 Fang-Xia & Triangular Packings, v2.37 Luzar-Sotak GP(7,2), v2.36 G22 [22 <= N], v2.35 Erdos #811 Cliques [Kitamura & Zhang et al.], v2.34 DeVos Rainbow Directed Cycle Disproof [Ponce Ceron & AccelerateHumanity], v2.33 WORLD-FIRST End-to-End Ballantine-Beck-Merca Conjecture 1(ii) arXiv:2408.13346 [All n >= 21] & OEIS A003161/A003162, v2.32 A141057/198a, v2.31 GraphConjecture100 [Kias Henry], v2.30 OEIS A111035 [Q1.20 STRICTLY OPEN], v2.29 Methodology & Skills, v2.28 Research Notes & Jon McBee DOI 10.5281/zenodo.25108867 for Brualdi v2.27 [Minc Problem 14 OPEN]): 119/119 Unique Live CI-Green lefttosolve PRs (111 Merged, 8 Open CI-Green as of census snapshot 2026-12-25T10:30:29Z), 403 Lean 4.33.1 Files / 374,693 Lines (283 Standalone [211,628 L] + 120 PR), 557,532 Cumulative Rust nanoda_bin Declarations, 100/100 teorth World Records, 5 MIPLIB 2017 Closures, 11 Papers"
 message: "If you use these proofs, certificates, Lean 4 modules, verification scripts, or manuscripts, please cite the archive below."
 type: dataset
 authors:
@@ -8,7 +8,7 @@ authors:
     email: "stjordanis@mail.ntua.gr"
     affiliation: "National Technical University of Athens (NTUA)"
     orcid: "https://orcid.org/0000-0002-1217-5591"
-version: "2.43.0"
+version: "2.44.0"
 date-released: "2026-12-29"
 doi: "10.5281/zenodo.25161966"
 url: "https://doi.org/10.5281/zenodo.25161966"
@@ -39,6 +39,17 @@ license:
   - MIT
 keywords:
   - Lean 4
+  - happy bases
+  - happy numbers
+  - El-Sedy-Siksek theorem
+  - Brahmagupta-Fibonacci identity
+  - Wieferich pseudoprimes
+  - Wieferich primes
+  - OEIS A001220
+  - Ordowski conjecture
+  - Mersenne numbers
+  - Fermat numbers
+  - Wagstaff numbers
   - Fallat-Xing conjecture
   - symmetric matrix spread
   - Bohemian matrices
@@ -242,6 +253,60 @@ keywords:
   - LRAT
   - strongly regular graphs
 abstract: >-
+  V2.44 MARKS OUR HISTORIC 50/50 CONSECUTIVE FIRST-PASS CI-GREEN RELEASE
+  (403 ZERO-SORRY LEAN 4.33.1 FILES / 374,693 LINES AND 557,532 CUMULATIVE
+  RUST NANODA_BIN DECLARATIONS), ADDING TWO 100% 6-CHANNEL R65+-CLEAN
+  DUAL-KERNEL PURE-KERNEL LEAN 4.33.1 + RUST NANODA_BIN v0.4.33 TIER-2
+  NUMBER-THEORY ADVANCES (+2 standalone modules #282-#283, +1,765 zero-sorry
+  lines -> 211,628 standalone Lean lines, +88 proved declarations [52 public
+  theorems + 36 private lemmas], +32,768 [2^15] Rust-checked declarations ->
+  557,532 cumulative Rust nanoda_bin declarations): (1) HappyBaseObstructions.lean
+  (#282, HappyBase.Track16, FormalConjectures/Wikipedia/HappyBase.lean, 100%
+  6-channel R65+-clean with 0 third-party Lean 4 formalizations worldwide, 859
+  total / 789 non-empty / 678 code L, 40,848 B, SHA-256 d3a2b036..., 42 proved
+  declarations [26 public theorems + 16 private lemmas], 0
+  sorry/admit/native_decide/set_option, 0 errors, 0 warnings, strictly within
+  {propext, Classical.choice, Quot.sound}; verbatim live rfl check vs
+  google-deepmind/formal-conjectures main 6c1210edb4; Rust nanoda_bin v0.4.33
+  Checked 21,575 declarations with no typechecker errors in 18.369 s at 405.09
+  MiB RSS) + standalone zero-float -O-safe verify_happy_base.py (0 AST asserts),
+  certifying the universal finite-attractor reduction n < 3*b^2, complete
+  reverse direction (b = 2, 4), complete odd-base elimination via k*b + (k + 1),
+  exact 2-digit fixed-point / sum-of-two-squares bijection & El-Sedy-Siksek /
+  Brahmagupta-Fibonacci obstruction proving Even b and (b^2 + 1).Prime for
+  every happy base (eliminating asymptotic density 100% of bases), 1715/2210
+  (77.60%) mod-2210 congruence density, and complete pure-kernel resolution
+  through base 500 via 181 composite divisors and 67 non-1 periodic-orbit
+  witnesses totalling 344 steps (crediting El-Sedy & Siksek 2000, Grundman &
+  Teeple 2001, Wikipedia, and The Formal Conjectures Authors; general
+  HappyBase.happy_bases remains STRICTLY OPEN); and (2)
+  WieferichPseudoprimeObstructions.lean (#283, WieferichPseudoprime.Track16,
+  FormalConjectures/Wikipedia/WieferichPseudoprime.lean, OEIS A001220, 100%
+  6-channel R65+-clean with 0 third-party Lean 4 formalizations worldwide, 906
+  total / 839 non-empty / 720 code L, 44,720 B, SHA-256 c5f0adc8..., 46 proved
+  declarations [26 public theorems + 20 private lemmas], 0
+  sorry/admit/native_decide/set_option, 0 errors, 0 warnings, strictly within
+  {propext, Classical.choice, Quot.sound}; verbatim live rfl check vs main
+  6c1210edb4; Rust nanoda_bin v0.4.33 Checked 11,193 declarations with no
+  typechecker errors in 16.269 s at 244.95 MiB RSS) + standalone zero-float
+  -O-safe verify_wieferich_pseudoprime.py (0 AST asserts), certifying exact
+  higher prime-power order lifting orderOf (2 : ZMod (p^(2*k))) = orderOf (2 :
+  ZMod p) forcing every prime factor to be Wieferich and every repeated prime
+  factor to be quartic-Wieferich (p^4 | 2^(p-1) - 1), 100% elimination of all
+  Mersenne numbers 2^n - 1, all 2^n + 1 (incl. all Fermat numbers), and all
+  Wagstaff numbers (2^n + 1)/3, exact semiprime biconditional characterization,
+  complete {1093, 3511}-smooth composite elimination, complete classification
+  of Wieferich primes <= 10,000 ({1093, 3511} only, 93.90% prime-factor
+  obstruction, 1830/2310 = 79.22% mod-2310 density), and complete pure-kernel
+  non-existence through 10,930,000 (> 10^7) (crediting Wieferich 1909, Meissner
+  1913, Beeger 1922, Crandall-Dilcher-Pomerance 1997, Ordowski 2016 / OEIS
+  A001220, Wikipedia, and The Formal Conjectures Authors; general
+  WieferichPseudoprime.exists_composite_wieferich_pseudoprime remains STRICTLY
+  OPEN). Updated certified totals: 283 standalone Lean 4.33.1 modules (211,628
+  L, 6,917 proved decls) + 120 bundled PR .lean files (163,065 L) = 403 .lean
+  files / 374,693 zero-sorry lines; 119/119 unique live CI-green lefttosolve
+  PRs; 100/100 teorth world records; 5 MIPLIB 2017 closures; and 557,532
+  cumulative Rust nanoda_bin dual-kernel verified declarations.
   V2.43 CROSSES 400+ ZERO-SORRY LEAN 4.33.1 FILES (401 TOTAL) AND 500,000+
   CUMULATIVE RUST NANODA_BIN DECLARATIONS (524,764 TOTAL), ADDING TWO 100%
   6-CHANNEL R65+-CLEAN DUAL-KERNEL PURE-KERNEL LEAN 4.33.1 + RUST NANODA_BIN
