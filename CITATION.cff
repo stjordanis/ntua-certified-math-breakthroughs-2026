@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "Certified Mathematical Breakthroughs Archive (v2.41 — 100% 6-Channel-Clean Dual-Kernel Tier-2 Structural & Infinite-Family Advances on Kourovka Problem 20.12 Unique n-Product Groups & Kourovka Problem 21.114 Weakly Ab-Maximal Groups [2,694 L, 72 proved decls / 47 public theorems, +27,047 Rust decls; overarching conjectures remain STRICTLY OPEN]; atop v2.40 Kourovka Problem 19.12 Conjugacy-Expansive Groups & van Dam-Haemers Spectral Graphs, v2.39 Ryser-Woodall Combinatorial Designs & Hajebi-Li-Spirkl Forest Eta-Boundedness, v2.38 Fang-Xia Transposition Tilings & Triangular Disk Packings, v2.37 Luzar-Sotak GP(7,2) & Order-10 Multiplicity, v2.36 Luzar-Sotak G22 [22 <= N], v2.35 Erdos #811 Cliques [Kitamura & Zhang et al.], v2.34 DeVos Rainbow Directed Cycle Disproof [Ponce Ceron & AccelerateHumanity], v2.33 WORLD-FIRST End-to-End Ballantine-Beck-Merca Conjecture 1(ii) arXiv:2408.13346 [All n >= 21] & OEIS A003161/A003162, v2.32 A141057/198a, v2.31 GraphConjecture100 [Kias Henry], v2.30 OEIS A111035 [Q1.20 STRICTLY OPEN], v2.29 Methodology & Skills, v2.28 Research Notes & Jon McBee DOI 10.5281/zenodo.25108867 for Brualdi v2.27 [Minc Problem 14 OPEN]): 119/119 Unique Live CI-Green lefttosolve PRs (111 Merged, 8 Open CI-Green as of census snapshot 2026-12-25T10:30:29Z), 397 Lean 4.33.1 Files / 368,780 Lines (277 Standalone [205,715 L] + 120 PR), 424,848 Cumulative Rust nanoda_bin Declarations, 100/100 teorth World Records, 5 MIPLIB 2017 Closures, 11 Papers"
+title: "Certified Mathematical Breakthroughs Archive (v2.42 — 100% 6-Channel-Clean Dual-Kernel Tier-2 Structural, Infinite-Family, & Finite-Range Advances on OEIS A000110 Bell-Number Perfect-Power Obstructions & OEIS A000142 Triangular Factorials [1,666 L, 101 proved decls / 34 public theorems, +43,504 Rust decls; overarching conjectures remain STRICTLY OPEN]; atop v2.41 Kourovka Problem 20.12 Unique n-Product Groups & Kourovka Problem 21.114 Weakly Ab-Maximal Groups, v2.40 Kourovka Problem 19.12 Conjugacy-Expansive Groups & van Dam-Haemers Spectral Graphs, v2.39 Ryser-Woodall Combinatorial Designs & Hajebi-Li-Spirkl Forest Eta-Boundedness, v2.38 Fang-Xia Transposition Tilings & Triangular Disk Packings, v2.37 Luzar-Sotak GP(7,2) & Order-10 Multiplicity, v2.36 Luzar-Sotak G22 [22 <= N], v2.35 Erdos #811 Cliques [Kitamura & Zhang et al.], v2.34 DeVos Rainbow Directed Cycle Disproof [Ponce Ceron & AccelerateHumanity], v2.33 WORLD-FIRST End-to-End Ballantine-Beck-Merca Conjecture 1(ii) arXiv:2408.13346 [All n >= 21] & OEIS A003161/A003162, v2.32 A141057/198a, v2.31 GraphConjecture100 [Kias Henry], v2.30 OEIS A111035 [Q1.20 STRICTLY OPEN], v2.29 Methodology & Skills, v2.28 Research Notes & Jon McBee DOI 10.5281/zenodo.25108867 for Brualdi v2.27 [Minc Problem 14 OPEN]): 119/119 Unique Live CI-Green lefttosolve PRs (111 Merged, 8 Open CI-Green as of census snapshot 2026-12-25T10:30:29Z), 399 Lean 4.33.1 Files / 370,446 Lines (279 Standalone [207,381 L] + 120 PR), 468,352 Cumulative Rust nanoda_bin Declarations, 100/100 teorth World Records, 5 MIPLIB 2017 Closures, 11 Papers"
 message: "If you use these proofs, certificates, Lean 4 modules, verification scripts, or manuscripts, please cite the archive below."
 type: dataset
 authors:
@@ -8,7 +8,7 @@ authors:
     email: "stjordanis@mail.ntua.gr"
     affiliation: "National Technical University of Athens (NTUA)"
     orcid: "https://orcid.org/0000-0002-1217-5591"
-version: "2.41.0"
+version: "2.42.0"
 date-released: "2026-12-29"
 doi: "10.5281/zenodo.25161966"
 url: "https://doi.org/10.5281/zenodo.25161966"
@@ -39,6 +39,17 @@ license:
   - MIT
 keywords:
   - Lean 4
+  - OEIS A000110
+  - Bell numbers
+  - perfect powers
+  - modular periodicity
+  - Touchard congruence
+  - OEIS A000142
+  - triangular factorials
+  - Brocard Diophantine equation
+  - Wilson theorem
+  - quadratic reciprocity
+  - Euler criterion
   - Kourovka Problem 20.12
   - unique product groups
   - two-unique-products property
@@ -219,6 +230,54 @@ keywords:
   - LRAT
   - strongly regular graphs
 abstract: >-
+  V2.42 ADDS TWO 100% 6-CHANNEL R65+-CLEAN DUAL-KERNEL PURE-KERNEL LEAN 4.33.1 +
+  RUST NANODA_BIN v0.4.33 TIER-2 STRUCTURAL, INFINITE-FAMILY, & FINITE-RANGE
+  ADVANCES (+2 standalone modules #278-#279, +1,666 zero-sorry lines -> 207,381
+  standalone Lean lines, +101 proved declarations [34 public theorems + 67
+  private lemmas], +43,504 Rust-checked declarations -> 468,352 cumulative Rust
+  nanoda_bin declarations): (1) BellPerfectPowerObstructions.lean (#278,
+  OeisA110.Track14, FormalConjectures/OEIS/110.lean, OEIS A000110, 100%
+  6-channel R65+-clean with 0 third-party Lean 4 formalizations worldwide, 949
+  total / 857 non-empty / 774 code L, 43,235 B, SHA-256 578975ca..., 61 proved
+  declarations [19 public theorems + 42 private lemmas], 0
+  sorry/admit/native_decide/set_option, 0 errors, 0 warnings, strictly within
+  {propext, Classical.choice, Quot.sound}; verbatim live rfl check vs
+  google-deepmind/formal-conjectures main 9448b697; Rust nanoda_bin v0.4.33
+  Checked 6,594 declarations with no typechecker errors in 16.784 s at 292.58
+  MiB RSS) + standalone zero-float -O-safe verify_bell_perfect_power.py (0 AST
+  asserts), certifying pure-Nat binomial-shift modular periodicity (exact period
+  48 mod 16 and exact period 39 mod 9), universal 2-adic ceiling (8 never
+  divides B_n), exact parity and mod-4 characterizations, 100% elimination of
+  even Bell numbers for all exponents k >= 3, infinite-family natural-density
+  non-perfect-power obstructions across 320/624 (51.28%) of all natural numbers
+  (including 7/8 = 87.5% of all even Bell numbers), universal non-square
+  (524/624 = 83.97%) & non-cube (528/624 = 84.62%) densities, and complete
+  pure-kernel resolution for 0 <= n <= 25 up to B_25 = 4,638,590,332,229,999,353
+  (crediting Touchard 1933, Hall 1934, Williams 1945, and Lunnon-Pleasants-
+  Stephens 1979; general OeisA110.bell_not_perfect_power remains STRICTLY OPEN);
+  and (2) TriangularFactorialsObstructions.lean (#279, OeisA142.Track14,
+  FormalConjectures/OEIS/142.lean, OEIS A000142, 100% 6-channel R65+-clean with
+  0 third-party Lean 4 formalizations worldwide, 717 total / 656 non-empty / 572
+  code L, 34,563 B, SHA-256 05eb4f86..., 40 proved declarations [15 public
+  theorems + 25 private lemmas], 0 sorry/admit/native_decide/set_option, 0
+  errors, 0 warnings, strictly within {propext, Classical.choice, Quot.sound};
+  verbatim live rfl check vs main 9448b697; Rust nanoda_bin v0.4.33 Checked
+  36,910 declarations with no typechecker errors in 40.689 s at 310.24 MiB RSS)
+  + standalone zero-float -O-safe verify_triangular_factorials.py (0 AST
+  asserts), certifying the Brocard-type equivalence IsTriangular m <->
+  IsSquare (8 * m + 1), exact Nat.sqrt characterization, coprime consecutive-
+  factor prime-power splitting, four unconditional Wilson-Quadratic-Reciprocity
+  infinite prime-shifted families (p - 1, p - 3, p - 5, p - 6, each eliminating
+  50% of all primes), self-contained Euclid infinitude of non-triangular
+  factorials, and complete pure-kernel resolution through 100! (158 decimal
+  digits) via 97 prime QNR witnesses p <= 109 (crediting Tomaszewski 2005,
+  Brocard 1876, Ramanujan 1913, and Berndt-Galway 2000; general
+  OeisA142.triangular_factorials remains STRICTLY OPEN). Updated certified
+  totals: 279 standalone Lean 4.33.1 modules (207,381 L, 6,758 proved decls) +
+  120 bundled PR .lean files (163,065 L) = 399 .lean files / 370,446 zero-sorry
+  lines; 119/119 unique live CI-green lefttosolve PRs; 100/100 teorth world
+  records; 5 MIPLIB 2017 closures; and 468,352 cumulative Rust nanoda_bin
+  dual-kernel verified declarations.
   V2.41 ADDS TWO 100% 6-CHANNEL R65+-CLEAN DUAL-KERNEL PURE-KERNEL LEAN 4.33.1 +
   RUST NANODA_BIN v0.4.33 TIER-2 STRUCTURAL & INFINITE-FAMILY ADVANCES (+2
   standalone modules #276-#277, +2,694 zero-sorry lines -> 205,715 standalone

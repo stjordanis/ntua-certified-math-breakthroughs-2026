@@ -284,3 +284,14 @@ lean4_modules/52_wave72_kourovka21_114_weakly_ab_maximal/*.py -text
 lean4_modules/52_wave72_kourovka21_114_weakly_ab_maximal/*.json -text
 lean4_modules/52_wave72_kourovka21_114_weakly_ab_maximal/*.txt -text
 lean4_modules/52_wave72_kourovka21_114_weakly_ab_maximal/*.md -text
+# v2.42 Wave-72K Bell-Number Perfect-Power Obstructions (OEIS/110.lean, A000110) & Triangular Factorials (OEIS/142.lean, A000142) pure-kernel Lean 4.33.1 + Rust nanoda_bin modules & receipts
+lean4_modules/53_wave72_oeis110_bell_perfect_power/*.lean -text
+lean4_modules/53_wave72_oeis110_bell_perfect_power/*.py -text
+lean4_modules/53_wave72_oeis110_bell_perfect_power/*.json -text
+lean4_modules/53_wave72_oeis110_bell_perfect_power/*.txt -text
+lean4_modules/53_wave72_oeis110_bell_perfect_power/*.md -text
+lean4_modules/54_wave72_oeis142_triangular_factorials/*.lean -text
+lean4_modules/54_wave72_oeis142_triangular_factorials/*.py -text
+lean4_modules/54_wave72_oeis142_triangular_factorials/*.json -text
+lean4_modules/54_wave72_oeis142_triangular_factorials/*.txt -text
+lean4_modules/54_wave72_oeis142_triangular_factorials/*.md -text

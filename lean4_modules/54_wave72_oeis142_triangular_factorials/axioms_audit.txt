@@ -1,0 +1,17 @@
+'OeisA142.Track14.triangular_factorials_statement_align' does not depend on any axioms
+'OeisA142.Track14.two_mul_triangular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OeisA142.Track14.isTriangular_iff_isSquare_eight_mul_add_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OeisA142.Track14.isTriangular_iff_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OeisA142.Track14.factorial_eq_one_six_120_iff' depends on axioms: [propext, Quot.sound]
+'OeisA142.Track14.isTriangular_factorial_of_mem_small' depends on axioms: [propext, Quot.sound]
+'OeisA142.Track14.triangular_factorial_prime_pow_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OeisA142.Track14.coprime_eight_mul_factorial_add_one_of_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OeisA142.Track14.not_isTriangular_factorial_prime_sub_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OeisA142.Track14.not_isTriangular_factorial_prime_sub_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OeisA142.Track14.not_isTriangular_factorial_prime_sub_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OeisA142.Track14.not_isTriangular_factorial_prime_sub_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OeisA142.Track14.exists_prime_gt_mod_three_eq_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OeisA142.Track14.infinite_non_triangular_factorials' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OeisA142.Track14.triangular_factorials_of_le_hundred' depends on axioms: [propext, Classical.choice, Quot.sound]
