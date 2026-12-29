@@ -1,0 +1,39 @@
+'Arxiv.«2510.15919».Track15.fallatXing_statement_align' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2510.15919».Track15.spread_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2510.15919».Track15.abs_eigenvalues_sub_le_spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2510.15919».Track15.spread_le_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2510.15919».Track15.exists_eigenvalues_spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2510.15919».Track15.mem_range_eigenvalues_of_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2510.15919».Track15.rayleigh_mem_Icc_eigenvalues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2510.15919».Track15.rayleigh_sub_le_spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2510.15919».Track15.spread_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2510.15919».Track15.spread_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2510.15919».Track15.spread_add_scalar_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2510.15919».Track15.spread_submatrix_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2510.15919».Track15.spread_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2510.15919».Track15.hasRankTwoMaximizer_scale_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2510.15919».Track15.hasRankTwoMaximizer_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2510.15919».Track15.exists_endpoint_ge_spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2510.15919».Track15.hasRankTwoMaximizer_iff_bohemian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2510.15919».Track15.sum_sq_eigenvalues_eq_frobenius_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Arxiv.«2510.15919».Track15.mirsky_trace_centered_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2510.15919».Track15.spread_le_sqrt_two_mul_frobenius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2510.15919».Track15.spread_le_box_mirsky' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2510.15919».Track15.twoBlockMat_isHermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2510.15919».Track15.twoBlockMat_rank_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2510.15919».Track15.twoBlockMat_rank_eq_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2510.15919».Track15.twoBlockMat_spread_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2510.15919».Track15.spread_sq_order_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2510.15919».Track15.fallat_xing_order_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2510.15919».Track15.fallat_xing_even_symmetric_interval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Arxiv.«2510.15919».Track15.spread_even_symmetric_maximizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arxiv.«2510.15919».Track15.odd_symmetric_rank_two_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Arxiv.«2510.15919».Track15.fallat_xing_three_symmetric_interval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -295,3 +295,14 @@ lean4_modules/54_wave72_oeis142_triangular_factorials/*.py -text
 lean4_modules/54_wave72_oeis142_triangular_factorials/*.json -text
 lean4_modules/54_wave72_oeis142_triangular_factorials/*.txt -text
 lean4_modules/54_wave72_oeis142_triangular_factorials/*.md -text
+# v2.43 Wave-72O Fallat-Xing Symmetric Matrix Spread (arXiv:2510.15919) & Lih-Wang Permanent Convexity (OPNLA MI-17) pure-kernel Lean 4.33.1 + Rust nanoda_bin modules & receipts
+lean4_modules/55_wave72_arxiv2510_symmetric_spread/*.lean -text
+lean4_modules/55_wave72_arxiv2510_symmetric_spread/*.py -text
+lean4_modules/55_wave72_arxiv2510_symmetric_spread/*.json -text
+lean4_modules/55_wave72_arxiv2510_symmetric_spread/*.txt -text
+lean4_modules/55_wave72_arxiv2510_symmetric_spread/*.md -text
+lean4_modules/56_wave72_lihwang_permanent_convexity/*.lean -text
+lean4_modules/56_wave72_lihwang_permanent_convexity/*.py -text
+lean4_modules/56_wave72_lihwang_permanent_convexity/*.json -text
+lean4_modules/56_wave72_lihwang_permanent_convexity/*.txt -text
+lean4_modules/56_wave72_lihwang_permanent_convexity/*.md -text

@@ -1,0 +1,6 @@
+Checked 36094 declarations with no errors
+[ru_maxrss_kb=275256]
+[wall_seconds=37.05]
+[exit_status=0]
+[unpermitted_axiom_hard_error=true]
+[permitted_axioms=propext,Classical.choice,Quot.sound]
